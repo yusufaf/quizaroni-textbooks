@@ -1,0 +1,2074 @@
+{
+ "slug": "principles-management",
+ "title": "Principles of Management",
+ "authors": [
+  "David S. Bright",
+  "Anastasia H. Cortes",
+  "Eva Hartmann",
+  "K. Praveen Parboteeah",
+  "Jon L. Pierce",
+  "Monique Reece",
+  "Amit Shah",
+  "Siri Terjesen",
+  "Joseph Weiss",
+  "Margaret A. White",
+  "Donald G. Gardner",
+  "Jason Lambert",
+  "Laura M. Leduc",
+  "Joy Leopold",
+  "Jeffrey Muldoon",
+  "James S. O’Rourke"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-management/pages/1-introduction",
+ "attribution": "Principles of Management by David S. Bright, Anastasia H. Cortes, Eva Hartmann, K. Praveen Parboteeah, Jon L. Pierce, Monique Reece, Amit Shah, Siri Terjesen, Joseph Weiss, Margaret A. White, Donald G. Gardner, Jason Lambert, Laura M. Leduc, Joy Leopold, Jeffrey Muldoon, James S. O’Rourke, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-management/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Managing and Performing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Interpersonal role",
+     "definition": "One of the three major roles that a manager assumes in the organization."
+    },
+    {
+     "term": "Informational role",
+     "definition": "One of the three major roles that a manager assumes in the organization."
+    },
+    {
+     "term": "Decisional role",
+     "definition": "One of the three major roles that a manager assumes in the organization."
+    },
+    {
+     "term": "executive managers",
+     "definition": "Generally, a team of individuals at the highest level of management of an organization."
+    },
+    {
+     "term": "first-line management",
+     "definition": "The level of management directly managing nonmanagerial employees."
+    },
+    {
+     "term": "middle management",
+     "definition": "The managers in an organization at a level just below that of senior executives."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Managerial Decision-Making",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Decision-making",
+     "definition": "The action or process of thinking through possible options and selecting one."
+    },
+    {
+     "term": "Stakeholders",
+     "definition": "Individuals or groups who are impacted by the organization. These include owners, employees, customers, suppliers, and members of the community in which the organization is located."
+    },
+    {
+     "term": "Emotional intelligence",
+     "definition": "The ability to understand and manage emotions in oneself and in others."
+    },
+    {
+     "term": "Reactive system",
+     "definition": "System of decision-making in the brain that is quick and intuitive."
+    },
+    {
+     "term": "Reflective system",
+     "definition": "System of decision-making in the brain that is logical, analytical, and methodical."
+    },
+    {
+     "term": "Heuristics",
+     "definition": "Mental shortcuts that allow a decision maker to reach a good decision quickly. They are strategies that develop based on prior experience."
+    },
+    {
+     "term": "Nonprogrammed decisions",
+     "definition": "Decisions that are novel and not based on well-defined or known criteria."
+    },
+    {
+     "term": "Programmed decisions",
+     "definition": "Decisions that are repeated over time and for which an existing set of rules can be developed."
+    },
+    {
+     "term": "Bounded rationality",
+     "definition": "The concept that when we make decisions, we cannot be fully rational because we don’t have all the possible information or the cognitive processing ability to make fully informed, completely rational decisions."
+    },
+    {
+     "term": "Confirmation bias",
+     "definition": "The tendency to pay attention to information that confirms our existing beliefs and to ignore or discount information that conflicts with our existing beliefs."
+    },
+    {
+     "term": "Escalation of commitment",
+     "definition": "The tendency of decision makers to remain committed to poor decision, even when doing so leads to increasingly negative outcomes."
+    },
+    {
+     "term": "Process conflict",
+     "definition": "Conflict about the best way to do something; conflict that is task-oriented and constructive, and not focused on the individuals involved."
+    },
+    {
+     "term": "Relationship conflict",
+     "definition": "Conflict between individuals that is based on personal (or personality) differences; this type of conflict tends to be destructive rather than constructive."
+    },
+    {
+     "term": "Creativity",
+     "definition": "The generation of new or original ideas."
+    },
+    {
+     "term": "Critical thinking",
+     "definition": "A disciplined process of evaluating the quality of information, especially by identifying logical fallacies in arguments."
+    },
+    {
+     "term": "Evidence-based decision-making",
+     "definition": "A process of collecting the best available evidence prior to making a decision."
+    },
+    {
+     "term": "Satisficing",
+     "definition": "Choosing the first acceptable solution to minimize time spent on a decision."
+    },
+    {
+     "term": "Brainstorming",
+     "definition": "A process of generating as many ideas or alternatives as possible, often in groups."
+    },
+    {
+     "term": "Devil’s advocate",
+     "definition": "A group member who intentionally takes on the role of being critical of the group’s ideas in order to discourage groupthink and encourage deep thought and discussion about issues prior to making decisions."
+    },
+    {
+     "term": "Groupthink",
+     "definition": "The tendency of a group to reach agreement very quickly and without substantive discussion."
+    },
+    {
+     "term": "Suppression of dissent",
+     "definition": "When a group member exerts his or her power to prevent others from voicing their thoughts or opinions."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The History of Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Hammurabi",
+     "definition": "The Code of Hammurabi was a listing of 282 laws that regulated conduct on a wide variety of behaviors, including business dealings, personnel behavior, interpersonal relations, punishments and a wide variety of other outcomes."
+    },
+    {
+     "term": "Nebuchadnezzar",
+     "definition": "Nebuchadnezzar (605 BC–c. 562 BC) was a pioneer in the development of incentives in that he gave greater rewards to workers who were productive."
+    },
+    {
+     "term": "Sun Tzu",
+     "definition": "Sun Tzu developed subdivisions, various rankings of authority, and the use of colors as coordination between units."
+    },
+    {
+     "term": "Italian Renaissance",
+     "definition": "The Italian Renaissance was a major leap of knowledge and learning that had economic and business implications."
+    },
+    {
+     "term": "Adam Smith",
+     "definition": "Adam Smith proposed the ideas of division of labor, specialization, and coordination within a corporation."
+    },
+    {
+     "term": "Industrial Revolution",
+     "definition": "The Industrial Revolution occurred between roughly 1760 and 1900 and saw the emergence of the modern factory."
+    },
+    {
+     "term": "Frederick Winslow Taylor",
+     "definition": "Taylor is known as the father of scientific management."
+    },
+    {
+     "term": "Carl G. Barth",
+     "definition": "Carl G. Barth (1860–1939), mathematician, developed a slide rule for calculating how much steel to cut."
+    },
+    {
+     "term": "Henry Gantt",
+     "definition": "Henry Gantt (1861–1919) developed the Gantt chart, which allowed for the process of control to occur."
+    },
+    {
+     "term": "Frank and Lillian Gilbreth",
+     "definition": "Their major contribution was motion studies."
+    },
+    {
+     "term": "Motion studies",
+     "definition": "Film studies of work."
+    },
+    {
+     "term": "Henri Fayol",
+     "definition": "Fayol’s administrative theory was the first general statement on management theory."
+    },
+    {
+     "term": "Max Weber",
+     "definition": "Weber developed the idea that organizations should be formalized and legalistic in their operations."
+    },
+    {
+     "term": "Unity of command",
+     "definition": "Unity of command stresses that each worker should have only one supervisor."
+    },
+    {
+     "term": "14 principles of management",
+     "definition": "Created by Henri Fayol."
+    },
+    {
+     "term": "Five functions of management",
+     "definition": "Created by Henri Fayol: planning, organizing, staffing, controlling, and directing."
+    },
+    {
+     "term": "Modern bureaucracy",
+     "definition": "Decisions should be made on a formal basis, rather than what a bureaucrat felt was correct. Weber stressed that knowledge, not birth circumstances, should be the basis of hiring and promotion within a bureaucracy."
+    },
+    {
+     "term": "Elton Mayo",
+     "definition": "Elton Mayo (1880–1949) researched, theorized, and developed human relations theory based on an experiment at the Hawthorne plant on how to manage workers and to improve production."
+    },
+    {
+     "term": "Chester Barnard",
+     "definition": "Chester Barnard (1886–1961) argued that the executive purpose was to gain resources from members within the organization by ensuring that they perform their jobs and that cooperation exists between various groups within the organization."
+    },
+    {
+     "term": "Zone of indifference",
+     "definition": "Workers would comply with orders if they were indifferent to them. This does not mean they have to agree with the orders. Rather the zone of indifference suggests that workers need merely to be indifferent to an order to follow it."
+    },
+    {
+     "term": "Mary Parker Follett",
+     "definition": "Mary Parker Follett (1868–1933) found a way to utilize the tenets of the human relations movement to solve some of the issues with scientific management."
+    },
+    {
+     "term": "Dominance",
+     "definition": "In dominance, one dictates the terms of the arrangement."
+    },
+    {
+     "term": "Compromise",
+     "definition": "In a compromise, neither side gets what it wants. The best each side could get is what each can agree too."
+    },
+    {
+     "term": "Integration",
+     "definition": "In integration, both parties state their preferences and attempt to reach an agreement."
+    },
+    {
+     "term": "Open system",
+     "definition": "An open system interacts with the environment to gain resources."
+    },
+    {
+     "term": "Contingency school",
+     "definition": "The contingency school explained that there were no universal laws in management, due to a wide variety of variables that influence relationships and create unique situations, and that each situation required a different response."
+    },
+    {
+     "term": "Joan Woodward",
+     "definition": "A British scholar who did her work in the 1950s and 1960s. She argued that contingencies, such as technology, play a role in how much training workers should receive."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "External and Internal Organizational Environments and Corporate Culture",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Socio-cultural environment forces",
+     "definition": "Include different generations’ values, beliefs, attitudes and habits, customs and traditions, habits and lifestyles."
+    },
+    {
+     "term": "Technological forces",
+     "definition": "Environmental influence on organizations where speed, price, service, and quality of products and services are dimensions of organizations’ competitive advantage in this era."
+    },
+    {
+     "term": "Government and political environment forces",
+     "definition": "The global economy and changing political actions increase uncertainty for businesses, while creating opportunities for some industries and instability in others."
+    },
+    {
+     "term": "Natural disaster and human induced environmental problems",
+     "definition": "Events such as high-impact hurricanes, extreme temperatures and the rise in CO2 emissions as well as ‘man-made’ environmental disasters such as water and food crises; biodiversity loss and ecosystem collapse; large-scale involuntary migration are a force that affects organizations."
+    },
+    {
+     "term": "Simple-Stable environments",
+     "definition": "Environments that have a small number of external elements, and elements are similar, and the elements remain the same or change slowly."
+    },
+    {
+     "term": "Simple-Unstable environments",
+     "definition": "Environments that have a small number of external elements, and elements are similar and where elements change frequently and unpredictably."
+    },
+    {
+     "term": "Complex-Stable environments",
+     "definition": "Environments that have a large number of external elements, and elements are dissimilar and where elements remain the same or change slowly."
+    },
+    {
+     "term": "Complex-Unstable environments",
+     "definition": "Environments that have a large number of external elements, and elements are dissimilar and where elements change frequently and unpredictably"
+    },
+    {
+     "term": "Organizational structures",
+     "definition": "A broad term that covers both mechanistic and organic organizational structures."
+    },
+    {
+     "term": "Mechanistic organizational structures",
+     "definition": "Best suited for environments that range from stable and simple to low-moderate uncertainty and have a formal “pyramid’ structure."
+    },
+    {
+     "term": "Horizontal organizational structures",
+     "definition": "A “flatter” organizational structure often found in matrix organizations where individuals relish the breath and development that their team offers."
+    },
+    {
+     "term": "Organic organizational structures",
+     "definition": "The opposite of a functional organizational form that works best in unstable, complex changing environments."
+    },
+    {
+     "term": "Functional structure",
+     "definition": "The earliest and most used organizational designs."
+    },
+    {
+     "term": "Divisional structure",
+     "definition": "An organizational structure characterized by functional departments grouped under a division head."
+    },
+    {
+     "term": "Matrix structure",
+     "definition": "An organizational structure close in approach to organic systems that attempt to respond to environmental uncertainty, complexity, and instability."
+    },
+    {
+     "term": "Geographic structure",
+     "definition": "An Organizational option aimed at moving from a mechanistic to more organic design to serve customers faster and with relevant products and services; as such, this structure is organized by locations of customers that a company serves."
+    },
+    {
+     "term": "Networked-team structure",
+     "definition": "A form of the horizontal organization."
+    },
+    {
+     "term": "Virtual structure",
+     "definition": "A recent organizational structure that has emerged in the 1990’s and early 2000’s as a response to requiring more flexibility, solution based tasks on demand, less geographical constraints, and accessibility to dispersed expertise."
+    },
+    {
+     "term": "Domain",
+     "definition": "The purpose of the organization from which its strategies, organizational capabilities, resources, and management systems are mobilized to support the enterprise’s purpose."
+    },
+    {
+     "term": "McKinsey 7-S model",
+     "definition": "A popular depiction of internal organizational dimensions."
+    },
+    {
+     "term": "Corporate culture",
+     "definition": "Defines how motivating employees’ beliefs, behaviors, relationships, and ways they work creates a culture that is based on the values the organization believes in."
+    },
+    {
+     "term": "Adhocracy culture",
+     "definition": "Creates an environment of innovating, visioning the future, accepting of managing change, and risk taking, rule-breaking, experimentation, entrepreneurship, and uncertainty."
+    },
+    {
+     "term": "Market culture",
+     "definition": "Focuses on delivering value, competing, delivering shareholder value, goal achievement, driving and delivering results, speedy decisions, hard driving through barriers, directive, commanding, competing and getting things done."
+    },
+    {
+     "term": "Hierarchy culture",
+     "definition": "Emphasizes efficiency, process and cost control, organizational improvement, technical expertise, precision, problem solving, elimination of errors, logical, cautious and conservative, management and operational analysis, careful decision making."
+    },
+    {
+     "term": "Clan culture",
+     "definition": "Focuses on relationships, team building, commitment, empowering human development, engagement, mentoring, and coaching."
+    },
+    {
+     "term": "Internal dimensions of organizations",
+     "definition": "How an organization’s culture affects and influences its strategy."
+    },
+    {
+     "term": "Competing Values Framework",
+     "definition": "Developed by Kim Cameron and Robert Quinn this model is used for diagnosing an organization’s cultural effectiveness and examining its fit with its environment."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Ethics, Corporate Responsibility, and Sustainability",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ethics",
+     "definition": "The code of moral principles and values that governs the behaviors of a person or group with respect to what is right or wrong."
+    },
+    {
+     "term": "normative ethics",
+     "definition": "The field of ethics concerned with our asking how should and ought we live and act."
+    },
+    {
+     "term": "business ethics",
+     "definition": "The area of applied ethics that focuses on real-world situations and the context and environment in which transactions occur."
+    },
+    {
+     "term": "stakeholder",
+     "definition": "Any group or individual who can affect or is affected by the achievement of an organization’s objectives. The use of the term stakeholder has become commonplace in organizations."
+    },
+    {
+     "term": "ethical dilemma",
+     "definition": "A situation in which a difficult choice has to be made between two courses of action with ethical consequences."
+    },
+    {
+     "term": "terminal values",
+     "definition": "Desired goals, objectives, or end states that individuals wish to pursue."
+    },
+    {
+     "term": "instrumental values",
+     "definition": "The preferred means of behavior used to obtain desired goals."
+    },
+    {
+     "term": "rights",
+     "definition": "Legal rights are entitlements that are limited to a particular legal system and jurisdiction, while moral rights are universal and based on norms in every society."
+    },
+    {
+     "term": "justice",
+     "definition": "Four major tenets: (1) All individuals should be treated equally; (2) Justice is served when all persons have equal opportunities and advantages; (3) Fair decision practices, procedures, and agreements among parties should be practiced; (4) Punishment is served to someone who inflicts harm."
+    },
+    {
+     "term": "virtue ethics",
+     "definition": "Grounded in one’s character, focusing on what type of person one ought to be."
+    },
+    {
+     "term": "ethical relativism",
+     "definition": "Holds that people set their own moral standards for judging their actions, based on self-interest."
+    },
+    {
+     "term": "stewardship",
+     "definition": "Concerned with empowering followers to make decisions and gain control over their work."
+    },
+    {
+     "term": "servant leadership",
+     "definition": "Involves selflessly working with followers to achieve shared goals that improve collective, rather than individual, welfare."
+    },
+    {
+     "term": "corporate culture",
+     "definition": "The beliefs and behaviors that determine how a company’s employees and management interact inside an organization and also handle outside business transactions. Corporate culture develops organically over time from the cumulative traits of the leaders and the people that the company hires."
+    },
+    {
+     "term": "stakeholder management",
+     "definition": "The systematic identification, analysis, planning, and implementation of actions designed to engage with stakeholders"
+    },
+    {
+     "term": "moral entrepreneur",
+     "definition": "Someone who creates a new ethical norm."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "International Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "DHL Global Connected Index",
+     "definition": "Index tracking the flow of capital, information, trade, and human resources and representing the degree of globalization."
+    },
+    {
+     "term": "Globalization",
+     "definition": "Worldwide phenomenon whereby the countries of the world are becoming more interconnected and where trade barriers are disappearing."
+    },
+    {
+     "term": "Trade agreements",
+     "definition": "Popular policy instruments that countries agree on to eliminate cross-border barriers to trade and to promote global integration."
+    },
+    {
+     "term": "Tariffs",
+     "definition": "Extra charges that are added to the price of international products in the form of additional taxes or higher prices as a way to give domestic companies a price advantage while also protecting these companies from foreign competition."
+    },
+    {
+     "term": "Foreign direct investment (FDI)",
+     "definition": "Refers to deliberate efforts of a country or company to invest in another country through the form of ownership positions in companies in another country."
+    },
+    {
+     "term": "Emerging markets",
+     "definition": "Those markets in countries that present tremendous potential for multinationals."
+    },
+    {
+     "term": "Emerging market multinationals",
+     "definition": "Influential companies from emerging markets that are competing head-on with established multinationals and rewriting the rules of competition by using new business models."
+    },
+    {
+     "term": "E-commerce",
+     "definition": "Buying and selling of products using the Internet."
+    },
+    {
+     "term": "Immigration",
+     "definition": "Movement of people from their home country to other countries; will continue to grow worldwide."
+    },
+    {
+     "term": "Hofstede model of national culture",
+     "definition": "Project involving survey of over 88,000 employees in IBM subsidiaries from 72 countries."
+    },
+    {
+     "term": "Expatriate",
+     "definition": "Foreign employee who moves and works in another country for an extended period of time."
+    },
+    {
+     "term": "Power distance",
+     "definition": "Refers to the degree to which societies accept power differences and authority in society."
+    },
+    {
+     "term": "Individualism",
+     "definition": "Degree to which a society focuses on the relationship of the individual to the group."
+    },
+    {
+     "term": "Uncertainty avoidance",
+     "definition": "Refers to the degree to which people in a society are comfortable with uncertainty and unpredictable situations."
+    },
+    {
+     "term": "Masculinity",
+     "definition": "Degree to which a society emphasizes traditional masculine qualities, such as advancement and earnings."
+    },
+    {
+     "term": "GLOBE project",
+     "definition": "More recent cultural project involving 170 researchers who collected data on 17,000 managers from 62 countries around the world."
+    },
+    {
+     "term": "Clusters",
+     "definition": "Representing countries that share similar cultural characteristics."
+    },
+    {
+     "term": "Cultural paradox",
+     "definition": "Insights from an understanding of culture may not necessarily coincide with reality in that culture."
+    },
+    {
+     "term": "Cultural stereotyping",
+     "definition": "Occurs when one assumes that all people within a culture act, think, and behave the same way."
+    },
+    {
+     "term": "Social institution",
+     "definition": "Complex of positions, roles, norms, and values lodged in particular types of social structures and organizing relatively stable patterns of human resources with respect to fundamental problems in . . . sustaining viable societal structures within a given environment."
+    },
+    {
+     "term": "Social stratification",
+     "definition": "Degree to which social benefits are unequally distributed; those patterns are perpetuated for life."
+    },
+    {
+     "term": "Education",
+     "definition": "Socializing experiences that prepare individuals to act in society."
+    },
+    {
+     "term": "Religion",
+     "definition": "Shared set of beliefs, activities, and institutions based on faith in supernatural forces."
+    },
+    {
+     "term": "Christianity",
+     "definition": "Faith based on the life, teachings, death, and resurrection of Jesus."
+    },
+    {
+     "term": "Islam",
+     "definition": "Religion whose essence is described in the Qur’an as the submission to the will of Allah (God)."
+    },
+    {
+     "term": "Hinduism",
+     "definition": "Represented by all those who honor the ancient scriptures called the Vedas."
+    },
+    {
+     "term": "Cultural intelligence",
+     "definition": "Refers to the individuals’ capabilities to function and manage effectively in culturally diverse settings."
+    },
+    {
+     "term": "Low-rigor cross-cultural training",
+     "definition": "Training where individuals are exposed to critical information to help them understand the realities of a different culture but are not actively engaged in their learning."
+    },
+    {
+     "term": "High-rigor cross-cultural training",
+     "definition": "Methods of training where participants are much more actively engaged in the training process and can learn some tacit aspects of cross-cultural differences."
+    },
+    {
+     "term": "Predeparture cross-cultural training",
+     "definition": "Learning opportunities provided prior to departure."
+    },
+    {
+     "term": "Postarrival cross-cultural training",
+     "definition": "Training provided after the expatriate has arrived to the intended destination."
+    },
+    {
+     "term": "Global strategy",
+     "definition": "Where all operations and activities are managed fairly similarly worldwide."
+    },
+    {
+     "term": "Regional strategy",
+     "definition": "Where the multinational adapts activities and operations to regional requirements."
+    },
+    {
+     "term": "Local strategy",
+     "definition": "Company’s operations are adapted to fit some specific countries."
+    },
+    {
+     "term": "Exporting",
+     "definition": "International entry mode where a company sends a product to an international market and fills the order like a domestic order."
+    },
+    {
+     "term": "Licensing",
+     "definition": "Contractual agreement whereby a company is given the right to another company’s trademarks, know-how, and other intangible assets in return for a royalty or a fee."
+    },
+    {
+     "term": "International franchising",
+     "definition": "Where a company will license the complete business model."
+    },
+    {
+     "term": "International strategic alliances",
+     "definition": "Two or more companies from different countries enter into an agreement to conduct joint business activities."
+    },
+    {
+     "term": "Foreign direct investment (FDI)",
+     "definition": "Involves a company investing in another country through the construction of facilities and buildings in another country."
+    },
+    {
+     "term": "Political risk",
+     "definition": "Degree to which political decisions can impact a business’s ability to survive in a country."
+    },
+    {
+     "term": "Uppsala model of internationalization",
+     "definition": "Model that argues that as firms learn more about a specific market, they become more committed by investing more resources into that market."
+    },
+    {
+     "term": "Born globals",
+     "definition": "Companies that operate internationally from the day that they are created."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Entrepreneurship",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "entrepreneurs",
+     "definition": "People with vision, drive, and creativity who are willing to take the risk of starting and managing a business to make a profit, or greatly changing the scope and direction of an existing firm."
+    },
+    {
+     "term": "intrapreneurs",
+     "definition": "Entrepreneurs who apply their creativity, vision, and risk-taking within a large corporation, rather than starting a company of their own."
+    },
+    {
+     "term": "small business",
+     "definition": "A business with under 500 employees that is independently managed, is owned by an individual or a small group of investors, is based locally, and is not a dominant company in its industry."
+    },
+    {
+     "term": "angel investors",
+     "definition": "Individual investors or groups of experienced investors who provide financing for start-up businesses by investing their own funds."
+    },
+    {
+     "term": "business plan",
+     "definition": "A formal written statement that describes in detail the idea for a new business and how it will be carried out; includes a general description of the company, the qualifications of the owner(s), a description of the product or service, an analysis of the market, and a financial plan."
+    },
+    {
+     "term": "debt",
+     "definition": "A form of business financing consisting of borrowed funds that must be repaid with interest over a stated time period."
+    },
+    {
+     "term": "equity",
+     "definition": "A form of business financing consisting of funds raised through the sale of stock (i.e., ownership) in a business."
+    },
+    {
+     "term": "venture capital",
+     "definition": "Financing obtained from venture capitalists, investment firms that specialize in financing small, high-growth companies and receive an ownership interest and a voice in management in return for their money."
+    },
+    {
+     "term": "Small Business Administration (SBA)",
+     "definition": "A government agency that speaks on behalf of small business; specifically it helps people start and manage small businesses, advises them in the areas of finance and management, and helps them win federal contracts."
+    },
+    {
+     "term": "Small Business Investment Company (SBIC)",
+     "definition": "Privately owned and managed investment companies that are licensed by the Small Business Administration and provide long-term financing for small businesses."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Strategic Analysis: Understanding a Firm’s Competitive Environment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "competitive environment",
+     "definition": "Factors and situations both inside the firm and outside the firm that have the potential to impact its operations and success."
+    },
+    {
+     "term": "environmental scanning",
+     "definition": "The systematic and intentional analysis of a firm’s internal state and its external environment."
+    },
+    {
+     "term": "external factors",
+     "definition": "Things in the world or industry environments that may impact a firm’s operations or success, such as the economy, government actions, or supplier power. Strategic decisions can be made in response to these things but normally cannot directly influence or change them."
+    },
+    {
+     "term": "internal factors",
+     "definition": "Characteristics of a firm itself, such as resources and capabilities, that the firm can use to successfully compete against its rivals."
+    },
+    {
+     "term": "strategic analysis",
+     "definition": "Process that firms use to study and understand their competitive environment."
+    },
+    {
+     "term": "opportunity",
+     "definition": "A situation that a firm has the resources and capabilities to take advantage of."
+    },
+    {
+     "term": "strengths",
+     "definition": "Resources and capabilities of a firm; what it is good at."
+    },
+    {
+     "term": "SWOT",
+     "definition": "Strategic analysis tool used to examine a firm’s situation by looking at its strengths, weaknesses, opportunities, and threats."
+    },
+    {
+     "term": "threat",
+     "definition": "Anything in the competitive environment that would make it harder for a firm to be successful."
+    },
+    {
+     "term": "weaknesses",
+     "definition": "Things that a firm does not have good capabilities to perform or gaps in firm resources."
+    },
+    {
+     "term": "demographics",
+     "definition": "Part of PESTEL that includes facts about the income, education, age, and ethnic and racial composition of a population."
+    },
+    {
+     "term": "economic factors",
+     "definition": "PESTEL category that includes facts (such as unemployment rates, interest rates, and commodity prices) about the state of the local, national, or global economy."
+    },
+    {
+     "term": "environmental factors",
+     "definition": "PESTEL category that examines a firm’s external situation with respect to the natural environment, including pollution, natural resource availability and preservation, and alternative energy."
+    },
+    {
+     "term": "external environment",
+     "definition": "The aspects of the world at large and of a firm’s industry that can impact its operations."
+    },
+    {
+     "term": "legal factors",
+     "definition": "In PESTEL, the laws impacting business, such as those governing contracts and intellectual property rights and illegal activities, such as online piracy."
+    },
+    {
+     "term": "macro environment",
+     "definition": "The outermost layer of elements in a firm’s external environment that can impact a business but are generally beyond the firm’s direct control, such as the economy and political activity."
+    },
+    {
+     "term": "PESTEL",
+     "definition": "A strategic analysis tool that examines several distinct categories in the macro environment: political, economic, sociocultural, technological, environmental, and legal."
+    },
+    {
+     "term": "political factors",
+     "definition": "PESTEL factor that identifies political activities in the macro environment that may be relevant to a firm’s operations."
+    },
+    {
+     "term": "sociocultural factors",
+     "definition": "PESTEL category that identifies trends, facts, and changes in society’s composition, tastes, and behaviors, including demographics."
+    },
+    {
+     "term": "technological factors",
+     "definition": "PESTEL category that includes factors such as the Internet, social media, automation, and other innovations that impact how businesses compete or how they manufacture, market, or sell their goods or services."
+    },
+    {
+     "term": "barriers to entry",
+     "definition": "Industry factors (such as high start-up costs) that can prevent new firms from successfully launching new operations in that industry."
+    },
+    {
+     "term": "buyer power",
+     "definition": "In the relationship between a firm and its customers, buyers with high power can negotiate product price or features, while buyers with low power cannot."
+    },
+    {
+     "term": "industry",
+     "definition": "A group of firms all offering products or services in a single category, for example restaurants or athletic equipment."
+    },
+    {
+     "term": "industry rivalry",
+     "definition": "One of Porter’s Five Forces; refers to the intensity of competition between firms in an industry."
+    },
+    {
+     "term": "micro environment",
+     "definition": "The middle layer of elements in a firm’s external environment, primarily concerned with a firm’s industry situation."
+    },
+    {
+     "term": "new entrants",
+     "definition": "One of Porter’s Five Forces, the threat of new entrants assesses the potential that a new firm will start operations in an industry."
+    },
+    {
+     "term": "Porter’s Five Forces",
+     "definition": "Evaluates the interconnected relationships between various actors in an industry, including competing firms, their suppliers, and their customers, by examining five forces: industry rivalry, threat of new entrants, threat of substitutes, supplier power, and buyer power."
+    },
+    {
+     "term": "substitutes",
+     "definition": "One of Porter’s Five Forces; products or services outside a firm’s industry that can satisfy the same customer needs as industry products or services can."
+    },
+    {
+     "term": "supplier power",
+     "definition": "One of Porter’s Five Forces; describes the balance of power in the relationship between firms in an industry and their suppliers."
+    },
+    {
+     "term": "switching costs",
+     "definition": "Penalty, financial or otherwise, that a consumer bears when giving up the use of a product currently being used to select a competing product or service."
+    },
+    {
+     "term": "capabilities",
+     "definition": "A firm’s skill at coordinating and leveraging resources to create value."
+    },
+    {
+     "term": "internal environment",
+     "definition": "Innermost layer of a firm’s competitive environment, including members of the firm itself (such as employees and managers), investors in the firm, and the resources and capabilities of a firm."
+    },
+    {
+     "term": "primary activities",
+     "definition": "Firm activities on the value chain that are directly responsible for creating, selling, or servicing a product or service, such as manufacturing and marketing."
+    },
+    {
+     "term": "resources",
+     "definition": "Things a firm has, such as cash and skilled employees, that it can use to create products or services."
+    },
+    {
+     "term": "support activities",
+     "definition": "Value chain activities that a firm performs to sustain itself; do not directly create a product or service but are necessary to support the firm’s existence, such as accounting and human resources."
+    },
+    {
+     "term": "value chain",
+     "definition": "Sequence of activities that firms perform to turn inputs (parts or supplies) into outputs (goods or services)."
+    },
+    {
+     "term": "VRIO",
+     "definition": "analytical tool that evaluates a firm’s resources and capabilities to determine whether or not it can support an advantage for the firm in the competitive environment: value, rarity, imitation, and organization."
+    },
+    {
+     "term": "competition",
+     "definition": "Business actions a firm undertakes to attract customers to its products and away from competitors’ products."
+    },
+    {
+     "term": "competitive advantage",
+     "definition": "When a firm successfully attracts more customers, earns more profit, or returns more value to its shareholders than rival firms do."
+    },
+    {
+     "term": "cost-leadership strategy",
+     "definition": "A generic business-level strategy in which a firm tightly controls costs throughout its value chain activities in order to offer customers low-priced goods and services at a profit."
+    },
+    {
+     "term": "differentiation strategy",
+     "definition": "A generic business-level strategy in which firms add value to their products and services in order to attract customers who are willing to pay a higher price."
+    },
+    {
+     "term": "focus strategy",
+     "definition": "A generic business-level competitive strategy that firms use in combination with either a cost-leadership or differentiation strategy in order to target a smaller demographic or geographic market with specialized products or services."
+    },
+    {
+     "term": "generic business-level strategies",
+     "definition": "Basic methods of organizing firm value chain activities to compete in a product market that can be used by any sized firm in any industry."
+    },
+    {
+     "term": "strategic group",
+     "definition": "Businesses offering similar products or services and following the same generic competitive strategy."
+    },
+    {
+     "term": "strategy",
+     "definition": "Process of planning and implementing actions that will lead to success in competition."
+    },
+    {
+     "term": "strategic positioning",
+     "definition": "Firm’s decisions on how to organize its actions and operate to effectively serve customers and compete against rivals."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "The Strategic Management Process: Achieving and Sustaining Competitive Advantage",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "strategic management process",
+     "definition": "the set of activities that firm managers undertake in order to try to put their firms in the best possible position to compete successfully in the marketplace."
+    },
+    {
+     "term": "mission statement",
+     "definition": "a general description of how the firm will try to accomplish the firm’s vision."
+    },
+    {
+     "term": "vision statement",
+     "definition": "a broad expression of what a business’s founders want that business to accomplish."
+    },
+    {
+     "term": "strategic analysis",
+     "definition": "the systematic examination of a firm’s internal and external situation that informs managerial decision-making."
+    },
+    {
+     "term": "BCG matrix",
+     "definition": "a tool used to evaluate the various business units in a corporation."
+    },
+    {
+     "term": "business-level strategy",
+     "definition": "ways that single-product firms organize their activities to succeed against rivals; at this level, include cost leadership and differentiation."
+    },
+    {
+     "term": "corporate strategy",
+     "definition": "the broadest level of strategy, concerned with decisions about growing, maintaining, or shrinking very large companies."
+    },
+    {
+     "term": "defensive strategy",
+     "definition": "a grand strategy pursued by companies facing challenges."
+    },
+    {
+     "term": "growth strategy",
+     "definition": "a grand strategy to increase the size of the firm in terms of revenue, market share, geographic reach, or a combination of these elements."
+    },
+    {
+     "term": "international strategy",
+     "definition": "the level of strategy concerned with the large-scale actions involved in entering a brand-new geographic market."
+    },
+    {
+     "term": "stability strategy",
+     "definition": "a grand strategy for a company that wants maintain its current income, market share, or geographic reach."
+    },
+    {
+     "term": "strategic objectives",
+     "definition": "the big-picture goals for the company: what the company will do to try to fulfill its mission."
+    },
+    {
+     "term": "goal",
+     "definition": "something that a firm is trying to accomplish; can also be called an objective."
+    },
+    {
+     "term": "implementation",
+     "definition": "the execution of a strategy by planning and assigning actions to employees to carry out in order to accomplish the company’s strategic objectives."
+    },
+    {
+     "term": "long-term strategic plan",
+     "definition": "company actions to achieve an objective that will take a year or longer to accomplish."
+    },
+    {
+     "term": "operational planning",
+     "definition": "first-line strategic planning consisting of specific daily and short-term actions that employees will perform to make the company function."
+    },
+    {
+     "term": "plan",
+     "definition": "a decision to carry out a particular action in order to achieve a specific goal, including decisions about when and how the action should be accomplished and what resources will be required to carry out the action."
+    },
+    {
+     "term": "short-term strategic plan",
+     "definition": "company actions to achieve an objective in a time frame of a year or less."
+    },
+    {
+     "term": "SMART framework",
+     "definition": "an acronym for the characteristics of good goals: specific, measurable, achievable, relevant, and time-bound."
+    },
+    {
+     "term": "tactical planning",
+     "definition": "mid-level strategic planning consisting of broad ideas of what a company should do to pursue its mission."
+    },
+    {
+     "term": "strategic planning",
+     "definition": "connects the company’s actions back to its vision and mission statements."
+    },
+    {
+     "term": "benchmarking",
+     "definition": "a performance evaluation technique where the standard for a firm’s performance is based on another firm’s superior performance."
+    },
+    {
+     "term": "performance measurement",
+     "definition": "the evaluation of firm activities to determine the success of that activity in helping the firm reach its strategic objectives."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Organizational Structure and Change",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "organizational structure",
+     "definition": "The system of task and reporting relationships that control and motivate colleagues to achieve organizational goals."
+    },
+    {
+     "term": "organizational design",
+     "definition": "The process by which managers define organizational structure and culture so that the organization can achieve its goals."
+    },
+    {
+     "term": "Organizational change",
+     "definition": "The movement that organizations take as they move from one state to a future state."
+    },
+    {
+     "term": "managed change",
+     "definition": "How leaders in an organization intentionally shape shifts that occur in the organization when market conditions shift, supply sources change, or adaptations are introduced in the processes for accomplishing work over time."
+    },
+    {
+     "term": "organization development (OD)",
+     "definition": "Techniques and methods that managers can use to increase the adaptability of their organization."
+    },
+    {
+     "term": "formal organization",
+     "definition": "A fixed set of rules of organizational procedures and structures."
+    },
+    {
+     "term": "informal organization",
+     "definition": "The connecting social structure in organizations that denotes the evolving network of interactions among its employees, unrelated to the firm's formal authority structure."
+    },
+    {
+     "term": "bureaucratic model",
+     "definition": "Max Weber’s model that states that organizations will find efficiencies when they divide the duties of labor, allow people to specialize, and create structure for coordinating their differentiated efforts within a hierarchy of responsibility."
+    },
+    {
+     "term": "specialization",
+     "definition": "The degree to which people are organized into subunits according to their expertise—for example, human resources, finance, marketing, or manufacturing."
+    },
+    {
+     "term": "command-and-control",
+     "definition": "The way in which people report to one another or connect to coordinate their efforts in accomplishing the work of the organization."
+    },
+    {
+     "term": "span of control",
+     "definition": "The scope of the work that any one person in the organization will be accountable for."
+    },
+    {
+     "term": "centralization",
+     "definition": "The concentration of control of an activity or organization under a single authority."
+    },
+    {
+     "term": "formalization",
+     "definition": "The process of making a status formal for the practice of formal acceptance."
+    },
+    {
+     "term": "mechanistic bureaucratic structure",
+     "definition": "Describes organizations characterized by (1) centralized authority, (2) formalized procedures and practices, and (3) specialized functions. They are usually resistant to change."
+    },
+    {
+     "term": "vertical organizational structure",
+     "definition": "Organizational structures found in large mechanistic organizations; also called “tall” structures due to the presence of many levels of management."
+    },
+    {
+     "term": "organic bureaucratic structure",
+     "definition": "Used in organizations that face unstable and dynamic environments and need to quickly adapt to change."
+    },
+    {
+     "term": "horizontal organizational structure",
+     "definition": "Flat organizational structure in which many individuals across the whole system are empowered to make organizational decisions."
+    },
+    {
+     "term": "flat organization",
+     "definition": "A horizontal organizational structure in which many individuals across the whole system are empowered to make organizational decisions."
+    },
+    {
+     "term": "Product structures",
+     "definition": "Occurs when businesses organize their employees according to product lines or lines of business."
+    },
+    {
+     "term": "geographic structures",
+     "definition": "Occur when organizations are set up to deliver a range of products within a geographic area or region."
+    },
+    {
+     "term": "matrix structure",
+     "definition": "An organizational structure that groups people by function and by product team simultaneously."
+    },
+    {
+     "term": "structural change",
+     "definition": "Changes in the overall formal relationships, or the architecture of relationships, within an organization."
+    },
+    {
+     "term": "technological change",
+     "definition": "Implementation of new technologies often forces organizations to change."
+    },
+    {
+     "term": "culture change",
+     "definition": "Involves reshaping and reimagining the core identity of the organization."
+    },
+    {
+     "term": "differentiation",
+     "definition": "The process of organizing employees into groups that focus on specific functions in the organization."
+    },
+    {
+     "term": "entrepreneurship",
+     "definition": "The process of designing, launching, and running a new business."
+    },
+    {
+     "term": "scope of change",
+     "definition": "The degree to which the required change will disrupt current patterns and routines."
+    },
+    {
+     "term": "incremental change",
+     "definition": "Small refinements in current organizational practices or routines that do not challenge, but rather build on or improve, existing aspects and practices within the organization."
+    },
+    {
+     "term": "transformational change",
+     "definition": "Significant shifts in an organizational system that may cause significant disruption to some underlying aspect of the organization, its processes, or its structures."
+    },
+    {
+     "term": "strategic change",
+     "definition": "A change, either incremental or transformational, that helps align an organization’s operations with its strategic mission and objectives."
+    },
+    {
+     "term": "level of organization",
+     "definition": "The breadth of the systems that need to be changed within an organization."
+    },
+    {
+     "term": "individual-level change",
+     "definition": "Focuses on how to help employees to improve some active aspect of their performance or the knowledge they need to continue to contribute to the organization in an effective manner."
+    },
+    {
+     "term": "group-level change",
+     "definition": "Centers on the relationships between people and focuses on helping people to work more effectively together."
+    },
+    {
+     "term": "organization-level change",
+     "definition": "A change that affects an entire organizational system or several of its units."
+    },
+    {
+     "term": "intentionality",
+     "definition": "The degree to which the change is intentionally designed or purposefully implemented."
+    },
+    {
+     "term": "planned change",
+     "definition": "An intentional activity or set of intentional activities that are designed to create movement toward a specific goal or end."
+    },
+    {
+     "term": "unplanned change",
+     "definition": "An unintentional activity that is usually the result of informal organizing."
+    },
+    {
+     "term": "change management",
+     "definition": "The process of designing and implementing change."
+    },
+    {
+     "term": "organizational development (OD)",
+     "definition": "Specialized field that focuses on how to design and manage change."
+    },
+    {
+     "term": "OD consultant",
+     "definition": "Someone who has expertise in change management processes."
+    },
+    {
+     "term": "deficit-based change",
+     "definition": "Leaders assume that employees will change if they know they will otherwise face negative consequences."
+    },
+    {
+     "term": "abundance-based change",
+     "definition": "Leaders assume that employees will change if they can be inspired to aim for greater degrees of excellence in their work."
+    },
+    {
+     "term": "top-down change",
+     "definition": "Relies on mechanistic assumptions about the nature of an organization."
+    },
+    {
+     "term": "emergent or bottom-up approach",
+     "definition": "Organizations exist as socially constructed systems in which people are constantly making sense of and enacting an organizational reality as they interact with others in a system."
+    },
+    {
+     "term": "participatory management",
+     "definition": "Includes employees in deliberations about key business decisions."
+    },
+    {
+     "term": "conventional mindset",
+     "definition": "Leaders assume that most people are inclined to resist change and therefore need to be managed in a way that encourages them to accept change."
+    },
+    {
+     "term": "positive or appreciative mindset",
+     "definition": "Leaders assume that people are inclined to embrace change when they are respected as individuals with intrinsic worth, agency, and capability."
+    },
+    {
+     "term": "Lewin’s change model",
+     "definition": "Explains a very basic process that accompanies most organizational changes."
+    },
+    {
+     "term": "Kotter’s change model",
+     "definition": "An overall framework for designing a long-term change process."
+    },
+    {
+     "term": "Appreciative Inquiry model",
+     "definition": "A model specifically designed as an abundance-based, bottom-up, positive approach."
+    },
+    {
+     "term": "appreciative conversations",
+     "definition": "Intense, positively framed discussions that help people to develop common ground as they work together to cocreate a positive vision of an ideal future for their organization."
+    },
+    {
+     "term": "Complex Adaptive Systems (CAS)",
+     "definition": "A model that views organizations as constantly developing and adapting to their environment, much like a living organism."
+    },
+    {
+     "term": "change agents",
+     "definition": "People in the organization who view themselves as agents who have discretion to act."
+    },
+    {
+     "term": "boundary conditions",
+     "definition": "Define the degree of discretion that is available to employees for self-directed action."
+    },
+    {
+     "term": "disturbances",
+     "definition": "Can cause tension amongst employees, but can also be positive and a catalyst for change."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Human Resource Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Human resource management",
+     "definition": "The management of people within organizations, focusing on the touchpoints of the employee life cycle."
+    },
+    {
+     "term": "Employee life cycle",
+     "definition": "The various stages of engagement of an employee—attraction, recruitment, onboarding, development, retention, separation."
+    },
+    {
+     "term": "Human capital",
+     "definition": "The skills, knowledge, and experience of an individual or group, and that value to an organization."
+    },
+    {
+     "term": "Human resources compliance",
+     "definition": "The HR role to ensure adherence to laws and regulations that govern the employment relationship."
+    },
+    {
+     "term": "Employer-employee relationship",
+     "definition": "The employment relationship; the legal link between employers and employees that exists when a person performs work or services under specific conditions in return for payment."
+    },
+    {
+     "term": "Society for Human Resource Management",
+     "definition": "The world’s largest HR professional society, with more than 285,000 members in more than 165 countries. It is a leading provider of resources serving the needs of HR professionals."
+    },
+    {
+     "term": "Performance management",
+     "definition": "The process by which an organization ensures that its overall goals are being met by evaluating the performance of individuals within that organization."
+    },
+    {
+     "term": "Pay-for-performance model",
+     "definition": "The process and structure for tying individual performance levels to rewards levels"
+    },
+    {
+     "term": "Merit matrix",
+     "definition": "A calculation table that provides a framework for merit increases based on performance levels."
+    },
+    {
+     "term": "Total rewards strategy",
+     "definition": "As coined by World at Work, includes compensation, benefits, work-life effectiveness, recognition, performance management, and talent development."
+    },
+    {
+     "term": "Talent acquisition",
+     "definition": "The process of finding and acquiring skilled candidates for employment within a company; it generally refers to a long-term view of building talent pipelines, rather than short-term recruitment."
+    },
+    {
+     "term": "War for talent",
+     "definition": "Coined by McKinsey & Company in 1997, it refers to the increasing competition for recruiting and retaining talented employees."
+    },
+    {
+     "term": "Talent development",
+     "definition": "Integrated HR processes that are created to attract, develop, motivate, and retain employees."
+    },
+    {
+     "term": "Succession planning",
+     "definition": "The process of identifying and developing new leaders and high-potential employees to replace current employees at a future time."
+    },
+    {
+     "term": "9-box",
+     "definition": "A matrix tool used to evaluate an organization’s talent pool based on performance and potential factors."
+    },
+    {
+     "term": "Competencies",
+     "definition": "A set of defined behaviors that an organization might utilize to define standards for success."
+    },
+    {
+     "term": "Talent review calibration process",
+     "definition": "The meeting in which an organization’s 9-box matrix is reviewed and discussed, with input and sharing from organizational leadership."
+    },
+    {
+     "term": "Training, stretch assignments, individual assessments, individual development plans",
+     "definition": "These are tools that may be used in talent development: Training—a forum for learning in person or online Stretch assignments—challenge roles for high-potential employees Individual assessments—personality and work style inventories of employees Individual development plans—documents that highlight an individual employee’s opportunities for growth and path of action"
+    },
+    {
+     "term": "360 assessment",
+     "definition": "An evaluation tool that collects feedback from manager, peers, direct reports, and customers."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Diversity in Organizations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "deep-level diversity",
+     "definition": "Diversity in characteristics that are nonobservable such as attitudes, values, and beliefs, such as religion."
+    },
+    {
+     "term": "diversity",
+     "definition": "Identity-based differences among and between people that affect their lives as applicants, employees, and customers."
+    },
+    {
+     "term": "hidden diversity",
+     "definition": "Differences in traits that are deep-level and may be concealed or revealed at discretion by individuals who possess them."
+    },
+    {
+     "term": "identity group",
+     "definition": "A collective of individuals who share the same demographic characteristics such as race, sex, or age."
+    },
+    {
+     "term": "inclusion",
+     "definition": "The degree to which employees are accepted and treated fairly by their organization."
+    },
+    {
+     "term": "invisible social identities",
+     "definition": "Membership in an identity group based on hidden diversity traits such as sexual orientation or a nonobservable disability that may be concealed or revealed."
+    },
+    {
+     "term": "managing diversity",
+     "definition": "Ways in which organizations seek to ensure that members of diverse groups are valued and treated fairly within organizations."
+    },
+    {
+     "term": "surface-level diversity",
+     "definition": "Diversity in the form of characteristics of individuals that are readily visible, including, but not limited to, age, body size, visible disabilities, race, or sex."
+    },
+    {
+     "term": "glass ceiling",
+     "definition": "An invisible barrier based on the prejudicial beliefs of organizational decision makers that prevents women from moving beyond certain levels within a company."
+    },
+    {
+     "term": "model minority myth",
+     "definition": "A stereotype that portrays Asian men and women as obedient and successful and is often used to justify socioeconomic disparities between other racial minority groups."
+    },
+    {
+     "term": "passing",
+     "definition": "The decision to not disclose one’s invisible social identity."
+    },
+    {
+     "term": "revealing",
+     "definition": "The decision to disclose one’s invisible social identity."
+    },
+    {
+     "term": "work visa",
+     "definition": "A temporary documented status that authorizes individuals from other countries to permanently or temporarily live and work in the United States."
+    },
+    {
+     "term": "groupthink",
+     "definition": "A dysfunction in decision-making that is common in homogeneous groups due to group pressures and group members’ desire for conformity and consensus."
+    },
+    {
+     "term": "strategic human resources management (SHRM)",
+     "definition": "System of activities arranged to engage employees in a manner that assists the organization in achieving a sustainable competitive advantage."
+    },
+    {
+     "term": "resource-based view",
+     "definition": "Demonstrates how a diverse workforce can create a sustainable competitive advantage for organizations."
+    },
+    {
+     "term": "reverse discrimination",
+     "definition": "Describes a situation in which dominant group members perceive that they are experiencing discrimination based on their race or sex."
+    },
+    {
+     "term": "Equal Pay Act of 1963",
+     "definition": "An amendment to the Fair Labor Standards Act of 1938."
+    },
+    {
+     "term": "harassment",
+     "definition": "Any unwelcome conduct that is based on characteristics such as age, race, national origin, disability, gender, or pregnancy status."
+    },
+    {
+     "term": "sexual harassment",
+     "definition": "Harassment based on a person’s sex; it can (but does not have to) include unwanted sexual advances, requests for sexual favors, or physical and verbal acts of a sexual nature."
+    },
+    {
+     "term": "age discrimination",
+     "definition": "Treating an employee or applicant less favorably due to their age."
+    },
+    {
+     "term": "Age Discrimination in Employment Act (ADEA)",
+     "definition": "Forbids discrimination against individuals who are age 40 and above, including offensive or derogatory remarks that create a hostile work environment."
+    },
+    {
+     "term": "disability discrimination",
+     "definition": "Occurs when an employee or applicant is treated unfavorably due to their physical or mental disability."
+    },
+    {
+     "term": "Americans with Disabilities Act (ADA)",
+     "definition": "Prohibits discrimination in employment, public services, public accommodations, and telecommunications against people with disabilities."
+    },
+    {
+     "term": "national origin discrimination",
+     "definition": "Treating someone unfavorably because of their country of origin, accent, ethnicity, or appearance."
+    },
+    {
+     "term": "pregnancy discrimination",
+     "definition": "Treating an employee or applicant unfairly because of pregnancy status, childbirth, or medical conditions related to pregnancy or childbirth."
+    },
+    {
+     "term": "Pregnancy Discrimination Act (PDA)",
+     "definition": "Prohibits any discrimination as it relates to pregnancy in hiring, firing, compensation, training, job assignment, insurance, or any other employment conditions."
+    },
+    {
+     "term": "Family and Medical Leave Act (FMLA)",
+     "definition": "Provides new parents, including adoptive and foster parents, with 12 weeks of unpaid leave (or paid leave only if earned by the employee) to care for the new child and requires that nursing mothers have the right to express milk on workplace premises."
+    },
+    {
+     "term": "race/color discrimination",
+     "definition": "Treating employees or applicants unfairly because of their race or because of physical characteristics typically associated with race such as skin color, hair color, hair texture, or certain facial features."
+    },
+    {
+     "term": "religious discrimination",
+     "definition": "When employees or applicants are treated unfairly because of their religious beliefs."
+    },
+    {
+     "term": "sex-based discrimination",
+     "definition": "When employees or applicants are treated unfairly because of their sex, including unfair treatment due to gender, transgender status, or sexual orientation."
+    },
+    {
+     "term": "access discrimination",
+     "definition": "A catchall term that describes when people are denied employment opportunities because of their identity group or personal characteristics such as gender, race, or age."
+    },
+    {
+     "term": "covert discrimination (interpersonal)",
+     "definition": "An interpersonal form of discrimination that manifests in ways that are not visible or readily identifiable."
+    },
+    {
+     "term": "Equal Employment Opportunity Commission",
+     "definition": "An organization that enforces laws and issues guidelines for employment-related treatment according to Title VII of the Civil Rights Act of 1964."
+    },
+    {
+     "term": "treatment discrimination",
+     "definition": "A situation in which people are employed but are treated differently while employed, mainly by receiving different and unequal job-related opportunities or rewards."
+    },
+    {
+     "term": "workplace discrimination",
+     "definition": "Unfair treatment in the job hiring process or at work that is based on the identity group, physical or mental condition, or personal characteristic of an applicant or employee."
+    },
+    {
+     "term": "cognitive diversity",
+     "definition": "Differences between team members regarding characteristics such as expertise, experiences, and perspectives."
+    },
+    {
+     "term": "social identity theory",
+     "definition": "Self-concept based on an individual’s physical, social, and mental characteristics."
+    },
+    {
+     "term": "stereotypes",
+     "definition": "Overgeneralization of characteristics about groups that are the basis for prejudice and discrimination."
+    },
+    {
+     "term": "schema theory",
+     "definition": "Explains how individuals encode information about others based on their demographic characteristics."
+    },
+    {
+     "term": "justification-suppression model",
+     "definition": "Explains the circumstances in which prejudiced people might act on their prejudices."
+    },
+    {
+     "term": "cognitive diversity hypothesis",
+     "definition": "Multiple perspectives stemming from the cultural differences between group or organizational members result in creative problem-solving and innovation."
+    },
+    {
+     "term": "similarity-attraction paradigm",
+     "definition": "Individuals’ preferences for interacting with others like themselves can result in diversity having a negative effect on group and organizational outcomes."
+    },
+    {
+     "term": "justification-suppression model",
+     "definition": "Explains under what conditions individuals act on their prejudices."
+    },
+    {
+     "term": "integration-and-learning perspective",
+     "definition": "Posits that the different life experiences, skills, and perspectives that members of diverse cultural identity groups possess can be a valuable resource in the context of work groups."
+    },
+    {
+     "term": "access-and-legitimacy perspective",
+     "definition": "Focuses on the benefits that a diverse workforce can bring to a business that wishes to operate within a diverse set of markets or with culturally diverse clients."
+    },
+    {
+     "term": "discrimination-and-fairness perspective",
+     "definition": "A culturally diverse workforce is a moral duty that must be maintained in order to create a just and fair society."
+    },
+    {
+     "term": "diversified mentoring relationships",
+     "definition": "Relationships in which the mentor and the mentee differ in terms of their status within the company and within larger society."
+    },
+    {
+     "term": "highly structured interviews",
+     "definition": "Interviews that are be structured objectively to remove bias from the selection process."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Leadership",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "leadership",
+     "definition": "A social (interpersonal) influence relationship between two or more persons who depend on each other to attain certain mutual goals in a group situation."
+    },
+    {
+     "term": "designated leader",
+     "definition": "The person placed in the leadership position by forces outside the group."
+    },
+    {
+     "term": "emergent leader",
+     "definition": "The person who becomes a group’s leader by virtue of processes and dynamics internal to the group."
+    },
+    {
+     "term": "formal leader",
+     "definition": "That individual who is recognized by those outside the group as the official leader of the group."
+    },
+    {
+     "term": "informal leader",
+     "definition": "That individual whom members of the group acknowledge as their leader."
+    },
+    {
+     "term": "great man theory of leadership",
+     "definition": "The belief that some people are born to be leaders and others are not."
+    },
+    {
+     "term": "consideration",
+     "definition": "A “relationship-oriented” leader behavior that is supportive, friendly, and focused on personal needs and interpersonal relationships."
+    },
+    {
+     "term": "initiating structure",
+     "definition": "A “task-oriented” leader behavior that is focused on goal attainment, organizing and scheduling work, solving problems, and maintaining work processes."
+    },
+    {
+     "term": "contingency theory of leadership",
+     "definition": "A theory advanced by Dr. Fred E. Fiedler that suggests that different leadership styles are effective as a function of the favorableness of the leadership situation least preferred."
+    },
+    {
+     "term": "Least-preferred coworker (LPC)",
+     "definition": "The person with whom the leader least likes to work."
+    },
+    {
+     "term": "path-goal theory of leadership",
+     "definition": "A theory that posits that leadership is path- and goal-oriented, suggesting that different leadership styles are effective as a function of the task confronting the group."
+    },
+    {
+     "term": "charisma",
+     "definition": "A special personal magnetic charm or appeal that arouses loyalty and enthusiasm in a leader-follower relationship."
+    },
+    {
+     "term": "charismatic leader",
+     "definition": "A person who possesses legitimate power that arises from “exceptional sanctity, heroism, or exemplary character.”"
+    },
+    {
+     "term": "transformational leader",
+     "definition": "A leader who moves and changes things “in a big way” by inspiring others to perform the extraordinary."
+    },
+    {
+     "term": "visionary leader",
+     "definition": "A leader who influences others through an emotional and/or intellectual attraction to the leader’s dreams of what “can be.”"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Work Motivation for Performance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ability",
+     "definition": "The knowledge, skills, and receptiveness to learning that an individual brings to a task or job."
+    },
+    {
+     "term": "content motivation theories",
+     "definition": "Theories that focus on what motivates people."
+    },
+    {
+     "term": "direction",
+     "definition": "What a person is motivated to achieve."
+    },
+    {
+     "term": "intensity",
+     "definition": "(1) The degree to which people try to achieve their targets; (2) the forcefulness that enhances the likelihood that a stimulus will be selected for perceptual processing."
+    },
+    {
+     "term": "motivation",
+     "definition": "A force within or outside of the body that energizes, directs, and sustains human behavior. Within the body, examples might be needs, personal values, and goals, while an incentive might be seen as a force outside of the body. The word stems from its Latin root movere, which means “to move.”"
+    },
+    {
+     "term": "performance environment",
+     "definition": "Refers to those factors that impact employees’ performance but are essentially out of their control."
+    },
+    {
+     "term": "process motivation theories",
+     "definition": "Theories that focus on the how and why of motivation."
+    },
+    {
+     "term": "role perceptions",
+     "definition": "The set of behaviors employees think they are expected to perform as members of an organization."
+    },
+    {
+     "term": "work motivation",
+     "definition": "The amount of effort a person exerts to achieve a level of job performance"
+    },
+    {
+     "term": "ERG theory",
+     "definition": "Compresses Maslow’s five need categories into three: existence, relatedness, and growth."
+    },
+    {
+     "term": "extrinsic motivation",
+     "definition": "Occurs when a person performs a given behavior to acquire something that will satisfy a lower-order need."
+    },
+    {
+     "term": "hedonism",
+     "definition": "Assumes that people are motivated to satisfy mainly their own needs (seek pleasure, avoid pain)."
+    },
+    {
+     "term": "hygienes",
+     "definition": "Factors in the work environment that are based on the basic human need to “avoid pain.”"
+    },
+    {
+     "term": "instincts",
+     "definition": "Our natural, fundamental needs, basic to our survival."
+    },
+    {
+     "term": "intrinsic motivation",
+     "definition": "Arises out of performing a behavior in and of itself, because it is interesting or “fun” to do."
+    },
+    {
+     "term": "latent needs",
+     "definition": "Cannot be inferred from a person’s behavior at a given time, yet the person may still possess those needs."
+    },
+    {
+     "term": "manifest needs",
+     "definition": "Are needs motivating a person at a given time."
+    },
+    {
+     "term": "manifest needs theory",
+     "definition": "Assumes that human behavior is driven by the desire to satisfy needs."
+    },
+    {
+     "term": "motivators",
+     "definition": "Relate to the jobs that people perform and people’s ability to feel a sense of achievement as a result of performing them."
+    },
+    {
+     "term": "motive",
+     "definition": "A source of motivation; the need that a person is attempting to satisfy."
+    },
+    {
+     "term": "need for achievement (nAch)",
+     "definition": "The need to excel at tasks, especially tasks that are difficult."
+    },
+    {
+     "term": "need for affiliation (nAff)",
+     "definition": "The need to establish and maintain warm and friendly relationships with other people."
+    },
+    {
+     "term": "need for power (nPow)",
+     "definition": "The need to control things, especially other people; reflects a motivation to influence and be responsible for other people."
+    },
+    {
+     "term": "need",
+     "definition": "A human condition that becomes energized when people feel deficient in some respect."
+    },
+    {
+     "term": "primary needs",
+     "definition": "Are instinctual in nature and include physiological needs for food, water, and sex (procreation)."
+    },
+    {
+     "term": "secondary needs",
+     "definition": "Are learned throughout one’s life span and are psychological in nature."
+    },
+    {
+     "term": "self-determination theory (SDT)",
+     "definition": "Seeks to explain not only what causes motivation, but also the effects of extrinsic rewards on intrinsic motivation."
+    },
+    {
+     "term": "avoidance learning",
+     "definition": "Occurs when people learn to behave in a certain way to avoid encountering an undesired or unpleasant consequence."
+    },
+    {
+     "term": "effort-performance expectancy",
+     "definition": "E1, the perceived probability that effort will lead to performance (or E ➨ P)."
+    },
+    {
+     "term": "equity theory",
+     "definition": "States that human motivation is affected by the outcomes people receive for their inputs, compared to the outcomes and inputs of other people."
+    },
+    {
+     "term": "expectancy theory",
+     "definition": "Posits that people will exert high effort levels to perform at high levels so that they can obtain valued outcomes."
+    },
+    {
+     "term": "extinction",
+     "definition": "Occurs when a consequence or lack of a consequence makes it less likely that a behavior will be repeated in the future."
+    },
+    {
+     "term": "extrinsic outcomes",
+     "definition": "Are awarded or given by other people (like a supervisor)."
+    },
+    {
+     "term": "goal commitment",
+     "definition": "The degree to which people dedicate themselves to achieving a goal."
+    },
+    {
+     "term": "goal theory",
+     "definition": "States that people will perform better if they have difficult, specific, accepted performance goals or objectives."
+    },
+    {
+     "term": "input",
+     "definition": "Any personal qualities that a person views as having value and that are relevant to the organization."
+    },
+    {
+     "term": "intrinsic outcomes",
+     "definition": "Are awarded or given by people to themselves (such as a sense of achievement)."
+    },
+    {
+     "term": "negative reinforcement",
+     "definition": "Occurs when a behavior causes something undesirable to be removed, increasing the likelihood of the behavior reoccurring."
+    },
+    {
+     "term": "nonreinforcement",
+     "definition": "Occurs when no consequence follows a worker’s behavior."
+    },
+    {
+     "term": "operant conditioning",
+     "definition": "A learning process based on the results produced by a person “operating on” the environment."
+    },
+    {
+     "term": "operant conditioning theory",
+     "definition": "Posits that people learn to behave in a particular fashion as a result of the consequences that followed their past behaviors."
+    },
+    {
+     "term": "outcome",
+     "definition": "Anything a person perceives as getting back from an organization in exchange for the person’s inputs."
+    },
+    {
+     "term": "overreward inequity",
+     "definition": "Occurs when people perceive their outcome/input ratio to be greater than that of their referent other."
+    },
+    {
+     "term": "performance-outcome expectancy",
+     "definition": "E2, the perceived relationship between performance and outcomes (or P ➨ O)."
+    },
+    {
+     "term": "positive reinforcement",
+     "definition": "Occurs when a desirable consequence that satisfies an active need or removes a barrier to need satisfaction increases the likelihood of a behavior reoccurring."
+    },
+    {
+     "term": "punishment",
+     "definition": "An aversive consequence that follows a behavior and makes it less likely to reoccur."
+    },
+    {
+     "term": "referent others",
+     "definition": "Workers that a person uses to compare inputs and outcomes, and who perform jobs similar in difficulty and complexity to the employee making an equity determination."
+    },
+    {
+     "term": "reinforcement",
+     "definition": "Occurs when a consequence makes it more likely a behavior will be repeated in the future."
+    },
+    {
+     "term": "schedules of reinforcement",
+     "definition": "The frequency at which effective employee behaviors are reinforced."
+    },
+    {
+     "term": "self-efficacy",
+     "definition": "A belief about the probability that one can successfully execute some future action or task, or achieve some result."
+    },
+    {
+     "term": "state of equity",
+     "definition": "Occurs when people perceive their outcome/input ratio to be equal to that of their referent other."
+    },
+    {
+     "term": "underreward inequity",
+     "definition": "Occurs when people perceive their outcome/input ratio to be less than that of their referent other."
+    },
+    {
+     "term": "valences",
+     "definition": "The degree to which a person perceives an outcome as being desirable, neutral, or undesirable."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Managing Teams",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "knowledge economy",
+     "definition": "The information society, using knowledge to generate tangible and intangible values"
+    },
+    {
+     "term": "working group",
+     "definition": "Group of experts working together to achieve specific goals; performance is made up of the individual results of all members"
+    },
+    {
+     "term": "emotional intelligence",
+     "definition": "The capability of individuals to recognize their own emotions and others’ emotions"
+    },
+    {
+     "term": "ground rules",
+     "definition": "Basic rules or principles of conduct that govern a situation or endeavor"
+    },
+    {
+     "term": "collaboration",
+     "definition": "The action of working with someone to produce or create something"
+    },
+    {
+     "term": "Forming",
+     "definition": "The first stage of team development—the positive and polite stage"
+    },
+    {
+     "term": "Storming",
+     "definition": "The second stage of team development—when people are pushing against the boundaries"
+    },
+    {
+     "term": "Norming",
+     "definition": "The third stage of team development—when team resolves its differences and begins making progress"
+    },
+    {
+     "term": "Performing",
+     "definition": "The fourth stage of team development—when hard work leads to the achievement of the team’s goal"
+    },
+    {
+     "term": "paradox",
+     "definition": "A self-contradictory statement or situation"
+    },
+    {
+     "term": "boundaries",
+     "definition": "Lines that make the limits of an area; team boundaries separate the team from its external stakeholders"
+    },
+    {
+     "term": "mining",
+     "definition": "To delve in to extract something of value; a technique for generating discussion instead of burying it"
+    },
+    {
+     "term": "real-time permission",
+     "definition": "A technique for recognizing when conflict is uncomfortable, and giving permission to continue"
+    },
+    {
+     "term": "adaptation",
+     "definition": "Technique of working with or around differences"
+    },
+    {
+     "term": "structural intervention",
+     "definition": "Technique of reorganizing to reduce friction on a team"
+    },
+    {
+     "term": "managerial intervention",
+     "definition": "Technique of making decisions by management and without team involvement"
+    },
+    {
+     "term": "exit",
+     "definition": "Technique of last resort—removal of a team member"
+    },
+    {
+     "term": "cultural intelligence",
+     "definition": "A skill that enables individuals to function effectively in cross-cultural environments"
+    },
+    {
+     "term": "cognitive complexity",
+     "definition": "The ability to view situations from more than one cultural framework"
+    },
+    {
+     "term": "head, body, and heart",
+     "definition": "Techniques for becoming more adept in cross-cultural skills—learning about cultures (head), physical manifestations of culture (body), and emotional commitment to new culture (heart)"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Managerial Communication",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "communicator",
+     "definition": "The individual, group, or organization that needs or wants to share information with another individual, group, or organization."
+    },
+    {
+     "term": "decoding",
+     "definition": "Interpreting and understanding and making sense of a message."
+    },
+    {
+     "term": "encoding",
+     "definition": "Translating a message into symbols or language that a receiver can understand."
+    },
+    {
+     "term": "noise",
+     "definition": "Anything that interferes with the communication process."
+    },
+    {
+     "term": "receiver",
+     "definition": "The individual, group, or organization for which information is intended."
+    },
+    {
+     "term": "interaction attentiveness/ interaction involvement",
+     "definition": "A measure of how the receiver of a message is paying close attention and is alert or observant."
+    },
+    {
+     "term": "figurehead role",
+     "definition": "A necessary role for a manager who wants to inspire people within the organization to feel connected to each other and to the institution, to support the policies and decisions made on behalf of the organization, and to work harder for the good of the institution."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Organizational Planning and Controlling",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "action statements",
+     "definition": "The means by which an organization moves forward to attain its goals."
+    },
+    {
+     "term": "outcome or goal statements",
+     "definition": "End states—the targets and outcomes that managers hope to attain."
+    },
+    {
+     "term": "Deming cycle",
+     "definition": "A planning model directed toward attaining continuous improvement by integrating organizational learning into the planning process (plan, do, check, act)."
+    },
+    {
+     "term": "domain/directional planning",
+     "definition": "The development of a course of action that moves an organization toward one domain or direction (and, therefore, away from other domains or directions)."
+    },
+    {
+     "term": "goal planning",
+     "definition": "Development of action statements to move toward the attainment of a specific goal."
+    },
+    {
+     "term": "hybrid planning",
+     "definition": "The coupling of domain and goal planning."
+    },
+    {
+     "term": "planning",
+     "definition": "The process by which managers establish goals and specify how these goals are to be attained."
+    },
+    {
+     "term": "contingency plans",
+     "definition": "Plans that deal with alternative courses of action."
+    },
+    {
+     "term": "single-use plans",
+     "definition": "Plans developed for unique situations or problems and one-time use."
+    },
+    {
+     "term": "standing plans",
+     "definition": "Rules, policies, and procedures about how to deal with issues that managers face repeatedly."
+    },
+    {
+     "term": "strategic plans",
+     "definition": "Hierarchical plans that address an organization’s institutional-level needs and attempt to position it advantageously within its task environment."
+    },
+    {
+     "term": "operating plans",
+     "definition": "Direction and action statements for activities in the organization’s technical core."
+    },
+    {
+     "term": "administrative plans",
+     "definition": "Plans that work to integrate institutional-level plans with the operating plans and tie together all of the plans created for the organization’s technical core."
+    },
+    {
+     "term": "goal hierarchy",
+     "definition": "The interrelationship among an organization’s job-, department-, divisional-, and organizational-level goals."
+    },
+    {
+     "term": "official goals",
+     "definition": "The aims of an organization that are expressed in highly abstract and general terms, generally employed for the organization’s external constituents."
+    },
+    {
+     "term": "operational goals",
+     "definition": "The aims of an organization that reflect management’s specific intentions."
+    },
+    {
+     "term": "concurrent controls",
+     "definition": "Controls intended to prevent deviation from a planned course of action while work is in progress."
+    },
+    {
+     "term": "controlling",
+     "definition": "Monitoring the behavior of organizational members and the effectiveness of the organization itself to determine whether organizational goals are being achieved and taking corrective action if necessary."
+    },
+    {
+     "term": "cybernetic control",
+     "definition": "Self-regulating control procedures."
+    },
+    {
+     "term": "hybrid control system",
+     "definition": "Control system that exercises control prior to, during, and after the performance of a work activity."
+    },
+    {
+     "term": "noncybernetic control",
+     "definition": "Control systems that operate independently from the work system that is being monitored; a monitoring system that is external to the target of control."
+    },
+    {
+     "term": "postaction controls",
+     "definition": "Controls employed after a product or service is complete."
+    },
+    {
+     "term": "precontrols",
+     "definition": "Controls designed to prevent deviation from a desired plan of action before work actually begins."
+    },
+    {
+     "term": "management by objectives (MBO)",
+     "definition": "A philosophy of management, a planning and controlling technique, and an employee involvement program."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Management of Technology and Innovation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "technology",
+     "definition": "The branch of knowledge that deals with the creation and use of technical means and the application of this knowledge for practical ends."
+    },
+    {
+     "term": "management of technology",
+     "definition": "The planning, implementation, evaluation, and control of the organization’s resources and capabilities in order to create value and competitive advantage."
+    },
+    {
+     "term": "innovation",
+     "definition": "Invention, new product development, and process-improvement methods are all examples of innovation."
+    },
+    {
+     "term": "management of innovation",
+     "definition": "Includes both change management and managing organizational processes that encourage innovation."
+    },
+    {
+     "term": "strategic inertia",
+     "definition": "The tendency of organizations to continue on their current trajectory."
+    },
+    {
+     "term": "mergers/acquisitions (M&A)",
+     "definition": "For an acquisition, one firm buys another; for a merger, the two firms come together and form a new firm."
+    },
+    {
+     "term": "joint ventures",
+     "definition": "Long-term alliances that involve the creation of a new entity to specifically carry out a product/process innovation."
+    },
+    {
+     "term": "strategic drift",
+     "definition": "Occurs when a joint venture loses strategic focus on the reasons for the joint venture."
+    },
+    {
+     "term": "franchise agreements",
+     "definition": "Long-term agreements that involve long payoffs for the sharing of known technology."
+    },
+    {
+     "term": "licensing agreements",
+     "definition": "Involve technology acquisition without R&D."
+    },
+    {
+     "term": "formal and informal contracts",
+     "definition": "Used to allow firms to share technology between each other."
+    },
+    {
+     "term": "research and development (R&D)",
+     "definition": "Involves the seeking and developing of new technologies, products, and/or processes through creative efforts within the firm."
+    },
+    {
+     "term": "entrepreneurial activities",
+     "definition": "The implementation of new ventures and idea generation in organizations."
+    },
+    {
+     "term": "value proposition",
+     "definition": "A promise by a company to a customer or market segment."
+    },
+    {
+     "term": "organizational learning",
+     "definition": "The acquisition of knowledge through the collection of data that is analyzed to gather information, which is then transferred and shared through communication among members of the organization."
+    },
+    {
+     "term": "explicit knowledge",
+     "definition": "Information codified or written down as rules or guidelines."
+    },
+    {
+     "term": "tacit knowledge",
+     "definition": "Emerges from experience of an individual."
+    },
+    {
+     "term": "leadership",
+     "definition": "The action of leading a group of people or an organization."
+    },
+    {
+     "term": "followship",
+     "definition": "The process of seeking or accepting influence."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4592 @@
+{
+ "slug": "introduction-computer-science",
+ "title": "Introduction to Computer Science",
+ "authors": [
+  "Dr. Jean-Claude Franchitti",
+  "Amal Alhosban",
+  "Mark Buckler",
+  "Joanna Gilberti",
+  "Scott Gray",
+  "Matthew Hertz",
+  "Andrew Hurd",
+  "Kevin Lin",
+  "Sai Mukkavilli",
+  "Phuc (Brian) Nguyen",
+  "Shahab Tayeb",
+  "Zdeněk Troníček",
+  "Kevin Wortman",
+  "Mohamed Zahran"
+ ],
+ "subject": "computer-science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/introduction-computer-science/pages/1-introduction",
+ "attribution": "Introduction to Computer Science by Dr. Jean-Claude Franchitti, Amal Alhosban, Mark Buckler, Joanna Gilberti, Scott Gray, Matthew Hertz, Andrew Hurd, Kevin Lin, Sai Mukkavilli, Phuc (Brian) Nguyen, Shahab Tayeb, Zdeněk Troníček, Kevin Wortman, Mohamed Zahran, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-computer-science/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Computer Science",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adversarial attack",
+     "definition": "sample input (e.g., an image) that is designed to cause a system to behave problematically"
+    },
+    {
+     "term": "algorithm",
+     "definition": "sequence of precise instructions"
+    },
+    {
+     "term": "artificial intelligence (AI)",
+     "definition": "development of computer functions to perform tasks, such as visual perception and decision-making processes, that usually are performed by human intelligence"
+    },
+    {
+     "term": "big data",
+     "definition": "very large datasets that aren’t easily processed using spreadsheets"
+    },
+    {
+     "term": "computational science",
+     "definition": "application of computing concepts and technologies to advance scientific research and practical applications of science knowledge"
+    },
+    {
+     "term": "computer program",
+     "definition": "algorithms that can be run on a computer"
+    },
+    {
+     "term": "computer science (CS)",
+     "definition": "study of the phenomena surrounding computers"
+    },
+    {
+     "term": "computing",
+     "definition": "all phenomena related to computers"
+    },
+    {
+     "term": "data science",
+     "definition": "interdisciplinary field that applies computing toward managing data and extracting information from data"
+    },
+    {
+     "term": "hardware",
+     "definition": "physical, real-world materials that enable computation"
+    },
+    {
+     "term": "human-computer interaction (HCI)",
+     "definition": "subfield of computer science that emphasizes the social aspects of computation"
+    },
+    {
+     "term": "image recognition",
+     "definition": "problem of identifying objects in an image"
+    },
+    {
+     "term": "information science",
+     "definition": "interdisciplinary field studying information technologies and systems as they relate to people, organizations, and societies"
+    },
+    {
+     "term": "memory",
+     "definition": "means of addressing information in a computer by storing it in consistent locations"
+    },
+    {
+     "term": "network",
+     "definition": "various technological devices that are connected and share information"
+    },
+    {
+     "term": "neural network",
+     "definition": "AI algorithm architecture that emphasizes connections between artificial “neurons” whose behavior and values change in response to stimulus or input"
+    },
+    {
+     "term": "processor",
+     "definition": "computer’s “brain,” that follows instructions from algorithms and processes data"
+    },
+    {
+     "term": "programming language",
+     "definition": "language consisting of symbols and instructions that can be interpreted by a computer"
+    },
+    {
+     "term": "social determination of technology",
+     "definition": "belief that technologies are inherently neutral, and that it is the people who use a technology who ultimately make it “good” or “bad”"
+    },
+    {
+     "term": "software",
+     "definition": "algorithmic principles that determine how results are computed"
+    },
+    {
+     "term": "software engineering",
+     "definition": "subfield of computer science that emphasizes how problems can be solved with computers as well as the practices and processes that can help people design more effective software solutions"
+    },
+    {
+     "term": "spreadsheet",
+     "definition": "data-centric programming environment where data is organized into cells in a table"
+    },
+    {
+     "term": "storage",
+     "definition": "hardware and physical components of a computer that permanently house a computer’s data"
+    },
+    {
+     "term": "technological fix",
+     "definition": "idea that technologies can solve social problems, but now often used to critique blind faith in technological solutions to human problems"
+    },
+    {
+     "term": "theoretical computer science",
+     "definition": "mathematical processes behind software"
+    },
+    {
+     "term": "Turing-complete",
+     "definition": "fundamental model for computing results and every computer has the ability to run any algorithm"
+    },
+    {
+     "term": "vacuum tube",
+     "definition": "physical device that works like a light bulb used as memory in early digital computers"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Computational Thinking and Design Reusability",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstraction",
+     "definition": "simplified representation of complex systems or phenomena"
+    },
+    {
+     "term": "application architecture",
+     "definition": "subset of the enterprise solution architecture; includes a process to architect and design the application architecture as well as the actual application architecture model, which represents the content of the application architecture"
+    },
+    {
+     "term": "architectural pattern",
+     "definition": "reusable solution to a recurring problem in software architecture design"
+    },
+    {
+     "term": "architecture model",
+     "definition": "represents the content of the application architecture"
+    },
+    {
+     "term": "architecture scope",
+     "definition": "extent and boundaries within which architectural considerations, decisions, and solutions apply"
+    },
+    {
+     "term": "automation",
+     "definition": "using a program or computer application to perform repetitive tasks or calculations"
+    },
+    {
+     "term": "big data analytics",
+     "definition": "process of examining, processing, and extracting valuable insights from large datasets"
+    },
+    {
+     "term": "blockchain",
+     "definition": "secure and transparent way of recording transactions; uses a chain of blocks, each storing a list of transactions"
+    },
+    {
+     "term": "blueprint",
+     "definition": "detailed plan or design that outlines the structure, components, and specifications of a building, product, system, or process"
+    },
+    {
+     "term": "business logic layer",
+     "definition": "holds the business logic for the business solution or application"
+    },
+    {
+     "term": "business model",
+     "definition": "framework that outlines how a business creates, delivers, and captures value"
+    },
+    {
+     "term": "business process hierarchy",
+     "definition": "organizes a company’s activities from broad, general processes down to specific tasks, making it easier to manage and improve how the business operates"
+    },
+    {
+     "term": "computational thinking",
+     "definition": "problem-solving and cognitive process rooted in principles derived from computer science that involves breaking down complex problems into smaller, more manageable parts and devising systematic approaches to solve them"
+    },
+    {
+     "term": "data architecture model",
+     "definition": "conceptual framework that outlines how an organization structures, organizes, and manages its data assets"
+    },
+    {
+     "term": "data management layer",
+     "definition": "responsible for interacting with persistent storage systems like databases and various data processing mechanisms"
+    },
+    {
+     "term": "data modeling",
+     "definition": "collaborative process wherein IT and business stakeholders establish a shared understanding of essential business terms, known as entities, which typically end up being represented as tables that contain data in a relational database management system"
+    },
+    {
+     "term": "debugging",
+     "definition": "finding and fixing of issues in code"
+    },
+    {
+     "term": "decomposition",
+     "definition": "solving of a complex problem by breaking it up into smaller, more manageable tasks"
+    },
+    {
+     "term": "design component",
+     "definition": "reusable element within a larger system that serves a specific purpose"
+    },
+    {
+     "term": "EA domain",
+     "definition": "represents business, data, application, and technology architectures"
+    },
+    {
+     "term": "elementary business process (EBP)",
+     "definition": "fundamental and indivisible activity within a business that is not further subdivided into smaller processes"
+    },
+    {
+     "term": "entity model",
+     "definition": "represents the various objects or concepts and their relationships within a system"
+    },
+    {
+     "term": "Ethereum platform",
+     "definition": "open-source blockchain platform that enables the creation and execution of smart contracts and decentralized applications"
+    },
+    {
+     "term": "flowchart",
+     "definition": "method for showing the flow and direction of decisions in a visual way using a diagram"
+    },
+    {
+     "term": "function",
+     "definition": "set of commands that can be repeatedly executed"
+    },
+    {
+     "term": "heuristic",
+     "definition": "form of a pattern that is well-known and considered a rule of thumb"
+    },
+    {
+     "term": "hybrid cloud application",
+     "definition": "combines the benefits of both private and public clouds, allowing organizations to optimize their infrastructure based on specific requirements"
+    },
+    {
+     "term": "Internet of Things (IoT)",
+     "definition": "network of physical devices embedded with sensors, software, and connectivity, enabling them to collect and exchange data"
+    },
+    {
+     "term": "machine learning",
+     "definition": "developing algorithms that enable computers to learn from data and make decisions without programming"
+    },
+    {
+     "term": "microservices",
+     "definition": "way of building software by breaking it into small, independent pieces; each piece, or service, does a specific job and works on its own"
+    },
+    {
+     "term": "Microsoft Azure",
+     "definition": "comprehensive cloud computing platform provided by Microsoft"
+    },
+    {
+     "term": "migrating legacy business solutions",
+     "definition": "upgrading or replacing old systems with newer, more efficient ones"
+    },
+    {
+     "term": "Model-View-Controller (MVC)",
+     "definition": "software architectural pattern commonly used in the design of interactive applications, providing a systematic way to organize and structure code"
+    },
+    {
+     "term": "monolithic structure",
+     "definition": "system or application architecture where all the components are tightly integrated into a single unit"
+    },
+    {
+     "term": "presentation layer",
+     "definition": "user’s touchpoint, handling the user interface (UI) and delivering the user experience (UX), which encapsulates the overall feel and interaction a person has with a system or service"
+    },
+    {
+     "term": "process map",
+     "definition": "displays the order of chosen processes from the process hierarchies, highlighting their connection to the roles responsible for executing them"
+    },
+    {
+     "term": "pseudocode",
+     "definition": "outline of the logic of algorithms using a combination of language and high-level programming concepts"
+    },
+    {
+     "term": "recursion",
+     "definition": "programming and mathematical concept where a function calls itself during its execution"
+    },
+    {
+     "term": "smart contract",
+     "definition": "automated agreement written in code that runs on blockchain technology"
+    },
+    {
+     "term": "solution architecture",
+     "definition": "structural design that is meant to address the needs of prospective solution users"
+    },
+    {
+     "term": "solutions continuum",
+     "definition": "strategy where existing solutions, components, or patterns are leveraged and adapted for use in different contexts"
+    },
+    {
+     "term": "system architecture",
+     "definition": "deals with application and data, and how they are related to each other and what business process they support together"
+    },
+    {
+     "term": "technical architecture",
+     "definition": "includes the software and hardware capabilities to fully enable application and data services"
+    },
+    {
+     "term": "user experience (UX)",
+     "definition": "overall experience that a person has when interacting with a product, service, or system"
+    },
+    {
+     "term": "Web 2.0",
+     "definition": "second generation of the World Wide Web when we shift from static web pages to dynamic content"
+    },
+    {
+     "term": "Web 3.0",
+     "definition": "third generation of the World Wide Web and represents a vision for the future of the Internet characterized by advanced technologies"
+    },
+    {
+     "term": "web application (web app)",
+     "definition": "software application that is accessed and interacted with through a web browser over the Internet"
+    },
+    {
+     "term": "web application framework",
+     "definition": "built-in support for architectural patterns that make it easy to extend the framework and use plug-ins to implement commercial-grade websites in a reasonable amount of time"
+    },
+    {
+     "term": "World Wide Web Consortium (W3C)",
+     "definition": "international community that develops guidelines to ensure the long-term growth and accessibility of the World Wide Web"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Data Structures and Algorithms",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstract data type (ADT)",
+     "definition": "consists of all data structures that share common functionality"
+    },
+    {
+     "term": "abstraction",
+     "definition": "process of simplifying a concept in order to represent it in a computer"
+    },
+    {
+     "term": "adjacent",
+     "definition": "in a graph abstract data type, the relationship between two vertices connected by an edge"
+    },
+    {
+     "term": "algorithm analysis",
+     "definition": "study of the results produced by the outputs as well as how the algorithm produces those outputs"
+    },
+    {
+     "term": "algorithm design pattern",
+     "definition": "solution to well-known computing problems"
+    },
+    {
+     "term": "algorithmic paradigm",
+     "definition": "common concept and ideas behind algorithm design patterns"
+    },
+    {
+     "term": "algorithmic problem solving",
+     "definition": "refers to a particular set of approaches and methods for designing algorithms that draws on computing’s historical connections to the study of mathematical problem solving"
+    },
+    {
+     "term": "array list",
+     "definition": "data structure that stores elements next to each other in memory"
+    },
+    {
+     "term": "asymptotic analysis",
+     "definition": "evaluates the time that an algorithm takes to produce a result as the size of the input increases"
+    },
+    {
+     "term": "asymptotic notation",
+     "definition": "mathematical notation that formally defines the order of growth"
+    },
+    {
+     "term": "AVL tree",
+     "definition": "balanced binary search tree data structure often used to implement sets or maps that organizes elements according to the AVL tree property"
+    },
+    {
+     "term": "AVL tree property",
+     "definition": "requires the left and right subtrees to be balanced at every node in the tree"
+    },
+    {
+     "term": "balanced binary search tree",
+     "definition": "introduces additional properties that ensure that the tree will never enter a worst-case situation by reorganizing elements to maintain balance"
+    },
+    {
+     "term": "Big O notation",
+     "definition": "most common type of asymptotic notation in computer science used to measure worst case complexity"
+    },
+    {
+     "term": "binary heap",
+     "definition": "binary tree data structure used to implement priority queues that organizes elements according to the heap property"
+    },
+    {
+     "term": "binary logarithm",
+     "definition": "tells how many times a large number needs to be divided by 2 until it reaches 1"
+    },
+    {
+     "term": "binary search algorithm",
+     "definition": "recursively narrows down the possible locations for the target in the sorted list"
+    },
+    {
+     "term": "binary search tree",
+     "definition": "tree data structure often used to implement sets and maps that organizes elements according to the binary tree property and the search tree property"
+    },
+    {
+     "term": "binary tree property",
+     "definition": "requires that each node can have either zero, one, or two children"
+    },
+    {
+     "term": "breadth-first search",
+     "definition": "iteratively explores each neighbor, expanding the search level-by-level breadth-first"
+    },
+    {
+     "term": "brute-force algorithm",
+     "definition": "solves combinatorial problems by systematically enumerating all potential solutions in order to identify the best candidate solution"
+    },
+    {
+     "term": "canonical algorithm",
+     "definition": "well-known algorithm"
+    },
+    {
+     "term": "case analysis",
+     "definition": "way to account for variation in runtime based on factors other than the size of the problem"
+    },
+    {
+     "term": "child node",
+     "definition": "descendant of another node"
+    },
+    {
+     "term": "collision",
+     "definition": "situation where multiple objects hash to the same integer index value"
+    },
+    {
+     "term": "combinatorial explosion",
+     "definition": "exponential number of solutions to a combinatorial problem that makes brute-force algorithms unusable in practice"
+    },
+    {
+     "term": "combinatorial problem",
+     "definition": "involves identifying the best candidate solution out of a space of many potential solutions"
+    },
+    {
+     "term": "comparison sorting",
+     "definition": "sorting of a list of elements where elements are not assigned numeric values but rather defined in relation to other elements"
+    },
+    {
+     "term": "complexity",
+     "definition": "condition based on the degree of computational resources that an algorithm consumes during its execution in relation to the size of the input"
+    },
+    {
+     "term": "compression",
+     "definition": "problem of representing information using less data storage"
+    },
+    {
+     "term": "constant",
+     "definition": "type of order of growth that does not take more resources as the size of the problem increases"
+    },
+    {
+     "term": "correctness",
+     "definition": "whether the outputs produced by an algorithm match the expected or desired results across the range of possible inputs"
+    },
+    {
+     "term": "cost model",
+     "definition": "characterization of runtime in terms of more abstract operations such as the number of repetitions"
+    },
+    {
+     "term": "count sorting",
+     "definition": "sorting a list of elements by organizing elements into categories and rearranging the categories into a logical order"
+    },
+    {
+     "term": "cryptography",
+     "definition": "problem of masking or obfuscating text to make it unintelligible"
+    },
+    {
+     "term": "data structure",
+     "definition": "complex data type with specific representation and specific functionality"
+    },
+    {
+     "term": "data structure problem",
+     "definition": "computational problem involving the storage and retrieval of elements for implementing abstract data types such as lists, sets, maps, and priority queues"
+    },
+    {
+     "term": "data type",
+     "definition": "determines how computers process data by defining the possible values for data and the possible functionality or operations on that data"
+    },
+    {
+     "term": "depth-first search",
+     "definition": "graph traversal algorithm that recursively explores each neighbor, continuing as far possible along each subproblem depth-first"
+    },
+    {
+     "term": "Dijkstra’s algorithm",
+     "definition": "maintains a priority queue of vertices in the graph ordered by distance from the start and repeatedly selects the next shortest path to an unconnected part of the graph"
+    },
+    {
+     "term": "divide and conquer algorithm",
+     "definition": "algorithmic paradigm that breaks down a problem into smaller subproblems (divide), recursively solves each subproblem (conquer), and then combines the result of each subproblem in order to inform the overall solution"
+    },
+    {
+     "term": "edge",
+     "definition": "relationship between vertices or nodes"
+    },
+    {
+     "term": "element",
+     "definition": "individual data point"
+    },
+    {
+     "term": "experimental analysis",
+     "definition": "evaluates an algorithm’s runtime by recording how long it takes to run a program implementation of it"
+    },
+    {
+     "term": "functionality",
+     "definition": "operations such as adding, retrieving, and removing elements"
+    },
+    {
+     "term": "graph",
+     "definition": "represents binary relations among collection of entities, specifically vertices and edges"
+    },
+    {
+     "term": "graph problem",
+     "definition": "computational problem involving graphs that represent relationships between data"
+    },
+    {
+     "term": "greedy algorithm",
+     "definition": "solves combinatorial problems by repeatedly applying a simple rule to select the next element to include in the solution"
+    },
+    {
+     "term": "hash table",
+     "definition": "implements sets and maps by applying the concept of hashing"
+    },
+    {
+     "term": "hashing",
+     "definition": "problem of assigning a meaningful integer index for each object"
+    },
+    {
+     "term": "heap property",
+     "definition": "requires that the priority value of each node in the heap is greater than or equal to the priority values of its children"
+    },
+    {
+     "term": "heapsort algorithm",
+     "definition": "adds all elements to a binary heap priority queue data structure using the comparison operation to determine priority value and returns the sorted list by repeatedly removing from the priority queue element-by-element"
+    },
+    {
+     "term": "index",
+     "definition": "position or address for an element in a list"
+    },
+    {
+     "term": "interval scheduling problem",
+     "definition": "combinatorial problem involving a list of scheduled tasks with the goal of finding the largest non-overlapping set of tasks that can be completed"
+    },
+    {
+     "term": "intractable",
+     "definition": "problems that do not have efficient, polynomial-time algorithms"
+    },
+    {
+     "term": "Kruskal’s algorithm",
+     "definition": "greedy algorithm that sorts the list of edges in the graph by weight"
+    },
+    {
+     "term": "leaf node",
+     "definition": "node at the bottom of a tree that has no children"
+    },
+    {
+     "term": "linear",
+     "definition": "type of order of growth where the resources required to run the algorithm increases at about the same rate as the size of the problem increases"
+    },
+    {
+     "term": "linear data structure",
+     "definition": "category of data structures where elements are ordered in a line"
+    },
+    {
+     "term": "linked list",
+     "definition": "data structure that does not necessarily store elements next to each other and instead works by maintaining, for each element, a link to the next element in the list"
+    },
+    {
+     "term": "list",
+     "definition": "ordered sequence of elements and allows adding, retrieving, and removing elements from any position in the list"
+    },
+    {
+     "term": "logarithm",
+     "definition": "tells how many times a large number needs to be divided by a small number until it reaches 1"
+    },
+    {
+     "term": "longest path",
+     "definition": "problem of finding the highest-cost way to get from one vertex to another without repeating vertices"
+    },
+    {
+     "term": "map",
+     "definition": "represents unordered associations between key-value pairs of elements, where each key can only appear once in the map"
+    },
+    {
+     "term": "matching",
+     "definition": "problem of searching for a text pattern within a document"
+    },
+    {
+     "term": "merge sort",
+     "definition": "canonical divide and conquer algorithm for comparison sorting"
+    },
+    {
+     "term": "minimum spanning tree",
+     "definition": "problem of finding a lowest-cost way to connect all the vertices to each other"
+    },
+    {
+     "term": "model of computation",
+     "definition": "rules of the underlying computer that is ultimately responsible for executing the algorithm"
+    },
+    {
+     "term": "node",
+     "definition": "represents an element in a tree or graph"
+    },
+    {
+     "term": "nondeterministic algorithm",
+     "definition": "special kind of Turing machine, which at each step can non-deterministically choose which instruction to execute and is considered to successfully find a solution if any combination of these nondeterministic choices leads to a correct solution"
+    },
+    {
+     "term": "nondeterministic polynomial (NP) time complexity class",
+     "definition": "all problems that can be solved in polynomial time by a nondeterministic algorithm"
+    },
+    {
+     "term": "NP-complete",
+     "definition": "all the hardest NP problems—the combinatorial problems for which we do not have deterministic polynomial-time algorithms"
+    },
+    {
+     "term": "order of growth",
+     "definition": "geometric prediction of an algorithm’s time or space complexity as a function of the size of the problem"
+    },
+    {
+     "term": "perfectly balanced",
+     "definition": "for every node in the binary search tree, its left and right subtrees contain the same number of elements"
+    },
+    {
+     "term": "polynomial (P) time complexity class",
+     "definition": "all problems that have runtimes described with a polynomial expression such as O(1), O(log N), O(N), O(N log N), O(N²), O(N³)"
+    },
+    {
+     "term": "Prim’s algorithm",
+     "definition": "greedy algorithm that maintains a priority queue of vertices in the graph ordered by connecting edge weight"
+    },
+    {
+     "term": "priority queue",
+     "definition": "represents a collection of elements where each element has an associated priority value"
+    },
+    {
+     "term": "problem",
+     "definition": "task with specific input data and output data corresponding to each input"
+    },
+    {
+     "term": "problem model",
+     "definition": "simplified, abstract representation of a more complex real-world problem"
+    },
+    {
+     "term": "program",
+     "definition": "realization or implementation of an algorithm written in a formal programming language"
+    },
+    {
+     "term": "quicksort algorithm",
+     "definition": "recursively sorts data by applying the binary search tree algorithm design pattern to partition data around pivot elements"
+    },
+    {
+     "term": "reachable vertex",
+     "definition": "vertex that can be reached if a path or sequence of edges from the start vertex exists"
+    },
+    {
+     "term": "reduction algorithm",
+     "definition": "solves problems by transforming them into other problems"
+    },
+    {
+     "term": "representation",
+     "definition": "particular way of organizing a collection of elements"
+    },
+    {
+     "term": "root node",
+     "definition": "node at the top of the tree"
+    },
+    {
+     "term": "runtime analysis",
+     "definition": "study of how much time it takes to run an algorithm"
+    },
+    {
+     "term": "search tree property",
+     "definition": "requires that elements in the tree are organized least-to-greatest from left-to-right"
+    },
+    {
+     "term": "searching",
+     "definition": "problem of retrieving a target element from a collection of elements"
+    },
+    {
+     "term": "sequential search algorithm",
+     "definition": "searching algorithm that sequentially checks the collection element-by-element for the target"
+    },
+    {
+     "term": "set",
+     "definition": "represents an unordered collection of unique elements and allows adding, retrieving, and removing elements from the set"
+    },
+    {
+     "term": "shortest path",
+     "definition": "problem of finding a lowest-cost way to get from one vertex to another"
+    },
+    {
+     "term": "shortest paths tree",
+     "definition": "output of the shortest paths problem, the lowest-cost way to get from one vertex to every other reachable vertex in a graph"
+    },
+    {
+     "term": "sorting",
+     "definition": "problem of rearranging elements into a logical order"
+    },
+    {
+     "term": "space complexity",
+     "definition": "formal measure of how much memory an algorithm requires during its execution as it relates to the size of the problem"
+    },
+    {
+     "term": "step",
+     "definition": "basic operation in the computer, such as looking up a single value, adding two values, or comparing two values"
+    },
+    {
+     "term": "string problem",
+     "definition": "computational problem involving text or information represented as a sequence of characters"
+    },
+    {
+     "term": "subproblem",
+     "definition": "smaller instance of a problem that can be solved independently"
+    },
+    {
+     "term": "time complexity",
+     "definition": "formal measure of how much time an algorithm requires during execution as it relates to the size of the problem"
+    },
+    {
+     "term": "tractable",
+     "definition": "problems that computers can solve in a reasonable amount of time"
+    },
+    {
+     "term": "traveling salesperson problem (TSP)",
+     "definition": "problem of, given the path cost of every pair of vertices, finding the lowest-cost tour, or path from a start vertex visiting every vertex in the graph once including a return to the start vertex"
+    },
+    {
+     "term": "traversal",
+     "definition": "problem of exploring all the vertices in a graph"
+    },
+    {
+     "term": "tree",
+     "definition": "hierarchical data structure"
+    },
+    {
+     "term": "Turing machine",
+     "definition": "abstract model of computation for executing any computer algorithm"
+    },
+    {
+     "term": "unweighted shortest path",
+     "definition": "problem of finding the shortest paths in terms of the number of edges"
+    },
+    {
+     "term": "vertex",
+     "definition": "represents an element in a graph or special type of it such as a tree"
+    },
+    {
+     "term": "weighted shortest path",
+     "definition": "problem of finding the shortest paths in terms of the sum of the edge weights"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Linguistic Realization of Algorithms: Low-Level Programming Languages",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstract model",
+     "definition": "technique that derives simpler high-level conceptual models for a computer while exploring the science of what new algorithms can or cannot do"
+    },
+    {
+     "term": "allocated memory",
+     "definition": "memory region set aside to hold a value"
+    },
+    {
+     "term": "archive file",
+     "definition": ".a file that contains a static library"
+    },
+    {
+     "term": "Arduino",
+     "definition": "hardware platform intended for creating simple, low-cost hardware for educational or hobbyist purposes"
+    },
+    {
+     "term": "assembler",
+     "definition": "program that translates assembly language source code into machine code"
+    },
+    {
+     "term": "assembly language",
+     "definition": "low-level language in which every statement corresponds directly to a machine instruction"
+    },
+    {
+     "term": "BASIC",
+     "definition": "early high-level programming language"
+    },
+    {
+     "term": "binary code",
+     "definition": "program in the native format that is understood by a CPU, which is a long series of 0s and 1s"
+    },
+    {
+     "term": "C",
+     "definition": "middle-level language that has been in wide use since the 1970s"
+    },
+    {
+     "term": "C++",
+     "definition": "middle-level object-oriented language based upon C"
+    },
+    {
+     "term": "central processing unit (CPU)",
+     "definition": "computer chip capable of executing machine code programs"
+    },
+    {
+     "term": "child thread",
+     "definition": "thread that is started by the parent thread, and only runs for a limited period in a parallel section"
+    },
+    {
+     "term": "Church-Turing Thesis",
+     "definition": "scientific theory stating that an algorithm can be converted from any reasonable computational model to another"
+    },
+    {
+     "term": "Clang",
+     "definition": "open-source C compiler developed by the LLVM project"
+    },
+    {
+     "term": "code relocation",
+     "definition": "merges separate code and data sections into single sections (one for code and one for data)"
+    },
+    {
+     "term": "compiler",
+     "definition": "(also: interpreter) program that translates source code from a middle-level or high-level language into something a computer can read"
+    },
+    {
+     "term": "computational model",
+     "definition": "system for defining what an algorithm does and how to run it"
+    },
+    {
+     "term": "concurrent programming",
+     "definition": "situation where multiple programs or tasks are running at the same time, regardless of whether they are using multiple processors or sharing one processor"
+    },
+    {
+     "term": "core",
+     "definition": "individual processor built into a CPU chip"
+    },
+    {
+     "term": "declarative programming",
+     "definition": "paradigm in which code dictates a desired outcome without specifying how that outcome is achieved"
+    },
+    {
+     "term": "device driver",
+     "definition": "piece of code that is responsible for connecting to a hardware component such as a video card or keyboard"
+    },
+    {
+     "term": "distributed computing",
+     "definition": "specific form of parallel programming where processors are working together in parallel, but the processors are in multiple connected computers, not a single computer"
+    },
+    {
+     "term": "executable and linkable format (ELF)",
+     "definition": "standard binary format for object code"
+    },
+    {
+     "term": "external reference",
+     "definition": "symbol that is used in a module, but not defined in that module, so is expected to be defined in some other module"
+    },
+    {
+     "term": "firmware",
+     "definition": "very low-level code that communicates directly with hardware, providing a convenient interface for other software"
+    },
+    {
+     "term": "freed memory",
+     "definition": "memory that is given back to be reused when a value is no longer needed"
+    },
+    {
+     "term": "functional programming",
+     "definition": "paradigm in which algorithms are written as mathematical functions"
+    },
+    {
+     "term": "GCC",
+     "definition": "open-source C compiler developed by the GNU Project"
+    },
+    {
+     "term": "Git",
+     "definition": "widely-used version control system"
+    },
+    {
+     "term": "GitHub",
+     "definition": "website that allows free storage of public git repositories"
+    },
+    {
+     "term": "GOTO",
+     "definition": "non-structured operation that instructs a computer to jump to an entirely different part of the program"
+    },
+    {
+     "term": "graphics processing unit (GPU)",
+     "definition": "massively-parallel processor that supplements a CPU; GPUs were originally designed for rendering real-time graphics in video games"
+    },
+    {
+     "term": "hardware model",
+     "definition": "design for a how a specific physical computer executes algorithms"
+    },
+    {
+     "term": "high-level programming language",
+     "definition": "programming language that operates at a high level of abstraction, meaning that low-level details such as the management of memory are automated"
+    },
+    {
+     "term": "imperative programming",
+     "definition": "paradigm in which the programmer writes a series of steps that must be followed in order"
+    },
+    {
+     "term": "instruction set architecture (ISA)",
+     "definition": "type of hardware model that defines a list of operations that a CPU can execute"
+    },
+    {
+     "term": "integrated development environment (IDE)",
+     "definition": "program with a graphical user interface that includes a text editor, compiler, and other tools, all in one application"
+    },
+    {
+     "term": "interpreter",
+     "definition": "(also: compiler) program that translates source code from a middle-level or high-level language into something a computer can read"
+    },
+    {
+     "term": "invalid pointer",
+     "definition": "pointer that does not hold a valid location"
+    },
+    {
+     "term": "kernel",
+     "definition": "core part of an operating system that is responsible for managing and interfacing with hardware components"
+    },
+    {
+     "term": "Lambda calculus",
+     "definition": "abstract computational model defined by Alonzo Church that inspired the functional programming paradigm"
+    },
+    {
+     "term": "level of abstraction",
+     "definition": "degree to which a computational model, programming language, or piece of software relates to computer hardware"
+    },
+    {
+     "term": "library",
+     "definition": "file that contains object code for functions and global variables that are intended to be reused"
+    },
+    {
+     "term": "linker",
+     "definition": "program that performs linking"
+    },
+    {
+     "term": "linking",
+     "definition": "process of collecting and combining various pieces of object code into a single program file that can be loaded into memory and executed"
+    },
+    {
+     "term": "Linux",
+     "definition": "open-source operating system kernel that is Unix-compatible"
+    },
+    {
+     "term": "load time linking",
+     "definition": "when dynamic linking happens at the same time a program executable is first run"
+    },
+    {
+     "term": "low-level programming language",
+     "definition": "programming language that operates at a low level of abstraction, meaning that code is similar to machine code"
+    },
+    {
+     "term": "machine code",
+     "definition": "sequence of binary digits (bits) that can be understood and executed directly by a computer"
+    },
+    {
+     "term": "memory leak",
+     "definition": "occurs when some memory is allocated but never freed"
+    },
+    {
+     "term": "memory management",
+     "definition": "process of allocating and freeing memory"
+    },
+    {
+     "term": "message passing",
+     "definition": "parallel programming approach where separate processes communicate only by sending messages, not sharing memory"
+    },
+    {
+     "term": "Message Passing Interface (MPI)",
+     "definition": "message-passing interface that was first developed in the 1990s"
+    },
+    {
+     "term": "middle-level programming language",
+     "definition": "programming language that is somewhat abstracted above low-level, but not as much as a high-level programming language; allows direct hardware access"
+    },
+    {
+     "term": "modularity",
+     "definition": "property of code that allows it to be divided into a small, reusable piece"
+    },
+    {
+     "term": "multicore",
+     "definition": "CPU chip that contains more than one core"
+    },
+    {
+     "term": "object",
+     "definition": "a program value that has both data, or variables, and procedures that work together to represent a specific human concept"
+    },
+    {
+     "term": "object-oriented programming",
+     "definition": "paradigm in which code is organized into objects, where each object has both data and procedures"
+    },
+    {
+     "term": "OpenMP",
+     "definition": "library for parallel programming in the SMP model"
+    },
+    {
+     "term": "operating system",
+     "definition": "software that provides a platform for applications and manages hardware components"
+    },
+    {
+     "term": "operator",
+     "definition": "fundamental programming operation that combines values"
+    },
+    {
+     "term": "parallel computer",
+     "definition": "multiple-processor system that supports parallel programming"
+    },
+    {
+     "term": "parallel computing",
+     "definition": "practice of making productive use of parallel computers"
+    },
+    {
+     "term": "parallel programming",
+     "definition": "computer programming technique that provides for executing code in parallel on multiple processors"
+    },
+    {
+     "term": "parent thread",
+     "definition": "thread that runs from the program beginning through the end, and starts and manages child threads"
+    },
+    {
+     "term": "pointer",
+     "definition": "variable that holds the memory address of another variable and points to that variable"
+    },
+    {
+     "term": "procedural programming",
+     "definition": "paradigm in which code is organized into procedures"
+    },
+    {
+     "term": "procedure",
+     "definition": "function in the context of programming"
+    },
+    {
+     "term": "programming language paradigm",
+     "definition": "philosophy and approach for organizing code"
+    },
+    {
+     "term": "programming model",
+     "definition": "design for humans to read and write"
+    },
+    {
+     "term": "Random Access Machine",
+     "definition": "abstract computational model used to analyze the efficiency of algorithms"
+    },
+    {
+     "term": "repository",
+     "definition": "container for files and related information stored in a version control tool"
+    },
+    {
+     "term": "runtime linking",
+     "definition": "when linking occurs after a program has already started running"
+    },
+    {
+     "term": "Rust",
+     "definition": "a relatively new middle-level programming language created by the Mozilla Foundation in the 2010s"
+    },
+    {
+     "term": "segmentation fault",
+     "definition": "occurs if the subscript is very far out of range"
+    },
+    {
+     "term": "semantic error",
+     "definition": "when code compiles and runs, but does not behave as it should"
+    },
+    {
+     "term": "shared library",
+     "definition": "library file that can be shared by multiple programs at the same time"
+    },
+    {
+     "term": "shared memory",
+     "definition": "programming model in which processes/tasks share a common address space, which they read and write to asynchronously"
+    },
+    {
+     "term": "socket",
+     "definition": "Internet connection between two computers"
+    },
+    {
+     "term": "source code",
+     "definition": "text of a program written in a programming language"
+    },
+    {
+     "term": "static library",
+     "definition": "simple kind of library that that copies the contents of object files into a single file called an “archive”"
+    },
+    {
+     "term": "structured programming",
+     "definition": "paradigm in which control flow is always controlled with conditionals (“if”) or loops (“while”) and never GOTO"
+    },
+    {
+     "term": "symbol",
+     "definition": "identifier for a function or global variable"
+    },
+    {
+     "term": "symbol resolution",
+     "definition": "during the symbol resolution step, the linker associates each symbol reference with exactly one symbol definition"
+    },
+    {
+     "term": "symbol table",
+     "definition": "array of structures in which each entry includes name, size, and location of symbol"
+    },
+    {
+     "term": "symmetric multiprocessor (SMP)",
+     "definition": "model in which there are multiple parallel processors that are practically identical"
+    },
+    {
+     "term": "systems software",
+     "definition": "programs that provide infrastructure and platforms that other programs rely upon"
+    },
+    {
+     "term": "thread",
+     "definition": "light-weight parallel execution path that shares memory with other threads"
+    },
+    {
+     "term": "Unix",
+     "definition": "operating system that has been used widely, primarily in servers and software development since the 1970s"
+    },
+    {
+     "term": "version control",
+     "definition": "tools that are used to store and improve multiple versions of project files and support team collaboration, and the ability to revert to an earlier versions"
+    },
+    {
+     "term": "Visual C++",
+     "definition": "proprietary-license C and C++ compiler developed by Microsoft"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Hardware Realizations of Algorithms: Computer Systems Design",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstraction",
+     "definition": "removal of unimportant elements of a program or computer code that distract from its process"
+    },
+    {
+     "term": "addressing mode",
+     "definition": "location in the memory that contains the required data"
+    },
+    {
+     "term": "American Standard Code for Information Interchange (ASCII)",
+     "definition": "unit code or unique binary number"
+    },
+    {
+     "term": "arithmetic logic unit (ALU)",
+     "definition": "piece of hardware inside the CPU that performs computations and logical operations such as comparisons"
+    },
+    {
+     "term": "assembler",
+     "definition": "takes the assembly program that takes I/O that contains the equivalent of an assembly program"
+    },
+    {
+     "term": "assembly language",
+     "definition": "low-level language that is designed to be computer friendly"
+    },
+    {
+     "term": "bit",
+     "definition": "binary digit made up of 1 or 0"
+    },
+    {
+     "term": "block",
+     "definition": "group of pages in flash memory"
+    },
+    {
+     "term": "bus",
+     "definition": "data pathway"
+    },
+    {
+     "term": "byte",
+     "definition": "8 bits"
+    },
+    {
+     "term": "cache hit",
+     "definition": "data found in the cache needed by the processor"
+    },
+    {
+     "term": "cache memory",
+     "definition": "memory that allows for high-speed retrieval of data"
+    },
+    {
+     "term": "cache miss",
+     "definition": "when the cache is empty so it does not have the needed data"
+    },
+    {
+     "term": "capacitor",
+     "definition": "very small electrical component that stores an electric charge"
+    },
+    {
+     "term": "complex instruction set computer (CISC)",
+     "definition": "complex architecture structure that assists in executing such operations as mathematical computations and memory storage"
+    },
+    {
+     "term": "disk",
+     "definition": "storage mechanism for data"
+    },
+    {
+     "term": "dual in-line memory module (DIMM)",
+     "definition": "small memory board that contains several memory banks"
+    },
+    {
+     "term": "dynamic library",
+     "definition": "collection of libraries that may be linked during execution or while the program is running"
+    },
+    {
+     "term": "dynamic random access memory (DRAM)",
+     "definition": "consists of a large number of capacitors"
+    },
+    {
+     "term": "executable",
+     "definition": "program stored inside a computer"
+    },
+    {
+     "term": "flag",
+     "definition": "tells a program if a condition has been met"
+    },
+    {
+     "term": "flash memory",
+     "definition": "type of nonvolatile storage that can be electronically erased and reprogrammed is called"
+    },
+    {
+     "term": "floating point number (also, real number)",
+     "definition": "one with a decimal point in the middle"
+    },
+    {
+     "term": "hard disk drive (HDD)",
+     "definition": "stores data on rotating platter, has a very large capacity, and uses a small motor to rotate platters to get the data"
+    },
+    {
+     "term": "heap",
+     "definition": "stores dynamically allocated data"
+    },
+    {
+     "term": "heterogeneous",
+     "definition": "design feature where CPUs are different in speed, power, or efficiency"
+    },
+    {
+     "term": "high-level language (HLL)",
+     "definition": "most evolved method by which a human can direct a computer on how to perform tasks and applications"
+    },
+    {
+     "term": "hit rate",
+     "definition": "number, usually a percentage, of times the cache was used to retrieve data"
+    },
+    {
+     "term": "homogeneous",
+     "definition": "when CPUs are copies of each other in design"
+    },
+    {
+     "term": "IEEE 754",
+     "definition": "standard format used by computers that support floating points with very few exceptions"
+    },
+    {
+     "term": "input/output (I/O)",
+     "definition": "interface that helps the CPU talk to other I/O devices such as a keyboard or mouse"
+    },
+    {
+     "term": "instruction set architecture (ISA)",
+     "definition": "set of instructions recognized by each processor family"
+    },
+    {
+     "term": "label",
+     "definition": "variable name that we give to an assembly instruction"
+    },
+    {
+     "term": "library",
+     "definition": "collection of files, functions, or scripts that are cited within a program’s code"
+    },
+    {
+     "term": "loader",
+     "definition": "puts the executable into memory and arranges its content in a specific way to make it ready for execution by the processor"
+    },
+    {
+     "term": "locality",
+     "definition": "when a processor repeatedly visits the same memory locales"
+    },
+    {
+     "term": "logic gate",
+     "definition": "main building block that forms the processor"
+    },
+    {
+     "term": "memory hierarchy",
+     "definition": "arrangement of storage available on a computer system usually in the form of a triangle"
+    },
+    {
+     "term": "microarchitecture",
+     "definition": "architecture, or design, of the processor or microprocessor"
+    },
+    {
+     "term": "NAND gate",
+     "definition": "type of logic gate used to store bits in flash memory"
+    },
+    {
+     "term": "neuromorphic computer",
+     "definition": "nontraditional computer built to act like a simplified version of the brain"
+    },
+    {
+     "term": "object code",
+     "definition": "designates output of the assembler"
+    },
+    {
+     "term": "one’s complement",
+     "definition": "obtained by flipping each 1 in the original binary number to 0 and each 0 to 1"
+    },
+    {
+     "term": "operand",
+     "definition": "value used as an input for an operator"
+    },
+    {
+     "term": "operating system (OS)",
+     "definition": "only piece of software that can directly access the hardware"
+    },
+    {
+     "term": "pipelining",
+     "definition": "technique where each piece of the process does the work needed by the following piece"
+    },
+    {
+     "term": "processor",
+     "definition": "another name for the CPU"
+    },
+    {
+     "term": "program counter (PC)",
+     "definition": "register that keeps track of instructions to be executed"
+    },
+    {
+     "term": "pseudo-assembly",
+     "definition": "assembly instruction that does not have a counterpart in the machine code"
+    },
+    {
+     "term": "random access memory (RAM)",
+     "definition": "allows the process to access any part of the memory in any order"
+    },
+    {
+     "term": "reduced instruction set computer (RISC)",
+     "definition": "simple instructions"
+    },
+    {
+     "term": "refresh cycle",
+     "definition": "regular operation that DRAM memory does by adding charges to memory cells in order to lose the data stored as charges"
+    },
+    {
+     "term": "register",
+     "definition": "memory unit that functions at a very high speed"
+    },
+    {
+     "term": "register file",
+     "definition": "group of registers"
+    },
+    {
+     "term": "scheduling",
+     "definition": "when the OS manages which program to use with what part of the hardware at any given time"
+    },
+    {
+     "term": "signed integer",
+     "definition": "integer that can be negative or positive (sign of + or –)"
+    },
+    {
+     "term": "simultaneous multithreading (SMT)",
+     "definition": "when two or more programs execute on the processor at the same time"
+    },
+    {
+     "term": "solid-state drive (SSD)",
+     "definition": "stores data on a chip and is two to three orders of magnitude faster than HDD"
+    },
+    {
+     "term": "spatial locality",
+     "definition": "idea that if a program accesses data in a consecutive manner, it gets better performance"
+    },
+    {
+     "term": "spatial parallelism",
+     "definition": "type of parallelism capability"
+    },
+    {
+     "term": "stack",
+     "definition": "used to store local variables"
+    },
+    {
+     "term": "static random access memory (SRAM)",
+     "definition": "keeps data in the computer’s memory as long as the machine is powered on"
+    },
+    {
+     "term": "superscalar capability",
+     "definition": "execution unit that allows several instructions to be executed at the same time using spatial parallelism"
+    },
+    {
+     "term": "temporal locality",
+     "definition": "reuses cached data to get better performance"
+    },
+    {
+     "term": "temporal parallelism",
+     "definition": "allows for different pipeline phases to work on different instructions"
+    },
+    {
+     "term": "transistor",
+     "definition": "lets an electric current pass (on state) or blocks it (off state)"
+    },
+    {
+     "term": "translation layer",
+     "definition": "circuitry that controls the flash memory"
+    },
+    {
+     "term": "two’s complement",
+     "definition": "one’s complement with 1 added"
+    },
+    {
+     "term": "unsigned integer",
+     "definition": "non-negative integer that starts from 0"
+    },
+    {
+     "term": "vector instructions",
+     "definition": "another set of instructions and another set of registers for floating points"
+    },
+    {
+     "term": "virtual memory",
+     "definition": "technique the OS uses to isolate different programs from each other so they do not overwrite each other’s data or corrupt each other’s files"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Infrastructure Abstraction Layer: Operating Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "access control list (ACL)",
+     "definition": "list of rules that specifies which users are granted the access to a specific object or resource"
+    },
+    {
+     "term": "access enforcement",
+     "definition": "part of the OS that is responsible for enforcing access controls and protecting authentication and authorization information"
+    },
+    {
+     "term": "address space",
+     "definition": "set of addresses generated by programs as they reference instructions and data"
+    },
+    {
+     "term": "address translation",
+     "definition": "stage of virtualization that occurs when the system needs to find a physical address in the memory that matches the virtual address"
+    },
+    {
+     "term": "allocation",
+     "definition": "method that defines how data is stored in the memory by providing a set of requests for resources and identifying which processes should be given which resources to make the most efficient use of the resources"
+    },
+    {
+     "term": "application programming interface (API)",
+     "definition": "set of rules and tools that allows different software applications to communicate with each other"
+    },
+    {
+     "term": "authentication",
+     "definition": "process of checking to see if a user’s credentials match the credentials in a database of authorized users or in a data authentication server"
+    },
+    {
+     "term": "authorization",
+     "definition": "process of determining the relationship between principals, operations, and objects by defining which principals can perform which operations on which objects"
+    },
+    {
+     "term": "badge",
+     "definition": "logical access system that serves as a form of authentication"
+    },
+    {
+     "term": "blocked state",
+     "definition": "when a process is waiting for an event to occur"
+    },
+    {
+     "term": "cache-only memory architecture (COMA)",
+     "definition": "computer memory architecture where all memory is treated as cache, which allows for the dynamic allocation of data for optimized access and performance in multiprocessor environments"
+    },
+    {
+     "term": "capability list",
+     "definition": "list of objects and operations for each user that defines the user rights and capabilities"
+    },
+    {
+     "term": "cloud infrastructure",
+     "definition": "virtualized and scalable hardware resources delivered over the Internet as a service"
+    },
+    {
+     "term": "concurrency",
+     "definition": "multiple activities and processes happening at the same time—in other words, the OS handling multiple tasks at once"
+    },
+    {
+     "term": "concurrent processing",
+     "definition": "computing model that improves the performance when multiple processors execute instructions simultaneously"
+    },
+    {
+     "term": "condition variable",
+     "definition": "synchronization mechanism that is used in conjunction with locks to allow threads to wait for certain conditions to become true"
+    },
+    {
+     "term": "container",
+     "definition": "standardized unit of software that logically isolates an application enabling it to run independently of physical resources"
+    },
+    {
+     "term": "context switch",
+     "definition": "procedure that a computer’s CPU follows to change from one task to another while ensuring that the tasks do not conflict"
+    },
+    {
+     "term": "CPU state",
+     "definition": "consists of the program counter (PC), the stack pointer (SP), and general-purpose registers"
+    },
+    {
+     "term": "critical section",
+     "definition": "piece of code that only one thread can execute at once; also, only one thread at a time will get into this section of code"
+    },
+    {
+     "term": "deadlock",
+     "definition": "synchronization challenge that occurs when a set of threads are blocked forever, waiting for each other to release resources"
+    },
+    {
+     "term": "demand paging",
+     "definition": "storage mechanism in which pages should only allocate in the memory if it is required from the execution process"
+    },
+    {
+     "term": "device manager",
+     "definition": "layer in the layered OS architecture that handles devices and provides buffering"
+    },
+    {
+     "term": "device register",
+     "definition": "interface view any device presents to a programmer where each I/O device appears in the physical address space of the machine as a few words"
+    },
+    {
+     "term": "directory",
+     "definition": "set of files that contains all the required information about the files such as attributes, location, and ownership, which is managed by the OS"
+    },
+    {
+     "term": "distributed file system (DFS)",
+     "definition": "file system that is distributed on multiple file servers or multiple locations that support network-wide sharing of files and devices"
+    },
+    {
+     "term": "dual mode",
+     "definition": "OS structure that is responsible for separating the user mode from the system mode"
+    },
+    {
+     "term": "dynamic linking",
+     "definition": "code is located and loaded when the program is first run"
+    },
+    {
+     "term": "encryption",
+     "definition": "method that converts the data into secret code that hides the data’s true meaning"
+    },
+    {
+     "term": "exception",
+     "definition": "error that occurs at runtime"
+    },
+    {
+     "term": "exokernel",
+     "definition": "OS architecture that simplifies the operating system by making its core (kernel) really small and letting apps have more control over the computer’s hardware"
+    },
+    {
+     "term": "fault containment",
+     "definition": "feature of an OS that prevents errors in one part of an application from affecting the whole system"
+    },
+    {
+     "term": "fault recovery",
+     "definition": "feature of an OS that helps the system to fix itself or revert to a previous state after an error"
+    },
+    {
+     "term": "fault tolerance",
+     "definition": "feature of an OS that allows the application to keep running even when errors occur"
+    },
+    {
+     "term": "file",
+     "definition": "collection of related information that is stored on secondary/virtual storage; it’s the smallest storage unit from the user’s perspective"
+    },
+    {
+     "term": "file system",
+     "definition": "responsible for defining file names, storing files to a storage device, and retrieving files from storage devices"
+    },
+    {
+     "term": "file versioning",
+     "definition": "system that allows a file to exist in several versions at the same time, which gives the user complete control over file creation"
+    },
+    {
+     "term": "first come, first served (FCFS)",
+     "definition": "scheduling algorithm that operates on a simple queue mechanism where the first process to request the CPU is the first to receive it (or the first element added to the queue is the first one to be removed); commonly used in resource scheduling and data buffering and also known as FIFO (first in, first out)"
+    },
+    {
+     "term": "fragmentation",
+     "definition": "problem where the memory blocks cannot be allocated to the processes due to their small size and the blocks remain unused"
+    },
+    {
+     "term": "frame buffer",
+     "definition": "portion of random access memory (RAM) containing a bitmap that drives a video display"
+    },
+    {
+     "term": "full virtualization",
+     "definition": "memory virtualization approach that allows multiple operating systems to run concurrently on a single physical machine, fully isolated from each other, by emulating hardware resources through a hypervisor"
+    },
+    {
+     "term": "general-purpose register (GPR)",
+     "definition": "extra register that is used for storing operands and pointers"
+    },
+    {
+     "term": "graphical user interface (GUI)",
+     "definition": "visual interface that allows users to interact with electronic devices through graphical icons and visual indicators"
+    },
+    {
+     "term": "guest modification",
+     "definition": "in the context of virtualization, altering the guest operating system or its configuration to improve compatibility, performance, or integration with the virtualization environment or hypervisor"
+    },
+    {
+     "term": "guest operating system",
+     "definition": "complete operating system inside a virtual machine"
+    },
+    {
+     "term": "hardware abstraction layer (HAL)",
+     "definition": "example of layering in modern OS that allows an OS to interact with a hardware device at a general or abstract level rather than going deep into a detailed hardware level; this improves readability"
+    },
+    {
+     "term": "heap allocation",
+     "definition": "dynamic storage management approach that allocates the data in a tree-based data structure"
+    },
+    {
+     "term": "heap data",
+     "definition": "tree-based data in process management"
+    },
+    {
+     "term": "hypervisor",
+     "definition": "software layer between machine hardware and the operating systems that run on it"
+    },
+    {
+     "term": "i-number",
+     "definition": "unique number given to an inode whenever an OS that uses inodes creates a new file, which, in effect, functions as the file’s name"
+    },
+    {
+     "term": "inconsistency",
+     "definition": "situation that causes the system to produce errors or hardware failure"
+    },
+    {
+     "term": "incremental backup",
+     "definition": "backup image containing the pages that have been updated from the time of the previous backup"
+    },
+    {
+     "term": "inode",
+     "definition": "structure used by file system that contains metadata about a file or directory but not its name"
+    },
+    {
+     "term": "inter-process communication (IPC)",
+     "definition": "mechanism that enables processes to exchange data among different processes running on an operating system"
+    },
+    {
+     "term": "interrupt",
+     "definition": "signal to the processor from either software or hardware that indicate events that need immediate attention"
+    },
+    {
+     "term": "isolation",
+     "definition": "ensures that the multiple programs that are running concurrently on the same CPU and memory operate independently without interfering with each other’s execution or data"
+    },
+    {
+     "term": "layered OS architecture",
+     "definition": "OS architecture where the OS is implemented as a set of layers where each layer exposes an enhanced virtual machine to the layer above"
+    },
+    {
+     "term": "lock",
+     "definition": "synchronization mechanism that is used to enforce mutual exclusion"
+    },
+    {
+     "term": "mechanism",
+     "definition": "activities that enforce policies and often depend on the hardware on which the operating system runs"
+    },
+    {
+     "term": "memory allocation",
+     "definition": "process of setting aside sections of memory in a program to be used to store variables and instances of structures and classes"
+    },
+    {
+     "term": "memory deallocation",
+     "definition": "process of freeing the space corresponding to finished processes when that space is needed by the rest of the system"
+    },
+    {
+     "term": "memory multiplexing",
+     "definition": "dividing the capacity of the communication channel into multiple logical channels"
+    },
+    {
+     "term": "microkernel",
+     "definition": "OS architecture where the functionality and capabilities are added to a minimal core OS as plug-ins"
+    },
+    {
+     "term": "monolithic design",
+     "definition": "OS architecture where the entire OS is working in kernel space"
+    },
+    {
+     "term": "multitasking",
+     "definition": "approach toward achieving concurrency that makes it possible for the OS to run multiple processes at the same time using time slicing"
+    },
+    {
+     "term": "mutual exclusion",
+     "definition": "program that prevents simultaneous access to a shared resource"
+    },
+    {
+     "term": "non-privileged system program",
+     "definition": "program that can run only in the user mode"
+    },
+    {
+     "term": "non-uniform memory access (NUMA)",
+     "definition": "computer memory architecture where memory access time varies depending on the memory’s location relative to a processor"
+    },
+    {
+     "term": "operating system (OS)",
+     "definition": "core piece of software that typically manages the interconnection of hardware and software on a given computer"
+    },
+    {
+     "term": "page fault",
+     "definition": "when the CPU demands a page, and this page is not present in the main memory"
+    },
+    {
+     "term": "page fetching",
+     "definition": "process of bringing pages into memory"
+    },
+    {
+     "term": "page manager",
+     "definition": "layer in the layered OS architecture that implements virtual memories for each process"
+    },
+    {
+     "term": "page replacement",
+     "definition": "when one page in the DRAM is swapped to disk while the requested page is brought into DRAM"
+    },
+    {
+     "term": "paging",
+     "definition": "storage mechanism that uses a page form in retrieving process from secondary or virtual memory to main memory"
+    },
+    {
+     "term": "pipe",
+     "definition": "data communication method between two processes that uses a specific name and standard I/O operations, and thus allows for data transfer within a file system; sometimes called named pipe"
+    },
+    {
+     "term": "policy",
+     "definition": "controls how to use a mechanism in specific situations, that is, choose what activities need to be done"
+    },
+    {
+     "term": "primary memory",
+     "definition": "type of computer memory that is the initial point of access for a processor and serves as direct storage for the CPU"
+    },
+    {
+     "term": "primary storage",
+     "definition": "holds data that can be directly accessed by the CPU with minimum or no delay and does not survive a power failure"
+    },
+    {
+     "term": "privileged instruction",
+     "definition": "instruction provided by the CPU that can be executed only by the OS"
+    },
+    {
+     "term": "privileged system program",
+     "definition": "program that can run only in the system mode"
+    },
+    {
+     "term": "process",
+     "definition": "any program that is running on top of the OS"
+    },
+    {
+     "term": "process control block (PCB)",
+     "definition": "data structure used by the operating system to store information about a process, including its state, process ID, registers, scheduling information, memory management details, and I/O status"
+    },
+    {
+     "term": "process ID (PID)",
+     "definition": "unique identifier assigned by the operating system to each process running on a computer, used to track and manage process activities"
+    },
+    {
+     "term": "process synchronization",
+     "definition": "when an OS manages the sharing of a system’s resources to avoid interference and errors"
+    },
+    {
+     "term": "properties",
+     "definition": "characteristics that are considered when designing an OS"
+    },
+    {
+     "term": "protection",
+     "definition": "general mechanism that is used throughout the OS for all resources that need to be protected, such as memory, processes, files, devices, CPU time, and network bandwidth"
+    },
+    {
+     "term": "quota",
+     "definition": "amount of space to store files based on the available memory space"
+    },
+    {
+     "term": "ready state",
+     "definition": "when a process is waiting for the CPU"
+    },
+    {
+     "term": "recovery",
+     "definition": "process of resolving or receiving treatment to solve OS faults or errors"
+    },
+    {
+     "term": "reliability",
+     "definition": "system’s ability to reduce faults and ensure that the information in the system survives OS crashes and hardware failures"
+    },
+    {
+     "term": "replication",
+     "definition": "procedure that allows multiple copies of a file to exist in the network; this improves performance and availability"
+    },
+    {
+     "term": "round-robin scheduling (RR)",
+     "definition": "scheduling algorithm that is widely used in time-sharing systems and is designed to ensure fairness among processes by giving each process an equal share of the CPU"
+    },
+    {
+     "term": "running state",
+     "definition": "when a process is being executed by the CPU"
+    },
+    {
+     "term": "secondary memory",
+     "definition": "type of computer memory that is nonvolatile and thus used for long-term storage, housing the operating system, applications, and data that need to persist even when the power is off"
+    },
+    {
+     "term": "secondary storage",
+     "definition": "persistent memory that survives power failures most of the time such as spinning disks, SSDs, and USB drives"
+    },
+    {
+     "term": "semaphore",
+     "definition": "data type that an OS uses to control access to a resource"
+    },
+    {
+     "term": "sharing",
+     "definition": "multiple processes can use the same piece of data concurrently"
+    },
+    {
+     "term": "shortest remaining processing time (SRPT)",
+     "definition": "scheduling algorithm that prioritizes processes based on the shortest amount of time left to complete their execution"
+    },
+    {
+     "term": "shortest time to completion first (STCF)",
+     "definition": "scheduling algorithm that takes the best approach to minimize the waiting time, but it requires that the processor knows the processing time in advance; also called shortest job first (SJF)"
+    },
+    {
+     "term": "stack allocation",
+     "definition": "dynamic storage management approach that uses linear data structure that follows last in, first out (LIFO)"
+    },
+    {
+     "term": "stack pointer (SP)",
+     "definition": "register that indicates the location of the last item that was added to the stack"
+    },
+    {
+     "term": "static data",
+     "definition": "data that does not change within the program"
+    },
+    {
+     "term": "synchronization",
+     "definition": "way of coordinating multiple concurrent activities that are using shared state"
+    },
+    {
+     "term": "system call",
+     "definition": "appears when the program requests a service from the kernel"
+    },
+    {
+     "term": "system interrupt",
+     "definition": "manages the communication between the computer hardware and the system"
+    },
+    {
+     "term": "thrashing",
+     "definition": "when a computer’s operating system becomes overwhelmed by the number of processes requesting memory"
+    },
+    {
+     "term": "thread",
+     "definition": "smallest unit of execution within a process, allowing parallel tasks to run in the same memory space; it enables efficient and independent execution of sequences of instructions"
+    },
+    {
+     "term": "time slice",
+     "definition": "short time frame that gets assigned to a process for CPU execution and facilitates multitasking"
+    },
+    {
+     "term": "translation lookaside buffer (TLB)",
+     "definition": "small memory cache that speeds up the computer’s memory access by storing recent virtual-to-physical address translations; if the TLB has the address translation, it quickly retrieves data; if not, the computer must search more slowly through its memory"
+    },
+    {
+     "term": "two-factor authentication",
+     "definition": "form of authentication that involves two factors: the system calls or texts a user’s phone for the traditional password during login, employing the cell phone as a key"
+    },
+    {
+     "term": "uniform memory access (UMA)",
+     "definition": "computer memory architecture where access time to any memory location is the same across all processors"
+    },
+    {
+     "term": "virtual machine (VM)",
+     "definition": "software that is created to run like a physical computer and that operates its own operating system and applications like a separate physical server"
+    },
+    {
+     "term": "virtualization",
+     "definition": "allows a system to run different types of applications used by multiple users at a time on the same computer"
+    },
+    {
+     "term": "working set size (WSS)",
+     "definition": "total amount of memory a process requires during a specific period of activity; it is measured as the set of pages or data blocks the process accesses"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "High-Level Programming Languages",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstract method",
+     "definition": "declared without a code block for implementation; the stubs of methods that will be implemented by a class which uses the interface"
+    },
+    {
+     "term": "abstraction",
+     "definition": "way of thinking and expressing algorithms to indicate what the programmer wants the hardware to do"
+    },
+    {
+     "term": "access modifier",
+     "definition": "keyword that denotes where in code to access a variable or method"
+    },
+    {
+     "term": "argument",
+     "definition": "value of a function call, which must match the parameters in both number and data type"
+    },
+    {
+     "term": "array",
+     "definition": "named variable that references a block of contiguous memory locations"
+    },
+    {
+     "term": "array initializer",
+     "definition": "values separated by commas placed between curly braces"
+    },
+    {
+     "term": "assembly",
+     "definition": "process of converting a low-level assembly language product of the compiler into machine language that the computer can execute; binary form"
+    },
+    {
+     "term": "assignment statement",
+     "definition": "operation by which a value is stored in a variable"
+    },
+    {
+     "term": "back end",
+     "definition": "compiler step that is responsible for code generation or production of the target code"
+    },
+    {
+     "term": "basic block",
+     "definition": "minimal-length sequence of instructions that will always execute in its entirety if it executes at all, equivalent to a code block"
+    },
+    {
+     "term": "best practice",
+     "definition": "most accepted style and structure of code that can be used to ensure proper software development, which makes it possible to learn new languages easily once a programmer has mastered a given one"
+    },
+    {
+     "term": "binary operator",
+     "definition": "operator surrounded by two operands"
+    },
+    {
+     "term": "Boolean",
+     "definition": "data types that can hold the values true or false"
+    },
+    {
+     "term": "bottom-tested loop",
+     "definition": "condition for further loop iteration set at the exit from the code block"
+    },
+    {
+     "term": "busy waiting",
+     "definition": "condition of a process that is continually looking to see if it has access to a critical section, taking processor time from all processes"
+    },
+    {
+     "term": "bytecode",
+     "definition": "object code produced by Java compilation, which is then interpreted by the Java virtual machine"
+    },
+    {
+     "term": "call stack",
+     "definition": "execution stack that is the data structure that controls the calling and return of functions"
+    },
+    {
+     "term": "case-sensitive",
+     "definition": "refers to whether uppercase and lowercase letters are treated as distinct from each other"
+    },
+    {
+     "term": "class",
+     "definition": "code blueprint from which objects are constructed"
+    },
+    {
+     "term": "client-side script",
+     "definition": "script that runs on a client computer, usually under the control of a web browser and needs an interpreter on the client’s machine"
+    },
+    {
+     "term": "code block",
+     "definition": "statement that consists of one or more statements that are structured in a sequential group and delineated as such"
+    },
+    {
+     "term": "code generation",
+     "definition": "transformation of the code to the target or object language"
+    },
+    {
+     "term": "coercion",
+     "definition": "ability of a variable of a data type to be forced to hold a value of a different data type"
+    },
+    {
+     "term": "combined assignment",
+     "definition": "when the assignment operator is combined with another operator, usually mathematical, as a shortcut notation"
+    },
+    {
+     "term": "comment",
+     "definition": "container used to hold documentation in code"
+    },
+    {
+     "term": "Common Gateway Interface (CGI)",
+     "definition": "executable program residing in a special directory known to the web server management program"
+    },
+    {
+     "term": "Common Language Runtime (CLR)",
+     "definition": "takes managed code and provides a JIT execution that allows all the languages to play nicely with each other"
+    },
+    {
+     "term": "compilation",
+     "definition": "single process that takes the source code that the programmer creates and transforms it into another language"
+    },
+    {
+     "term": "complex data type",
+     "definition": "data type consisting of multiple primitive types used as its building blocks"
+    },
+    {
+     "term": "condition-controlled",
+     "definition": "loop that will continue to iterate until a specific condition is met"
+    },
+    {
+     "term": "conditional expression",
+     "definition": "(also: Boolean expression) evaluates to the Boolean values of true or false"
+    },
+    {
+     "term": "constructor",
+     "definition": "specialized method that is called upon to instantiate an object from a class"
+    },
+    {
+     "term": "count-controlled",
+     "definition": "loop that will continue to iterate a specific number of times"
+    },
+    {
+     "term": "decrement operator (--)",
+     "definition": "unary operator that lowers the value of its operand by one"
+    },
+    {
+     "term": "destructor",
+     "definition": "specialized methods used in some languages to destroy an instantiated object and recover its memory"
+    },
+    {
+     "term": "determinative",
+     "definition": "loop that is predictable in its number of iterations"
+    },
+    {
+     "term": "dynamic linker",
+     "definition": "compilation process which allows the program to be carried over to memory for execution after it runs"
+    },
+    {
+     "term": "dynamic method binding",
+     "definition": "all methods are resolved dynamically at runtime, not by the compiler, sometimes referred to as late binding"
+    },
+    {
+     "term": "element",
+     "definition": "each “shelf” of an array that can hold a value of a data type"
+    },
+    {
+     "term": "embedded script",
+     "definition": "script in which one language is embedded inside another"
+    },
+    {
+     "term": "encapsulation",
+     "definition": "attributes and behaviors of classes and objects are self-contained and go along with them throughout their lifetime"
+    },
+    {
+     "term": "event-driven",
+     "definition": "when behavior of programs is controlled by actions (events) which are listened for and then acted upon or handled"
+    },
+    {
+     "term": "exception",
+     "definition": "unusual behavior that can be recovered using exception handling support the programming language provides"
+    },
+    {
+     "term": "exponentiation operator (**)",
+     "definition": "operator that raises the value of one operand to the power of the second operand"
+    },
+    {
+     "term": "expression",
+     "definition": "construct in a programming language that evaluates two values"
+    },
+    {
+     "term": "first-class function",
+     "definition": "function that can be assigned as a value to a variable"
+    },
+    {
+     "term": "floating point",
+     "definition": "data type consisting of a decimal number"
+    },
+    {
+     "term": "flow of control",
+     "definition": "order in which, or if, the statements of a program are executed"
+    },
+    {
+     "term": "for loop",
+     "definition": "particular loop construct that is top-tested and count-controlled"
+    },
+    {
+     "term": "formal parameter",
+     "definition": "represent values that the function needs to receive to do its job"
+    },
+    {
+     "term": "front end",
+     "definition": "compilation step that is responsible for the analysis of the source code"
+    },
+    {
+     "term": "function",
+     "definition": "code sequence that is designed to perform a particular task"
+    },
+    {
+     "term": "function call",
+     "definition": "code which invokes the function and passes to it values that may be needed for it to do its job"
+    },
+    {
+     "term": "function signature",
+     "definition": "defines a function and informs the compiler or interpreter about the details that it needs to call upon that function and what it may return"
+    },
+    {
+     "term": "functional programming",
+     "definition": "programming model in which the key concept is that programs are constructed by composing functions and applying them"
+    },
+    {
+     "term": "garbage collection",
+     "definition": "process used to destroy unneeded objects and recover memory when there are no longer any references to them in the code"
+    },
+    {
+     "term": "global optimization",
+     "definition": "code improvements at multiple layers that include loop performance improvement, register allocation, and instruction scheduling"
+    },
+    {
+     "term": "high-order function",
+     "definition": "function that can take one or more first class functions as arguments"
+    },
+    {
+     "term": "hybrid implementation",
+     "definition": "method of language translation which involves the use of both a compiler and an interpreter"
+    },
+    {
+     "term": "identifier",
+     "definition": "name given to a variable or other construct"
+    },
+    {
+     "term": "imperative language",
+     "definition": "emphasizes a “tell the computer what to do” approach"
+    },
+    {
+     "term": "increment operator (++)",
+     "definition": "unary operator that raises the value of its operand by one"
+    },
+    {
+     "term": "indexed array",
+     "definition": "array in which the elements are numbered with an index, starting at zero"
+    },
+    {
+     "term": "information hiding",
+     "definition": "masking of the actual bits and bytes of implementation that the user of a module does not need to know"
+    },
+    {
+     "term": "inheritance",
+     "definition": "feature of OOP in which classes and objects take on specified attributes from their ancestors"
+    },
+    {
+     "term": "initialization",
+     "definition": "assigning its first value to a variable"
+    },
+    {
+     "term": "instantiation",
+     "definition": "process of building an instance (an object) of a class"
+    },
+    {
+     "term": "integer",
+     "definition": "data type consisting of whole numbers"
+    },
+    {
+     "term": "interface",
+     "definition": "construct which resembles a class definition but contains only methods which are constructed as abstract methods"
+    },
+    {
+     "term": "intermediate code",
+     "definition": "language translation phase that produces a code level between the source code and the object code"
+    },
+    {
+     "term": "intermediate form (IF)",
+     "definition": "middle end compilation product created after semantic analysis if the program passes all checks"
+    },
+    {
+     "term": "intermediate language",
+     "definition": "generated from programming source code, but the CPU typically cannot execute directly"
+    },
+    {
+     "term": "iteration",
+     "definition": "looping, going around and re-executing sequences of statements"
+    },
+    {
+     "term": "Java virtual machine (JVM)",
+     "definition": "Java interpreter that translates bytecode into executable code"
+    },
+    {
+     "term": "just-in-time (JIT) compilation",
+     "definition": "process when intermediate code gets its final compilation (or usually interpretation) phase right at the start of runtime"
+    },
+    {
+     "term": "just-in-time (JIT) translation",
+     "definition": "process in which intermediate language is translated and executed exactly when needed"
+    },
+    {
+     "term": "keyword",
+     "definition": "word reserved by the language that has a special meaning"
+    },
+    {
+     "term": "late binding",
+     "definition": "when all methods are resolved dynamically at runtime, not by the compiler; sometimes referred to as dynamic binding"
+    },
+    {
+     "term": "lexical analysis",
+     "definition": "compilation step that converts the source code strings of characters into tokens"
+    },
+    {
+     "term": "literal",
+     "definition": "value of one of the legal data types of an HLL that can be written directly into the code"
+    },
+    {
+     "term": "local optimization",
+     "definition": "elimination of redundant operations in a basic block"
+    },
+    {
+     "term": "lvalue",
+     "definition": "left-hand operand in an expression"
+    },
+    {
+     "term": "managed code",
+     "definition": "code targeted to run under a particular runtime environment"
+    },
+    {
+     "term": "member",
+     "definition": "attribute or method that is encapsulated within a class or object"
+    },
+    {
+     "term": "metadata",
+     "definition": "data about data"
+    },
+    {
+     "term": "middle end",
+     "definition": "compilation step responsible for performing optimizations of the code"
+    },
+    {
+     "term": "modularization",
+     "definition": "splitting a large job into independent units which may be then called upon to perform tasks"
+    },
+    {
+     "term": "module",
+     "definition": "component of a program"
+    },
+    {
+     "term": "modulo operator (%)",
+     "definition": "operator which evaluates to the remainder left after division"
+    },
+    {
+     "term": "multiple inheritance",
+     "definition": "ability to inherit attributes and methods from more than one parent"
+    },
+    {
+     "term": "multitask",
+     "definition": "ability of an application to process more than one task at the same time or to engage in concurrency"
+    },
+    {
+     "term": "mutable",
+     "definition": "something that is changeable, possibly referring to state"
+    },
+    {
+     "term": "name-value pair",
+     "definition": "construct-like variables that is named and can hold values"
+    },
+    {
+     "term": "named constant",
+     "definition": "container that can be assigned the value of a data type which may not be changed thereafter"
+    },
+    {
+     "term": "non determinative",
+     "definition": "loop for which we cannot predict the number of iterations (condition controlled)"
+    },
+    {
+     "term": "object code",
+     "definition": "machine code produced by a compiler or interpreter"
+    },
+    {
+     "term": "operator",
+     "definition": "performs various types of operations (processes) on values"
+    },
+    {
+     "term": "optimization",
+     "definition": "producing what will be needed to generate the fastest and most efficiently running code possible"
+    },
+    {
+     "term": "override",
+     "definition": "define another method with the same name and modify its signature"
+    },
+    {
+     "term": "parallelism",
+     "definition": "when programs can have more than one part of the code running simultaneously"
+    },
+    {
+     "term": "parsing",
+     "definition": "front-end compilation process, also referred to as syntax analysis, or reading the code to make sure it conforms with the syntax rules of the language"
+    },
+    {
+     "term": "pass by reference",
+     "definition": "actual memory address of a variable passed as an argument, meaning the function has access to modify the original variable"
+    },
+    {
+     "term": "pass by value",
+     "definition": "copy made of a value and passed as an argument, meaning the function has no access to modify the original variable"
+    },
+    {
+     "term": "polymorphism",
+     "definition": "feature of OOP in which methods inherited may perform in different ways in different subclasses and depend upon their context"
+    },
+    {
+     "term": "precedence",
+     "definition": "order of operations rules that determine the order in which operators in statements are evaluated"
+    },
+    {
+     "term": "preprocessing",
+     "definition": "pre-compilation step in which the source code is manipulated to prepare it for the compilation stage"
+    },
+    {
+     "term": "preprocessor directive",
+     "definition": "code that describes resources the program needs in order to compile, usually files to insert into the source code"
+    },
+    {
+     "term": "primitive data type",
+     "definition": "(also: basic data type) simplest data type of a language that can usually be represented directly by the hardware memory and registers"
+    },
+    {
+     "term": "procedural language",
+     "definition": "allows programmers to group statements into blocks of code within the scope of which variables may be defined and manipulated independently from the rest of a program"
+    },
+    {
+     "term": "public interface",
+     "definition": "documentation of only what a user needs to access an object, its attributes, and its methods"
+    },
+    {
+     "term": "pure function",
+     "definition": "function that will return the same result every time given the same arguments"
+    },
+    {
+     "term": "race condition",
+     "definition": "when the condition of a program and its behaviors are not synchronized"
+    },
+    {
+     "term": "readability",
+     "definition": "measures how easily an HLL can be read and understood"
+    },
+    {
+     "term": "reference variable",
+     "definition": "variable that holds memory addresses"
+    },
+    {
+     "term": "return",
+     "definition": "command that ends a function and/or sends values back to the place at which the function was called"
+    },
+    {
+     "term": "runtime error",
+     "definition": "exception that is serious enough that it cannot or should not be handled by the software"
+    },
+    {
+     "term": "rvalue",
+     "definition": "right-hand operand in an expression"
+    },
+    {
+     "term": "scope",
+     "definition": "defines both the visibility of variables to locations in the code and the physical lifetime of variables"
+    },
+    {
+     "term": "scripting language",
+     "definition": "characterized by placing a list of code statements into a file, referred to as a script"
+    },
+    {
+     "term": "selection",
+     "definition": "making a decision on which path of execution to follow"
+    },
+    {
+     "term": "semantic analysis",
+     "definition": "compilation step that discovers the meaning of the code"
+    },
+    {
+     "term": "sentinel",
+     "definition": "expression that sets the condition at the entry or exit of a loop for continued iteration"
+    },
+    {
+     "term": "separate compilation",
+     "definition": "situation where pieces of the program can be compiled and independently built"
+    },
+    {
+     "term": "sequential execution",
+     "definition": "executing statements in the order in which they appear"
+    },
+    {
+     "term": "server-side script",
+     "definition": "script that runs on a server in a web designer’s domain"
+    },
+    {
+     "term": "shared data",
+     "definition": "data available to multiple program locations and/or scopes"
+    },
+    {
+     "term": "shell scripting",
+     "definition": "stringing together a group of commands to perform tasks on the user interfaces of various operating systems"
+    },
+    {
+     "term": "short circuiting",
+     "definition": "when HLL expressions that use the logical operators do not need the second operand evaluated for results to be known"
+    },
+    {
+     "term": "single inheritance",
+     "definition": "methodology used by most modern OOP HLLs in which classes and objects can only inherit from one parent"
+    },
+    {
+     "term": "stack frame",
+     "definition": "structure representing a function and its parts that is placed on the call stack"
+    },
+    {
+     "term": "stack overflow",
+     "definition": "condition in which the call stack has run out of memory in which to expand"
+    },
+    {
+     "term": "starvation",
+     "definition": "condition of a process when a process must wait to enter a critical section, but the other processes monopolize the section, and the waiting process does not get processor time"
+    },
+    {
+     "term": "state",
+     "definition": "data that are remembered over time"
+    },
+    {
+     "term": "static linker",
+     "definition": "produces an executable object file by completing its tasks prior to the program running"
+    },
+    {
+     "term": "string",
+     "definition": "data type representing a sequence of characters"
+    },
+    {
+     "term": "strongly typed",
+     "definition": "language in which a variable may only contain one of the language’s defined data types for its entire existence"
+    },
+    {
+     "term": "Structured Query Language (SQL)",
+     "definition": "most widely used language to specify a query that a database system can process to store or retrieve data"
+    },
+    {
+     "term": "subclass",
+     "definition": "child class in an inheritance relationship"
+    },
+    {
+     "term": "superclass",
+     "definition": "parent class in an inheritance relationship"
+    },
+    {
+     "term": "syntax analysis",
+     "definition": "front-end compilation process usually referred to as parsing or reading the code to make sure it conforms with the syntax rules of the language"
+    },
+    {
+     "term": "ternary operator",
+     "definition": "acts on three operands"
+    },
+    {
+     "term": "thread of control",
+     "definition": "thread the processor is controlling, which is actually executing at the time"
+    },
+    {
+     "term": "tokens",
+     "definition": "front-end compilation product that are sequences of compiler recognizable atomic symbols which make it much easier for the next steps to recognize them"
+    },
+    {
+     "term": "top-tested loop",
+     "definition": "when a condition for further loop iteration is set at the entrance to the code block"
+    },
+    {
+     "term": "truth table",
+     "definition": "chart that shows what the resulting value would be given every combination of values of operands in an expression using a logical operator"
+    },
+    {
+     "term": "type cast",
+     "definition": "operation that coerces an assignment of a possibly incompatible data type to a variable"
+    },
+    {
+     "term": "unary operator",
+     "definition": "acts on one operand"
+    },
+    {
+     "term": "user interface (UI)",
+     "definition": "point at which human users interact with a computer, website or application"
+    },
+    {
+     "term": "variable",
+     "definition": "gives a name to a memory location that is used in any HLL to hold a value"
+    },
+    {
+     "term": "variable declaration",
+     "definition": "consists of a statement which specifies the variable name and data type"
+    },
+    {
+     "term": "void",
+     "definition": "a keyword in many HLLs that denotes a null value stored in a variable or that a function returns no value"
+    },
+    {
+     "term": "weakly typed",
+     "definition": "when a variable may at different times hold values of any of the language data types"
+    },
+    {
+     "term": "writability",
+     "definition": "measures how easily an HLL can be used to create and modify programs"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Data Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analytics process model",
+     "definition": "provides a statistical analysis using a set of processes to solve system problems and find a new market opportunity"
+    },
+    {
+     "term": "archival backup",
+     "definition": "storing the data in different servers/sites"
+    },
+    {
+     "term": "asynchronous call",
+     "definition": "client sends a request without waiting for the response"
+    },
+    {
+     "term": "atomicity, consistency, isolation, durability (ACID)",
+     "definition": "properties that impose a number of constraints to ensure that stored data are reliable and accurate"
+    },
+    {
+     "term": "attribute",
+     "definition": "column header"
+    },
+    {
+     "term": "blockchain DBMS",
+     "definition": "database that stores data as a block data structure and each block is connected to other blocks by providing cryptographic security and immutability"
+    },
+    {
+     "term": "business intelligence (BI)",
+     "definition": "set of activities, techniques, and tools aimed at understanding patterns in past data to predict the future"
+    },
+    {
+     "term": "CAP theorem",
+     "definition": "states that a distributed computer system cannot guarantee consistency, availability, and partition tolerance at the same time"
+    },
+    {
+     "term": "centralized DBMS architecture",
+     "definition": "data are maintained on a centralized server at a single location"
+    },
+    {
+     "term": "change data capture (CDC)",
+     "definition": "technology that detects any data update event and keeps track of versions"
+    },
+    {
+     "term": "cloud DBMS architecture",
+     "definition": "DBMS and database are hosted by a third-party cloud provider"
+    },
+    {
+     "term": "cluster",
+     "definition": "single computer that can dramatically improve the performance, availability, and scalability over a single, more powerful machine and at a lower cost by using commodity hardware"
+    },
+    {
+     "term": "cognitive computing",
+     "definition": "technology tries to simulate human’s way in solving problems"
+    },
+    {
+     "term": "column-oriented database",
+     "definition": "database that stores data in column families or tables and is built to manage petabytes of data across a massive, distributed system"
+    },
+    {
+     "term": "computer scientist",
+     "definition": "person who has theoretical and practical knowledge of computer science."
+    },
+    {
+     "term": "concurrency control",
+     "definition": "coordination of transactions that execute simultaneously on the same data so that they do not cause inconsistencies because of mutual interference"
+    },
+    {
+     "term": "connection manager",
+     "definition": "manages reports, books, objects, and batches"
+    },
+    {
+     "term": "data",
+     "definition": "information and facts that are stored digitally by a computer"
+    },
+    {
+     "term": "data accuracy",
+     "definition": "whether the data values stored for an object are the correct values and are often correlated with other DQ dimensions"
+    },
+    {
+     "term": "Data as a Service (DaaS)",
+     "definition": "data management technique that uses the cloud to store, process, and manage data"
+    },
+    {
+     "term": "data completeness",
+     "definition": "degree to which all data in a specific dataset are available with a minimum percentage of missing data"
+    },
+    {
+     "term": "data compliance",
+     "definition": "process that ensures that data practices align with external legal requirements and industry standards"
+    },
+    {
+     "term": "data consistency",
+     "definition": "keeping data consistent as it moves between various parts of the system"
+    },
+    {
+     "term": "data consolidation",
+     "definition": "use of ETL to capture data from multiple sources and integrate it into a single store such as a data warehouse"
+    },
+    {
+     "term": "data control language (DCL)",
+     "definition": "language used to control access to data stored in a database"
+    },
+    {
+     "term": "data description language (DDL)",
+     "definition": "language used to create and modify the object structure in a database"
+    },
+    {
+     "term": "data description language (DDL) compiler",
+     "definition": "translates statements in a high-level language into low-level instructions that the query evaluation engine understands"
+    },
+    {
+     "term": "data dictionary",
+     "definition": "set of information describing the contents, format, and structure of a database"
+    },
+    {
+     "term": "data federation",
+     "definition": "use of enterprise information integration (EII) to provide a unified view over data sources"
+    },
+    {
+     "term": "data governance",
+     "definition": "set of clear roles, policies, and responsibilities that enables the enterprise to manage and safeguard data quality"
+    },
+    {
+     "term": "data integration",
+     "definition": "providing a consistent view of all organization data"
+    },
+    {
+     "term": "data lake",
+     "definition": "large data repository that stores raw data and can be set up without having to first define the data structure and schema"
+    },
+    {
+     "term": "data management",
+     "definition": "study of managing data effectively"
+    },
+    {
+     "term": "data manipulation language (DML)",
+     "definition": "language used to manipulate and edit data in a database"
+    },
+    {
+     "term": "data mart",
+     "definition": "scaled-down version of a data warehouse aimed at meeting the information needs of a homogeneous small group of end users"
+    },
+    {
+     "term": "data model",
+     "definition": "abstract model that contains a set of concepts to describe the structure of a database, the operations for manipulating these structures, and certain constraints that the database should obey"
+    },
+    {
+     "term": "data owner",
+     "definition": "person with the authority to ultimately decide on the access to, and usage of, the data"
+    },
+    {
+     "term": "data propagation",
+     "definition": "use of enterprise application integration (EAI) corresponding to the synchronous or asynchronous propagation of updates in a source system to a target system"
+    },
+    {
+     "term": "data quality (DQ)",
+     "definition": "measure of how well the data represents its purpose or fitness for use"
+    },
+    {
+     "term": "data quality dimension",
+     "definition": "includes accuracy, completeness, consistency, and accessibility"
+    },
+    {
+     "term": "data query language (DQL)",
+     "definition": "language used to make various queries in a database"
+    },
+    {
+     "term": "data redundancy",
+     "definition": "happens when the same piece of data is held in two separate places in the database"
+    },
+    {
+     "term": "data replication",
+     "definition": "storing data in more than one site to improve the data availability and retrieval performance"
+    },
+    {
+     "term": "data scientist",
+     "definition": "person who has theoretical and practical knowledge of managing data"
+    },
+    {
+     "term": "data security",
+     "definition": "pertains to guaranteeing data integrity, guaranteeing data availability, authentication, access control, guaranteeing confidentiality, auditing, mitigating, and vulnerabilities"
+    },
+    {
+     "term": "data steward",
+     "definition": "person who ensures that the enterprise's actual business data and the metadata are accurate, accessible, secure, and safe"
+    },
+    {
+     "term": "data swamp",
+     "definition": "data stored without organization to make retrieval easy"
+    },
+    {
+     "term": "data virtualization",
+     "definition": "technique that hides the physical location of data and uses data integration patterns to produce a unified data view"
+    },
+    {
+     "term": "data warehouse",
+     "definition": "centralizes an enterprise’s data from its databases; it supports the flow of data from operational systems to analytics/decision systems by creating a single repository of data from various sources both internal and external"
+    },
+    {
+     "term": "database administrator (DBA)",
+     "definition": "person responsible for the implementation and monitoring of a database and ensuring databases run efficiently"
+    },
+    {
+     "term": "database application",
+     "definition": "program or piece of software designed to collect, store, access, retrieve, and manage information efficiently and securely"
+    },
+    {
+     "term": "database architecture",
+     "definition": "representation of the design that helps design, develop, implement, and maintain the DBMS"
+    },
+    {
+     "term": "database designer",
+     "definition": "person responsible for creating, implementing, and maintaining the database management system"
+    },
+    {
+     "term": "database language",
+     "definition": "used to write instructions to access and update data in the database"
+    },
+    {
+     "term": "database management system (DBMS)",
+     "definition": "approach where metadata are stored in a catalog"
+    },
+    {
+     "term": "database normalization",
+     "definition": "process of structuring a relational database to reduce data redundancy and improve data integrity"
+    },
+    {
+     "term": "database recovery",
+     "definition": "activity of setting the database in a consistent state without any data loss in the event of a failure or when any problem occurs"
+    },
+    {
+     "term": "database security",
+     "definition": "using a set of controls to secure data, guaranteeing a high level of confidentiality"
+    },
+    {
+     "term": "database transaction",
+     "definition": "sequence of read/write operations considered to be an atomic unit"
+    },
+    {
+     "term": "database user",
+     "definition": "person with the privileges to access, analyze, update, and maintain the data"
+    },
+    {
+     "term": "DBMS interface",
+     "definition": "main line of communication between the database and the user"
+    },
+    {
+     "term": "DBMS utility",
+     "definition": "utility for managing and controlling database activities such as loading utility, reorganization utility, performance-monitoring utilities, user management utilities, backup and recovery utility"
+    },
+    {
+     "term": "deep learning network",
+     "definition": "machine learning method based on artificial neural networks"
+    },
+    {
+     "term": "denormalizing",
+     "definition": "process of merging several normalized data tables into an aggregated, denormalized data table"
+    },
+    {
+     "term": "descriptive analytics",
+     "definition": "patterns of customer behavior"
+    },
+    {
+     "term": "disk storage",
+     "definition": "memory device that stores the data such as hard disks, flash memory, magnetic disks, optical disks, and tapes"
+    },
+    {
+     "term": "distributed transaction",
+     "definition": "set of operations that are performed across multiple database systems"
+    },
+    {
+     "term": "domain constraint",
+     "definition": "defines the domain of values for an attribute"
+    },
+    {
+     "term": "enterprise search",
+     "definition": "process of making content stemming from databases by offering tools that can be used within the enterprise"
+    },
+    {
+     "term": "entity integrity constraint",
+     "definition": "specifies that no primary key contains a null"
+    },
+    {
+     "term": "equi-join",
+     "definition": "join that combines tables based on matching values in specified columns"
+    },
+    {
+     "term": "exploratory analysis",
+     "definition": "process of summarizing and visualizing data for initial insight"
+    },
+    {
+     "term": "extraction, transformation, and loading (ETL)",
+     "definition": "data integration that combines data from multiple sources, fixes the data format, and loads the data into a data warehouse"
+    },
+    {
+     "term": "fact constellation",
+     "definition": "more than one fact table connected to other smaller dimension tables"
+    },
+    {
+     "term": "fat client variant",
+     "definition": "where presentation logic and application logic are handled by the client; common in cases where it makes sense to couple an application’s workflow"
+    },
+    {
+     "term": "federated DBMS",
+     "definition": "provides a uniform interface to multiple underlying data sources"
+    },
+    {
+     "term": "flat file database",
+     "definition": "database that uses a simple structure to store data in a text file; each line in the file holds one record"
+    },
+    {
+     "term": "full-text search",
+     "definition": "selection of individual text documents from a collection of documents according to the presence of a single or a combination of search terms in the document"
+    },
+    {
+     "term": "functional dependency (FD)",
+     "definition": "constraint that specifies the relationship between two sets of attributes and provides a formal tool for the analysis of relational schemas"
+    },
+    {
+     "term": "garbage in, garbage out (GIGO)",
+     "definition": "quality of output is determined by the quality of the input"
+    },
+    {
+     "term": "graph-based database",
+     "definition": "database that represents data as a network of related nodes or objects to facilitate data visualizations and graph analytics"
+    },
+    {
+     "term": "Hadoop",
+     "definition": "distributed data infrastructures that leverage clusters to store and process massive amounts of data"
+    },
+    {
+     "term": "heuristics optimization",
+     "definition": "mathematical technique for processing a query quickly"
+    },
+    {
+     "term": "hierarchical DBMS",
+     "definition": "data model in which the data are organized into a treelike model, DML is procedural and record-oriented, the query processor is logical, and internal data models are intertwined"
+    },
+    {
+     "term": "hierarchical model",
+     "definition": "model in which data are stored in the form of records and organized into a tree structure"
+    },
+    {
+     "term": "horizontal fragmentation (sharding)",
+     "definition": "rows that satisfy a query predicate, global view with UNION query, and common in NoSQL databases"
+    },
+    {
+     "term": "immediate backup",
+     "definition": "storing the copies in disks"
+    },
+    {
+     "term": "in-memory DBMS",
+     "definition": "stores all data in internal memory instead of slower external storage"
+    },
+    {
+     "term": "indexed organization",
+     "definition": "uses a key, similar to relative organization, but the key is unique and fixed"
+    },
+    {
+     "term": "informatics",
+     "definition": "study, design, and development of information technology for the good of people, organizations, and society"
+    },
+    {
+     "term": "information architect",
+     "definition": "(also, data architect or information analyst) a person responsible for designing the conceptual data model (blueprints) to bridge the gap between the business processes and the IT environment"
+    },
+    {
+     "term": "information retrieval",
+     "definition": "searching for information in documents using retrieval models that specify matching functions and query representation"
+    },
+    {
+     "term": "inner join",
+     "definition": "represents the intersection of two tables"
+    },
+    {
+     "term": "key constraint",
+     "definition": "specifies that all the values of the primary key must be unique"
+    },
+    {
+     "term": "key-value store",
+     "definition": "simple database that uses an associative array such as Redis, DynamoDB, and Cosmos DB"
+    },
+    {
+     "term": "logical data independence",
+     "definition": "separates any changes in the data from the data format"
+    },
+    {
+     "term": "logical design",
+     "definition": "designing a database based on a specific data model but independent of physical details"
+    },
+    {
+     "term": "macro life cycle",
+     "definition": "includes feasibility analysis, requirements collection and analysis, design, implementation, and validation and acceptance testing"
+    },
+    {
+     "term": "MapReduce",
+     "definition": "open-source software framework used to apply complex queries"
+    },
+    {
+     "term": "master data management (MDM)",
+     "definition": "series of processes, policies, standards, and tools to help organizations define and provide a single point of reference for all data that are mastered"
+    },
+    {
+     "term": "merging process",
+     "definition": "selection of information from different tables about a specific entity and copying it to an aggregated table"
+    },
+    {
+     "term": "metadata modeling",
+     "definition": "business presentation of metadata"
+    },
+    {
+     "term": "micro life cycle",
+     "definition": "focuses on system definition, database design, database implementation, loading or data conversion, application conversion, testing and validation, operation, monitoring, and maintenance"
+    },
+    {
+     "term": "miniworld",
+     "definition": "(also, universe of discourse [UoD]) represents some aspect of the real-world data that is stored in a database"
+    },
+    {
+     "term": "missing value",
+     "definition": "filling an empty field or deleting the field"
+    },
+    {
+     "term": "mixed fragmentation",
+     "definition": "combines horizontal and vertical fragmentation"
+    },
+    {
+     "term": "multifile relational database",
+     "definition": "database that is more flexible than flat file structures by providing more functionality for creating and updating data"
+    },
+    {
+     "term": "multimedia DBMS",
+     "definition": "provides storage of multimedia data such as text, images, audio, and video"
+    },
+    {
+     "term": "multiuser DBMS",
+     "definition": "allows many users to use the database concurrently"
+    },
+    {
+     "term": "multivalued dependency (MVD)",
+     "definition": "occurs when two attributes in a table are independent of each other but both depend on a third attribute"
+    },
+    {
+     "term": "n-tier DBMS",
+     "definition": "multitier architecture that usually divides an application into three tiers"
+    },
+    {
+     "term": "natural join",
+     "definition": "creates an implicit join based on the common columns in two tables"
+    },
+    {
+     "term": "network DBMS",
+     "definition": "data are organized into a network model, DML is procedural and record-oriented, the query processor is logical, and internal data models are intertwined"
+    },
+    {
+     "term": "non-first normal form (NFNF)",
+     "definition": "database data model that does not meet any of the conditions of database normalization defined by the relational model"
+    },
+    {
+     "term": "nonrelational database",
+     "definition": "database that does not use a traditional method for storing data such as rows and columns"
+    },
+    {
+     "term": "NoSQL DBMS",
+     "definition": "big unstructured data classified as document, graph, key-value stores, and column-oriented databases"
+    },
+    {
+     "term": "object persistence",
+     "definition": "refers to when an object is not deleted until a need emerges to remove it from memory"
+    },
+    {
+     "term": "object-oriented DBMS",
+     "definition": "data model in which the data are organized into an OO data model as no impedance mismatch in combination with the OO host language"
+    },
+    {
+     "term": "online analytical processing (OLAP)",
+     "definition": "focuses on using operational data for tactical or strategical decision-making"
+    },
+    {
+     "term": "online transaction processing (OLTP)",
+     "definition": "focuses on managing operational or transactional data; the database server must be able to process lots of simple transactions per unit of time"
+    },
+    {
+     "term": "ontology",
+     "definition": "semantic data used to describe entities of the real world and the relationship between the entities using the Web Ontology Language (OWL)"
+    },
+    {
+     "term": "open-source DBMS",
+     "definition": "publicly available DBMS that can be extended by anyone"
+    },
+    {
+     "term": "operational data store (ODS)",
+     "definition": "staging area that provides query facilities"
+    },
+    {
+     "term": "optimizer",
+     "definition": "process of selecting the best plan to execute"
+    },
+    {
+     "term": "outer join",
+     "definition": "union of two tables"
+    },
+    {
+     "term": "outlier",
+     "definition": "value that is outside the population that should be detected in order to apply the handling process on it"
+    },
+    {
+     "term": "parallel processing",
+     "definition": "technique in which multiple processors work simultaneously on different tasks or different parts of a task to enable concurrent processing of large amounts of data"
+    },
+    {
+     "term": "persistence independence",
+     "definition": "when an object is independent from how a program manipulates it"
+    },
+    {
+     "term": "persistence orthogonality",
+     "definition": "concept means that the environment does not require any actions by a program to retrieve or save their state"
+    },
+    {
+     "term": "physical data independence",
+     "definition": "separates the conceptual level from the physical level"
+    },
+    {
+     "term": "physical database design",
+     "definition": "attributes logical concepts to physical constructs"
+    },
+    {
+     "term": "predictive analytics",
+     "definition": "predicts the target measure of interest using regression and classification"
+    },
+    {
+     "term": "primary key",
+     "definition": "special unique identifier for each table record"
+    },
+    {
+     "term": "query processor",
+     "definition": "acts as an intermediary between users and the DBMS data engine to communicate query requests including DML compiler, query parser, query rewriter, query optimizer, and query executor"
+    },
+    {
+     "term": "query tree",
+     "definition": "example of data structure representation for the relational algebra expression"
+    },
+    {
+     "term": "query-by-example (QBE)",
+     "definition": "database query language for relational databases based on domain relational calculus"
+    },
+    {
+     "term": "redundant array of inexpensive disks (RAID)",
+     "definition": "stores information across an array of low-cost hard disks"
+    },
+    {
+     "term": "reinforcement",
+     "definition": "machine learning method based on encouraging desired behaviors and removing undesired behaviors"
+    },
+    {
+     "term": "relation",
+     "definition": "mathematical concept based on the ideas of sets"
+    },
+    {
+     "term": "relational algebra",
+     "definition": "query language that uses unary or binary operators to perform queries"
+    },
+    {
+     "term": "relational database design (RDD)",
+     "definition": "models data into a set of tables with rows and columns"
+    },
+    {
+     "term": "relational DBMS",
+     "definition": "data model in which the data are organized into a relational data model, use SQL as a declarative and set-oriented database, the query processor has a strict separation between the logical and internal data model"
+    },
+    {
+     "term": "relative organization",
+     "definition": "when each record is assigned a numeric key to rearrange the order of the records at any time"
+    },
+    {
+     "term": "return on investment (ROI)",
+     "definition": "ratio of net profits divided by the investment of resources"
+    },
+    {
+     "term": "sampling",
+     "definition": "selecting a subset of historical data to build an analytical model"
+    },
+    {
+     "term": "security manager",
+     "definition": "collection of processes used to secure the database from threats"
+    },
+    {
+     "term": "semistructured data",
+     "definition": "data that are not organized in a formatted database but have some organized properties"
+    },
+    {
+     "term": "sequential file organization",
+     "definition": "records are organized in the order stored and any new record is added at the end"
+    },
+    {
+     "term": "single-user DBMS",
+     "definition": "only one user at a time can use the database"
+    },
+    {
+     "term": "snowflake schema",
+     "definition": "data model that normalizes the dimension table"
+    },
+    {
+     "term": "spanned record",
+     "definition": "when all records are classified into blocks and the length of the record can exceed the size of a block"
+    },
+    {
+     "term": "star schema",
+     "definition": "data model with one large fact table connected to smaller tables"
+    },
+    {
+     "term": "storage manager",
+     "definition": "program that is responsible for editing, storing, updating, deleting, and retrieving data in the database such as transaction manager, buffer manager, lock manager, and recovery manager"
+    },
+    {
+     "term": "structured data",
+     "definition": "data that have been organized into a formatted database and have relational keys"
+    },
+    {
+     "term": "Structured Query Language (SQL)",
+     "definition": "programming language used in programming and managing structured data located in an RDBMS"
+    },
+    {
+     "term": "synchronous call",
+     "definition": "when the client sends a request and waits for a response from the service"
+    },
+    {
+     "term": "tablespace",
+     "definition": "where tables are stored physically in the memory"
+    },
+    {
+     "term": "theta join",
+     "definition": "allows merging two tables based on a theta condition"
+    },
+    {
+     "term": "thin client variant",
+     "definition": "where only the presentation logic is handled by the client and applications and database commands are executed on the server; it is common when application logic and database logic are tightly coupled or similar"
+    },
+    {
+     "term": "total cost of ownership (TCO)",
+     "definition": "cost of owning and operating the analytical model over time"
+    },
+    {
+     "term": "transaction",
+     "definition": "set of database operations induced by a single user or application that should be considered as one undividable unit of work"
+    },
+    {
+     "term": "transaction management",
+     "definition": "delineating transactions within the transaction life cycle"
+    },
+    {
+     "term": "transfer learning",
+     "definition": "machine learning method based on reusing the result of a specific task to start a new task"
+    },
+    {
+     "term": "translation",
+     "definition": "process of translating from high-level language to machine language"
+    },
+    {
+     "term": "trigger",
+     "definition": "statement consisting of declarative and/or procedural instructions and stored in the catalog of the RDBMS"
+    },
+    {
+     "term": "tuple",
+     "definition": "one row with a collection of values separated by a comma and enclosed in parenthesis"
+    },
+    {
+     "term": "tuple and document store",
+     "definition": "database that stores data in XML or JSON format with the document name as key and the contents of the document as value"
+    },
+    {
+     "term": "uniqueness constraint",
+     "definition": "specifies that all the tuples must be unique"
+    },
+    {
+     "term": "unstructured data",
+     "definition": "data that are not organized in a formatted database and do not have organized properties"
+    },
+    {
+     "term": "value",
+     "definition": "actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data"
+    },
+    {
+     "term": "variety",
+     "definition": "range of data types and sources that are used; data in its many forms"
+    },
+    {
+     "term": "velocity",
+     "definition": "speed at which data comes in and goes out; data in motion"
+    },
+    {
+     "term": "veracity",
+     "definition": "uncertainty of the data; data in doubt"
+    },
+    {
+     "term": "vertical fragmentation",
+     "definition": "subset of columns of data, global view with JOIN query, and useful if only some of a tuple’s attributes are relevant to a node"
+    },
+    {
+     "term": "virtual data mart",
+     "definition": "usually defined as a single SQL view"
+    },
+    {
+     "term": "virtual data warehouse",
+     "definition": "can be built as a set of SQL views directly on the underlying operational data sources as an extra layer on top of a collection of physical independent data marts"
+    },
+    {
+     "term": "volume",
+     "definition": "amount of data; data at rest"
+    },
+    {
+     "term": "weak entity",
+     "definition": "type of entity that cannot be uniquely identified based on its attributes alone and must rely on a strong entity to provide the context necessary for identification"
+    },
+    {
+     "term": "XML DBMS",
+     "definition": "data model in which the data are using the XML data model to store data"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Software Engineering",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acceptance testing",
+     "definition": "process used to determine whether the software solution fulfills the customer’s expectations, also called user acceptance testing"
+    },
+    {
+     "term": "accessibility testing",
+     "definition": "subset of usability testing that focuses specifically on the needs of users with disabilities"
+    },
+    {
+     "term": "Agile Software Development Ecosystem (ASDE)",
+     "definition": "Agile SDLC frameworks and methods that emphasize the difficulty of predicting future needs and thus avoid creating long-term plans and fixed processes so developers can instead collaborate with customers and adjust to their current needs"
+    },
+    {
+     "term": "application software",
+     "definition": "software that enables you to fulfill common tasks such as creating a text document, drawing a picture, or playing music"
+    },
+    {
+     "term": "architecture management",
+     "definition": "helps improve the architectural design while it is under development"
+    },
+    {
+     "term": "automated testing",
+     "definition": "form of testing that uses software tools to check functionality of a software system or some of its parts; this allows for repeating tests without requiring repeated effort on the part of the tester"
+    },
+    {
+     "term": "availability",
+     "definition": "measure of how busy a system is when a user attempts to use it"
+    },
+    {
+     "term": "black box testing",
+     "definition": "manner of testing where the tests are based on the requirements and the functionality of what is being tested without the need to focus on the code itself; input-output testing, specification-based testing, and behavioral testing"
+    },
+    {
+     "term": "bug",
+     "definition": "issue or error with software programming"
+    },
+    {
+     "term": "bug tracking system",
+     "definition": "aids in the tracking and resolution of fixing issues with software"
+    },
+    {
+     "term": "closed-source",
+     "definition": "form of software licensing that prohibits access to underlying source code; this type of software is typically developed for organizations or for software that is meant to be sold"
+    },
+    {
+     "term": "code coverage",
+     "definition": "measurement of the percentage of code that is activated or reviewed by unit tests"
+    },
+    {
+     "term": "code review",
+     "definition": "process whereby the source code written by one developer is manually inspected by another developer or a team of reviewers"
+    },
+    {
+     "term": "construction phase",
+     "definition": "framework activity in which the design documents are used to write corresponding source code in a programming language and to create any supporting assets"
+    },
+    {
+     "term": "containerized",
+     "definition": "software packaged in such a way that it can run on different computer systems easily"
+    },
+    {
+     "term": "crosscutting activity",
+     "definition": "(also: umbrella activity) activity that crosscuts the entire software development process but is not part of the main building steps themselves"
+    },
+    {
+     "term": "debugger",
+     "definition": "program that assists in detecting and correcting bugs; it does this by allowing the user to pause program execution at any statement, view the state of the program at that moment, before allowing the computer to continue until the next statement at which they want to pause"
+    },
+    {
+     "term": "deployment",
+     "definition": "framework activity that involves making the developed software solution available to users"
+    },
+    {
+     "term": "design pattern",
+     "definition": "reusable solution to a design problem that software engineers repeatedly encounter while architecting and designing systems"
+    },
+    {
+     "term": "detail-level design (DLD)",
+     "definition": "focuses on detailing or expanding upon the HLD; as part of the DLD, every element of a system is provided with detailed specifications, and the logic for each component within each module of a system solution is determined"
+    },
+    {
+     "term": "DevOps model",
+     "definition": "Agile software process model that combines practices of software development and operations and uses a short development life cycle and continuous delivery to achieve high-quality software products"
+    },
+    {
+     "term": "dynamic quality",
+     "definition": "nonfunctional feature that relates to the qualitative behavior of software while it is in use, which means that it also depends on the hardware that the system runs on"
+    },
+    {
+     "term": "elaboration phase",
+     "definition": "framework activity that involves further analyzing the requirements to produce design models of the system to be developed"
+    },
+    {
+     "term": "embedded software",
+     "definition": "software that is integrated with hardware and can include both application and system software features"
+    },
+    {
+     "term": "extensibility",
+     "definition": "measure of the amount of work and cost required to add new features to software"
+    },
+    {
+     "term": "flexibility",
+     "definition": "measure of the amount of work and cost required to make changes to a system when requirements change"
+    },
+    {
+     "term": "functional requirement",
+     "definition": "based on expectations of the user for the inherent characteristics of the software"
+    },
+    {
+     "term": "gray box testing",
+     "definition": "manner of testing in which the person who designs the test has a partial knowledge of code structure and understands the intended design of the software; it is a hybrid of white box and black box testing"
+    },
+    {
+     "term": "high-level design (HLD)",
+     "definition": "focuses on providing a general description of the overall system design, and can include information on the overall aspects of a system, including its architecture, data, systems, services, and platforms as well as the relationships among various modules and components"
+    },
+    {
+     "term": "inception phase",
+     "definition": "framework activity that involves focusing on the gathering and refinement (i.e., definition) as well as the management of functional and nonfunctional requirements, which is also known as requirements engineering"
+    },
+    {
+     "term": "incremental model",
+     "definition": "software process model in which software development is divided into modules, and each module focuses on a smaller set of requirements based on an overall business plan"
+    },
+    {
+     "term": "legacy software",
+     "definition": "software that has been written in the past, relies on obsolete technology, and is still in use today"
+    },
+    {
+     "term": "line coverage",
+     "definition": "type of code coverage that measures the percentage of activated lines of source code that are tested in a unit test"
+    },
+    {
+     "term": "maintainability",
+     "definition": "measure of the amount of work required to make changes to a software system"
+    },
+    {
+     "term": "maintenance",
+     "definition": "process of updating software after it is deployed"
+    },
+    {
+     "term": "manual testing",
+     "definition": "form of testing where a person must run the software system, provide any input, and manually check all output; repeating tests requires these efforts to be repeated by the tester"
+    },
+    {
+     "term": "nonfunctional requirement",
+     "definition": "describes a desired quality feature and covers aspects such as flexibility, maintainability, performance, portability, reliability, scalability, security, and more"
+    },
+    {
+     "term": "open-source",
+     "definition": "form of software licensing that provides access to the underlying code and generally allows the code to be reused and modified; also known as free and open-source (FOSS)"
+    },
+    {
+     "term": "operating system",
+     "definition": "software that controls and provides access to the computer’s basic functionality"
+    },
+    {
+     "term": "path coverage",
+     "definition": "type of code coverage that measures the percentage of paths through source code that you go through in a unit test"
+    },
+    {
+     "term": "pattern",
+     "definition": "high-level concept that supports the idea of reuse and provides reusable solutions to problems often encountered when building software"
+    },
+    {
+     "term": "performance",
+     "definition": "measure of response time as seen by the user"
+    },
+    {
+     "term": "physical design",
+     "definition": "graphical representation of the method for effectively implementing what was determined in the logical design of a software solution"
+    },
+    {
+     "term": "portability",
+     "definition": "measure of the amount of work and cost required to migrate software solutions to a new platform, such as a new operating system"
+    },
+    {
+     "term": "prescriptive process model",
+     "definition": "advocates an orderly approach to software engineering that involves following a prescribed set of activities in a continuous manner; in contrast to Agile development"
+    },
+    {
+     "term": "profiler",
+     "definition": "program that performs dynamic program analysis that can be used to optimize or otherwise streamline code"
+    },
+    {
+     "term": "prototyping model",
+     "definition": "software process model that requires the quick creation of a mock-up (or demo) of the expected final product doing what it is expected to do so that end users may provide feedback; also known as RAD (Rapid Application Development)"
+    },
+    {
+     "term": "refactoring",
+     "definition": "process of restructuring source code without changing its functionality"
+    },
+    {
+     "term": "requirements modeling",
+     "definition": "software engineering action that is part of the inception phase and focuses on the analysis/decomposition of software requirements"
+    },
+    {
+     "term": "scalability",
+     "definition": "measure of the amount of work and cost required to modify a system to provide higher throughput"
+    },
+    {
+     "term": "scenario",
+     "definition": "specific instance of operational flow within a use case that is focused on understanding a specific action"
+    },
+    {
+     "term": "Scrum",
+     "definition": "type of Agile software development model"
+    },
+    {
+     "term": "security",
+     "definition": "measure of confidence that data is protected from unauthorized disclosure and that systems are protected from unauthorized access"
+    },
+    {
+     "term": "software architecture",
+     "definition": "description of the overall structure of a software system, its major components, and their interrelationships"
+    },
+    {
+     "term": "software design",
+     "definition": "engineering design task set in which the abstraction and refinement of requirements are formed into a specification that can be used in the creation of a software solution"
+    },
+    {
+     "term": "software development life cycle (SDLC)",
+     "definition": "structured set of framework activities required to develop a software solution based on a set of requirements"
+    },
+    {
+     "term": "software license",
+     "definition": "documentation that determines whether an organization’s source code and functionality can be used by others without permission"
+    },
+    {
+     "term": "software process improvement",
+     "definition": "process of transforming the existing approach to software development into something that is more focused, more repeatable, more reliable (in terms of the quality of the product produced and the timeliness of delivery), and more cost-effective"
+    },
+    {
+     "term": "Software Quality Management (SQM)",
+     "definition": "focuses on the development and management of the quality of the solution being developed"
+    },
+    {
+     "term": "spiral model",
+     "definition": "software process model that is a combination of the waterfall model with an iterative model approach and that focuses on reducing risk within a project"
+    },
+    {
+     "term": "sprint",
+     "definition": "fixed-length workflow event that is part of Agile software process development and typically runs one to four weeks"
+    },
+    {
+     "term": "statement coverage",
+     "definition": "type of code coverage that measures the percentage of statements that are activated at least once when you run all unit tests"
+    },
+    {
+     "term": "static quality",
+     "definition": "nonfunctional feature that is unchangeable and thus might be associated with the source code or with legal or project-environment specific requirements"
+    },
+    {
+     "term": "system software",
+     "definition": "software that enables you to control hardware and provides an environment in which other software can run"
+    },
+    {
+     "term": "system testing",
+     "definition": "focuses on the complete and fully integrated software product to make sure the complete software solution works on the whole as expected"
+    },
+    {
+     "term": "test-driven development (TDD)",
+     "definition": "process where developers write tests before they write code"
+    },
+    {
+     "term": "throughput",
+     "definition": "measure of the total amount of input data that may flow through a system; it is different from performance, which measures how fast a system can perform its functions"
+    },
+    {
+     "term": "traditional process model",
+     "definition": "process framework that encompasses four framework (i.e., generic) activities that are also known as phases: inception, elaboration, construction, and deployment"
+    },
+    {
+     "term": "umbrella activity",
+     "definition": "(also: crosscutting activity) activity that crosscuts the entire software development process but is not part of the main building steps themselves"
+    },
+    {
+     "term": "Unified Modeling Language (UML)",
+     "definition": "visual modeling language that can be used to capture the result of software analysis and design"
+    },
+    {
+     "term": "Unified Process (UP) model",
+     "definition": "software process model in which the development of a software system is divided into four primary phases (inception, elaboration, construction, and transition), each of which involves multiple iterations"
+    },
+    {
+     "term": "unit testing",
+     "definition": "tests individual units of code, such as methods and functions, and is usually done by developers during the development of the software or when updates are made"
+    },
+    {
+     "term": "usability",
+     "definition": "measure of how intuitive the user interface is"
+    },
+    {
+     "term": "usability testing",
+     "definition": "confirms that the software being developed not only meets the requirements that were set by the user, but is also easy and intuitive for the user to use"
+    },
+    {
+     "term": "use case",
+     "definition": "describes how software system is expected to be employed by users to accomplish a goal or requirement"
+    },
+    {
+     "term": "user interface/user experience (UI/UX)",
+     "definition": "part of computer programming that is concerned with how information is presented to the user and how the user can interact with a program"
+    },
+    {
+     "term": "user story",
+     "definition": "generic explanation aimed at the user to tell them how a software feature works"
+    },
+    {
+     "term": "V-model",
+     "definition": "software development process model that is similar to the waterfall model in that it is a continuous prescriptive model, but it is associated with a verification or validation testing step/phase, and thus also known as the verification and validation model"
+    },
+    {
+     "term": "validation",
+     "definition": "tests that the software solution conforms to the requirements and, therefore, does what the user wants it to do"
+    },
+    {
+     "term": "verification",
+     "definition": "tests that the software solution functions without errors"
+    },
+    {
+     "term": "version control system",
+     "definition": "tool used to store the history of changes to source code and facilitates collaboration of multiple developers"
+    },
+    {
+     "term": "waterfall model",
+     "definition": "continuous prescriptive software process model in which phases “flow” into another the way water flows from the top of a waterfall down to the bottom"
+    },
+    {
+     "term": "white box testing",
+     "definition": "manner of testing where the tester uses the source code so they can develop tests that verify that the internal structure of the item being tested works properly; also known as glass box, clear box, and structural testing"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Enterprise and Solution Architectures Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abstract representation",
+     "definition": "used to hide background details"
+    },
+    {
+     "term": "Agile EA Management (AEAM)",
+     "definition": "methodology used for software development and project management; AEAM breaks individual projects into smaller pieces to be easier to manage, which speeds up design processes and produces quality products"
+    },
+    {
+     "term": "Agile software development",
+     "definition": "interactive approach to software development that delivers value to the customers"
+    },
+    {
+     "term": "ArchDev (SecOps)",
+     "definition": "example of an Accelerated Architecture-Driven Digital Transformation Process, which helps companies proactively embed stakeholder interest and sustainability into the company’s digital growth"
+    },
+    {
+     "term": "archetype",
+     "definition": "abstraction (similar to a class) that represents one element of system behavior"
+    },
+    {
+     "term": "architectural style",
+     "definition": "abstract patterns located at the top of the pattern hierarchy; they capture sets of characteristics and features that make a structure identifiable"
+    },
+    {
+     "term": "architecture continuum",
+     "definition": "represents a structure of building blocks to reuse the architecture assets that conform to a language pattern"
+    },
+    {
+     "term": "Architecture Development Method (ADM)",
+     "definition": "detailed step-by-step process for developing or changing an enterprise architecture"
+    },
+    {
+     "term": "business process",
+     "definition": "series of steps performed by a group of stakeholders to achieve an enterprise concrete goal"
+    },
+    {
+     "term": "business service choreography",
+     "definition": "example of business architecture pattern that focuses on the observed sequence of messages exchanged by peer services when performing a unit of work"
+    },
+    {
+     "term": "business service orchestration",
+     "definition": "generalization of business service composition and a pattern used to describe the sequencing of business services"
+    },
+    {
+     "term": "cloud",
+     "definition": "storage solution that holds data, software, and services that run on the Internet instead of on a local computer"
+    },
+    {
+     "term": "component",
+     "definition": "encapsulated part of a software system, which has an interface and serves as a building block for the structure of a subsystem"
+    },
+    {
+     "term": "data architecture",
+     "definition": "design framework that structures how data is collected, stored, managed, and utilized within a system"
+    },
+    {
+     "term": "enabler",
+     "definition": "supports the activities needed to extend the architectural runway to provide future business functionality"
+    },
+    {
+     "term": "enterprise architecture (EA)",
+     "definition": "conceptual blueprint that defines the structure and operation of organizations"
+    },
+    {
+     "term": "enterprise architecture framework (EAF)",
+     "definition": "ensures that enterprise solutions are in alignment with the evolving vision and strategy of the organizations that use these solutions to operate and conduct day-to-day business"
+    },
+    {
+     "term": "enterprise architecture management (EAM)",
+     "definition": "helps guide the adoption of technology stacks and corresponding implementation frameworks"
+    },
+    {
+     "term": "framework",
+     "definition": "implementation-specific skeletal subsystem for design work"
+    },
+    {
+     "term": "governance",
+     "definition": "processes and organizational structures that ensure compliance with the reference architecture"
+    },
+    {
+     "term": "idiom",
+     "definition": "phrase or expression whose meaning cannot be inferred from the literal definitions of its individual words, but instead is understood through common usage within a language"
+    },
+    {
+     "term": "IT automation",
+     "definition": "process of creating systems to reduce manual intervention"
+    },
+    {
+     "term": "IT context management",
+     "definition": "dynamic IT process that uses data in one application to point to data resident in a separate application"
+    },
+    {
+     "term": "IT governance",
+     "definition": "process that ensures the effective and efficient use of IT in enabling an organization to achieve its goals"
+    },
+    {
+     "term": "meta-framework",
+     "definition": "framework in more detail"
+    },
+    {
+     "term": "metamodel",
+     "definition": "evolving outlines for capabilities and relationships"
+    },
+    {
+     "term": "method",
+     "definition": "set of repeatable processes that ensure consistent and controlled execution of the architecture"
+    },
+    {
+     "term": "microservice",
+     "definition": "approach to building a software solution as a set of small services that may be deployed locally or on the cloud"
+    },
+    {
+     "term": "pattern catalog",
+     "definition": "collection of patterns organized according to specific characteristics and according to how the relationships between them are defined"
+    },
+    {
+     "term": "pattern hierarchy",
+     "definition": "architectural styles, architectural patterns, and design patterns"
+    },
+    {
+     "term": "pattern language",
+     "definition": "connected view of how to apply one pattern in the presence of another"
+    },
+    {
+     "term": "patterns management",
+     "definition": "series of patterns that create an organization chart for developing software"
+    },
+    {
+     "term": "principles",
+     "definition": "core rules that guide the design and implementation of the reference architecture"
+    },
+    {
+     "term": "requirements model",
+     "definition": "model that describes the problem set, establishes the context, and identifies the system of forces that hold sway, such as design quality attributes"
+    },
+    {
+     "term": "road map",
+     "definition": "used to guide an organization with planning and achieving business goals over time through technology"
+    },
+    {
+     "term": "singleton",
+     "definition": "design pattern that restricts the instantiation of a class and ensures that only one instance of the class exists"
+    },
+    {
+     "term": "software engineering",
+     "definition": "detailed study of engineering to design, develop, and maintain software"
+    },
+    {
+     "term": "software stack",
+     "definition": "collection of independent components or subsystems such as operating systems, protocols, databases, architectural layers, and function calls that work together to support the execution of an application"
+    },
+    {
+     "term": "solution architecture management",
+     "definition": "managing, designing, and describing the solution engineering in relation to specific business problems"
+    },
+    {
+     "term": "solutions architect manager",
+     "definition": "responsible for building teams, establishing relationships, setting strategy, and measuring and delivering results for any problem or opportunity the enterprise may face"
+    },
+    {
+     "term": "subsystem",
+     "definition": "set of collaborating components that perform a given task included in software systems, and it is a separate entity within a software architecture"
+    },
+    {
+     "term": "The Open Group Architecture Framework (TOGAF)",
+     "definition": "EA methodology and framework used by leading organizations to improve business efficiency"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Web Applications Development",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Android Studio",
+     "definition": "official IDE for Android development"
+    },
+    {
+     "term": "Asynchronous JavaScript and XML (AJAX)",
+     "definition": "exchanges small amounts of data between a client and server"
+    },
+    {
+     "term": "cascading style sheets (CSS)",
+     "definition": "standard style sheet language used to alter the presentation style of the web data content found in HTML"
+    },
+    {
+     "term": "decentralized Apps (DApps)",
+     "definition": "applications that execute smart contracts and run over distributed ledger technology"
+    },
+    {
+     "term": "Django project",
+     "definition": "high-level directory used to contain the directories and files necessary to run a Django web application"
+    },
+    {
+     "term": "Ethereum blockchain",
+     "definition": "creates a secure peer-to-peer network through the use of smart contracts"
+    },
+    {
+     "term": "Firebase",
+     "definition": "app development platform and a collection of services for authenticating users, integrating ads, running A/B tests, and more"
+    },
+    {
+     "term": "full node",
+     "definition": "computer that maintains a copy of the blockchain and runs blockchain software"
+    },
+    {
+     "term": "gas price",
+     "definition": "cost of validating transactions and updating ledgers"
+    },
+    {
+     "term": "GraphQL",
+     "definition": "open-source query and manipulation language"
+    },
+    {
+     "term": "hypertext markup language (HTML)",
+     "definition": "standard markup language used to describe the structure and content of web data"
+    },
+    {
+     "term": "JavaScript (JS)",
+     "definition": "scripting language that adds interactivity to web content and server-side functionality"
+    },
+    {
+     "term": "JavaScript Object Notation (JSON)",
+     "definition": "file format that represents data as text-based attribute-value information"
+    },
+    {
+     "term": "Jetpack Compose",
+     "definition": "toolkit for building native user interfaces"
+    },
+    {
+     "term": "loose coupling",
+     "definition": "component in a software system that has a weak association with the other components"
+    },
+    {
+     "term": "Metro bundler",
+     "definition": "bundles the JavaScript code that is deployed on the mobile device or emulator when the React Native front-end application is successfully created"
+    },
+    {
+     "term": "Moore’s law",
+     "definition": "states that the number of transistors on an integrated circuit doubles roughly every two years"
+    },
+    {
+     "term": "Node",
+     "definition": "JavaScript runtime environment that provides users with the tools to develop web applications, as well as servers, scripts, and command-line tools"
+    },
+    {
+     "term": "non-fungible token (NFT)",
+     "definition": "unique digital identifier on a blockchain"
+    },
+    {
+     "term": "optimistic rollup",
+     "definition": "protocol that increases transaction output by bundling multiple transactions into batches, which are processed off-chain"
+    },
+    {
+     "term": "peer-to-peer (P2P) network",
+     "definition": "one in which devices connect and can share data and processing without needing a centralized server"
+    },
+    {
+     "term": "Postman",
+     "definition": "API platform testing tool that can be used as a client"
+    },
+    {
+     "term": "React",
+     "definition": "JavaScript library popular to build user interfaces"
+    },
+    {
+     "term": "React Native",
+     "definition": "open-source JavaScript framework used to build native applications for mobile devices"
+    },
+    {
+     "term": "Semantic Web",
+     "definition": "system of autonomous agents, which are software programs that respond to events"
+    },
+    {
+     "term": "serializer",
+     "definition": "tool to control response outputs and convert complex data into content, such as JSON"
+    },
+    {
+     "term": "sidechain",
+     "definition": "secondary blockchain that aggregates blocks back to the main blockchain"
+    },
+    {
+     "term": "Solidity",
+     "definition": "high-level, object-oriented language focused on the implementation of smart contracts"
+    },
+    {
+     "term": "stateful application",
+     "definition": "software and system that maintains the state of an application over time"
+    },
+    {
+     "term": "stateless application",
+     "definition": "state is not maintained by the system and previous actions do not impact future ones"
+    },
+    {
+     "term": "Truffle Framework",
+     "definition": "popular suite of tools used to develop smart contracts"
+    },
+    {
+     "term": "View",
+     "definition": "presentation layer that handles the user interface"
+    },
+    {
+     "term": "Web 1.0",
+     "definition": "phase of the Web where the user’s interaction was limited primarily to reading and selecting web pages"
+    },
+    {
+     "term": "web page",
+     "definition": "document commonly written in HTML and viewed in a browser"
+    },
+    {
+     "term": "web publishing",
+     "definition": "also called online publishing; is for publishing content on the Web"
+    },
+    {
+     "term": "web server",
+     "definition": "software application that runs at a known URL and responds to HTTP requests"
+    },
+    {
+     "term": "World Wide Web (the Web)",
+     "definition": "started as a way to link content (primarily text and images) stored on different servers or machines"
+    },
+    {
+     "term": "Xcode",
+     "definition": "Apple’s IDE that enables application development for Apple’s platforms"
+    },
+    {
+     "term": "zero-knowledge rollup (zk-rollup)",
+     "definition": "protocol that bundles transactions into batches that are executed off the mainnet"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Cloud-Native Applications Development",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Advanced Package Tool (apt)",
+     "definition": "used to install new packages and update existing packages"
+    },
+    {
+     "term": "Amazon Elastic Compute Cloud (EC2)",
+     "definition": "cloud based, on-demand, compute platform that can be auto-scaled to meet demand"
+    },
+    {
+     "term": "Amazon Web Service (AWS)",
+     "definition": "Amazon cloud computing platform that offers a wide range of services that allow customers to build, deploy, and manage applications and services in the cloud"
+    },
+    {
+     "term": "API gateway",
+     "definition": "used to route traffic between client apps and microservices"
+    },
+    {
+     "term": "AWS CLI",
+     "definition": "command-line interface used to manage Amazon cloud services"
+    },
+    {
+     "term": "AWS Portal",
+     "definition": "web-based console that allows customers to manage their cloud services and subscriptions"
+    },
+    {
+     "term": "Azure",
+     "definition": "cloud computing platform that offers a wide range of services that allow customers to build, deploy, and manage applications and services in the cloud"
+    },
+    {
+     "term": "Azure Function App",
+     "definition": "event-driven serverless compute platform without provision or managing infrastructure"
+    },
+    {
+     "term": "Azure Portal",
+     "definition": "web-based console that allows customers to manage their cloud services and subscriptions"
+    },
+    {
+     "term": "Backend as a Service (BaaS)",
+     "definition": "third-party service that can be integrated with an application where the BaaS code does not need to be managed, and there are no servers"
+    },
+    {
+     "term": "bare metal server",
+     "definition": "high-performance cloud server that is composed of a single-tenant, nonvirtualized physical server"
+    },
+    {
+     "term": "cloud computing",
+     "definition": "delivery of computing services, such as databases, software, analytics, and storage over the Internet"
+    },
+    {
+     "term": "cloud mashup",
+     "definition": "combines multiple cloud applications or services with shared datasets and integrated functionalities"
+    },
+    {
+     "term": "cloud-native application",
+     "definition": "uses microservices architecture that takes full advantage of the benefits of the cloud, such as scalability and on-demand services"
+    },
+    {
+     "term": "community cloud",
+     "definition": "cloud deployment model where resources are only accessible by a selected group of organizations"
+    },
+    {
+     "term": "Container as a Service (CaaS)",
+     "definition": "type of IaaS specifically geared toward efficiently deploying, running, scaling, and managing a single application using a container-based virtualization"
+    },
+    {
+     "term": "container image",
+     "definition": "binary state that is built by “layering” an application and its dependencies on top of the required “layer” of binaries and libraries of the OS where there is a parent-child relationship between image layers"
+    },
+    {
+     "term": "containerization",
+     "definition": "packaging of a standardized unit of software that isolates an application enabling it to run independently of physical resources"
+    },
+    {
+     "term": "continuous delivery",
+     "definition": "automates the deployment stage"
+    },
+    {
+     "term": "continuous integration",
+     "definition": "automates the application compile, build, package, and testing process, enabling it to run independent of physical resources, which allows for a more consistent integration process"
+    },
+    {
+     "term": "continuous integration and continuous deployment (CI/CD)",
+     "definition": "set of DevOps operating principles that enable development teams to focus on rapid and frequent integrations of new code into the application in development as well as fast and frequent delivery or deployment of new iterations of the application"
+    },
+    {
+     "term": "DevOps",
+     "definition": "methodology that combines Agile software development and IT operations to deliver software faster and of higher quality"
+    },
+    {
+     "term": "disaster recovery",
+     "definition": "ability of the application to recover from rare but major incidents: nontransient, wide-scale failures, such as service disruption that affects an entire region"
+    },
+    {
+     "term": "Django",
+     "definition": "open-source web application framework"
+    },
+    {
+     "term": "Docker",
+     "definition": "open-source platform that creates, deploys, and manages containers using a common operating system; it isolates resources allowing multiple containers to use the same OS without contention"
+    },
+    {
+     "term": "Docker Compose",
+     "definition": "tool used for defining, via descriptor files, and managing applications that consist of multiple Docker containers"
+    },
+    {
+     "term": "Docker Engine",
+     "definition": "open-source containerization platform used to build Docker images and manage Docker containers"
+    },
+    {
+     "term": "enterprise service bus (ESB)",
+     "definition": "implements a bus-like communication system between interacting service providers and service consumers"
+    },
+    {
+     "term": "event-driven architecture",
+     "definition": "architecture where functions are invoked by an event"
+    },
+    {
+     "term": "Express.js",
+     "definition": "back-end Node web application framework used to implement RESTFul APIs"
+    },
+    {
+     "term": "Function as a Service (FaaS)",
+     "definition": "compute platform for serverless where developers can run functions that are single units of deployment of the code, which is run by events"
+    },
+    {
+     "term": "GitHub",
+     "definition": "cloud-based developer platform used for software development, collaboration, and security"
+    },
+    {
+     "term": "GitLab",
+     "definition": "cloud-based DevOps platform used to monitor, test, and deploy application code"
+    },
+    {
+     "term": "high availability",
+     "definition": "ability for an application to continue running in a healthy state without significant downtime"
+    },
+    {
+     "term": "high-performance computing (HPC)",
+     "definition": "when a workload is compute- and memory-intensive"
+    },
+    {
+     "term": "Homebrew",
+     "definition": "open-source package management system used to install and manage packages on MacOS and Linux operating systems"
+    },
+    {
+     "term": "hybrid cloud",
+     "definition": "combines private and public clouds, and bare metal or virtual environments"
+    },
+    {
+     "term": "Infrastructure as a Service (IaaS)",
+     "definition": "on-demand access to a cloud-hosted computing infrastructure that includes servers, storage, and network resources"
+    },
+    {
+     "term": "integrated development environment (IDE)",
+     "definition": "software application that provides developers access to resources (e.g., source code editor, build automation tools, debuggers) to design, develop, debug, and test programs"
+    },
+    {
+     "term": "Kuard (Kubernetes Up and Running Demo)",
+     "definition": "basic dashboard highlighting exposed application metrics"
+    },
+    {
+     "term": "Kubectl",
+     "definition": "Kubernetes command-line tool that is used to manage Kubernetes clusters"
+    },
+    {
+     "term": "kubelet",
+     "definition": "responsible for scheduling and making sure applications deployed within the worker nodes are running properly"
+    },
+    {
+     "term": "Kubernetes",
+     "definition": "open-source orchestration platform used for automating deployment, scaling, and management of container-based workloads"
+    },
+    {
+     "term": "monolith",
+     "definition": "application that conforms to a monolithic architecture"
+    },
+    {
+     "term": "monolithic architecture",
+     "definition": "not designed to leverage an orchestration platform and requires the use of load balancers"
+    },
+    {
+     "term": "Next.js",
+     "definition": "open-source React framework used to create full-stack web applications"
+    },
+    {
+     "term": "object-relational mapping (ORM)",
+     "definition": "technique to convert a data object in the Express.js code to a table in the PostgreSQL relational database"
+    },
+    {
+     "term": "Octant",
+     "definition": "open-source web interface for Kubernetes that is used to inspect Kubernetes clusters and applications deployed in them"
+    },
+    {
+     "term": "orchestration platform",
+     "definition": "helps schedule microservices and containers, and optimizes the use of the computing resource"
+    },
+    {
+     "term": "Platform as a Service (PaaS)",
+     "definition": "on-demand access to a cloud-hosted platform for developing, running, and managing applications by prepackaging middleware, language runtimes, and tools as containers"
+    },
+    {
+     "term": "pod",
+     "definition": "small, logical unit that runs a container in a worker node in the Kubernetes cluster"
+    },
+    {
+     "term": "Prisma",
+     "definition": "Node ORM used to map data objects to tables in a relational database"
+    },
+    {
+     "term": "private cloud",
+     "definition": "cloud deployment model where resources are dedicated to one customer such as a single organization for internal use where cloud resources are accessed and managed by an organization"
+    },
+    {
+     "term": "public cloud",
+     "definition": "cloud deployment model where resources are remotely accessible by anyone offered through subscriptions or on-demand pricing plans"
+    },
+    {
+     "term": "remote procedure call (RPC)",
+     "definition": "request-response protocol used by one program to request services from other programs over a network in a distributed computing environment"
+    },
+    {
+     "term": "representational state transfer (REST)",
+     "definition": "architectural style for providing standards between resources so they can communicate with each other over the Web"
+    },
+    {
+     "term": "resiliency",
+     "definition": "ability of a system to recover from failures and continue to function"
+    },
+    {
+     "term": "resource group",
+     "definition": "container that holds related resources used in a cloud solution"
+    },
+    {
+     "term": "Sequelize",
+     "definition": "used as an ORM to convert data objects in the Express.js code to data records in the inventory table the database"
+    },
+    {
+     "term": "serverless computing",
+     "definition": "cloud-native development model where developers can build and run applications but are not responsible for provisioning, maintaining, and scaling the server infrastructure as this is outsourced to the cloud service provider (CSP)"
+    },
+    {
+     "term": "service-oriented architecture (SOA)",
+     "definition": "requires that conforming applications be structured as discrete, reusable, and interoperable services that communicate through an enterprise service bus (ESB)"
+    },
+    {
+     "term": "Software as a Service (SaaS)",
+     "definition": "cloud-hosted, ready-to-use software or application that end users access with a client (e.g., web browser, desktop client, mobile app) via a subscription model"
+    },
+    {
+     "term": "Tanzu",
+     "definition": "modular, application platform that provides a rich set of developer tools and a pre-paved path to production to build and deploy applications quickly and securely on any compliant public cloud or on-premises Kubernetes cluster"
+    },
+    {
+     "term": "Terraform",
+     "definition": "open-source infrastructure as code tool used to build, update, and version cloud and on-premises resources"
+    },
+    {
+     "term": "unikernel",
+     "definition": "single-purpose machine image that is compile-time specialized into a dedicated stand-alone kernel with only the libraries needed to run the application"
+    },
+    {
+     "term": "virtual machine (VM)",
+     "definition": "virtualization of a computer system"
+    },
+    {
+     "term": "web service",
+     "definition": "unit of software that is available as a resource over the Internet"
+    },
+    {
+     "term": "workload",
+     "definition": "application being run on Kubernetes"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Hybrid Multicloud Digital Solutions Development",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "3-D printing",
+     "definition": "(also: additive manufacturing) process of designing static objects in three dimensions through additive processes in which successive layers of material are laid down under computer control"
+    },
+    {
+     "term": "4-D printing",
+     "definition": "provides the capability of programming the fundamental materials used in 3-D printing by creating objects that can change their form or function after fabrication"
+    },
+    {
+     "term": "accessibility",
+     "definition": "addresses discriminatory aspects related to equivalent user experience for people with disabilities"
+    },
+    {
+     "term": "artificial human",
+     "definition": "machine with biological parts added"
+    },
+    {
+     "term": "augmented reality (AR)",
+     "definition": "interactive experience that supplements the real world with virtual (computer-generated) objects that appear to coexist in the same space as the real world"
+    },
+    {
+     "term": "base container image",
+     "definition": "foundational layer of a container provided by the cloud provider to build an application"
+    },
+    {
+     "term": "biomimetic robotics",
+     "definition": "focused on the design of robots that leverage principles that are common in nature such as what can be learned from the evolution and development of intelligence in animals and humans"
+    },
+    {
+     "term": "block storage",
+     "definition": "manages data as blocks or physical range of storage in a physical device such as a hard disk drive (HDD) or Non-Volatile Memory Express (NVMe)"
+    },
+    {
+     "term": "blockchain network",
+     "definition": "peer-to-peer network that allows people and organizations who may not know one another to trust and independently verify the records of financial and other transactions"
+    },
+    {
+     "term": "bring your own cloud (BYOC) solution",
+     "definition": "structure in which organizations allow employees or users to freely decide on the cloud vendor that best suits their tasks rather than standardizing a single specific provider"
+    },
+    {
+     "term": "cognitive robotics",
+     "definition": "field of creating robots that can think, perceive, learn, remember, reason, and interact"
+    },
+    {
+     "term": "compute service",
+     "definition": "infrastructure component that enables users to obtain access to a private computing environment"
+    },
+    {
+     "term": "container management services",
+     "definition": "way to encapsulate an application with any operating system’s library that is required for an application to operate"
+    },
+    {
+     "term": "container registry (CR)",
+     "definition": "registry where users can control each container image they deploy into the cloud environment"
+    },
+    {
+     "term": "cyborg",
+     "definition": "biological human with parts replaced with machinery"
+    },
+    {
+     "term": "deep machine learning",
+     "definition": "type of machine learning that has many neuron layers"
+    },
+    {
+     "term": "extended reality (XR; also: mixed reality [MR])",
+     "definition": "reality service technology that involves both real and virtual environments"
+    },
+    {
+     "term": "file storage",
+     "definition": "storage service that manages data as files"
+    },
+    {
+     "term": "inclusion",
+     "definition": "ensures that diverse communities can make use of solutions regardless of their location, culture, and other differentiating traits, habits, or interests"
+    },
+    {
+     "term": "intelligent autonomous networked supersystems (IANS)",
+     "definition": "intelligent chains of autonomous machines that work together as a system to make decisions and take actions"
+    },
+    {
+     "term": "logging and monitoring management",
+     "definition": "common web and mobile cloud component that allows developers to centralize all logging data and provide a comprehensive view of all events happening with an application at any moment"
+    },
+    {
+     "term": "mashup",
+     "definition": "web-based application that combines features from two or more sources to present a new service"
+    },
+    {
+     "term": "mixed reality (MR; also: extended reality [XR])",
+     "definition": "reality service technology that involves both real and virtual environments"
+    },
+    {
+     "term": "mobile robot",
+     "definition": "robot that can navigate from one position to another"
+    },
+    {
+     "term": "multicloud solution",
+     "definition": "mesh of several different computing environments to form a flexible working environment"
+    },
+    {
+     "term": "nanotechnology",
+     "definition": "focuses on matter at the molecular level to create structures and devices that are about 1 to 100 nm in size with fundamentally new organization, properties, and performance"
+    },
+    {
+     "term": "neuroinformatics",
+     "definition": "study of how to build a computer that can mimic basic human brain functions"
+    },
+    {
+     "term": "neuromorphic computing",
+     "definition": "relies on a hardware architecture that models how the human brain uses neurons"
+    },
+    {
+     "term": "NoSQL database",
+     "definition": "database management service in which the relationship between data is not strictly managed, often under key/value pair"
+    },
+    {
+     "term": "object storage",
+     "definition": "(also: blob storage) manages data as blobs, with each blob representing any data format"
+    },
+    {
+     "term": "quantum computer",
+     "definition": "machine that performs calculations based on the laws and principles of quantum mechanics"
+    },
+    {
+     "term": "relational database service (RDS)",
+     "definition": "database management service in which the relationship between data is strictly managed, often under a predefined data schema; most common type of database and includes Oracle DB, MySQL, and PostgreSQL"
+    },
+    {
+     "term": "robot manipulator",
+     "definition": "physical tool that operates at a fixed location to catch and move items"
+    },
+    {
+     "term": "robotics",
+     "definition": "science that focuses on the design, development, operation, and use of robots along with the computers that facilitate their control, monitor their sensing abilities, and process related information"
+    },
+    {
+     "term": "secret and configuration management",
+     "definition": "stores and manages sensitive information securely, while allowing the application to be scaled and deployed on different environments on the cloud."
+    },
+    {
+     "term": "shallow machine learning",
+     "definition": "type of machine learning that has few layers of neurons"
+    },
+    {
+     "term": "software development kit (SDK)",
+     "definition": "used to access storage needed to read, write, and store data"
+    },
+    {
+     "term": "spot/not urgent compute service",
+     "definition": "enables the user to get a task done, but keeps costs low by allowing the cloud provider to run the task without urgency when the time is convenient and cost-effective"
+    },
+    {
+     "term": "storage access point",
+     "definition": "critical component in cloud architecture that ensures latency to enable users to consume data"
+    },
+    {
+     "term": "storage service",
+     "definition": "base infrastructure components that a cloud provider would provide that allow the user and the application to read, write, and access storage"
+    },
+    {
+     "term": "telecommand",
+     "definition": "category of IoT network traffic that sends commands across a network to control devices or sensors"
+    },
+    {
+     "term": "telemetry",
+     "definition": "category of IoT network traffic that aggregates data generated by sensors and devices and sends it to a server"
+    },
+    {
+     "term": "virtual compute service",
+     "definition": "enables the user to request an environment to do tasks and then shut it down to release the resource back to the cloud provider"
+    },
+    {
+     "term": "virtual functional and serverless compute service",
+     "definition": "application that runs in the compute environment, is executed as the function, and is then shut down when the task is completed"
+    },
+    {
+     "term": "virtual reality (VR)",
+     "definition": "simulated experience that immerses a user in a computer-generated, interactive, 3-D environment"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Cyber Resources Qualities and Cyber Computing Governance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "access control",
+     "definition": "process of regulating the people and devices that can use a computer system’s resources"
+    },
+    {
+     "term": "adaptability",
+     "definition": "ability to change or modify the current system to meet the needs of a different industry requirement"
+    },
+    {
+     "term": "advanced persistent threat (APT)",
+     "definition": "intruder or group of intruders infiltrate a system and remain undetected while leaving the networks and systems intact, allowing the intruder to spy on business activity and steal sensitive data while remaining undetected"
+    },
+    {
+     "term": "affordability",
+     "definition": "ability to create a system that is cost-efficient, not only monetarily but also with resource usage"
+    },
+    {
+     "term": "anonymity",
+     "definition": "being able to interact on the Internet, even publicly, while concealing your identity"
+    },
+    {
+     "term": "application security",
+     "definition": "provides processes that help protect applications operating on-premises and in the cloud"
+    },
+    {
+     "term": "autonomous system",
+     "definition": "system that can operate with limited human control"
+    },
+    {
+     "term": "composability",
+     "definition": "ability to incorporate services within applications"
+    },
+    {
+     "term": "container",
+     "definition": "lightweight package that bundles together applications to form a solution to specific problems"
+    },
+    {
+     "term": "critical infrastructure",
+     "definition": "network of utilities, roadways, railroads, and buildings necessary to support our transportation, commerce, and other systems vital to sustain daily life"
+    },
+    {
+     "term": "cyber economics",
+     "definition": "sectors of the economy driven by digital information and the need for cybersecurity"
+    },
+    {
+     "term": "cybersecurity",
+     "definition": "policies, procedures, technology, and other tools, including people on which organizations rely to protect their computer systems and information systems environments from digital threats"
+    },
+    {
+     "term": "cybersecurity assurance",
+     "definition": "confidence that every effort is made to protect IT solutions against undesirable use"
+    },
+    {
+     "term": "data security platform",
+     "definition": "automates the proactive protection of information via monitoring and detecting data vulnerabilities and risks across multiple environments, including hybrid and multicloud platforms"
+    },
+    {
+     "term": "distributed denial-of-service (DDoS) attack",
+     "definition": "overloading a server with traffic in an attempt to crash a server, website, or network; usually occurs from multiple coordinated systems"
+    },
+    {
+     "term": "evolvability",
+     "definition": "ability to adapt the system to new standards and practices"
+    },
+    {
+     "term": "extensibility",
+     "definition": "ability to modify the system to include new requirements or remove old requirements that are no longer needed"
+    },
+    {
+     "term": "identity and access management (IAM)",
+     "definition": "roles and access privileges for each user, as well as the conditions under which they are granted or denied their privileges"
+    },
+    {
+     "term": "identity theft",
+     "definition": "illegal possession and use of an individual’s PII"
+    },
+    {
+     "term": "ilities",
+     "definition": "“abilities” of architectural properties"
+    },
+    {
+     "term": "industrial espionage",
+     "definition": "process of spying on an organization to steal trade secrets"
+    },
+    {
+     "term": "information security",
+     "definition": "protecting the data, digital files, and other information maintained in a system"
+    },
+    {
+     "term": "infrastructure security",
+     "definition": "practices for protecting the computer systems, networks, and other assets that society relies upon for national security, economic health, and/or public safety"
+    },
+    {
+     "term": "insider threat",
+     "definition": "threat posed by current or former employees, partners, or contractors who misuse their access; can also include vulnerabilities intentionally created by programmers as malware"
+    },
+    {
+     "term": "interoperability",
+     "definition": "ability for two or more computers or processes to work together"
+    },
+    {
+     "term": "malware",
+     "definition": "malicious software variants—such as viruses, worms, Trojans, spyware, and botnets—that provide unauthorized access or cause damage to a computer"
+    },
+    {
+     "term": "man-in-the-middle",
+     "definition": "eavesdropping attack that allows cybercriminals to intercept communications between two parties in order to steal data, often on unsecured Wi-Fi networks"
+    },
+    {
+     "term": "nanotechnology",
+     "definition": "studies and manipulates atoms and molecules to support advancements in energy, medicine, and other fields"
+    },
+    {
+     "term": "network security",
+     "definition": "security measures for protecting a computer network from intruders, including both wired and wireless (Wi-Fi) connections"
+    },
+    {
+     "term": "nomadicity",
+     "definition": "ability to work in a self-contained environment or the ability to move the system from location to location, when system location is a requirement"
+    },
+    {
+     "term": "non-repudiation",
+     "definition": "proof of the origin, authenticity, and integrity of data"
+    },
+    {
+     "term": "Open Web Application Security Project (OWASP)",
+     "definition": "launched in 2001 with the purpose of securing web applications"
+    },
+    {
+     "term": "password",
+     "definition": "secret string of characters used to gain entry into a system"
+    },
+    {
+     "term": "phishing",
+     "definition": "form of social engineering that tricks users into providing personal information through fake emails or text messages posing as legitimate companies"
+    },
+    {
+     "term": "privacy",
+     "definition": "process of keeping your actions online concealed from the public, such as messages intended only for certain individuals"
+    },
+    {
+     "term": "ransomware",
+     "definition": "malware that encrypts data and demands a ransom to unlock or prevent data exposure"
+    },
+    {
+     "term": "reliability",
+     "definition": "ability of the system to perform as needed and to specification"
+    },
+    {
+     "term": "responsible computing",
+     "definition": "systemic approach addressing current and future challenges in computing, including sustainability, ethics, and professionalism"
+    },
+    {
+     "term": "scalability",
+     "definition": "ability to enhance or retract system requirements for the number of users involved in the system"
+    },
+    {
+     "term": "security information and event management (SIEM)",
+     "definition": "practice that focuses proactively on the automated detection and remediation of suspicious user activities based on the analysis of security events"
+    },
+    {
+     "term": "software security",
+     "definition": "manner through which software safeguards system resources, including data, to provide access to only authorized users"
+    },
+    {
+     "term": "supersociety",
+     "definition": "environment that is technologically rich"
+    },
+    {
+     "term": "survivability",
+     "definition": "ability to survive an attack or disruption of service within a system"
+    },
+    {
+     "term": "tailorability",
+     "definition": "ability to customize the system for the needs of the users or industry"
+    },
+    {
+     "term": "Technical Reference Model (TRM)",
+     "definition": "framework that details the technologies and standards used to develop a system and deliver services"
+    },
+    {
+     "term": "understandability",
+     "definition": "(also: learning curve) ability of the system to be used"
+    },
+    {
+     "term": "virtual local area networks (VLANs)",
+     "definition": "virtual local area networks that connect devices and nodes from various LANs"
+    },
+    {
+     "term": "walled garden approach",
+     "definition": "limits openness and prevents users from having access to a platform; conflicts with the intentions of the Open Web Platform"
+    },
+    {
+     "term": "zero-knowledge proof (ZKP)",
+     "definition": "cryptographic system that functions as a useful tool to protect privacy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2764 @@
+{
+ "slug": "lifespan-development",
+ "title": "Lifespan Development",
+ "authors": [
+  "Diana Riser",
+  "Rose Spielman",
+  "David Biek",
+  "Alisa Beyer",
+  "Bakhtawar Bhadha",
+  "Ellen Cotter",
+  "Kathleen Hughes",
+  "Deepti Karkhanis",
+  "Kris Kimbler",
+  "Julie Lazzara",
+  "Rebecca McDonald",
+  "Ronald Mossler",
+  "Paula Mullineaux",
+  "Amy Osmon",
+  "Jason Spiegelman",
+  "Erik Uliasz",
+  "John Woodman"
+ ],
+ "subject": "social-sciences",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
+ "attribution": "Lifespan Development by Diana Riser, Rose Spielman, David Biek, Alisa Beyer, Bakhtawar Bhadha, Ellen Cotter, Kathleen Hughes, Deepti Karkhanis, Kris Kimbler, Julie Lazzara, Rebecca McDonald, Ronald Mossler, Paula Mullineaux, Amy Osmon, Jason Spiegelman, Erik Uliasz, John Woodman, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Lifespan Psychology and Developmental Theories",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "application",
+     "definition": "process of translating evidence-based research and ideas into practical solutions to influence and improve human life"
+    },
+    {
+     "term": "child study movement",
+     "definition": "social and historical consensus that combined several interests to focus the scientific community’s interest on child development"
+    },
+    {
+     "term": "human development",
+     "definition": "scientific perspective that incorporates a multidisciplinary approach to understanding the development process"
+    },
+    {
+     "term": "lifespan development",
+     "definition": "scientific study of growth, change and stability in humans from conception until death"
+    },
+    {
+     "term": "maturation",
+     "definition": "growth and change in an individual based on underlying biological processes"
+    },
+    {
+     "term": "psychology",
+     "definition": "scientific study of the mind and all the behavior it produces"
+    },
+    {
+     "term": "stability",
+     "definition": "state in which characteristics and abilities remain the same or function similarly across broad portions of the lifespan"
+    },
+    {
+     "term": "continuous development",
+     "definition": "gradual day-by-day or week-over-week progression of change"
+    },
+    {
+     "term": "critical period",
+     "definition": "developmental age range in which certain experiences are required for the development of a psychological or physical ability"
+    },
+    {
+     "term": "discontinuous development",
+     "definition": "changes in kind, form or degree that do not directly follow from what came before"
+    },
+    {
+     "term": "epigenetics",
+     "definition": "process by which environmental influences can modify an individual’s genetic expression"
+    },
+    {
+     "term": "gene-environment correlation",
+     "definition": "the complex interplay between our genes and the environments we experience in contributing to development"
+    },
+    {
+     "term": "heritability estimate",
+     "definition": "extent to which a genetic component explains difference"
+    },
+    {
+     "term": "nature and nurture",
+     "definition": "psychologists’ way of recognizing that most development has both genetic (nature) and environmental (nurture) sources of influence"
+    },
+    {
+     "term": "normative",
+     "definition": "identification of typical or expected developments across the lifespan"
+    },
+    {
+     "term": "reaction range",
+     "definition": "idea that for many of our characteristics, our genes likely set parameters such as minimal and maximum levels of particular traits, behaviors or abilities, as well as how sensitive the development of these are to environmental forces"
+    },
+    {
+     "term": "regression",
+     "definition": "process of moving backward to an early stage or lower capability"
+    },
+    {
+     "term": "representative sample",
+     "definition": "sample of participants that accurately reflects, or represents, the group of people we are making conclusions about"
+    },
+    {
+     "term": "resilience",
+     "definition": "an individual’s capacity for and “process of adapting well in the face of adversity, trauma, tragedy, threats or even significant sources of stress” (APA, 2014)"
+    },
+    {
+     "term": "sensitive period",
+     "definition": "age range when the development of a characteristic is particularly open to inputs and influences from the environment"
+    },
+    {
+     "term": "stage theory",
+     "definition": "explanation for brief periods of rapid development following longer stretches of stability"
+    },
+    {
+     "term": "associative learning",
+     "definition": "learning process in which the repeated presentation of two stimuli results in the linking of the two stimuli, making the meanings synonymous"
+    },
+    {
+     "term": "attachment",
+     "definition": "enduring, emotionally significant bond that forms between two individuals, often in a caregiving context"
+    },
+    {
+     "term": "behavioral genetics",
+     "definition": "field of inquiry most directly concerned with exploring the intersection between nature and nurture, with an aim toward determining the degree to which behavior and development are driven by genetic influences"
+    },
+    {
+     "term": "behaviorist perspective",
+     "definition": "perspective, also known as learning theory, that focuses on the role the environment plays in influencing behavior and behavioral change."
+    },
+    {
+     "term": "classical conditioning",
+     "definition": "learning process whereby a previously neutral or meaningless stimulus, via accidental or intentional pairing with a natural stimulus takes on the same meaning for the learner as the natural stimulus"
+    },
+    {
+     "term": "conditioned stimulus",
+     "definition": "previously neutral or meaningless stimulus (an environmental trigger)"
+    },
+    {
+     "term": "ethology",
+     "definition": "study of animal behavior"
+    },
+    {
+     "term": "evolutionary psychology",
+     "definition": "looks to the theory of natural selection to explain the emergence, development and persistence of various psychological characteristics in humans"
+    },
+    {
+     "term": "kinship study",
+     "definition": "method of studying naturally-occurring variation in genetic similarities of individuals and comparing that information with what we know about the degree of similarity or dissimilarity in the environments of these same individuals"
+    },
+    {
+     "term": "observational learning",
+     "definition": "set of principles that outline the way in which learning can occur through the social act of observing others who are themselves undergoing learning"
+    },
+    {
+     "term": "operant conditioning",
+     "definition": "learning process whereby feedback from the environment shapes an individual’s behavior"
+    },
+    {
+     "term": "private speech",
+     "definition": "self-talk, in particular to guide progress on a difficult task"
+    },
+    {
+     "term": "psychosocial crisis",
+     "definition": "age-based developmental challenge posed by society"
+    },
+    {
+     "term": "psychosocial theory of development",
+     "definition": "theory that views human development occurring in stepwise fashion as a result of resolving age-graded challenges posed by the social environment"
+    },
+    {
+     "term": "punishment",
+     "definition": "process of applying a consequence that has as its effect the decreased frequency of that behavior"
+    },
+    {
+     "term": "reinforcement",
+     "definition": "process of applying a consequence that has as its effect the increased frequency of that behavior"
+    },
+    {
+     "term": "scaffolding",
+     "definition": "helping learners achieve beyond their current level, with a gradual withdrawing of such support"
+    },
+    {
+     "term": "shaping",
+     "definition": "learning process where successive approximations of a desired target behavior are reinforced thereby producing progressively more complex behavior"
+    },
+    {
+     "term": "sociocultural theory of cognitive development",
+     "definition": "view of cognitive development that emphasizes the embeddedness of the development of thinking abilities within the social and cultural context of the individual"
+    },
+    {
+     "term": "stage theory of cognitive development",
+     "definition": "theory that children’s thinking skills change in distinct steps or stages as they grow, with each stage building on the previous one"
+    },
+    {
+     "term": "twin study",
+     "definition": "type of kinship study in which the correspondence between the genetic relatedness of twins specifically (both identical and fraternal) and resulting psychological characteristics are examined"
+    },
+    {
+     "term": "unconditioned stimulus",
+     "definition": "environmental trigger that has inherent meaning that does not have to be learned"
+    },
+    {
+     "term": "zone of proximal development (ZPD)",
+     "definition": "notion that there are concepts and ideas just beyond our current abilities that we are ready to learn and master, if only we had a little help, often in the form of others"
+    },
+    {
+     "term": "chronosystem",
+     "definition": "idea that all other contexts within the ecological systems model are moving and changing through historical time"
+    },
+    {
+     "term": "cohort effect",
+     "definition": "idea that people live, interact and develop within a similar time period"
+    },
+    {
+     "term": "culture",
+     "definition": "set of adaptations to the physical and social world that have shared meaning for a group and are transmitted across generations"
+    },
+    {
+     "term": "ecological systems model",
+     "definition": "proposes that a person’s development is shaped by different layers of their environment, from their immediate family and friends to their broader culture and society"
+    },
+    {
+     "term": "ethnicity",
+     "definition": "one’s cultural and/or national heritage"
+    },
+    {
+     "term": "ethnoracial",
+     "definition": "term combining the elements of race and ethnicity"
+    },
+    {
+     "term": "exosystem",
+     "definition": "social and physical settings (contexts) in the ecological systems model that indirectly impact the developing individual and are even further removed from the immediate experience or even knowledge of the individual"
+    },
+    {
+     "term": "gender",
+     "definition": "ideas society has about the roles, attitudes and behaviors associated with one’s sex assignment"
+    },
+    {
+     "term": "gender identity",
+     "definition": "an individual’s psychological sense of their gender, including ideas about masculinity, femininity, non-binary and other dimensions"
+    },
+    {
+     "term": "generalizability",
+     "definition": "the extent to which findings from a specific study or context can be applied to other populations or settings"
+    },
+    {
+     "term": "macrosystem",
+     "definition": "set of contexts in the ecological systems model that contain all the beliefs and ideologies of one’s culture"
+    },
+    {
+     "term": "mesosystem",
+     "definition": "interactions in the ecological systems model between the microsystem contexts that do not directly involve the developing individual"
+    },
+    {
+     "term": "microsystem",
+     "definition": "distinct contexts (environmental settings) in the ecological systems model wherein individual development occurs via direct interaction"
+    },
+    {
+     "term": "race",
+     "definition": "socially constructed concept that is a highly variable mix of physical characteristics, heritage, culture of origin, and self and other identification"
+    },
+    {
+     "term": "religion",
+     "definition": "formal system of beliefs, values, and practices organized around the worship of a higher being or power"
+    },
+    {
+     "term": "religiosity",
+     "definition": "religious behaviors, such as praying, giving money to a place of worship or religious organization, and being active within a religious community"
+    },
+    {
+     "term": "sex",
+     "definition": "one’s assignment as male, female, or intersex based on one’s biological anatomy and physiology"
+    },
+    {
+     "term": "sexual orientation",
+     "definition": "includes sexual identity, sexual behavior, and sexual attraction, or to whom someone is sexually attracted"
+    },
+    {
+     "term": "society",
+     "definition": "recognized group of people who live within a formal system of rules and institutions"
+    },
+    {
+     "term": "socioeconomic status (SES)",
+     "definition": "measure of one’s position in society and level of access to resources"
+    },
+    {
+     "term": "spirituality",
+     "definition": "individual’s personal search for the sacred"
+    },
+    {
+     "term": "attrition",
+     "definition": "gradual loss or dropout of participants from your original pool"
+    },
+    {
+     "term": "case study",
+     "definition": "investigation where a great amount of detail is gathered about one or more individuals of interest with the aim of gaining a thorough understanding of each person"
+    },
+    {
+     "term": "correlation",
+     "definition": "statistical technique used to determine degree of relation or association among two or more variables"
+    },
+    {
+     "term": "cross-sectional design",
+     "definition": "type of developmental research where groups of participants composed of different ages are studied at a single point in time"
+    },
+    {
+     "term": "cross-sequential design",
+     "definition": "type of developmental research that combines the benefits of both cross-sectional and longitudinal designs"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "resulting outcome behavior that is measured in an experiment; depends on another variable"
+    },
+    {
+     "term": "experimental method",
+     "definition": "research design used to determine cause-and-effect relationships including specific design requirements"
+    },
+    {
+     "term": "external validity",
+     "definition": "degree to which an experiment’s results and reality match"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "testable prediction about how the world will behave if our idea is correct; often worded as an if-then statement"
+    },
+    {
+     "term": "independent variable",
+     "definition": "variable that is altered in an experiment and is expected or implied to be the cause of or influence some outcome behavior"
+    },
+    {
+     "term": "informed consent",
+     "definition": "process whereby study participants are fully informed of the purpose of the study, what will be required of their participation, potential risks, including any harms, and what the benefits to science and themselves are anticipated to be"
+    },
+    {
+     "term": "longitudinal design",
+     "definition": "type of developmental research where a group of participants are followed over a period of time, and reassessed at various points"
+    },
+    {
+     "term": "naturalistic observation",
+     "definition": "observation of research participants in real-life settings"
+    },
+    {
+     "term": "quasi-experimental design",
+     "definition": "research method that seeks to determine the relationship between independent and dependent variables by studying conditions as they arise through the natural course of life"
+    },
+    {
+     "term": "random assignment",
+     "definition": "process whereby each participant has an equal chance of being placed in each condition"
+    },
+    {
+     "term": "reliability",
+     "definition": "consistency and reproducibility of a given result"
+    },
+    {
+     "term": "structured observation",
+     "definition": "type of observation where people are observed while engaging in set, specific tasks"
+    },
+    {
+     "term": "theory",
+     "definition": "well-developed set of ideas that propose an explanation for observed phenomena"
+    },
+    {
+     "term": "third variable problem",
+     "definition": "idea that another variable, one you did not measure, is what is actually independently influencing the two variables you did study"
+    },
+    {
+     "term": "validity",
+     "definition": "accuracy of a given result in measuring what it is designed to measure"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Genetic, Prenatal, and Perinatal Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "active genotype-environment correlation",
+     "definition": "event in which individuals select particular environments or experiences based on their genotype"
+    },
+    {
+     "term": "allele",
+     "definition": "variant of a gene"
+    },
+    {
+     "term": "autosome",
+     "definition": "chromosome in the nucleus that is not a sex chromosome"
+    },
+    {
+     "term": "behavioral genetics",
+     "definition": "interdisciplinary field that focuses on the study of heredity-behavior relationships"
+    },
+    {
+     "term": "chromosomal disorder",
+     "definition": "condition that occurs with an incorrect number of chromosomes or results from structural abnormalities of the chromosome"
+    },
+    {
+     "term": "chromosome",
+     "definition": "strand of the DNA sequence in the nucleus of an individual’s cells that carries genes transmitting hereditary information"
+    },
+    {
+     "term": "codominant trait",
+     "definition": "characteristic observed when two different alleles are expressed at the same time"
+    },
+    {
+     "term": "DNA (also, deoxyribonucleic acid)",
+     "definition": "molecule that contains an individual’s genetic information"
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "process whereby methyl groups are added to or removed from DNA, potentially causing changes in gene expression"
+    },
+    {
+     "term": "dominant trait",
+     "definition": "characteristic observed when only one copy of the allele is needed to express a phenotype"
+    },
+    {
+     "term": "evocative (or reactive) genotype-environment correlation",
+     "definition": "event in which an individual’s genetically influenced traits elicit an environmental response"
+    },
+    {
+     "term": "gamete",
+     "definition": "sex cell, the ovum or sperm, that carries twenty-three chromosomes"
+    },
+    {
+     "term": "gene",
+     "definition": "hereditary unit composed of a specific DNA sequence that occupies a specific location along a chromosome in an individual"
+    },
+    {
+     "term": "genotype × environment interaction",
+     "definition": "event that occurs when the expression of a genotype depends on the environment"
+    },
+    {
+     "term": "genome",
+     "definition": "complete sequence of an organism’s DNA"
+    },
+    {
+     "term": "genotype",
+     "definition": "individual’s particular genetic composition of alleles at specific locations"
+    },
+    {
+     "term": "heterozygous",
+     "definition": "trait in which an individual receives different alleles from each biological parent for a given trait"
+    },
+    {
+     "term": "homozygous",
+     "definition": "trait in which an individual receives identical alleles from each biological parent for a given trait"
+    },
+    {
+     "term": "incomplete dominance",
+     "definition": "form of genetic expression in which both inherited alleles are partially expressed"
+    },
+    {
+     "term": "meiosis",
+     "definition": "type of cell division that occurs during gamete production and results in their containing only one member of each chromosome pair"
+    },
+    {
+     "term": "mitosis",
+     "definition": "type of cell division in which a cell duplicates itself and its DNA"
+    },
+    {
+     "term": "multifactorial inheritance",
+     "definition": "phenotype resulting from multiple genetic and environmental factors"
+    },
+    {
+     "term": "passive genotype-environment correlation",
+     "definition": "event that occurs when parents provide offspring with both genes and environment"
+    },
+    {
+     "term": "phenotype",
+     "definition": "observable expression of someone’s genome"
+    },
+    {
+     "term": "pleiotropy",
+     "definition": "most common form of genetic expression in which one gene influences multiple traits"
+    },
+    {
+     "term": "polygenic trait",
+     "definition": "trait influenced by several genes"
+    },
+    {
+     "term": "recessive trait",
+     "definition": "trait that requires two identical alleles to be expressed"
+    },
+    {
+     "term": "single-gene disorder",
+     "definition": "condition caused by variation in a single gene"
+    },
+    {
+     "term": "conception",
+     "definition": "union of sperm and ovum (egg)"
+    },
+    {
+     "term": "contraception",
+     "definition": "method used to reduce chances of conception"
+    },
+    {
+     "term": "fallopian tube",
+     "definition": "part of the female reproductive system where egg is released and through which it travels to reach the uterus"
+    },
+    {
+     "term": "hormone",
+     "definition": "chemical released by glands that controls and regulates bodily functions"
+    },
+    {
+     "term": "in vitro fertilization (IVF)",
+     "definition": "form of assisted reproductive technology (ART) in which a fertilized egg is transferred into a uterus for implantation"
+    },
+    {
+     "term": "infertility",
+     "definition": "inability to successfully conceive after one year of trying"
+    },
+    {
+     "term": "ovary",
+     "definition": "part of the female reproductive system that releases eggs (ova)"
+    },
+    {
+     "term": "testes",
+     "definition": "parts of the male reproductive system that help create and sustain sperm"
+    },
+    {
+     "term": "urethra",
+     "definition": "part of the human reproductive system that, in males, transports and releases sperm"
+    },
+    {
+     "term": "uterus",
+     "definition": "part of the female reproductive system where a fertilized egg implants to develop"
+    },
+    {
+     "term": "vagina",
+     "definition": "muscular canal that connects the uterus to the outside of the female body"
+    },
+    {
+     "term": "vas deferens",
+     "definition": "tube that transports sperm from the testes to the urethra"
+    },
+    {
+     "term": "vulva",
+     "definition": "external aspects of the female reproductive system including the labia, clitoris, and vaginal opening"
+    },
+    {
+     "term": "age of viability",
+     "definition": "age at which a fetus born prematurely (before the thirty-seventh week of pregnancy) may have a chance of survival outside the womb, usually with intensive medical intervention"
+    },
+    {
+     "term": "amniocentesis",
+     "definition": "test in which a needle is inserted through the mother’s abdomen to take a sample of the amniotic fluid and look for chromosomal disorders and some types of genetic defects"
+    },
+    {
+     "term": "blastocyst",
+     "definition": "small cluster of a few hundred cells formed shortly after conception"
+    },
+    {
+     "term": "cephalocaudal growth",
+     "definition": "growth that occurs from head to feet, allowing a fetus to grow longer"
+    },
+    {
+     "term": "chorionic villus sampling",
+     "definition": "prenatal test that uses a placental tissue sample to determine whether chromosomal or genetic disorders are present in the fetus"
+    },
+    {
+     "term": "congenital disorder",
+     "definition": "any abnormality present at birth"
+    },
+    {
+     "term": "dizygotic twins",
+     "definition": "(or fraternal) twins that occur when two ova are fertilized at the same time"
+    },
+    {
+     "term": "embryonic period",
+     "definition": "second developmental period of pregnancy, during which the blastocyst becomes an embryo and organogenesis begins"
+    },
+    {
+     "term": "fetal period",
+     "definition": "last developmental period of pregnancy, during which the fetus grows quickly"
+    },
+    {
+     "term": "germinal period",
+     "definition": "first developmental period of pregnancy, when conception occurs and the blastocyst travels through the fallopian tubes to the uterus"
+    },
+    {
+     "term": "implantation",
+     "definition": "process in which a blastocyst embeds within the uterus"
+    },
+    {
+     "term": "mass-to-specific growth",
+     "definition": "growth in which large movements and structures develop before smaller or more specified movements and structures"
+    },
+    {
+     "term": "monozygotic twins",
+     "definition": "(or identical) twins that occur when a zygote splits into two clusters of cells, creating two genetically identical zygotes"
+    },
+    {
+     "term": "organogenesis",
+     "definition": "the formation of organs during the embryonic period"
+    },
+    {
+     "term": "placenta",
+     "definition": "a temporary organ connecting the uterus to the umbilical cord that provides respiration and nourishment for the embryo in addition to eliminating metabolic wastes"
+    },
+    {
+     "term": "proximodistal growth",
+     "definition": "growth that occurs from the center of the body outward"
+    },
+    {
+     "term": "spontaneous abortion",
+     "definition": "(also, miscarriage) loss of a pregnancy during the first twenty weeks"
+    },
+    {
+     "term": "teratogen",
+     "definition": "disease, drug, or environmental agent that can harm an embryo or fetus physically or influence health or behavior after birth"
+    },
+    {
+     "term": "umbilical cord",
+     "definition": "a flexible tube connecting the embryo and the placenta"
+    },
+    {
+     "term": "zygote",
+     "definition": "single cell formed at conception and consisting of forty-six chromosomes, twenty-three from each parent"
+    },
+    {
+     "term": "Apgar test",
+     "definition": "test administered to a newborn one minute after delivery and again at five minutes after delivery to assess their condition after birth; detects major abnormalities"
+    },
+    {
+     "term": "cesarean birth",
+     "definition": "medical procedure in which a doctor makes an incision in a birth mother’s abdomen and uterus to deliver the fetus and placenta"
+    },
+    {
+     "term": "failure to thrive",
+     "definition": "situation in which a premature infant’s height and weight are below the third percentile"
+    },
+    {
+     "term": "low birth weight",
+     "definition": "birth weight less than 5 lb 8 oz"
+    },
+    {
+     "term": "natural childbirth",
+     "definition": "a childbirth method using nonpharmaceutical techniques to help minimize pain and the need for medical intervention for the birth mother"
+    },
+    {
+     "term": "neonatal behavioral assessment scale (NBAS)",
+     "definition": "test assessing a newborn’s neurological and physical health, typically given three to four days after birth"
+    },
+    {
+     "term": "oxytocin",
+     "definition": "hormone that helps initiate labor and plays a role in forming bonds with others"
+    },
+    {
+     "term": "preterm (premature/preemie) infant",
+     "definition": "any infant born before thirty-seven weeks’ gestation and weighing less than 5.5 lb"
+    },
+    {
+     "term": "attachment",
+     "definition": "the emotional connection a child feels toward their caregiver based on consistency and quality of care"
+    },
+    {
+     "term": "bonding",
+     "definition": "one-way relationship consisting of a caregiver’s emotional connection to the infant"
+    },
+    {
+     "term": "parental leave",
+     "definition": "policies that allow parents to take time off work, often paid, to care for a newborn for a period of time"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Physical and Cognitive Development in Infants and Toddlers (Birth to Age 3)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "biopsychosocial",
+     "definition": "change influenced by biological, psychological, and social factors"
+    },
+    {
+     "term": "co-sleeping",
+     "definition": "practice in which caregivers share a bed or a room with the infant or toddler"
+    },
+    {
+     "term": "electroencephalogram (EEG)",
+     "definition": "test that measures electrical activity in the brain"
+    },
+    {
+     "term": "frontal lobe",
+     "definition": "portion of the brain that controls thinking, planning, memory, and judgment"
+    },
+    {
+     "term": "gray matter",
+     "definition": "outer layer of the brain"
+    },
+    {
+     "term": "growth chart",
+     "definition": "chart used to identify typical weight, height, and head circumference for boys and girls"
+    },
+    {
+     "term": "infant mortality",
+     "definition": "death before the age of one year"
+    },
+    {
+     "term": "kwashiorkor",
+     "definition": "severe malnutrition, with a loss of appetite and swelling of the abdomen as the body breaks down organs as a source of protein"
+    },
+    {
+     "term": "lateralization",
+     "definition": "process in which different functions become localized to one side of the brain"
+    },
+    {
+     "term": "marasmus",
+     "definition": "starvation due to lack of calories and protein"
+    },
+    {
+     "term": "myelination",
+     "definition": "process by which the axon develops the myelin sheath"
+    },
+    {
+     "term": "neurogenesis",
+     "definition": "development of new neurons"
+    },
+    {
+     "term": "neuron",
+     "definition": "cell in the brain that sends messages"
+    },
+    {
+     "term": "NREM",
+     "definition": "non–rapid eye movement sleep, characterized by slowed heart rate and respiration"
+    },
+    {
+     "term": "occipital lobe",
+     "definition": "portion of the brain that processes visual information"
+    },
+    {
+     "term": "parietal lobe",
+     "definition": "portion of the brain that processes sensory information such as touch and spatial awareness"
+    },
+    {
+     "term": "plasticity",
+     "definition": "brain’s ability to change, physically and chemically, in response to environmental input and to compensate for injury"
+    },
+    {
+     "term": "prefrontal cortex",
+     "definition": "front of the frontal lobe that regulates emotions and is involved in planning and judgment"
+    },
+    {
+     "term": "reflex",
+     "definition": "involuntary movement in response to a stimulation"
+    },
+    {
+     "term": "REM",
+     "definition": "rapid eye movement sleep, sometimes called active sleep"
+    },
+    {
+     "term": "sudden infant death syndrome (SIDS)",
+     "definition": "death of a healthy infant that is sudden and unexpected and cannot be explained"
+    },
+    {
+     "term": "sudden unexpected infant death (SUID)",
+     "definition": "death from sudden infant death syndrome (SIDS), accidental suffocation or strangulation, or an unknown cause"
+    },
+    {
+     "term": "synapse",
+     "definition": "gap between neurons where neurotransmitters are released from the axon to the dendrite of the next neuron"
+    },
+    {
+     "term": "synaptic pruning",
+     "definition": "process by which unused connections of neurons die off"
+    },
+    {
+     "term": "synaptogenesis",
+     "definition": "process in which neurons connect with other, nearby neurons"
+    },
+    {
+     "term": "temporal lobe",
+     "definition": "portion of the brain associated with hearing and language"
+    },
+    {
+     "term": "undernutrition",
+     "definition": "intake of inadequate calories and/or nutrition"
+    },
+    {
+     "term": "white matter",
+     "definition": "brain matter composed of many bundles of axons that connect neurons to different regions with functional circuits/pathways"
+    },
+    {
+     "term": "dynamic systems theory",
+     "definition": "theory that developmental behaviors and milestones are the result of interactions between systems, including those within the individual"
+    },
+    {
+     "term": "fine motor skills",
+     "definition": "coordinated movements performed by small muscles to manipulate and control objects or perform precise tasks like reaching for and grasping an object"
+    },
+    {
+     "term": "gross motor skills",
+     "definition": "voluntary movements that rely on large muscle groups and typically activate the arms, legs, head, and torso"
+    },
+    {
+     "term": "intermodal perception",
+     "definition": "awareness of the world gained through multiple senses at the same time"
+    },
+    {
+     "term": "perception",
+     "definition": "interpretation of sensory information"
+    },
+    {
+     "term": "sensation",
+     "definition": "detection of sensory stimuli"
+    },
+    {
+     "term": "smell",
+     "definition": "perception of odors via the nose and part of olfactory system"
+    },
+    {
+     "term": "taste",
+     "definition": "perception of flavor from receptors in mouth and tongue"
+    },
+    {
+     "term": "visual cliff",
+     "definition": "test of depth perception that uses a table with the appearance of a drop-off from a shallow to deep surface"
+    },
+    {
+     "term": "A not B error",
+     "definition": "error in which an infant searches for an object in the original rather than the new hiding place"
+    },
+    {
+     "term": "accommodation",
+     "definition": "process by which we alter an existing schema to fit new information"
+    },
+    {
+     "term": "assimilation",
+     "definition": "process by which we incorporate new information into an existing schema"
+    },
+    {
+     "term": "circular reaction",
+     "definition": "repeated movement observed during the sensorimotor stage"
+    },
+    {
+     "term": "deferred imitation",
+     "definition": "repetition of a behavior after some time has passed"
+    },
+    {
+     "term": "explicit memory",
+     "definition": "type of memory that we consciously try to remember and recall"
+    },
+    {
+     "term": "habituation",
+     "definition": "decreased interest in and response to repeatedly presented stimuli"
+    },
+    {
+     "term": "implicit memory",
+     "definition": "type of memory that is not part of our consciousness"
+    },
+    {
+     "term": "long-term memory",
+     "definition": "relatively permanent storage of information"
+    },
+    {
+     "term": "object permanence",
+     "definition": "ability to recognize that an object exists even when we cannot observe it"
+    },
+    {
+     "term": "schema",
+     "definition": "a mental framework used to organize and interpret information"
+    },
+    {
+     "term": "sensorimotor development",
+     "definition": "first stage of Piaget’s theory of cognitive development theory, focused on children’s early experiences of the world"
+    },
+    {
+     "term": "social referencing",
+     "definition": "process in which children use information from another to determine their own response"
+    },
+    {
+     "term": "sustained attention",
+     "definition": "extended focus on an activity or stimulus"
+    },
+    {
+     "term": "symbolic thought",
+     "definition": "ability to mentally represent objects, people, or events that are not present"
+    },
+    {
+     "term": "babbling",
+     "definition": "repeated sequence of consonant-vowel sounds"
+    },
+    {
+     "term": "child-directed speech",
+     "definition": "speech with a sing-song intonation, simple words, and exaggerated pronunciation"
+    },
+    {
+     "term": "cooing",
+     "definition": "deliberate generation of vowel sounds"
+    },
+    {
+     "term": "expressive style",
+     "definition": "use of language for social reasons, to express feelings and needs"
+    },
+    {
+     "term": "fast mapping",
+     "definition": "process by which children quickly connect words and their meanings"
+    },
+    {
+     "term": "holophrase",
+     "definition": "speech that uses a single word to express an idea"
+    },
+    {
+     "term": "infinite generativity",
+     "definition": "capacity to create an unlimited number of meaningful messages"
+    },
+    {
+     "term": "interactionist approach",
+     "definition": "approach to language development highlighting the complex interactions between the biological readiness of children and the environment in which they are raised"
+    },
+    {
+     "term": "language",
+     "definition": "communication system that uses words and rules to allow the transmission of information between individuals"
+    },
+    {
+     "term": "learning approach",
+     "definition": "approach to language development that highlights the contribution of caregivers"
+    },
+    {
+     "term": "morpheme",
+     "definition": "smallest meaningful unit of language"
+    },
+    {
+     "term": "nativist approach",
+     "definition": "approach to language development asserting that humans are born with the innate ability to learn language and that experience plays a very limited role"
+    },
+    {
+     "term": "overextension",
+     "definition": "tendency of young children to use words to inappropriately name something else"
+    },
+    {
+     "term": "phoneme",
+     "definition": "smallest unit of sound"
+    },
+    {
+     "term": "referential style",
+     "definition": "use of language to talk about objects and things"
+    },
+    {
+     "term": "telegraphic speech",
+     "definition": "speech that uses few words and does not rely on grammar rules"
+    },
+    {
+     "term": "underextension",
+     "definition": "tendency of young children to inappropriately restrict the use of a word"
+    },
+    {
+     "term": "universal listener",
+     "definition": "infant who can distinguish the sounds of both native and non-native languages"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Social and Emotional Development in Infants and Toddlers (Birth to Age 3)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "autonomy",
+     "definition": "sense of independence or freedom to control yourself and your actions"
+    },
+    {
+     "term": "body-as-obstacle test",
+     "definition": "test of self-awareness in which an infant needs to move their body to accomplish a goal"
+    },
+    {
+     "term": "gender socialization",
+     "definition": "the process by which individuals are exposed to and learn gender roles and expectations in their culture"
+    },
+    {
+     "term": "gender stereotypes",
+     "definition": "societal expectations and assumptions based on an individual’s sex or gender identity"
+    },
+    {
+     "term": "mirror test",
+     "definition": "(also, rouge test) test of infant visual self-recognition in which the baby is placed in front of a mirror with a red mark on their nose"
+    },
+    {
+     "term": "self-recognition",
+     "definition": "ability to visually identify ourselves when looking at a mirror or a photo"
+    },
+    {
+     "term": "sense of self",
+     "definition": "awareness of self as different from others"
+    },
+    {
+     "term": "autonomy versus doubt",
+     "definition": "second stage in Erikson’s theory of personality development, in which the toddler forms a sense of autonomy based on whether they are encouraged to try new skills and tasks"
+    },
+    {
+     "term": "difficult temperament (undercontrolled/exuberant)",
+     "definition": "temperament in which the infant has an irregular routine, high intensity, and negative mood and is slow to adapt to new experiences"
+    },
+    {
+     "term": "easy temperament (resilient)",
+     "definition": "temperament in which an infant may be more adaptable and able to thrive in a variety of contexts, establishes a routine quickly, and typically has a positive mood"
+    },
+    {
+     "term": "effortful control",
+     "definition": "includes traits related to impulse control and inhibition, including the ability to maintain attention and control responses to experiences"
+    },
+    {
+     "term": "goodness of fit",
+     "definition": "degree to which an infant’s temperament and their surrounding environment match and complement each other"
+    },
+    {
+     "term": "negative affectivity",
+     "definition": "tendency to experience and express distress, discomfort, and avoidance behavior; associated with lower emotion regulation"
+    },
+    {
+     "term": "personality",
+     "definition": "long-lasting pattern of behavior, attitudes, thoughts, and emotions consistent across childhood, adolescence, and adulthood"
+    },
+    {
+     "term": "slow-to-warm-up temperament (overcontrolled/inhibited)",
+     "definition": "temperament in which infant may be more prone to anxious or fearful behavior and have a lower activity level and lower mood intensity"
+    },
+    {
+     "term": "surgency (also, extraversion)",
+     "definition": "a trait characterized by high levels of physical activity, sociability, and spontaneity"
+    },
+    {
+     "term": "temperament",
+     "definition": "innate, biological components of individuality present as consistent patterns of behavior shortly after birth"
+    },
+    {
+     "term": "trust versus mistrust",
+     "definition": "first stage in Erikson’s theory of personality development, in which infants form a sense of trust toward others based on how reliably their caregivers meet their needs"
+    },
+    {
+     "term": "attentional distraction",
+     "definition": "emotion regulation strategy that consists of turning away from a stressful sound, sight, or event"
+    },
+    {
+     "term": "attention-seeking behavior",
+     "definition": "emotion regulation strategy that consists of an effort to obtain a caregiver’s attention for comfort and support"
+    },
+    {
+     "term": "dyadic regulation",
+     "definition": "process of calming an infant down through touch, feeding, or distraction"
+    },
+    {
+     "term": "emotion",
+     "definition": "temporary affective state or feeling that influences an individual’s physiology, facial expressions, and motivations"
+    },
+    {
+     "term": "emotion regulation",
+     "definition": "ability to calm ourselves and move from a state of high arousal to a state of lower arousal"
+    },
+    {
+     "term": "emotional awareness",
+     "definition": "insight into one’s own emotional state and that of others"
+    },
+    {
+     "term": "emotional labeling",
+     "definition": "process of recognizing and identifying one’s own current affective state"
+    },
+    {
+     "term": "escape behavior",
+     "definition": "emotion regulation strategy that consists of distancing or removing ourselves from an upsetting event or experience"
+    },
+    {
+     "term": "moods",
+     "definition": "long-lasting dispositions that describe an individual’s level of arousal and pleasure"
+    },
+    {
+     "term": "primary emotions",
+     "definition": "biologically based feelings that appear early in the first year of life and are associated with distinct and universal facial expressions"
+    },
+    {
+     "term": "secondary emotions",
+     "definition": "situationally specific emotions that start to develop in the second year of life and require infants to have a sense of self"
+    },
+    {
+     "term": "self-conscious emotions",
+     "definition": "secondary emotions that respond to an individual’s awareness of how others view them"
+    },
+    {
+     "term": "self-soothing",
+     "definition": "emotion regulation strategy that consists of calming ourselves through sucking, breathing, and relaxation"
+    },
+    {
+     "term": "synchrony",
+     "definition": "interaction between caregiver and child involving responding to each other’s emotions in reciprocal and sensitive ways"
+    },
+    {
+     "term": "attachment",
+     "definition": "emotional and affective bond between an infant and their primary caregiver"
+    },
+    {
+     "term": "disorganized attachment",
+     "definition": "pattern of behavior in which infants are confused or inconsistent in their response to the absence of their caregiver"
+    },
+    {
+     "term": "insecure ambivalent attachment",
+     "definition": "pattern of behavior in which infants become especially distressed during both the absence of their caregiver and their return"
+    },
+    {
+     "term": "insecure avoidant attachment",
+     "definition": "pattern of behavior in which infants show indifference to the absence and return of their caregiver"
+    },
+    {
+     "term": "internal working model",
+     "definition": "infants’ cognitive understanding of how relationships work and their expectations"
+    },
+    {
+     "term": "involuntary imitation",
+     "definition": "immediate, reflexive imitation that occurs in infants between two and four months of age"
+    },
+    {
+     "term": "joint attention",
+     "definition": "when infants focus their attention on the same object, person, or experience as a social partner"
+    },
+    {
+     "term": "kewpie doll effect",
+     "definition": "motivation to care for an infant because of their rounded features"
+    },
+    {
+     "term": "mirror neurons",
+     "definition": "neurons that react when individuals observe another individual and then perform the same action"
+    },
+    {
+     "term": "object-relations theory",
+     "definition": "theory about the way infants begin to understand their world through their relationship with their primary caregiver"
+    },
+    {
+     "term": "primary caregiver",
+     "definition": "individual who spends the most time caring for an infant in the first year of life"
+    },
+    {
+     "term": "secure attachment",
+     "definition": "pattern of behavior in which infants become distressed during the absence of their caregiver but feel secure and comforted upon the caregiver’s return"
+    },
+    {
+     "term": "secure base",
+     "definition": "safe place the caregiver gives the infant from which to explore the world around them"
+    },
+    {
+     "term": "separation anxiety",
+     "definition": "distress that infants feel when their primary caregiver is absent"
+    },
+    {
+     "term": "social cognition",
+     "definition": "ability to understand another person’s thoughts, emotions, or intentions"
+    },
+    {
+     "term": "social referencing",
+     "definition": "strategy of looking at others to see how they are responding during ambiguous and novel situations to inform one’s own reaction"
+    },
+    {
+     "term": "social smile",
+     "definition": "involuntary smile that infants begin to display at approximately two months of age in response to seeing another smiling face"
+    },
+    {
+     "term": "Strange Situation",
+     "definition": "experiment in which infants and primary caregivers are separated and reunited multiple times in a research lab to examine attachment style"
+    },
+    {
+     "term": "stranger anxiety",
+     "definition": "infant’s fear reaction when encountering a new person or someone they do not often see"
+    },
+    {
+     "term": "transgenerational attachment",
+     "definition": "attachment patterns passed down through generations of one family"
+    },
+    {
+     "term": "voluntary imitation",
+     "definition": "purposeful imitation of others’ gestures and facial expressions that infants begin to display at approximately eight months of age"
+    },
+    {
+     "term": "blended family",
+     "definition": "family that includes stepparents or stepsiblings"
+    },
+    {
+     "term": "center care",
+     "definition": "childcare provided in a commercial center that is regulated and licensed by the government"
+    },
+    {
+     "term": "commuter family",
+     "definition": "family in which one or more family members split their time between households"
+    },
+    {
+     "term": "family",
+     "definition": "two or more persons who are legally or genetically related, who act as a unit, and who share financial resources"
+    },
+    {
+     "term": "family care",
+     "definition": "childcare provided by family members in the child’s home or the relative’s home"
+    },
+    {
+     "term": "home daycare",
+     "definition": "childcare provided in another home by another family, either formally or informally"
+    },
+    {
+     "term": "intergenerational family",
+     "definition": "family that includes aunts, uncles, cousins, or grandparents"
+    },
+    {
+     "term": "nanny services",
+     "definition": "childcare provided by a nonfamily member who cares for children at the child’s home"
+    },
+    {
+     "term": "nuclear family",
+     "definition": "family that includes two caregivers and their children"
+    },
+    {
+     "term": "single-parent family",
+     "definition": "family that includes one caregiver and their children"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Physical and Cognitive Development in Early Childhood (Ages 3 to 6)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "food desert",
+     "definition": "geographic area where fresh food is not readily available"
+    },
+    {
+     "term": "macronutrients",
+     "definition": "nutrient-rich carbohydrates, proteins, and fats needed for energy"
+    },
+    {
+     "term": "night terrors",
+     "definition": "intense fear or terror that occurs during deep sleep"
+    },
+    {
+     "term": "stunting",
+     "definition": "impaired growth in height, often due to malnutrition"
+    },
+    {
+     "term": "dyspraxia",
+     "definition": "developmental coordination disorder in which children have difficulty executing typical movements"
+    },
+    {
+     "term": "fine motor skill",
+     "definition": "precise movements of the hands and fingers"
+    },
+    {
+     "term": "gross motor skill",
+     "definition": "large body movements of the head, torso, arms, and legs"
+    },
+    {
+     "term": "animism",
+     "definition": "belief that objects are alive and possess consciousness"
+    },
+    {
+     "term": "autobiographical memory",
+     "definition": "memories of our individual life experiences and events"
+    },
+    {
+     "term": "centration",
+     "definition": "tendency for preoperational children to focus on one characteristic of an object or situation at a time"
+    },
+    {
+     "term": "conservation",
+     "definition": "cognitive ability to understand that changing the appearance of a substance does not alter its mass, number, or volume"
+    },
+    {
+     "term": "egocentrism",
+     "definition": "preoperational children’s tendency to have limited logical reasoning abilities because they perceive things from only their own point of view, according to Piaget’s stage theory of cognitive development"
+    },
+    {
+     "term": "false belief",
+     "definition": "children’s belief that other people have the same knowledge they themselves possess"
+    },
+    {
+     "term": "operation",
+     "definition": "logical and reversible mental action"
+    },
+    {
+     "term": "preoperational stage",
+     "definition": "stage in which children begin to represent their thoughts and ideas using symbols such as words and images; the second stage in Piaget’s stage theory of cognitive development"
+    },
+    {
+     "term": "scaffolding",
+     "definition": "process of providing temporary learning support when tasks are just outside a person’s range of ability"
+    },
+    {
+     "term": "sociocultural theory of cognitive development",
+     "definition": "theory of development proposed by Vygotsky that emphasizes the role of social and cultural factors on individual cognitive development"
+    },
+    {
+     "term": "symbolic representation",
+     "definition": "representation of thoughts and ideas using symbols, such as words and images"
+    },
+    {
+     "term": "theory of mind",
+     "definition": "awareness that our beliefs and perspectives are different from other people’s"
+    },
+    {
+     "term": "zone of proximal development (ZPD)",
+     "definition": "range of activities that cannot be completed alone but can be accomplished with the aid of a more skilled adult or peer"
+    },
+    {
+     "term": "code-switching",
+     "definition": "practice of alternating between two or more languages or language varieties within one conversation"
+    },
+    {
+     "term": "literacy",
+     "definition": "ability to read, write and understand information"
+    },
+    {
+     "term": "pragmatics",
+     "definition": "social cues learned in language"
+    },
+    {
+     "term": "semantics",
+     "definition": "a feature of language concerned with meaning and logic"
+    },
+    {
+     "term": "syntax",
+     "definition": "rules used in language to construct full sentences"
+    },
+    {
+     "term": "associative play",
+     "definition": "children begin focusing on and engaging with another person while playing, such as by assisting one another"
+    },
+    {
+     "term": "cooperative play",
+     "definition": "children fully engage in both a play partner and the activity"
+    },
+    {
+     "term": "onlooker play",
+     "definition": "children observe others at play but do not become physically involved"
+    },
+    {
+     "term": "parallel play",
+     "definition": "children engage in similar play in close proximity but still play separately"
+    },
+    {
+     "term": "solitary play",
+     "definition": "(also, independent play) children play alone focusing on their own activity"
+    },
+    {
+     "term": "unoccupied play",
+     "definition": "children observe their environment and perform random movements"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Social and Emotional Development in Early Childhood (Ages 3 to 6)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "autism spectrum disorder",
+     "definition": "neurodevelopmental disorder characterized by difficulties in social communication and interaction as well as “restricted, repetitive patterns of behavior”"
+    },
+    {
+     "term": "Big Five Factors",
+     "definition": "trait theory of personality that describes differences along the five spectrums of extraversion, agreeableness, conscientiousness, neuroticism, and openness"
+    },
+    {
+     "term": "emotion coaching",
+     "definition": "parenting strategies and techniques that promote emotion development, including emotional intelligence and emotion regulation"
+    },
+    {
+     "term": "emotional intelligence",
+     "definition": "self-regulatory and interpersonal skills that allow us to understand the emotional states and needs of ourselves and others"
+    },
+    {
+     "term": "impulse control",
+     "definition": "ability to consider long-term goals rather than short-term pleasures"
+    },
+    {
+     "term": "initiative versus guilt",
+     "definition": "third stage of Erikson’s psychosocial development theory in which children learn to reach out and approach others and take responsibility in novel situations, or to fail to take responsibility and avoid social interactions"
+    },
+    {
+     "term": "metacognition",
+     "definition": "ability to think about your own thinking, or to contemplate your memories, emotions, or motivations"
+    },
+    {
+     "term": "neurodiversity",
+     "definition": "any psychological, emotional, cognitive, or sensory experience that is different from the majority"
+    },
+    {
+     "term": "personality",
+     "definition": "stable and enduring construct that describes our unique behavioral, emotional, and cognitive ways of being across contexts"
+    },
+    {
+     "term": "self-concept",
+     "definition": "ideas we have about ourselves, and the words, pictures, and feelings we use to describe ourselves"
+    },
+    {
+     "term": "self-esteem",
+     "definition": "evaluation of our self, determined either through social acceptance or social comparisons"
+    },
+    {
+     "term": "self-regulation",
+     "definition": "ability to calm and de-escalate our heightened emotions and to express situationally appropriate emotions"
+    },
+    {
+     "term": "social comparisons",
+     "definition": "evaluations of self and others in order to rank-order or judge"
+    },
+    {
+     "term": "ethnic-racial identity development",
+     "definition": "set of theories in which children understand their ethnicity through stages of labeling, knowledge, and constancy"
+    },
+    {
+     "term": "gender constancy",
+     "definition": "third milestone in gender schema theory in which children understand that gender is stable and does not change based on clothes, hairstyle, or temporary experimentation with gender roles"
+    },
+    {
+     "term": "gender schema theory",
+     "definition": "theory in which children understand their gender through stages of labeling, stability, and consistency"
+    },
+    {
+     "term": "gender stability",
+     "definition": "second milestone in gender schema theory in which children understand that boys grow up to be men and girls grow up to be women"
+    },
+    {
+     "term": "authoritarian parenting",
+     "definition": "strict parenting style that focuses on obedience, authority, and following rules"
+    },
+    {
+     "term": "authoritative parenting",
+     "definition": "democratic parenting style that focuses on communication, empathy, warmth, and responsibility along with moderate to high levels of structure"
+    },
+    {
+     "term": "parenting style",
+     "definition": "way in which a caregiver provides structure, feedback, and emotional support for a child"
+    },
+    {
+     "term": "permissive parenting",
+     "definition": "generous and warm parenting style that focuses on keeping a child content and joyful but does not provide a lot of structure or rules"
+    },
+    {
+     "term": "uninvolved parenting",
+     "definition": "distant parenting style in which children are given little structure, attention, or warmth"
+    },
+    {
+     "term": "free play",
+     "definition": "unstructured time in which children can choose their own activities"
+    },
+    {
+     "term": "prosocial behavior",
+     "definition": "socially competent behaviors such as sharing, helping, and cooperating"
+    },
+    {
+     "term": "proximity",
+     "definition": "circumstances that include children living, attending school or extracurricular activities close together"
+    },
+    {
+     "term": "similarity",
+     "definition": "shared characteristics or interests such as matching hobbies, interests, appearances, or emotional temperaments"
+    },
+    {
+     "term": "structured play",
+     "definition": "play in which children follow an adult-led activity or game"
+    },
+    {
+     "term": "media diet",
+     "definition": "range, type, and amount of information people consume through mass media outlets"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Physical and Cognitive Development in Middle Childhood (Ages 7 to 12)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "concrete operational thinking",
+     "definition": "third stage of Piaget’s theory on cognitive development during which children begin to understand basic cognitive principles and concepts such as cause and effect, relationships, size, and distance"
+    },
+    {
+     "term": "metacognition",
+     "definition": "knowledge about how we think and learn and how we use that awareness to become better thinkers and learners"
+    },
+    {
+     "term": "metamemory",
+     "definition": "understanding of how memory works"
+    },
+    {
+     "term": "seriation",
+     "definition": "ability to put objects in order, such as by size or color"
+    },
+    {
+     "term": "crystallized intelligence",
+     "definition": "existing knowledge that individuals have developed during their life through education and experience"
+    },
+    {
+     "term": "fluid intelligence",
+     "definition": "ability to use logic and to solve problems in new ways"
+    },
+    {
+     "term": "Flynn effect",
+     "definition": "effect that describes the significant increases of scores on intelligence tests over time"
+    },
+    {
+     "term": "general intelligence factor (g)",
+     "definition": "general cognitive factor that underlies multiple cognitive skills"
+    },
+    {
+     "term": "giftedness",
+     "definition": "variation in intelligence marked by cognitive flexibility, cognitive performance, specific ability areas, and an IQ above 130, may be referred to by other terms"
+    },
+    {
+     "term": "intellectual disability",
+     "definition": "disability that consists of limits in intellectual functioning, often indicated by an IQ score less than 70 and challenges in adaptive functioning"
+    },
+    {
+     "term": "intelligence",
+     "definition": "description of an individual’s ability to adapt to the world around them"
+    },
+    {
+     "term": "intelligence quotient (IQ)",
+     "definition": "score used to quantify human intelligence"
+    },
+    {
+     "term": "mental age",
+     "definition": "age at which a person is performing based on an intelligence test"
+    },
+    {
+     "term": "triarchic theory of intelligence",
+     "definition": "theory of intelligence that proposes that there are three types of intelligence: analytical, creative and practical"
+    },
+    {
+     "term": "attention-deficit/hyperactivity disorder (ADHD)",
+     "definition": "neurodevelopmental disorder that includes symptoms of inattention, hyperactivity, impulsivity and deficits in executive functions"
+    },
+    {
+     "term": "constructivism",
+     "definition": "idea that students play an active role in acquiring knowledge by constructing it through experience, rather than just passively receiving information"
+    },
+    {
+     "term": "dyscalculia",
+     "definition": "learning disability that involves difficulties in math"
+    },
+    {
+     "term": "dysgraphia",
+     "definition": "learning disability that involves difficulties in writing"
+    },
+    {
+     "term": "dyslexia",
+     "definition": "learning disability that involves difficulties in reading"
+    },
+    {
+     "term": "exceptional learner",
+     "definition": "child who has one or more of a variety of special learning needs"
+    },
+    {
+     "term": "individualized education program (IEP)",
+     "definition": "written plan that spells out the specific educational goals and services that have been individualized for a student with a disability"
+    },
+    {
+     "term": "learning disability",
+     "definition": "condition that impacts learning in a specific academic area"
+    },
+    {
+     "term": "least-restrictive environment",
+     "definition": "principle that states that all children with a disability should receive general education in an environment that is as similar as possible to the one for children without disabilities"
+    },
+    {
+     "term": "self-efficacy",
+     "definition": "individual’s confidence in their ability to successfully solve a problem or complete a task"
+    },
+    {
+     "term": "balanced literacy approach",
+     "definition": "approach to teaching reading that combines elements of the phonics-based and whole language approaches"
+    },
+    {
+     "term": "metalinguistic awareness",
+     "definition": "awareness of the qualities of language, allowing individuals to think about and evaluate language"
+    },
+    {
+     "term": "phonics approach",
+     "definition": "approach to teaching language that teaches children to translate letters into sounds and to combine individual sounds to form words"
+    },
+    {
+     "term": "whole-language approach",
+     "definition": "approach to teaching reading that uses natural context such as books rather than focusing on the sounds that make up words"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Social and Emotional Development in Middle Childhood (Ages 7 to 12)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "industry versus inferiority",
+     "definition": "Erikson’s fourth psychosocial stage of development, describing the way children construct their sense of success and accomplishment in work tasks, such as school"
+    },
+    {
+     "term": "social competence",
+     "definition": "skill used to understand and respond to the differing expectations of various contexts and audiences"
+    },
+    {
+     "term": "altruism",
+     "definition": "type of prosocial behavior involving acts of kindness even when at a cost"
+    },
+    {
+     "term": "coping strategy",
+     "definition": "technique for overcoming stress"
+    },
+    {
+     "term": "emotional display rule",
+     "definition": "culturally and context-specific defined social rule for outwardly displaying emotion"
+    },
+    {
+     "term": "empathy",
+     "definition": "complex emotional state requiring an understanding of the perspective and emotional states of others as well as caring about others and mirroring their emotions"
+    },
+    {
+     "term": "resilience",
+     "definition": "ability to successfully adapt and respond to stressful events"
+    },
+    {
+     "term": "sympathy",
+     "definition": "awareness of how the other might be feeling, in addition to a motivation to do something for the other person"
+    },
+    {
+     "term": "average child",
+     "definition": "child who receives a smaller number of both positive and negative nominations"
+    },
+    {
+     "term": "bullying",
+     "definition": "repetitive pattern of aggression in which a person with more power harms another with less"
+    },
+    {
+     "term": "controversial child",
+     "definition": "child who receives a high number of positive and negative nominations"
+    },
+    {
+     "term": "peer-neglected child",
+     "definition": "child who receives a low number of both positive and negative nominations"
+    },
+    {
+     "term": "physical aggression",
+     "definition": "inflicting of intentional harm on others or property, or the intimidation of or threat of harm to people and property"
+    },
+    {
+     "term": "popular child",
+     "definition": "child who receives a high number of positive nominations, a low number of negative nominations, and is well liked in their classroom"
+    },
+    {
+     "term": "proactive aggression",
+     "definition": "aggression that is intentional and committed to harm others"
+    },
+    {
+     "term": "reactive aggression",
+     "definition": "unplanned aggression that happens in response to either a real or imagined provocation"
+    },
+    {
+     "term": "rejected child",
+     "definition": "child who receives a low number of positive nominations and a high number of negative nominations and might be actively excluded"
+    },
+    {
+     "term": "relational aggression",
+     "definition": "behaviors that are intended to hurt social relationships such as intentional exclusion, spreading of rumors, betrayal of friendships, and manipulative control"
+    },
+    {
+     "term": "classroom climate",
+     "definition": "emotional culture of the learning environment"
+    },
+    {
+     "term": "positive youth development (PYD)",
+     "definition": "movement that aims to understand and promote predictors of well-being, thriving, and prosocial development in childhood and beyond"
+    },
+    {
+     "term": "anxiety",
+     "definition": "disorder characterized by excessive and persistent fear and anxious feelings, and by related disturbances in behavior"
+    },
+    {
+     "term": "depression",
+     "definition": "mood disorder involving feelings of sadness that are disruptive and can make functioning difficult for individuals"
+    },
+    {
+     "term": "externalizing behavior",
+     "definition": "behavior that is negative or harmful and external to a person, including aggressive behavior, rule breaking, and other negative behaviors that are more social or interpersonal"
+    },
+    {
+     "term": "internalizing behavior",
+     "definition": "behavior that is negative or harmful and internal to a person, including feeling withdrawn or lonely, anxious or depressed, and/or having related physical health issues"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Physical and Cognitive Development in Adolescence (Ages 12 to 18)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adolescence",
+     "definition": "transition period of physical, cognitive, social, and emotional growth and development of an individual from childhood to adulthood"
+    },
+    {
+     "term": "amygdala",
+     "definition": "brain structure responsible for emotional processes"
+    },
+    {
+     "term": "circadian rhythm",
+     "definition": "individual’s biologically based pattern of physiological events that occur on a daily cycle"
+    },
+    {
+     "term": "hippocampus",
+     "definition": "brain structure responsible for memory formation"
+    },
+    {
+     "term": "hypothalamus",
+     "definition": "brain structure responsible for hormonal production and control center"
+    },
+    {
+     "term": "invincibility fable",
+     "definition": "feature of the personal fable where adolescents believe that they cannot be harmed or defeated"
+    },
+    {
+     "term": "limbic system",
+     "definition": "set of brain structures that develop over the course of adolescence in terms of their primary functionality as well as their connections and coordination with other areas of the brain"
+    },
+    {
+     "term": "thalamus",
+     "definition": "brain structure responsible for sensory integration and relay"
+    },
+    {
+     "term": "abstinence-only education",
+     "definition": "teaches that abstaining from sex is expected until marriage; this educational track typically excludes information about the utility of contraception and condoms to prevent pregnancy and sexually transmitted infections"
+    },
+    {
+     "term": "abstinence-plus education",
+     "definition": "promotes abstinence but includes information about contraception and condoms"
+    },
+    {
+     "term": "comprehensive sex education",
+     "definition": "offers medically accurate, age-appropriate information about development, sexual behavior, abstinence, consent, healthy relationships, life and communication skills, sexual orientation, and gender identity"
+    },
+    {
+     "term": "menarche",
+     "definition": "first menstruation in girls"
+    },
+    {
+     "term": "primary sex characteristics",
+     "definition": "physical developments that are directly related to the ability to reproduce"
+    },
+    {
+     "term": "puberty",
+     "definition": "period of time and the process whereby children transition to physical and reproductive maturity"
+    },
+    {
+     "term": "secondary sex characteristics",
+     "definition": "physical developments that accompany primary sex characteristics but are not directly related to the ability to reproduce"
+    },
+    {
+     "term": "secular trend",
+     "definition": "the tendency for successive generations to reach puberty earlier, such as an earlier age of menarche among females today than their counterparts from past cohorts."
+    },
+    {
+     "term": "sex positivity",
+     "definition": "approach to adolescent sexuality that encourages exploration and experimentation within safe and openly discussed parameters"
+    },
+    {
+     "term": "sexually transmitted disease (STD)",
+     "definition": "sexually transmitted infection that has led to some symptom of disease"
+    },
+    {
+     "term": "sexually transmitted infection (STI)",
+     "definition": "infection transmitted through sexual contact, caused by bacteria, viruses, or parasites"
+    },
+    {
+     "term": "spermarche",
+     "definition": "development of the testes in boys resulting in semen, sperm, and the first ejaculation"
+    },
+    {
+     "term": "thelarche",
+     "definition": "development of the breasts in girls"
+    },
+    {
+     "term": "adolescent egocentrism",
+     "definition": "kind of self-centeredness whereby adolescents tend to view themselves as the central figure in a drama unfolding daily"
+    },
+    {
+     "term": "cognitive domains",
+     "definition": "in the information-processing perspective, the biological supports for various thinking abilities"
+    },
+    {
+     "term": "deductive reasoning",
+     "definition": "process of testing out statements, or propositions, in a logical and orderly way based on a general premise"
+    },
+    {
+     "term": "formal operations",
+     "definition": "stage of cognitive development in which the adolescent has achieved formal adult thinking capabilities, including the ability to reason using formal logical systems and symbols"
+    },
+    {
+     "term": "hypothetical reasoning",
+     "definition": "ability to make predictions about what might occur given a set of circumstances"
+    },
+    {
+     "term": "imaginary audience",
+     "definition": "distinct sense that everyone is watching, thinking and interested in oneself; a consequence of adolescent egocentrism"
+    },
+    {
+     "term": "perceptual speed",
+     "definition": "ability to automatically and efficiently process novel visual information and make quick decisions"
+    },
+    {
+     "term": "personal fable",
+     "definition": "belief that adolescents have about their uniqueness in emotions and immortality"
+    },
+    {
+     "term": "propositional logic",
+     "definition": "ability to make a logical conclusion based on the imagined outcome of a scenario rather than the observation of the actual scenario"
+    },
+    {
+     "term": "relativistic thinking",
+     "definition": "ability to think in multiple dimensions and to realize that most statements of fact are relative to the position of the observer"
+    },
+    {
+     "term": "scientific thinking",
+     "definition": "thinking that involves the systematic testing of possibilities"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Social and Emotional Development in Adolescence (Ages 12 to 18)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "identity",
+     "definition": "individual’s complete sense of who they are, including their traits, capabilities, interests, values, and social roles"
+    },
+    {
+     "term": "identity achievement",
+     "definition": "realization and commitment to a coherent understanding of oneself and our relationship with society after exploring various identities"
+    },
+    {
+     "term": "identity diffusion",
+     "definition": "identity status in which the individual has low commitment and does not actively seek an identity; most closely aligns with Erikson’s role confusion"
+    },
+    {
+     "term": "identity foreclosure",
+     "definition": "identity status in which an individual has shown an early commitment to an identity without any prior exploration"
+    },
+    {
+     "term": "identity moratorium",
+     "definition": "stage in which individuals are actively exploring various identities but not declaring an identity to be fully formed"
+    },
+    {
+     "term": "identity versus role confusion",
+     "definition": "fifth stage of Erikson’s psychosocial development, which involves forming a stable and whole identity by first exploring various roles and identities"
+    },
+    {
+     "term": "possible selves",
+     "definition": "various identities toward which adolescents may work in the future"
+    },
+    {
+     "term": "rite of passage",
+     "definition": "socially or culturally explicit markers to recognize the transitioning adolescent’s progress and achievement of adult status in one or more dimensions"
+    },
+    {
+     "term": "body image",
+     "definition": "our mental image or representation of our body"
+    },
+    {
+     "term": "cultural heritage",
+     "definition": "adaptations to the natural and social world that have shared meaning and are passed from generation to generation"
+    },
+    {
+     "term": "gender intensification hypothesis",
+     "definition": "prediction that conforming to gender roles is of heightened relevance during adolescence"
+    },
+    {
+     "term": "gender nonconforming behavior",
+     "definition": "behavior that does not match society’s expectations for the individual’s assigned gender"
+    },
+    {
+     "term": "heteronormativity",
+     "definition": "idea that heterosexuality is the norm or preferred sexual orientation and that opposite-sex people are best suited for sexual and marital relationships"
+    },
+    {
+     "term": "age of consent",
+     "definition": "minimum age at which an individual can legally make decisions to engage in sexual behavior"
+    },
+    {
+     "term": "clique",
+     "definition": "close group of three to a dozen or so friends"
+    },
+    {
+     "term": "crowd",
+     "definition": "large social grouping of many dozens or more members in the social milieu of adolescents"
+    },
+    {
+     "term": "friendship",
+     "definition": "intimate, emotionally close relationship between two individuals"
+    },
+    {
+     "term": "relational aggression",
+     "definition": "practice of including or excluding others or otherwise threatening a sense of belonging such as by spreading gossip"
+    },
+    {
+     "term": "romantic relationship",
+     "definition": "bond psychologically distinct from mere liking and including components of affection, intimacy, exclusivity, and interdependence"
+    },
+    {
+     "term": "stereotype threat",
+     "definition": "phenomenon where individuals experience anxiety or fear of confirming negative stereotypes about their social group, which can impair their performance in academic or other achievement-related tasks"
+    },
+    {
+     "term": "de-idealization",
+     "definition": "tendency of adolescents to see a mismatch between the values their parents proclaim, the rules they put forward, and the way imperfect parents lead their own imperfect lives"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Physical and Cognitive Development in Early Adulthood (Ages 18 to 29)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "emerging adulthood",
+     "definition": "beginning stages of adulthood characterized by the achievement of new legal statuses as well as intense exploration of career options, beliefs, and relationships"
+    },
+    {
+     "term": "epiphyses",
+     "definition": "ends of long bones like the ones in arms and legs"
+    },
+    {
+     "term": "future orientation",
+     "definition": "ability to think about and plan for what lies ahead, including predicting the consequences of one’s actions"
+    },
+    {
+     "term": "obesity",
+     "definition": "when an individual’s BMI is over 30; correlated with many health issues including high blood pressure, diabetes, and heart disease"
+    },
+    {
+     "term": "obesity paradox",
+     "definition": "observation that people with a high BMI who develop heart disease sometimes live longer and are in better health than people with a lower BMI who develop heart disease"
+    },
+    {
+     "term": "presbyopia",
+     "definition": "difficulty seeing things close up due to changes in the lens of the eye"
+    },
+    {
+     "term": "substance abuse",
+     "definition": "use of drugs or alcohol in excess or for purposes for which they weren’t intended, leading to problems in physical, social, and/or psychological functioning, often termed substance misuse or problematic substance use in order to avoid stigma of \"abuse\"; often related to substance use disorder (SUD)"
+    },
+    {
+     "term": "abstinence",
+     "definition": "not engaging in sexual activity"
+    },
+    {
+     "term": "barrier method",
+     "definition": "type of contraception and STI prevention that prevents exchange of bodily fluids"
+    },
+    {
+     "term": "cisgender",
+     "definition": "describes an individual who has a gender identity compatible with their sex assigned at birth"
+    },
+    {
+     "term": "dental dam",
+     "definition": "thin piece of latex of polyurethane that’s placed over the vulva or anus prior to oral sex"
+    },
+    {
+     "term": "gender expression",
+     "definition": "external manifestation of a person’s gender identity, including the way a person dresses, uses their voice, and presents themselves to the world"
+    },
+    {
+     "term": "pre-exposure prophylaxis (PreP)",
+     "definition": "medication taken regularly to reduce the chances of getting HIV"
+    },
+    {
+     "term": "sexual assault",
+     "definition": "nonconsensual sexual contact"
+    },
+    {
+     "term": "sexual harassment",
+     "definition": "unwanted physical or verbal attention with a sexual basis"
+    },
+    {
+     "term": "sexually transmitted infection (STI)",
+     "definition": "disease caused by certain types of viruses, bacteria, or microorganisms and spread through contact with bodily fluids such as semen and blood"
+    },
+    {
+     "term": "spermicide",
+     "definition": "substance that kills sperm cells"
+    },
+    {
+     "term": "affect heuristic",
+     "definition": "mental shortcut that causes us to use emotions more than other factors when making a decision"
+    },
+    {
+     "term": "affective empathy",
+     "definition": "being able to vicariously experience someone’s emotions"
+    },
+    {
+     "term": "affective theory of mind",
+     "definition": "ability to draw conclusions about another person’s feelings"
+    },
+    {
+     "term": "availability heuristic",
+     "definition": "mental shortcut that helps us think of memorable information quickly and use it to make decisions"
+    },
+    {
+     "term": "cognitive empathy",
+     "definition": "being able to adopt someone’s point of view"
+    },
+    {
+     "term": "cognitive theory of mind",
+     "definition": "ability to draw conclusions about another person’s intentions and beliefs"
+    },
+    {
+     "term": "communal norm",
+     "definition": "helping others with no expectation of reciprocity"
+    },
+    {
+     "term": "convergent thought",
+     "definition": "using a known solution to deal with a problem"
+    },
+    {
+     "term": "dialectical thinking",
+     "definition": "ability to remain practical, flexible, and open to the multiple factors and solutions"
+    },
+    {
+     "term": "divergent thought",
+     "definition": "creating new solutions to deal with a problem; related to creativity"
+    },
+    {
+     "term": "exchange norms",
+     "definition": "either repaying a debt or anticipating future benefit when deciding whether to help another"
+    },
+    {
+     "term": "familiarity heuristic",
+     "definition": "mental shortcut that makes us feel more comfortable with things or people we have experience with than with those we have yet to experience or meet"
+    },
+    {
+     "term": "heuristic",
+     "definition": "mental shortcut used to process information more quickly"
+    },
+    {
+     "term": "post-formal thought",
+     "definition": "stage beyond formal operations that is more flexible, complex, and capable of recognizing more than one objectively correct answer to problem"
+    },
+    {
+     "term": "reflective thought",
+     "definition": "logical thought processes involving continuous, active evaluation of information and beliefs using evidence and past experiences"
+    },
+    {
+     "term": "relativism",
+     "definition": "idea that cultural standards, values, and ethics are a product of the time and cultural context within which they developed, and what is proper, relevant, or true for one individual may not be for another"
+    },
+    {
+     "term": "scarcity heuristic",
+     "definition": "mental shortcut that causes us to believe that the rarer or less available something is, the more valuable it is"
+    },
+    {
+     "term": "apprenticeship",
+     "definition": "paid position involving a combination of on-the-job training, mentoring, and classroom learning"
+    },
+    {
+     "term": "civil service job",
+     "definition": "government job that doesn’t involve political appointments or legal work; examples include urban planners, budget analysts, sanitation workers, and firefighters"
+    },
+    {
+     "term": "experiential learning",
+     "definition": "education that involves “learning by doing” and reflecting on the learning experience"
+    },
+    {
+     "term": "informal education",
+     "definition": "education that occurs without a set curriculum"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Social and Emotional Development in Early Adulthood (Ages 18 to 29)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "intimacy versus isolation",
+     "definition": "according to Erikson’s theory of psychosocial development, the early adulthood challenge to establish close and trusting relationships with others"
+    },
+    {
+     "term": "maturity principle of personality development",
+     "definition": "increase or decrease of certain traits with age to effectively adapt to the demands of development"
+    },
+    {
+     "term": "mean-level change",
+     "definition": "extent to which the level of a personality trait can fluctuate historically and over the lifespan"
+    },
+    {
+     "term": "rank-order stability",
+     "definition": "tendency for an individual’s levels of personality traits compared to others to remain stable over time"
+    },
+    {
+     "term": "self",
+     "definition": "totality of all your personal characteristics, including the way you see yourself, represent yourself, and relate to others"
+    },
+    {
+     "term": "social clock",
+     "definition": "cultural expectations about normative behavior and achievements that are associated with age"
+    },
+    {
+     "term": "social investment theory of personality development",
+     "definition": "idea that commitment to certain life roles predicts corresponding changes in personality traits to support the demands of these roles"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "framework to understand how people experience multiple aspects of their identity simultaneously"
+    },
+    {
+     "term": "autonomous interdependence",
+     "definition": "according to Selman, adult stage of friendship in which friends appreciate and respect each other’s individuality and identity while also relying on each other for support"
+    },
+    {
+     "term": "intergenerational solidarity",
+     "definition": "closeness among family generations promoted by frequent interaction, expressions of affection, alignment of values and beliefs, provision of help, proximity to each other, and shared norms and traditions"
+    },
+    {
+     "term": "self-determination theory",
+     "definition": "theory that proposes that success and well-being are maximized when we are able to balance our needs for autonomy, competence, and relatedness"
+    },
+    {
+     "term": "trajectory",
+     "definition": "predicted pathway of development, usually determined by the interaction of behaviors within context"
+    },
+    {
+     "term": "work-life balance",
+     "definition": "arrangement that allows a person to spend the desired amount of time on activities that are important to them such as work, leisure, education, and caregiving"
+    },
+    {
+     "term": "homogamy",
+     "definition": "preference for forming romantic relationships with those who are similar to us"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Physical and Cognitive Development in Middle Adulthood (Ages 30 to 59)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "metabolism",
+     "definition": "chemical process by which bodies convert food to energy"
+    },
+    {
+     "term": "osteoporosis",
+     "definition": "age-related loss of bone mass"
+    },
+    {
+     "term": "presbycusis",
+     "definition": "age-related hearing loss"
+    },
+    {
+     "term": "presbyopia",
+     "definition": "age-related loss of visual acuity"
+    },
+    {
+     "term": "primary aging",
+     "definition": "aging that results from inevitable and genetically influenced biological changes"
+    },
+    {
+     "term": "proprioception",
+     "definition": "body’s sense of location and movement in space"
+    },
+    {
+     "term": "sarcopenia",
+     "definition": "age-related loss of muscle mass"
+    },
+    {
+     "term": "secondary aging",
+     "definition": "aging that results from behavioral or environmental factors"
+    },
+    {
+     "term": "climacteric",
+     "definition": "decline in and eventual loss of the ability to reproduce"
+    },
+    {
+     "term": "erectile dysfunction",
+     "definition": "persistent inability to achieve or maintain penile erection"
+    },
+    {
+     "term": "menopause",
+     "definition": "cessation of the menstrual cycle"
+    },
+    {
+     "term": "Flynn effect",
+     "definition": "phenomenon that younger generations perform better on intelligence tests than previous generations"
+    },
+    {
+     "term": "postformal thought",
+     "definition": "intuitive thinking that combines the logic of formal operations with relativism"
+    },
+    {
+     "term": "relativism",
+     "definition": "recognizing that some problems or dilemmas may have more than one viable solution, depending on a person’s perspective and priorities"
+    },
+    {
+     "term": "wisdom",
+     "definition": "expert knowledge concerning the fundamental pragmatics of life"
+    },
+    {
+     "term": "allostatic load",
+     "definition": "cumulative health toll of stressors, including the body’s biological response and secondary health impacts of stress-related changes to behaviors"
+    },
+    {
+     "term": "burnout",
+     "definition": "state in which chronic stress has led to lack of energy and disillusionment"
+    },
+    {
+     "term": "gut-brain axis",
+     "definition": "bidirectional connections between the nerves of the digestive system and the central nervous system"
+    },
+    {
+     "term": "resilience",
+     "definition": "person’s ability to successfully adapt to difficult life experiences by making mental, emotional, and behavioral adjustments to cope"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Social and Emotional Development in Middle Adulthood (Ages 30 to 59)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "defense mechanism",
+     "definition": "psychological strategy to manage anxiety and stress triggered by developmental challenges"
+    },
+    {
+     "term": "generativity versus stagnation",
+     "definition": "sixth stage of Erikson’s psychosocial development, which involves focusing one's energy on giving back to others and continuing to have productive and creative endeavors"
+    },
+    {
+     "term": "role enhancement",
+     "definition": "when people experience role expansion as rewarding"
+    },
+    {
+     "term": "role expansion",
+     "definition": "increase in the scope of behaviors, positions, and responsibilities expected of a person"
+    },
+    {
+     "term": "egalitarian marriage",
+     "definition": "marriage in which responsibilities are shared equally between partners, and roles are not prescribed according to traditional gender role stereotypes"
+    },
+    {
+     "term": "gray divorce",
+     "definition": "divorces among couples after age fifty years"
+    },
+    {
+     "term": "compensatory model",
+     "definition": "perspective that predicts that individuals will seek out and use positive interactions within one relationship or role to counterbalance the negative effects or missing benefits from another relationship or role"
+    },
+    {
+     "term": "family of choice",
+     "definition": "individuals who are not necessarily related by marriage or biology but have formed a committed kin-like network to play significant roles in each other’s lives"
+    },
+    {
+     "term": "family systems theory",
+     "definition": "perspective that family dynamics are best understood as part of a complex and developing family unit, rather than as singular individuals or dyadic relationships"
+    },
+    {
+     "term": "spillover model",
+     "definition": "perspective that predicts the emotions generated by interactions within one relationship or environment can spread into other interactions or environments, creating a positive correlation among a person’s mood and behaviors across separate relationships or roles"
+    },
+    {
+     "term": "boomerang child",
+     "definition": "young adult child who returns to live with their parents after a period of living independently"
+    },
+    {
+     "term": "caregiver burden",
+     "definition": "potential negative psychological, social, and financial impacts of providing unpaid care for family members"
+    },
+    {
+     "term": "empty nest",
+     "definition": "household of parents whose adult children have left the parental home to live independently"
+    },
+    {
+     "term": "launching",
+     "definition": "process during which children transition from dependence on their parents into independent young adults"
+    },
+    {
+     "term": "role strain",
+     "definition": "when the increased responsibilities associated with occupying multiple roles result in a decline in subjective well-being"
+    },
+    {
+     "term": "eudaimonic happiness",
+     "definition": "happiness derived from a perceived sense of purpose or meaning in life"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Physical and Cognitive Development in Late Adulthood (Age 60 and Beyond)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "age-related macular degeneration",
+     "definition": "blurring and potential loss of vision in the center of the field of vision as a result of damage to the central part of the retina (macula)"
+    },
+    {
+     "term": "cataract",
+     "definition": "cloudy area on the typically clear lens of the eye caused by a buildup of protein"
+    },
+    {
+     "term": "cellular clock theory",
+     "definition": "theory that cells can divide to reproduce themselves only a limited number of times, and as they reach this number, the body is no longer able to replace old or damaged cells with new ones"
+    },
+    {
+     "term": "dry eye syndrome",
+     "definition": "eye condition that occurs when eyes don’t produce enough tears"
+    },
+    {
+     "term": "free radical theory",
+     "definition": "theory that free radicals, unstable oxygen molecules that are a by-product of food metabolization, damage tissues or cells, and this damage accumulates as people get older"
+    },
+    {
+     "term": "glaucoma",
+     "definition": "vision impairment caused by increased pressure inside the eye and resulting damage to the optic nerve"
+    },
+    {
+     "term": "hormonal stress theory of aging (also, neuroendocrine theory)",
+     "definition": "theory that as we age, stress hormones stay elevated longer after a stressful response, potentially contributing to aging-associated health problems like hypertension and diabetes"
+    },
+    {
+     "term": "macula",
+     "definition": "central part of the retina in the eye"
+    },
+    {
+     "term": "osteoporosis",
+     "definition": "condition characterized by extensive loss of bone mass and weakening of the bones in later life"
+    },
+    {
+     "term": "presbycusis",
+     "definition": "age-related hearing decline that starts with the inability to hear high-pitch frequencies"
+    },
+    {
+     "term": "presbyopia",
+     "definition": "age-related decline in vision due to stiffening of the lens that results in more difficulty seeing things that are close"
+    },
+    {
+     "term": "primary aging",
+     "definition": "natural healthy aging process that has not been accelerated or worsened as a result of disease"
+    },
+    {
+     "term": "sarcopenia",
+     "definition": "loss of muscle mass that occurs in later life"
+    },
+    {
+     "term": "secondary aging",
+     "definition": "aging that has been accelerated and worsened by disease processes, lifestyle choices, or environmental factors"
+    },
+    {
+     "term": "telomere",
+     "definition": "protective strand of DNA on the tip of each chromosome that becomes shorter each time a cell divides until the cell is no longer able to divide any more"
+    },
+    {
+     "term": "terminal decline",
+     "definition": "accelerated and nonnormative declines in cognitive ability that can occur one to five years before death"
+    },
+    {
+     "term": "tertiary aging",
+     "definition": "more rapid and general declines that may occur in the months and years prior to death"
+    },
+    {
+     "term": "vertigo",
+     "definition": "condition that causes dizziness or the sensation of moving when still"
+    },
+    {
+     "term": "wear and tear theory",
+     "definition": "theory that the use of our bodies results in unrepaired damage that accumulates over time, resulting in aging"
+    },
+    {
+     "term": "acute condition",
+     "definition": "health condition that tends to occur quickly and lasts only a brief period of time"
+    },
+    {
+     "term": "chronic condition",
+     "definition": "health condition that may develop slowly over time and last for a long duration"
+    },
+    {
+     "term": "geropsychology",
+     "definition": "subfield of psychology that focuses on enhancing the mental health of older adults"
+    },
+    {
+     "term": "Medicaid",
+     "definition": "U.S. federal program that pays for some health-care costs of individuals with low income"
+    },
+    {
+     "term": "Medicare",
+     "definition": "U.S. federal program that pays for some health-care costs of older adults"
+    },
+    {
+     "term": "universal health care",
+     "definition": "system that makes health-care services accessible to all citizens with little or no out-of-pocket costs, because the government subsidizes the cost through taxes"
+    },
+    {
+     "term": "autobiographical memory",
+     "definition": "memories related to personal life and history, with both episodic and semantic components"
+    },
+    {
+     "term": "positivity effect",
+     "definition": "tendency to remember things from our past more positively as we get older"
+    },
+    {
+     "term": "wisdom",
+     "definition": "ability to use intellect and past experiences to make good decisions about the future"
+    },
+    {
+     "term": "Alzheimer’s disease",
+     "definition": "most common form of dementia; progressive, fatal, and characterized by the presence of amyloid plaques and neurofibrillary tangles in the brain and affecting memory before limiting other cognitive abilities and eventually motor skills"
+    },
+    {
+     "term": "dementia",
+     "definition": "wide variety of conditions characterized by damage to the brain, including cell death that interferes with daily functioning and ability to live independently"
+    },
+    {
+     "term": "hemorrhagic stroke",
+     "definition": "event in which a blood vessel in the brain ruptures, resulting in bleeding that deprives an area of the brain of sufficient blood flow and oxygen that can be fatal"
+    },
+    {
+     "term": "hypoxia",
+     "definition": "condition in which lack of oxygen in body tissue causes damage"
+    },
+    {
+     "term": "ischemic stroke",
+     "definition": "event in which a blood clot prevents an area of the brain from receiving enough blood or oxygen"
+    },
+    {
+     "term": "mild cognitive impairment (MCI)",
+     "definition": "cognitive decline that is more severe than normative but below the threshold for a dementia-related diagnosis"
+    },
+    {
+     "term": "sundowning",
+     "definition": "tendency for dementia symptoms to worsen in the evening"
+    },
+    {
+     "term": "cognitive reserve",
+     "definition": "characteristics that are protective against dementia by delaying onset and reducing symptoms"
+    },
+    {
+     "term": "compression of morbidity",
+     "definition": "idea that a healthy lifestyle can extend life expectancy while also decreasing the time we spend in poor health or a highly dependent state"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Social and Emotional Development in Late Adulthood (Age 60 and Beyond)",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ageism",
+     "definition": "discrimination against or different treatment of someone solely due to their age"
+    },
+    {
+     "term": "integrity versus despair",
+     "definition": "final stage of Erickson's psychosocial development, which involves undertaking a life review that includes integrity and accepting life in its entirety with a positive outlook"
+    },
+    {
+     "term": "life review",
+     "definition": "someone’s reflection on the life they have lived, their behaviors, accomplishments, relationships, and decisions"
+    },
+    {
+     "term": "negative affect",
+     "definition": "extent to which someone experiences negative emotions such as anger or sorrow"
+    },
+    {
+     "term": "positive affect",
+     "definition": "extent to which someone experiences positive emotions such as joy"
+    },
+    {
+     "term": "activity theory",
+     "definition": "theory that suggests being more active and socially engaged is beneficial for older adults"
+    },
+    {
+     "term": "disengagement theory",
+     "definition": "theory that describes shrinking social networks as evidence that separating yourself from your social ties is a normal part of aging"
+    },
+    {
+     "term": "kinkeeper",
+     "definition": "family member who takes on the responsibility of organizing family events, maintaining family traditions, and helping family members stay in touch"
+    },
+    {
+     "term": "social convoy",
+     "definition": "analogy for the way in which social networks change over time as some new members join and others fall away"
+    },
+    {
+     "term": "social network",
+     "definition": "complex variety of people with whom individuals are socially engaged"
+    },
+    {
+     "term": "social support",
+     "definition": "practical or emotional support provided by people with whom we interact socially"
+    },
+    {
+     "term": "socioemotional selectivity theory",
+     "definition": "theory suggesting that increased focus on emotional goals makes older adults more selective in their social partners, leading to a smaller social network that is more emotionally satisfying"
+    },
+    {
+     "term": "401(k) plan",
+     "definition": "common retirement plan in the United States, in which employers match employees’ contributions but individuals are responsible for investing their own retirement account"
+    },
+    {
+     "term": "bridge employment",
+     "definition": "paid work after retirement, either in a similar job as before or in a new profession"
+    },
+    {
+     "term": "pension plan",
+     "definition": "traditional retirement plan in the United States, in which employers provide a lifelong financial benefit to retired employees"
+    },
+    {
+     "term": "phased retirement",
+     "definition": "process of decreasing hours and responsibilities at work to retire gradually over a period of time"
+    },
+    {
+     "term": "activity of daily living (ADL)",
+     "definition": "action required to care for yourself, such as feeding yourself, bathing, dressing, using the toilet, and moving around your environment"
+    },
+    {
+     "term": "adult daycare",
+     "definition": "facility that provides supervision and activities for older adults who are not capable of safely staying at home unsupervised"
+    },
+    {
+     "term": "aging in place",
+     "definition": "effort to live safely and comfortably at home while maintaining as much independence as possible"
+    },
+    {
+     "term": "assisted living",
+     "definition": "institutional housing for individuals who have physical and/or cognitive limitations that prevent them from living independently or at home"
+    },
+    {
+     "term": "caregiver",
+     "definition": "individual who looks after and assists those with health problems and functional needs such as ADLs and IADLs"
+    },
+    {
+     "term": "congregate housing",
+     "definition": "residential community or facility that offers older adults more access to resources, including common areas, that typical independent living communities may not provide"
+    },
+    {
+     "term": "continuing care community",
+     "definition": "housing facility that provides a wide range of types of care for older adults, often ranging from independent living to nursing home care"
+    },
+    {
+     "term": "elder abuse",
+     "definition": "mistreatment or neglect of older adults"
+    },
+    {
+     "term": "home health aide",
+     "definition": "individual who travels to older adults’ homes and provides assistance with health care, ADLs, IADLs, and other tasks needed to help the individual live at home"
+    },
+    {
+     "term": "instrumental activity of daily living (IADL)",
+     "definition": "task essential to functioning independently, such as using the phone, shopping, preparing meals, performing home maintenance and housekeeping, doing laundry, using transportation, managing medications, and dealing with finances"
+    },
+    {
+     "term": "nursing home",
+     "definition": "institutional housing similar to assisted living but for residents who need medical care and supervision, including skilled nursing care"
+    },
+    {
+     "term": "locus of control",
+     "definition": "extent to which we believe we have personal control over our own life and life outcomes"
+    },
+    {
+     "term": "selection, optimization, and compensation (SOC) theory",
+     "definition": "theory suggesting that older adults become more selective in the activities they pursue, engage in activities to enhance their performance, and change their strategy to adjust for declines"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Death, Dying, and Grieving",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "biological death",
+     "definition": "permanent state of death in which vital organs have stopped working and cannot be resuscitated"
+    },
+    {
+     "term": "blunting",
+     "definition": "coping style associated with avoiding information, particularly bad news"
+    },
+    {
+     "term": "brain death",
+     "definition": "death that occurs when the brain has permanently stopped working"
+    },
+    {
+     "term": "cardiopulmonary death",
+     "definition": "death that occurs when heartbeat and breathing have stopped and cannot be restarted through cardiopulmonary resuscitation (CPR) or other means"
+    },
+    {
+     "term": "clinical death",
+     "definition": "potentially temporary state of death in which a person’s vital organs have stopped working but could be resuscitated"
+    },
+    {
+     "term": "death anxiety",
+     "definition": "person’s concern about what awaits them after death"
+    },
+    {
+     "term": "dying trajectory",
+     "definition": "pathway to death that varies on dimensions such as the nature and rate of decline"
+    },
+    {
+     "term": "excess mortality",
+     "definition": "number of deaths above what would typically occur in a given time period"
+    },
+    {
+     "term": "monitoring",
+     "definition": "coping style characterized by the seeking out of information"
+    },
+    {
+     "term": "outgroup bias",
+     "definition": "negative feelings about people we feel are different than us"
+    },
+    {
+     "term": "social death",
+     "definition": "exclusion from social interactions and considerations; when a person is viewed as not being part of society"
+    },
+    {
+     "term": "terror management theory",
+     "definition": "theory that when our sense of self is threatened, we try to preserve it by becoming more committed to cultural values and showing more outgroup bias"
+    },
+    {
+     "term": "thanatologist",
+     "definition": "researcher who studies the biological, psychological, and/or social aspects of death"
+    },
+    {
+     "term": "active euthanasia",
+     "definition": "administration of an outside agent, such as a lethal amount of a drug, to cause death"
+    },
+    {
+     "term": "advance directive",
+     "definition": "legal document that specifies what a person’s wishes are in the event they are unable to express them at some point in the future"
+    },
+    {
+     "term": "assisted suicide",
+     "definition": "(also, medical aid in dying [MAID]) procedure in which a doctor knowingly prescribes a dose of medication knowing the patient intends to use it to end their life"
+    },
+    {
+     "term": "do not hospitalize (DNH)",
+     "definition": "legal document stating that a person does not want to be hospitalized (and therefore receive unwanted medical treatment) in the event of serious illness"
+    },
+    {
+     "term": "do not intubate (DNI)",
+     "definition": "legal document stating that a person does not want breathing tubes inserted into their nose or mouth in the event they stop breathing"
+    },
+    {
+     "term": "do not resuscitate (DNR)",
+     "definition": "legal document stating that if a person’s heart stops beating or breathing stops, they do not want CPR or other measures taken to revive them"
+    },
+    {
+     "term": "durable power of attorney for health care",
+     "definition": "legal document authorizing a specific person to make health-care decisions for someone else"
+    },
+    {
+     "term": "euthanasia",
+     "definition": "act of ending life in a painless manner to relieve pain and suffering"
+    },
+    {
+     "term": "executor",
+     "definition": "person in charge of filing relevant paperwork and fulfilling the conditions in someone’s will"
+    },
+    {
+     "term": "health-care proxy",
+     "definition": "person legally authorized to make health-care decisions for someone, or a legal document that gives a person that authority"
+    },
+    {
+     "term": "home care",
+     "definition": "medical services provided in the patient’s residence"
+    },
+    {
+     "term": "hospice care",
+     "definition": "type of care provided if a person’s condition is uncurable or treatment would be too stressful; includes managing physical symptoms, including pain, as well as addressing the spiritual and emotional needs of the patient and their loved ones"
+    },
+    {
+     "term": "intestate",
+     "definition": "circumstance of dying without a will"
+    },
+    {
+     "term": "living will",
+     "definition": "legal document specifying a person’s wishes regarding life-sustaining medical treatment in the event they are unable to express these wishes when treatment is needed"
+    },
+    {
+     "term": "palliative care",
+     "definition": "type of medical care that manages symptoms and relieves pain but does not try to cure the underlying medical condition"
+    },
+    {
+     "term": "passive euthanasia",
+     "definition": "withdrawal or withholding of potentially life-sustaining treatment"
+    },
+    {
+     "term": "probate court",
+     "definition": "type of legal court that handles matters related to wills and guardianships"
+    },
+    {
+     "term": "quality of life",
+     "definition": "person’s perception of how good their life is in the context of their values, goals, and cultural norms"
+    },
+    {
+     "term": "rationing of care",
+     "definition": "practice of limiting the use of health-care resources for patients who have little or no chance of recovery"
+    },
+    {
+     "term": "will",
+     "definition": "legal document containing instructions for what to do with a person’s assets, property, and dependents after death"
+    },
+    {
+     "term": "bereavement",
+     "definition": "experience of the death of a loved one"
+    },
+    {
+     "term": "complicated grief",
+     "definition": "form of grief that lasts longer than is typical and is also associated with long-term adjustment problems; described as “prolonged grief disorder” in the DSM-V-TR"
+    },
+    {
+     "term": "dual-process model",
+     "definition": "model of grieving consisting of two stages: loss orientation and restoration orientation; developed by Stroebe and Schut"
+    },
+    {
+     "term": "grief",
+     "definition": "internal, emotional reaction to loss"
+    },
+    {
+     "term": "Kübler-Ross’s themes of grief",
+     "definition": "cognitive, emotional, and behavioral reactions to our own impending death, encompassing denial, anger, bargaining, depression, and acceptance"
+    },
+    {
+     "term": "loss orientation",
+     "definition": "reaction to loss in which the bereaved person addresses the emotional aspects of the loss by accepting the situation and sharing grief with others"
+    },
+    {
+     "term": "middle knowledge",
+     "definition": "intermediate step of grieving in which a person knows a loss is coming or has occurred but has not fully accepted the reality of it"
+    },
+    {
+     "term": "mourning",
+     "definition": "outward, behavioral manifestation of grief"
+    },
+    {
+     "term": "restoration orientation",
+     "definition": "reaction to loss in which the bereaved person copes with the changes brought about by a loved one’s death, including changes to or the addition of relationships and roles"
+    },
+    {
+     "term": "legacy activities",
+     "definition": "activities in which a person creates an artifact that represents their life and for which they want to be remembered, such as a photo album, scrapbook, cookbook, or letters written to loved ones"
+    },
+    {
+     "term": "life review",
+     "definition": "thoughtful examination of our own life, often focused on integrating both positive and negative memories into a coherent whole"
+    },
+    {
+     "term": "life satisfaction",
+     "definition": "contentment with our current circumstances"
+    },
+    {
+     "term": "reminiscence",
+     "definition": "recollection and sharing of memories and stories, typically pleasant ones"
+    }
+   ]
+  }
+ ]
+}

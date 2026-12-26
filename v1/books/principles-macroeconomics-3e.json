@@ -1,0 +1,1465 @@
+{
+ "slug": "principles-macroeconomics-3e",
+ "title": "Principles of Macroeconomics 3e",
+ "authors": [
+  "David Shapiro",
+  "Daniel MacDonald",
+  "Steven A. Greenlaw",
+  "Eric Dodge",
+  "Cynthia Gamez",
+  "Andres Jauregui",
+  "Diane Keenan",
+  "Amyaz Moledina",
+  "Craig Richardson",
+  "Ralph Sonenshine"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction",
+ "attribution": "Principles of Macroeconomics 3e by David Shapiro, Daniel MacDonald, Steven A. Greenlaw, Eric Dodge, Cynthia Gamez, Andres Jauregui, Diane Keenan, Amyaz Moledina, Craig Richardson, Ralph Sonenshine, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Welcome to Economics!",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "division of labor",
+     "definition": "the way in which different workers divide required tasks to produce a good or service"
+    },
+    {
+     "term": "economics",
+     "definition": "the study of how humans make choices under conditions of scarcity"
+    },
+    {
+     "term": "economies of scale",
+     "definition": "when the average cost of producing each individual unit declines as total output increases"
+    },
+    {
+     "term": "scarcity",
+     "definition": "when human wants for goods and services exceed the available supply"
+    },
+    {
+     "term": "specialization",
+     "definition": "when workers or firms focus on particular tasks for which they are well-suited within the overall production process"
+    },
+    {
+     "term": "fiscal policy",
+     "definition": "economic policies that involve government spending and taxes"
+    },
+    {
+     "term": "macroeconomics",
+     "definition": "the branch of economics that focuses on broad issues such as growth, unemployment, inflation, and trade balance"
+    },
+    {
+     "term": "microeconomics",
+     "definition": "the branch of economics that focuses on actions of particular agents within the economy, like households, workers, and business firms"
+    },
+    {
+     "term": "monetary policy",
+     "definition": "policy that involves altering the level of interest rates, the availability of credit in the economy, and the extent of borrowing"
+    },
+    {
+     "term": "circular flow diagram",
+     "definition": "a diagram that views the economy as consisting of households and firms interacting in a goods and services market and a labor market"
+    },
+    {
+     "term": "goods and services market",
+     "definition": "a market in which firms are sellers of what they produce and households are buyers"
+    },
+    {
+     "term": "labor market",
+     "definition": "the market in which households sell their labor as workers to business firms or other employers"
+    },
+    {
+     "term": "theory",
+     "definition": "a representation of an object or situation that is simplified while including enough of the key features to help us understand the object or situation"
+    },
+    {
+     "term": "command economy",
+     "definition": "an economy where economic decisions are passed down from government authority and where the government owns the resources"
+    },
+    {
+     "term": "exports",
+     "definition": "products (goods and services) made domestically and sold abroad"
+    },
+    {
+     "term": "globalization",
+     "definition": "the trend in which buying and selling in markets have increasingly crossed national borders"
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "measure of the size of total production in an economy"
+    },
+    {
+     "term": "imports",
+     "definition": "products (goods and services) made abroad and then sold domestically"
+    },
+    {
+     "term": "market",
+     "definition": "interaction between potential buyers and sellers; a combination of demand and supply"
+    },
+    {
+     "term": "market economy",
+     "definition": "an economy where economic decisions are decentralized, private individuals own resources, and businesses supply goods and services based on demand"
+    },
+    {
+     "term": "private enterprise",
+     "definition": "system where private individuals or groups of private individuals own and operate the means of production (resources and businesses)"
+    },
+    {
+     "term": "traditional economy",
+     "definition": "typically an agricultural economy where things are done the same as they have always been done"
+    },
+    {
+     "term": "underground economy",
+     "definition": "a market where the buyers and sellers make transactions in violation of one or more government regulations"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Choice in a World of Scarcity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "budget constraint",
+     "definition": "all possible consumption combinations of goods that someone can afford, given the prices of goods, when all income is spent; the boundary of the opportunity set"
+    },
+    {
+     "term": "law of diminishing marginal utility",
+     "definition": "as we consume more of a good or service, the utility we get from additional units of the good or service tends to become smaller than what we received from earlier units"
+    },
+    {
+     "term": "marginal analysis",
+     "definition": "examination of decisions on the margin, meaning a little more or a little less from the status quo"
+    },
+    {
+     "term": "opportunity cost",
+     "definition": "measures cost by what we give up/forfeit in exchange; opportunity cost measures the value of the forgone alternative"
+    },
+    {
+     "term": "opportunity set",
+     "definition": "all possible combinations of consumption that someone can afford given the prices of goods and the individual’s income"
+    },
+    {
+     "term": "sunk costs",
+     "definition": "costs that we make in the past that we cannot recover"
+    },
+    {
+     "term": "utility",
+     "definition": "satisfaction, usefulness, or value one obtains from consuming goods and services"
+    },
+    {
+     "term": "allocative efficiency",
+     "definition": "when the mix of goods produced represents the mix that society most desires"
+    },
+    {
+     "term": "comparative advantage",
+     "definition": "when a country can produce a good at a lower cost in terms of other goods; or, when a country has a lower opportunity cost of production"
+    },
+    {
+     "term": "law of diminishing returns",
+     "definition": "as we add additional increments of resources to producing a good or service, the marginal benefit from those additional increments will decline"
+    },
+    {
+     "term": "production possibilities frontier (PPF)",
+     "definition": "a diagram that shows the productively efficient combinations of two products that an economy can produce given the resources it has available."
+    },
+    {
+     "term": "productive efficiency",
+     "definition": "when it is impossible to produce more of one good (or service) without decreasing the quantity produced of another good (or service)"
+    },
+    {
+     "term": "invisible hand",
+     "definition": "Adam Smith's concept that individuals' self-interested behavior can lead to positive social outcomes"
+    },
+    {
+     "term": "normative statement",
+     "definition": "statement which describes how the world should be"
+    },
+    {
+     "term": "positive statement",
+     "definition": "statement which describes the world as it is"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Demand and Supply",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "demand curve",
+     "definition": "a graphic representation of the relationship between price and quantity demanded of a certain good or service, with quantity on the horizontal axis and the price on the vertical axis"
+    },
+    {
+     "term": "demand schedule",
+     "definition": "a table that shows a range of prices for a certain good or service and the quantity demanded at each price"
+    },
+    {
+     "term": "demand",
+     "definition": "the relationship between price and the quantity demanded of a certain good or service"
+    },
+    {
+     "term": "equilibrium price",
+     "definition": "the price where quantity demanded is equal to quantity supplied"
+    },
+    {
+     "term": "equilibrium quantity",
+     "definition": "the quantity at which quantity demanded and quantity supplied are equal for a certain price level"
+    },
+    {
+     "term": "equilibrium",
+     "definition": "the situation where quantity demanded is equal to the quantity supplied; the combination of price and quantity where there is no economic pressure from surpluses or shortages that would cause price or quantity to change"
+    },
+    {
+     "term": "excess demand",
+     "definition": "at the existing price, the quantity demanded exceeds the quantity supplied; also called a shortage"
+    },
+    {
+     "term": "excess supply",
+     "definition": "at the existing price, quantity supplied exceeds the quantity demanded; also called a surplus"
+    },
+    {
+     "term": "law of demand",
+     "definition": "the common relationship that a higher price leads to a lower quantity demanded of a certain good or service and a lower price leads to a higher quantity demanded, while all other variables are held constant"
+    },
+    {
+     "term": "law of supply",
+     "definition": "the common relationship that a higher price leads to a greater quantity supplied and a lower price leads to a lower quantity supplied, while all other variables are held constant"
+    },
+    {
+     "term": "price",
+     "definition": "what a buyer pays for a unit of the specific good or service"
+    },
+    {
+     "term": "quantity demanded",
+     "definition": "the total number of units of a good or service consumers are willing to purchase at a given price"
+    },
+    {
+     "term": "quantity supplied",
+     "definition": "the total number of units of a good or service producers are willing to sell at a given price"
+    },
+    {
+     "term": "shortage",
+     "definition": "at the existing price, the quantity demanded exceeds the quantity supplied; also called excess demand"
+    },
+    {
+     "term": "supply curve",
+     "definition": "a line that shows the relationship between price and quantity supplied on a graph, with quantity supplied on the horizontal axis and price on the vertical axis"
+    },
+    {
+     "term": "supply schedule",
+     "definition": "a table that shows a range of prices for a good or service and the quantity supplied at each price"
+    },
+    {
+     "term": "supply",
+     "definition": "the relationship between price and the quantity supplied of a certain good or service"
+    },
+    {
+     "term": "surplus",
+     "definition": "at the existing price, quantity supplied exceeds the quantity demanded; also called excess supply"
+    },
+    {
+     "term": "ceteris paribus",
+     "definition": "other things being equal"
+    },
+    {
+     "term": "complements",
+     "definition": "goods that are often used together so that consumption of one good tends to enhance consumption of the other"
+    },
+    {
+     "term": "factors of production",
+     "definition": "the resources such as labor, materials, and machinery that are used to produce goods and services; also called inputs"
+    },
+    {
+     "term": "inferior good",
+     "definition": "a good in which the quantity demanded falls as income rises, and in which quantity demanded rises and income falls"
+    },
+    {
+     "term": "inputs",
+     "definition": "the resources such as labor, materials, and machinery that are used to produce goods and services; also called factors of production"
+    },
+    {
+     "term": "normal good",
+     "definition": "a good in which the quantity demanded rises as income rises, and in which quantity demanded falls as income falls"
+    },
+    {
+     "term": "shift in demand",
+     "definition": "when a change in some economic factor (other than price) causes a different quantity to be demanded at every price"
+    },
+    {
+     "term": "shift in supply",
+     "definition": "when a change in some economic factor (other than price) causes a different quantity to be supplied at every price"
+    },
+    {
+     "term": "substitute",
+     "definition": "a good that can replace another to some extent, so that greater consumption of one good can mean less of the other"
+    },
+    {
+     "term": "price ceiling",
+     "definition": "a legal maximum price"
+    },
+    {
+     "term": "price control",
+     "definition": "government laws to regulate prices instead of letting market forces determine prices"
+    },
+    {
+     "term": "price floor",
+     "definition": "a legal minimum price"
+    },
+    {
+     "term": "consumer surplus",
+     "definition": "the extra benefit consumers receive from buying a good or service, measured by what the individuals would have been willing to pay minus the amount that they actually paid"
+    },
+    {
+     "term": "deadweight loss",
+     "definition": "the loss in social surplus that occurs when a market produces an inefficient quantity"
+    },
+    {
+     "term": "producer surplus",
+     "definition": "the extra benefit producers receive from selling a good or service, measured by the price the producer actually received minus the price the producer would have been willing to accept"
+    },
+    {
+     "term": "social surplus",
+     "definition": "the sum of consumer surplus and producer surplus"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Labor and Financial Markets",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "minimum wage",
+     "definition": "a price floor that makes it illegal for an employer to pay employees less than a certain hourly rate"
+    },
+    {
+     "term": "interest rate",
+     "definition": "the “price” of borrowing in the financial market; a rate of return on an investment"
+    },
+    {
+     "term": "usury laws",
+     "definition": "laws that impose an upper limit on the interest rate that lenders can charge"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Elasticity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "elastic demand",
+     "definition": "when the elasticity of demand is greater than one, indicating a high responsiveness of quantity demanded or supplied to changes in price"
+    },
+    {
+     "term": "elastic supply",
+     "definition": "when the elasticity of either supply is greater than one, indicating a high responsiveness of quantity demanded or supplied to changes in price"
+    },
+    {
+     "term": "elasticity",
+     "definition": "an economics concept that measures responsiveness of one variable to changes in another variable"
+    },
+    {
+     "term": "inelastic demand",
+     "definition": "when the elasticity of demand is less than one, indicating that a 1 percent increase in price paid by the consumer leads to less than a 1 percent change in purchases (and vice versa); this indicates a low responsiveness by consumers to price changes"
+    },
+    {
+     "term": "inelastic supply",
+     "definition": "when the elasticity of supply is less than one, indicating that a 1 percent increase in price paid to the firm will result in a less than 1 percent increase in production by the firm; this indicates a low responsiveness of the firm to price increases (and vice versa if prices drop)"
+    },
+    {
+     "term": "price elasticity",
+     "definition": "the relationship between the percent change in price resulting in a corresponding percentage change in the quantity demanded or supplied"
+    },
+    {
+     "term": "price elasticity of demand",
+     "definition": "percentage change in the quantity demanded of a good or service divided the percentage change in price"
+    },
+    {
+     "term": "price elasticity of supply",
+     "definition": "percentage change in the quantity supplied divided by the percentage change in price"
+    },
+    {
+     "term": "unitary elasticity",
+     "definition": "when the calculated elasticity is equal to one indicating that a change in the price of the good or service results in a proportional change in the quantity demanded or supplied"
+    },
+    {
+     "term": "constant unitary elasticity",
+     "definition": "when a given percent price change in price leads to an equal percentage change in quantity demanded or supplied"
+    },
+    {
+     "term": "infinite elasticity",
+     "definition": "the extremely elastic situation of demand or supply where quantity changes by an infinite amount in response to any change in price; horizontal in appearance"
+    },
+    {
+     "term": "zero inelasticity",
+     "definition": "the highly inelastic case of demand or supply in which a percentage change in price, no matter how large, results in zero change in the quantity; vertical in appearance"
+    },
+    {
+     "term": "tax incidence",
+     "definition": "manner in which the tax burden is divided between buyers and sellers"
+    },
+    {
+     "term": "cross-price elasticity of demand",
+     "definition": "the percentage change in the quantity of good A that is demanded as a result of a percentage change in the price of good B"
+    },
+    {
+     "term": "elasticity of savings",
+     "definition": "the percentage change in the quantity of savings divided by the percentage change in interest rates"
+    },
+    {
+     "term": "wage elasticity of labor supply",
+     "definition": "the percentage change in hours worked divided by the percentage change in wages"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "The Macroeconomic Perspective",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "depreciation",
+     "definition": "the process by which capital ages over time and therefore loses its value"
+    },
+    {
+     "term": "double counting",
+     "definition": "a potential mistake to avoid in measuring GDP, in which output is counted more than once as it travels through the stages of production"
+    },
+    {
+     "term": "durable good",
+     "definition": "long-lasting good like a car or a refrigerator"
+    },
+    {
+     "term": "final good and service",
+     "definition": "output used directly for consumption, investment, government, and trade purposes; contrast with “intermediate good”"
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "the value of the output of all final goods and services produced within a country in a year"
+    },
+    {
+     "term": "gross national product (GNP)",
+     "definition": "includes what is produced domestically and what is produced by domestic labor and business abroad in a year"
+    },
+    {
+     "term": "intermediate good",
+     "definition": "output provided to other businesses at an intermediate stage of production, not for final users; contrast with “final good and service”"
+    },
+    {
+     "term": "inventory",
+     "definition": "good that has been produced, but not yet been sold"
+    },
+    {
+     "term": "national income",
+     "definition": "includes all income earned: wages, profits, rent, and profit income"
+    },
+    {
+     "term": "net national product (NNP)",
+     "definition": "GNP minus depreciation"
+    },
+    {
+     "term": "nondurable good",
+     "definition": "short-lived good like food and clothing"
+    },
+    {
+     "term": "service",
+     "definition": "product which is intangible (in contrast to goods) such as entertainment, healthcare, or education"
+    },
+    {
+     "term": "structure",
+     "definition": "building used as residence, factory, office building, retail store, or for other purposes"
+    },
+    {
+     "term": "trade balance",
+     "definition": "gap between exports and imports"
+    },
+    {
+     "term": "trade deficit",
+     "definition": "exists when a nation's imports exceed its exports and it calculates them as imports –exports"
+    },
+    {
+     "term": "trade surplus",
+     "definition": "exists when a nation's exports exceed its imports and it calculates them as exports – imports"
+    },
+    {
+     "term": "nominal value",
+     "definition": "the economic statistic actually announced at that time, not adjusted for inflation; contrast with real value"
+    },
+    {
+     "term": "real value",
+     "definition": "an economic statistic after it has been adjusted for inflation; contrast with nominal value"
+    },
+    {
+     "term": "business cycle",
+     "definition": "the economy's relatively short-term movement in and out of recession"
+    },
+    {
+     "term": "depression",
+     "definition": "an especially lengthy and deep decline in output"
+    },
+    {
+     "term": "peak",
+     "definition": "during the business cycle, the highest point of output before a recession begins"
+    },
+    {
+     "term": "recession",
+     "definition": "a significant decline in national output"
+    },
+    {
+     "term": "trough",
+     "definition": "during the business cycle, the lowest point of output in a recession, before a recovery begins"
+    },
+    {
+     "term": "exchange rate",
+     "definition": "the price of one currency in terms of another currency"
+    },
+    {
+     "term": "GDP per capita",
+     "definition": "GDP divided by the population"
+    },
+    {
+     "term": "standard of living",
+     "definition": "all elements that affect people’s happiness, whether people buy or sell these elements in the market or not"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Economic Growth",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contractual rights",
+     "definition": "the rights of individuals to enter into agreements with others regarding the use of their property providing recourse through the legal system in the event of noncompliance"
+    },
+    {
+     "term": "Industrial Revolution",
+     "definition": "the widespread use of power-driven machinery and the economic and social changes that occurred in the first half of the 1800s"
+    },
+    {
+     "term": "modern economic growth",
+     "definition": "the period of rapid economic growth from 1870 onward"
+    },
+    {
+     "term": "rule of law",
+     "definition": "the process of enacting laws that protect individual and entity rights to use their property as they see fit. Laws must be clear, public, fair, and enforced, and applicable to all members of society"
+    },
+    {
+     "term": "aggregate production function",
+     "definition": "the process whereby an economy as a whole turns economic inputs such as human capital, physical capital, and technology into output measured as GDP per capita"
+    },
+    {
+     "term": "compound growth rate",
+     "definition": "the rate of growth when multiplied by a base that includes past GDP growth"
+    },
+    {
+     "term": "human capital",
+     "definition": "the accumulated skills and education of workers"
+    },
+    {
+     "term": "innovation",
+     "definition": "putting advances in knowledge to use in a new product or service"
+    },
+    {
+     "term": "invention",
+     "definition": "advances in knowledge"
+    },
+    {
+     "term": "labor productivity",
+     "definition": "the value of what is produced per worker, or per hour worked (sometimes called worker productivity)"
+    },
+    {
+     "term": "production function",
+     "definition": "the process whereby a firm turns economic inputs like labor, machinery, and raw materials into outputs like goods and services that consumers use"
+    },
+    {
+     "term": "technological change",
+     "definition": "a combination of invention—advances in knowledge—and innovation"
+    },
+    {
+     "term": "capital deepening",
+     "definition": "an increase by society in the average level of physical and/or human capital per person"
+    },
+    {
+     "term": "infrastructure",
+     "definition": "a component of physical capital such as roads and rail systems"
+    },
+    {
+     "term": "physical capital",
+     "definition": "the plant and equipment that firms use in production; this includes infrastructure"
+    },
+    {
+     "term": "special economic zone (SEZ)",
+     "definition": "area of a country, usually with access to a port where, among other benefits, the government does not tax trade"
+    },
+    {
+     "term": "technology",
+     "definition": "all the ways in which existing inputs produce more or higher quality, as well as different and altogether new products"
+    },
+    {
+     "term": "convergence",
+     "definition": "pattern in which economies with low per capita incomes grow faster than economies with high per capita incomes"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Unemployment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "discouraged workers",
+     "definition": "those who have stopped looking for employment due to the lack of suitable positions available"
+    },
+    {
+     "term": "labor force participation rate",
+     "definition": "this is the percentage of adults in an economy who are either employed or who are unemployed and looking for a job"
+    },
+    {
+     "term": "out of the labor force",
+     "definition": "those who are not working and not looking for work—whether they want employment or not; also termed “not in the labor force”"
+    },
+    {
+     "term": "underemployed",
+     "definition": "individuals who are employed in a job that is below their skills"
+    },
+    {
+     "term": "unemployment rate",
+     "definition": "the percentage of adults who are in the labor force and thus seeking jobs, but who do not have jobs"
+    },
+    {
+     "term": "adverse selection of wage cuts argument",
+     "definition": "if employers reduce wages for all workers, the best will leave"
+    },
+    {
+     "term": "cyclical unemployment",
+     "definition": "unemployment closely tied to the business cycle, like higher unemployment during a recession"
+    },
+    {
+     "term": "efficiency wage theory",
+     "definition": "the theory that the productivity of workers, either individually or as a group, will increase if the employer pays them more"
+    },
+    {
+     "term": "implicit contract",
+     "definition": "an unwritten agreement in the labor market that the employer will try to keep wages from falling when the economy is weak or the business is having trouble, and the employee will not expect huge salary increases when the economy or the business is strong"
+    },
+    {
+     "term": "insider-outsider model",
+     "definition": "those already working for the firm are “insiders” who know the procedures; the other workers are “outsiders” who are recent or prospective hires"
+    },
+    {
+     "term": "relative wage coordination argument",
+     "definition": "across-the-board wage cuts are hard for an economy to implement, and workers fight against them"
+    },
+    {
+     "term": "frictional unemployment",
+     "definition": "unemployment that occurs as workers move between jobs"
+    },
+    {
+     "term": "natural rate of unemployment",
+     "definition": "the unemployment rate that would exist in a growing and healthy economy from the combination of economic, social, and political factors that exist at a given time"
+    },
+    {
+     "term": "structural unemployment",
+     "definition": "unemployment that occurs because individuals lack skills valued by employers"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Inflation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "base year",
+     "definition": "arbitrary year whose value as an index number economists define as 100; inflation from the base year to other years can easily be seen by comparing the index number in the other year to the index number in the base year—for example, 100; so, if the index number for a year is 105, then there has been exactly 5% inflation between that year and the base year"
+    },
+    {
+     "term": "basket of goods and services",
+     "definition": "a hypothetical group of different items, with specified quantities of each one meant to represent a “typical” set of consumer purchases, used as a basis for calculating how the price level changes over time"
+    },
+    {
+     "term": "index number",
+     "definition": "a unit-free number derived from the price level over a number of years, which makes computing inflation rates easier, since the index number has values around 100"
+    },
+    {
+     "term": "inflation",
+     "definition": "a general and ongoing rise in price levels in an economy"
+    },
+    {
+     "term": "Consumer Price Index (CPI)",
+     "definition": "a measure of inflation that U.S. government statisticians calculate based on the price level from a fixed basket of goods and services that represents the average consumer's purchases"
+    },
+    {
+     "term": "core inflation index",
+     "definition": "a measure of inflation typically calculated by taking the CPI and excluding volatile economic variables such as food and energy prices to better measure the underlying and persistent trend in long-term prices"
+    },
+    {
+     "term": "Employment Cost Index",
+     "definition": "a measure of inflation based on wages paid in the labor market"
+    },
+    {
+     "term": "GDP deflator",
+     "definition": "a measure of inflation based on the prices of all the GDP components"
+    },
+    {
+     "term": "International Price Index",
+     "definition": "a measure of inflation based on the prices of merchandise that is exported or imported"
+    },
+    {
+     "term": "Producer Price Index (PPI)",
+     "definition": "a measure of inflation based on prices paid for supplies and inputs by producers of goods and services"
+    },
+    {
+     "term": "quality/new goods bias",
+     "definition": "inflation calculated using a fixed basket of goods over time tends to overstate the true rise in cost of living, because it does not account for improvements in the quality of existing goods or the invention of new goods"
+    },
+    {
+     "term": "substitution bias",
+     "definition": "an inflation rate calculated using a fixed basket of goods over time tends to overstate the true rise in the cost of living, because it does not take into account that the person can substitute away from goods whose prices rise considerably"
+    },
+    {
+     "term": "deflation",
+     "definition": "negative inflation; most prices in the economy are falling"
+    },
+    {
+     "term": "hyperinflation",
+     "definition": "an outburst of high inflation that often occurs (although not exclusively) when economies shift from a controlled economy to a market-oriented economy"
+    },
+    {
+     "term": "adjustable-rate mortgage (ARM)",
+     "definition": "a loan a borrower uses to purchase a home in which the interest rate varies with market interest rates"
+    },
+    {
+     "term": "cost-of-living adjustments (COLAs)",
+     "definition": "a contractual provision that wage increases will keep up with inflation"
+    },
+    {
+     "term": "indexed",
+     "definition": "a price, wage, or interest rate is adjusted automatically for inflation"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "The International Trade and Capital Flows",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balance of trade (trade balance)",
+     "definition": "the gap, if any, between a nation’s exports and imports"
+    },
+    {
+     "term": "current account balance",
+     "definition": "a broad measure of the balance of trade that includes trade in goods and services, as well as international flows of income and foreign aid"
+    },
+    {
+     "term": "merchandise trade balance",
+     "definition": "the balance of trade looking only at goods"
+    },
+    {
+     "term": "unilateral transfers",
+     "definition": "“one-way payments” that governments, private entities, or individuals make that they sent abroad with nothing received in return"
+    },
+    {
+     "term": "exports of goods and services as a percentage of GDP",
+     "definition": "the dollar value of exports divided by the dollar value of a country’s GDP"
+    },
+    {
+     "term": "financial capital",
+     "definition": "the international flows of money that facilitates trade and investment"
+    },
+    {
+     "term": "national savings and investment identity",
+     "definition": "the total of private savings and public savings (a government budget surplus)"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "The Aggregate Demand/Aggregate Supply Model",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Keynes’ law",
+     "definition": "“demand creates its own supply”"
+    },
+    {
+     "term": "neoclassical economists",
+     "definition": "economists who generally emphasize the importance of aggregate supply in determining the size of the macroeconomy over the long run"
+    },
+    {
+     "term": "Say’s law",
+     "definition": "“supply creates its own demand”"
+    },
+    {
+     "term": "aggregate demand (AD)",
+     "definition": "the amount of total spending on domestic goods and services in an economy"
+    },
+    {
+     "term": "aggregate supply (AS)",
+     "definition": "the total quantity of output (i.e. real GDP) firms will produce and sell"
+    },
+    {
+     "term": "aggregate demand (AD) curve",
+     "definition": "the total spending on domestic goods and services at each price level"
+    },
+    {
+     "term": "aggregate supply (AS) curve",
+     "definition": "the total quantity of output (i.e. real GDP) that firms will produce and sell at each price level"
+    },
+    {
+     "term": "aggregate demand/aggregate supply model",
+     "definition": "a model that shows what determines total supply or total demand for the economy, and how total demand and total supply interact at the macroeconomic level"
+    },
+    {
+     "term": "full-employment GDP",
+     "definition": "another name for potential GDP, when the economy is producing at its potential and unemployment is at the natural rate of unemployment"
+    },
+    {
+     "term": "long run aggregate supply (LRAS) curve",
+     "definition": "vertical line at potential GDP showing no relationship between the price level for output and real GDP in the long run"
+    },
+    {
+     "term": "potential GDP",
+     "definition": "the maximum quantity that an economy can produce given full employment of its existing levels of labor, physical capital, technology, and institutions"
+    },
+    {
+     "term": "short run aggregate supply (SRAS) curve",
+     "definition": "positive short run relationship between the price level for output and real GDP, holding the prices of inputs fixed"
+    },
+    {
+     "term": "stagflation",
+     "definition": "an economy experiences stagnant growth and high inflation at the same time"
+    },
+    {
+     "term": "intermediate zone",
+     "definition": "portion of the SRAS curve where GDP is below potential but not so far below as in the Keynesian zone; the SRAS curve is upward-sloping, but not vertical in the intermediate zone"
+    },
+    {
+     "term": "Keynesian zone",
+     "definition": "portion of the SRAS curve where GDP is far below potential and the SRAS curve is flat"
+    },
+    {
+     "term": "neoclassical zone",
+     "definition": "portion of the SRAS curve where GDP is at or near potential output where the SRAS curve is steep"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "The Keynesian Perspective",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "disposable income",
+     "definition": "income after taxes"
+    },
+    {
+     "term": "inflationary gap",
+     "definition": "equilibrium at a level of output above potential GDP"
+    },
+    {
+     "term": "real GDP",
+     "definition": "the amount of goods and services actually sold in a nation"
+    },
+    {
+     "term": "recessionary gap",
+     "definition": "equilibrium at a level of output below potential GDP"
+    },
+    {
+     "term": "coordination argument",
+     "definition": "downward wage and price flexibility requires perfect information about the level of lower compensation acceptable to other laborers and market participants"
+    },
+    {
+     "term": "expenditure multiplier",
+     "definition": "Keynesian concept that asserts that a change in autonomous spending causes a more than proportionate change in real GDP"
+    },
+    {
+     "term": "macroeconomic externality",
+     "definition": "occurs when what happens at the macro level is different from what happens at the micro level; an example would be where, because of the coordination argument, upward sloping supply curves for firms become a flat aggregate supply curve, illustrating that the price level cannot fall to stimulate aggregate demand"
+    },
+    {
+     "term": "menu costs",
+     "definition": "costs firms face in changing prices"
+    },
+    {
+     "term": "sticky wages and prices",
+     "definition": "a situation where wages and prices do not fall in response to a decrease in demand, or do not rise in response to an increase in demand"
+    },
+    {
+     "term": "contractionary fiscal policy",
+     "definition": "tax increases or cuts in government spending designed to decrease aggregate demand and reduce inflationary pressures"
+    },
+    {
+     "term": "expansionary fiscal policy",
+     "definition": "tax cuts or increases in government spending designed to stimulate aggregate demand and move the economy out of recession"
+    },
+    {
+     "term": "Phillips curve",
+     "definition": "the tradeoff between unemployment and inflation"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "The Neoclassical Perspective",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptive expectations",
+     "definition": "the theory that people look at past experience and gradually adapt their beliefs and behavior as circumstances change"
+    },
+    {
+     "term": "neoclassical perspective",
+     "definition": "the philosophy that, in the long run, the business cycle will fluctuate around the potential, or full-employment, level of output"
+    },
+    {
+     "term": "physical capital per person",
+     "definition": "the amount and kind of machinery and equipment available to help a person produce a good or service"
+    },
+    {
+     "term": "rational expectations",
+     "definition": "the theory that people form the most accurate possible expectations about the future that they can, using all information available to them"
+    },
+    {
+     "term": "expected inflation",
+     "definition": "a future rate of inflation that consumers and firms build into current decision making"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Money and Banking",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "barter",
+     "definition": "literally, trading one good or service for another, without using money"
+    },
+    {
+     "term": "commodity money",
+     "definition": "an item that is used as money, but which also has value from its use as something other than money"
+    },
+    {
+     "term": "commodity-backed currencies",
+     "definition": "dollar bills or other currencies with values backed up by gold or another commodity"
+    },
+    {
+     "term": "double coincidence of wants",
+     "definition": "a situation in which two people each want some good or service that the other person can provide"
+    },
+    {
+     "term": "fiat money",
+     "definition": "has no intrinsic value, but is declared by a government to be the country's legal tender"
+    },
+    {
+     "term": "medium of exchange",
+     "definition": "whatever is widely accepted as a method of payment"
+    },
+    {
+     "term": "money",
+     "definition": "whatever serves society in four functions: as a medium of exchange, a store of value, a unit of account, and a standard of deferred payment."
+    },
+    {
+     "term": "standard of deferred payment",
+     "definition": "money must also be acceptable to make purchases today that will be paid in the future"
+    },
+    {
+     "term": "store of value",
+     "definition": "something that serves as a way of preserving economic value that one can spend or consume in the future"
+    },
+    {
+     "term": "unit of account",
+     "definition": "the common way in which we measure market values in an economy"
+    },
+    {
+     "term": "coins and currency in circulation",
+     "definition": "the coins and bills that circulate in an economy that are not held by the U.S Treasury, at the Federal Reserve Bank, or in bank vaults"
+    },
+    {
+     "term": "credit card",
+     "definition": "immediately transfers money from the credit card company’s checking account to the seller, and at the end of the month the user owes the money to the credit card company; a credit card is a short-term loan"
+    },
+    {
+     "term": "debit card",
+     "definition": "like a check, is an instruction to the user’s bank to transfer money directly and immediately from your bank account to the seller"
+    },
+    {
+     "term": "demand deposit",
+     "definition": "checkable deposit in banks that is available by making a cash withdrawal or writing a check"
+    },
+    {
+     "term": "M1 money supply",
+     "definition": "a definition of the money supply that includes currency in circulation, checking and savings accounts in banks, and to a lesser degree, traveler’s checks."
+    },
+    {
+     "term": "M2 money supply",
+     "definition": "a broad definition of the money supply that includes everything in M1, but also adds money market funds and certificates of deposit"
+    },
+    {
+     "term": "money market fund",
+     "definition": "the deposits of many investors are pooled together and invested in a safe way like short-term government bonds"
+    },
+    {
+     "term": "savings deposit",
+     "definition": "bank account where you cannot withdraw money by writing a check, but can withdraw the money at a bank—or can transfer it easily to a checking account"
+    },
+    {
+     "term": "smart card",
+     "definition": "stores a certain value of money on a card and then one can use the card to make purchases"
+    },
+    {
+     "term": "time deposit",
+     "definition": "account that the depositor has committed to leaving in the bank for a certain period of time, in exchange for a higher rate of interest; also called certificate of deposit"
+    },
+    {
+     "term": "ample reserves",
+     "definition": "when banks are holding an amount of reserves significantly above the minimum required amount; generally a choice made by banks during and after the Great Recession"
+    },
+    {
+     "term": "asset",
+     "definition": "item of value that a firm or an individual owns"
+    },
+    {
+     "term": "asset–liability time mismatch",
+     "definition": "customers can withdraw a bank’s liabilities in the short term while customers repay its assets in the long term"
+    },
+    {
+     "term": "balance sheet",
+     "definition": "an accounting tool that lists assets and liabilities"
+    },
+    {
+     "term": "bank capital",
+     "definition": "a bank’s net worth"
+    },
+    {
+     "term": "depository institution",
+     "definition": "institution that accepts money deposits and then uses these to make loans"
+    },
+    {
+     "term": "diversify",
+     "definition": "making loans or investments with a variety of firms, to reduce the risk of being adversely affected by events at one or a few firms"
+    },
+    {
+     "term": "financial intermediary",
+     "definition": "an institution that operates between a saver with financial assets to invest and an entity who will borrow those assets and pay a rate of return"
+    },
+    {
+     "term": "liability",
+     "definition": "any amount or debt that a firm or an individual owes"
+    },
+    {
+     "term": "limited reserves",
+     "definition": "when banks are holding an amount of reserves that are at or only slightly above the minimum required amount; generally a choice made by banks before the Great Recession"
+    },
+    {
+     "term": "net worth",
+     "definition": "the excess of the asset value over and above the amount of the liability; total assets minus total liabilities"
+    },
+    {
+     "term": "payment system",
+     "definition": "helps an economy exchange goods and services for money or other financial assets"
+    },
+    {
+     "term": "reserves",
+     "definition": "funds that a bank keeps on hand and that it does not loan out or invest in bonds"
+    },
+    {
+     "term": "T-account",
+     "definition": "a balance sheet with a two-column format, with the T-shape formed by the vertical line down the middle and the horizontal line under the column headings for “Assets” and “Liabilities”"
+    },
+    {
+     "term": "transaction costs",
+     "definition": "the costs associated with finding a lender or a borrower for money"
+    },
+    {
+     "term": "money multiplier formula",
+     "definition": "formula used to determine the total amount of M1 money supply created in the banking system; equal to 1/reserve ratio"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Monetary Policy and Bank Regulation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "central bank",
+     "definition": "institution which conducts a nation’s monetary policy and regulates its banking system"
+    },
+    {
+     "term": "bank run",
+     "definition": "when depositors race to the bank to withdraw their deposits for fear that otherwise they would be lost"
+    },
+    {
+     "term": "deposit insurance",
+     "definition": "an insurance system that makes sure depositors in a bank do not lose their money, even if the bank goes bankrupt"
+    },
+    {
+     "term": "lender of last resort",
+     "definition": "an institution that provides short-term emergency loans in conditions of financial crisis"
+    },
+    {
+     "term": "discount rate",
+     "definition": "the interest rate charged by the central bank on the loans that it gives to other commercial banks"
+    },
+    {
+     "term": "open market operations",
+     "definition": "the central bank selling or buying Treasury bonds to influence the quantity of money and the level of interest rates"
+    },
+    {
+     "term": "reserve requirement",
+     "definition": "the percentage amount of its total deposits that a bank is legally obligated to either hold as cash in their vault or deposit with the central bank"
+    },
+    {
+     "term": "contractionary monetary policy",
+     "definition": "a monetary policy that reduces the supply of money and loans"
+    },
+    {
+     "term": "countercyclical",
+     "definition": "moving in the opposite direction of the business cycle of economic downturns and upswings"
+    },
+    {
+     "term": "expansionary monetary policy",
+     "definition": "a monetary policy that increases the supply of money and the quantity of loans"
+    },
+    {
+     "term": "federal funds rate",
+     "definition": "the interest rate at which one bank lends funds to another bank overnight"
+    },
+    {
+     "term": "quantitative easing (QE)",
+     "definition": "the purchase of long term government and private mortgage-backed securities by central banks to make credit available in hopes of stimulating aggregate demand"
+    },
+    {
+     "term": "basic quantity equation of money",
+     "definition": "money supply × velocity = nominal GDP"
+    },
+    {
+     "term": "excess reserves",
+     "definition": "reserves banks hold that exceed the legally mandated limit"
+    },
+    {
+     "term": "inflation targeting",
+     "definition": "a rule that the central bank is required to focus only on keeping inflation low"
+    },
+    {
+     "term": "interest rate on reserve balances (IORB)",
+     "definition": "the interest the Federal Reserve pays banks on their reserves held at their Federal Reserve bank"
+    },
+    {
+     "term": "velocity",
+     "definition": "the speed with which money circulates through the economy; calculated as the nominal GDP divided by the money supply"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Exchange Rates and International Capital Flows",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "appreciating",
+     "definition": "when a currency is worth more in terms of other currencies; also called “strengthening”"
+    },
+    {
+     "term": "depreciating",
+     "definition": "when a currency is worth less in terms of other currencies; also called “weakening”"
+    },
+    {
+     "term": "dollarize",
+     "definition": "a country that is not the United States uses the U.S. dollar as its currency"
+    },
+    {
+     "term": "foreign direct investment (FDI)",
+     "definition": "purchasing more than ten percent of a firm or starting a new enterprise in another country"
+    },
+    {
+     "term": "foreign exchange market",
+     "definition": "the market in which people use one currency to buy another currency"
+    },
+    {
+     "term": "hedge",
+     "definition": "using a financial transaction as protection against risk"
+    },
+    {
+     "term": "portfolio investment",
+     "definition": "an investment in another country that is purely financial and does not involve any management responsibility"
+    },
+    {
+     "term": "arbitrage",
+     "definition": "the process of buying a good and selling goods across borders to take advantage of international price differences"
+    },
+    {
+     "term": "purchasing power parity (PPP)",
+     "definition": "the exchange rate that equalizes the prices of internationally traded goods across countries"
+    },
+    {
+     "term": "floating exchange rate",
+     "definition": "a country lets the exchange rate market determine its currency's value"
+    },
+    {
+     "term": "hard peg",
+     "definition": "an exchange rate policy in which the central bank sets a fixed and unchanging value for the exchange rate"
+    },
+    {
+     "term": "international capital flows",
+     "definition": "flow of financial capital across national boundaries either as portfolio investment or direct investment"
+    },
+    {
+     "term": "merged currency",
+     "definition": "when a nation chooses to use another nation's currency"
+    },
+    {
+     "term": "soft peg",
+     "definition": "an exchange rate policy in which the government usually allows the market to set the exchange rate, but in some cases, especially if the exchange rate seems to be moving rapidly in one direction, the central bank will intervene"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Government Budgets and Fiscal Policy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balanced budget",
+     "definition": "when government spending and taxes are equal"
+    },
+    {
+     "term": "budget deficit",
+     "definition": "when the federal government spends more money than it receives in taxes in a given year"
+    },
+    {
+     "term": "budget surplus",
+     "definition": "when the government receives more money in taxes than it spends in a year"
+    },
+    {
+     "term": "corporate income tax",
+     "definition": "a tax imposed on corporate profits"
+    },
+    {
+     "term": "estate and gift tax",
+     "definition": "a tax on people who pass assets to the next generation—either after death or during life in the form of gifts"
+    },
+    {
+     "term": "excise tax",
+     "definition": "a tax on a specific good—on gasoline, tobacco, and alcohol"
+    },
+    {
+     "term": "individual income tax",
+     "definition": "a tax based on the income, of all forms, received by individuals"
+    },
+    {
+     "term": "marginal tax rates",
+     "definition": "or the tax that must be paid on all yearly income"
+    },
+    {
+     "term": "payroll tax",
+     "definition": "a tax based on the pay received from employers; the taxes provide funds for Social Security and Medicare"
+    },
+    {
+     "term": "progressive tax",
+     "definition": "a tax that collects a greater share of income from those with high incomes than from those with lower incomes"
+    },
+    {
+     "term": "proportional tax",
+     "definition": "a tax that is a flat percentage of income earned, regardless of level of income"
+    },
+    {
+     "term": "regressive tax",
+     "definition": "a tax in which people with higher incomes pay a smaller share of their income in tax"
+    },
+    {
+     "term": "national debt",
+     "definition": "the total accumulated amount the government has borrowed, over time, and not yet paid back"
+    },
+    {
+     "term": "contractionary fiscal policy",
+     "definition": "fiscal policy that decreases the level of aggregate demand, either through cuts in government spending or increases in taxes"
+    },
+    {
+     "term": "expansionary fiscal policy",
+     "definition": "fiscal policy that increases the level of aggregate demand, either through increases in government spending or cuts in taxes"
+    },
+    {
+     "term": "automatic stabilizers",
+     "definition": "tax and spending rules that have the effect of slowing down the rate of decrease in aggregate demand when the economy slows down and restraining aggregate demand when the economy speeds up, without any additional change in legislation"
+    },
+    {
+     "term": "discretionary fiscal policy",
+     "definition": "the government passes a new law that explicitly changes overall tax or spending levels with the intent of influencing the level of overall economic activity"
+    },
+    {
+     "term": "standardized employment budget",
+     "definition": "the budget deficit or surplus in any given year adjusted for what it would have been if the economy were producing at potential GDP"
+    },
+    {
+     "term": "crowding out",
+     "definition": "federal spending and borrowing causes interest rates to rise and business investment to fall"
+    },
+    {
+     "term": "implementation lag",
+     "definition": "the time it takes for the funds relating to fiscal policy to be dispersed to the appropriate agencies to implement the programs"
+    },
+    {
+     "term": "legislative lag",
+     "definition": "the time it takes to get a fiscal policy bill passed"
+    },
+    {
+     "term": "recognition lag",
+     "definition": "the time it takes to determine that a recession has occurred"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "The Impacts of Government Borrowing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Ricardian equivalence",
+     "definition": "the theory that rational private households might shift their saving to offset government saving or borrowing"
+    },
+    {
+     "term": "twin deficits",
+     "definition": "deficits that occur when a country is running both a trade and a budget deficit"
+    },
+    {
+     "term": "Head Start program",
+     "definition": "a program for early childhood education directed at families with limited educational and financial resources."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Macroeconomic Policy Around the World",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "East Asian Tigers",
+     "definition": "the economies of Taiwan, Singapore, Hong Kong, and South Korea, which maintained high growth rates and rapid export-led industrialization between the early 1960s and 1990 allowing them to converge with the technological leaders in high-income countries"
+    },
+    {
+     "term": "growth consensus",
+     "definition": "a series of studies that show, statistically, that 70% of the differences in income per person across the world is explained by differences in physical capital (savings/investment)"
+    },
+    {
+     "term": "high-income country",
+     "definition": "nation with a per capita income of $12,475 or more; typically has high levels of human and physical capital"
+    },
+    {
+     "term": "low-income country",
+     "definition": "a nation that has a per capita income of less than $1,025; a third of the world’s population"
+    },
+    {
+     "term": "middle-income country",
+     "definition": "a nation with per capita income between $1,025 and $12, 475 and that has shown some ability, even if not always sustained, to catch up to the technology leaders in high-income countries"
+    },
+    {
+     "term": "converging economy",
+     "definition": "economy of a country that has demonstrated the ability to catch up to the technology leaders by investing in both physical and human capital"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "International Trade",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absolute advantage",
+     "definition": "when one country has more resources, more productive resources, or a natural endowment to produce a good compared to another country; when a country can produce more of a good compared to another country"
+    },
+    {
+     "term": "gain from trade",
+     "definition": "a country that can consume more than it can produce as a result of specialization and trade"
+    },
+    {
+     "term": "intra-industry trade",
+     "definition": "international trade of goods within the same industry"
+    },
+    {
+     "term": "splitting up the value chain",
+     "definition": "many of the different stages of producing a good happen in different geographic locations"
+    },
+    {
+     "term": "value chain",
+     "definition": "how a good is produced in stages"
+    },
+    {
+     "term": "tariffs",
+     "definition": "taxes that governments place on imported goods"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Globalization and Protectionism",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "import quotas",
+     "definition": "numerical limits on the quantity of products that a country can import"
+    },
+    {
+     "term": "nontariff barriers",
+     "definition": "ways a nation can draw up rules, regulations, inspections, and paperwork to make it more costly or difficult to import products"
+    },
+    {
+     "term": "protectionism",
+     "definition": "government policies to reduce or block imports"
+    },
+    {
+     "term": "World Trade Organization (WTO)",
+     "definition": "organization that seeks to negotiate reductions in barriers to trade and to adjudicate complaints about violations of international trade policy; successor to the General Agreement on Tariffs and Trade (GATT)"
+    },
+    {
+     "term": "anti-dumping laws",
+     "definition": "laws that block imports sold below the cost of production and impose tariffs that would increase the price of these imports to reflect their cost of production"
+    },
+    {
+     "term": "dumping",
+     "definition": "selling internationally traded goods below their cost of production"
+    },
+    {
+     "term": "national interest argument",
+     "definition": "the argument that there are compelling national interests against depending on key imports from other nations"
+    },
+    {
+     "term": "race to the bottom",
+     "definition": "when production locates in countries with the lowest environmental (or other) standards, putting pressure on all countries to reduce their environmental standards"
+    },
+    {
+     "term": "common market",
+     "definition": "economic agreement between countries to allow free trade in goods, services, labor, and financial capital between members while having a common external trade policy"
+    },
+    {
+     "term": "economic union",
+     "definition": "economic agreement between countries to allow free trade between members, a common external trade policy, and coordinated monetary and fiscal policies"
+    },
+    {
+     "term": "free trade agreement",
+     "definition": "economic agreement between countries to allow free trade between members"
+    },
+    {
+     "term": "General Agreement on Tariffs and Trade (GATT)",
+     "definition": "forum in which nations could come together to negotiate reductions in tariffs and other barriers to trade; the precursor to the World Trade Organization"
+    },
+    {
+     "term": "disruptive market change",
+     "definition": "innovative new product or production technology which disrupts the status quo in a market, leading the innovators to earn more income and profits and the other firms to lose income and profits, unless they can come up with their own innovations"
+    }
+   ]
+  }
+ ]
+}

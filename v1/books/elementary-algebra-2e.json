@@ -1,0 +1,453 @@
+{
+ "slug": "elementary-algebra-2e",
+ "title": "Elementary Algebra 2e",
+ "authors": [
+  "Lynn Marecek",
+  "MaryAnne Anthony-Smith",
+  "Andrea Honeycutt Mathis"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-introduction",
+ "attribution": "Elementary Algebra 2e by Lynn Marecek, MaryAnne Anthony-Smith, Andrea Honeycutt Mathis, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/elementary-algebra-2e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Foundations",
+   "skipped": 10,
+   "cards": [
+    {
+     "term": "composite number",
+     "definition": "A composite number is a counting number that is not prime. A composite number has factors other than 1 and itself."
+    },
+    {
+     "term": "counting numbers",
+     "definition": "The counting numbers are the numbers 1, 2, 3, …"
+    },
+    {
+     "term": "least common multiple",
+     "definition": "The least common multiple of two numbers is the smallest number that is a multiple of both numbers."
+    },
+    {
+     "term": "multiple of a number",
+     "definition": "A number is a multiple of n if it is the product of a counting number and n."
+    },
+    {
+     "term": "number line",
+     "definition": "A number line is used to visualize numbers. The numbers on the number line get larger as they go from left to right, and smaller as they go from right to left."
+    },
+    {
+     "term": "origin",
+     "definition": "The origin is the point labeled 0 on a number line."
+    },
+    {
+     "term": "prime factorization",
+     "definition": "The prime factorization of a number is the product of prime numbers that equals the number."
+    },
+    {
+     "term": "prime number",
+     "definition": "A prime number is a counting number greater than 1, whose only factors are 1 and itself."
+    },
+    {
+     "term": "whole numbers",
+     "definition": "The whole numbers are the numbers 0, 1, 2, 3, ...."
+    },
+    {
+     "term": "coefficient",
+     "definition": "The coefficient of a term is the constant that multiplies the variable in a term."
+    },
+    {
+     "term": "constant",
+     "definition": "A constant is a number whose value always stays the same."
+    },
+    {
+     "term": "equation",
+     "definition": "An equation is two expressions connected by an equal sign."
+    },
+    {
+     "term": "evaluate an expression",
+     "definition": "To evaluate an expression means to find the value of the expression when the variable is replaced by a given number."
+    },
+    {
+     "term": "expression",
+     "definition": "An expression is a number, a variable, or a combination of numbers and variables using operation symbols."
+    },
+    {
+     "term": "like terms",
+     "definition": "Terms that are either constants or have the same variables raised to the same powers are called like terms."
+    },
+    {
+     "term": "simplify an expression",
+     "definition": "To simplify an expression, do all operations in the expression."
+    },
+    {
+     "term": "term",
+     "definition": "A term is a constant or the product of a constant and one or more variables."
+    },
+    {
+     "term": "variable",
+     "definition": "A variable is a letter that represents a number whose value may change."
+    },
+    {
+     "term": "integers",
+     "definition": "The whole numbers and their opposites are called the integers: ...−3, −2, −1, 0, 1, 2, 3..."
+    },
+    {
+     "term": "complex fraction",
+     "definition": "A complex fraction is a fraction in which the numerator or the denominator contains a fraction."
+    },
+    {
+     "term": "denominator",
+     "definition": "The denominator is the value on the bottom part of the fraction that indicates the number of equal parts into which the whole has been divided."
+    },
+    {
+     "term": "equivalent fractions",
+     "definition": "Equivalent fractions are fractions that have the same value."
+    },
+    {
+     "term": "numerator",
+     "definition": "The numerator is the value on the top part of the fraction that indicates how many parts of the whole are included."
+    },
+    {
+     "term": "simplified fraction",
+     "definition": "A fraction is considered simplified if there are no common factors in its numerator and denominator."
+    },
+    {
+     "term": "least common denominator",
+     "definition": "The least common denominator (LCD) of two fractions is the Least common multiple (LCM) of their denominators."
+    },
+    {
+     "term": "decimal",
+     "definition": "A decimal is another way of writing a fraction whose denominator is a power of ten."
+    },
+    {
+     "term": "percent",
+     "definition": "A percent is a ratio whose denominator is 100."
+    },
+    {
+     "term": "repeating decimal",
+     "definition": "A repeating decimal is a decimal in which the last digit or group of digits repeats endlessly."
+    },
+    {
+     "term": "equivalent decimals",
+     "definition": "Two decimals are equivalent if they convert to equivalent fractions."
+    },
+    {
+     "term": "irrational number",
+     "definition": "An irrational number is a number that cannot be written as the ratio of two integers. Its decimal form does not stop and does not repeat."
+    },
+    {
+     "term": "real number",
+     "definition": "A real number is a number that is either rational or irrational."
+    },
+    {
+     "term": "additive identity",
+     "definition": "The additive identity is the number 0; adding 0 to any number does not change its value."
+    },
+    {
+     "term": "additive inverse",
+     "definition": "The opposite of a number is its additive inverse. A number and its additive inverse add to 0."
+    },
+    {
+     "term": "multiplicative identity",
+     "definition": "The multiplicative identity is the number 1; multiplying 1 by any number does not change the value of the number."
+    },
+    {
+     "term": "multiplicative inverse",
+     "definition": "The reciprocal of a number is its multiplicative inverse. A number and its multiplicative inverse multiply to one."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Solving Linear Equations and Inequalities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "solution of an equation",
+     "definition": "A solution of an equation is a value of a variable that makes a true statement when substituted into the equation."
+    },
+    {
+     "term": "conditional equation",
+     "definition": "An equation that is true for one or more values of the variable and false for all other values of the variable is a conditional equation."
+    },
+    {
+     "term": "contradiction",
+     "definition": "An equation that is false for all values of the variable is called a contradiction. A contradiction has no solution."
+    },
+    {
+     "term": "identity",
+     "definition": "An equation that is true for any value of the variable is called an identity. The solution of an identity is all real numbers."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Math Models",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "amount of discount",
+     "definition": "The amount of discount is the amount resulting when a discount rate is multiplied by the original price of an item."
+    },
+    {
+     "term": "discount rate",
+     "definition": "The discount rate is the percent used to determine the amount of a discount, common in retail settings."
+    },
+    {
+     "term": "interest",
+     "definition": "Interest is the money that a bank pays its customers for keeping their money in the bank."
+    },
+    {
+     "term": "list price",
+     "definition": "The list price is the price a retailer sells an item for."
+    },
+    {
+     "term": "mark-up",
+     "definition": "A mark-up is a percentage of the original cost used to increase the price of an item."
+    },
+    {
+     "term": "original cost",
+     "definition": "The original cost in a retail setting, is the price that a retailer pays for an item."
+    },
+    {
+     "term": "principal",
+     "definition": "The principal is the original amount of money invested or borrowed for a period of time at a specific interest rate."
+    },
+    {
+     "term": "rate of interest",
+     "definition": "The rate of interest is a percent of the principal, usually expressed as a percent per year."
+    },
+    {
+     "term": "mixture problems",
+     "definition": "Mixture problems combine two or more items with different values together."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Graphs",
+   "skipped": 17,
+   "cards": [
+    {
+     "term": "quadrant",
+     "definition": "The x-axis and the y-axis divide a plane into four regions, called quadrants."
+    },
+    {
+     "term": "rectangular coordinate system",
+     "definition": "A grid system is used in algebra to show a relationship between two variables; also called the xy-plane or the ‘coordinate plane’."
+    },
+    {
+     "term": "intercepts of a line",
+     "definition": "The points where a line crosses the x- axis and the y- axis are called the intercepts of the line."
+    },
+    {
+     "term": "geoboard",
+     "definition": "A geoboard is a board with a grid of pegs on it."
+    },
+    {
+     "term": "negative slope",
+     "definition": "A negative slope of a line goes down as you read from left to right."
+    },
+    {
+     "term": "positive slope",
+     "definition": "A positive slope of a line goes up as you read from left to right."
+    },
+    {
+     "term": "rise",
+     "definition": "The rise of a line is its vertical change."
+    },
+    {
+     "term": "run",
+     "definition": "The run of a line is its horizontal change."
+    },
+    {
+     "term": "parallel lines",
+     "definition": "Lines in the same plane that do not intersect."
+    },
+    {
+     "term": "perpendicular lines",
+     "definition": "Lines in the same plane that form a right angle."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Systems of Linear Equations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "coincident lines",
+     "definition": "Coincident lines are lines that have the same slope and same y-intercept."
+    },
+    {
+     "term": "consistent system",
+     "definition": "A consistent system of equations is a system of equations with at least one solution."
+    },
+    {
+     "term": "dependent equations",
+     "definition": "Two equations are dependent if all the solutions of one equation are also solutions of the other equation."
+    },
+    {
+     "term": "inconsistent system",
+     "definition": "An inconsistent system of equations is a system of equations with no solution."
+    },
+    {
+     "term": "independent equations",
+     "definition": "Two equations are independent if they have different solutions."
+    },
+    {
+     "term": "solutions of a system of equations",
+     "definition": "Solutions of a system of equations are the values of the variables that make all the equations true. A solution of a system of two linear equations is represented by an ordered pair (x, y)."
+    },
+    {
+     "term": "system of linear equations",
+     "definition": "When two or more linear equations are grouped together, they form a system of linear equations."
+    },
+    {
+     "term": "complementary angles",
+     "definition": "Two angles are complementary if the sum of the measures of their angles is 90 degrees."
+    },
+    {
+     "term": "supplementary angles",
+     "definition": "Two angles are supplementary if the sum of the measures of their angles is 180 degrees."
+    },
+    {
+     "term": "system of linear inequalities",
+     "definition": "Two or more linear inequalities grouped together form a system of linear inequalities."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Polynomials",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "binomial",
+     "definition": "A binomial is a polynomial with exactly two terms."
+    },
+    {
+     "term": "degree of a constant",
+     "definition": "The degree of any constant is 0."
+    },
+    {
+     "term": "degree of a polynomial",
+     "definition": "The degree of a polynomial is the highest degree of all its terms."
+    },
+    {
+     "term": "degree of a term",
+     "definition": "The degree of a term is the exponent of its variable."
+    },
+    {
+     "term": "polynomial",
+     "definition": "A polynomial is a monomial, or two or more monomials combined by addition or subtraction."
+    },
+    {
+     "term": "standard form",
+     "definition": "A polynomial is in standard form when the terms of a polynomial are written in descending order of degrees."
+    },
+    {
+     "term": "trinomial",
+     "definition": "A trinomial is a polynomial with exactly three terms."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Factoring",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "factoring",
+     "definition": "Factoring is splitting a product into factors; in other words, it is the reverse process of multiplying."
+    },
+    {
+     "term": "greatest common factor",
+     "definition": "The greatest common factor is the largest expression that is a factor of two or more expressions is the greatest common factor (GCF)."
+    },
+    {
+     "term": "prime polynomials",
+     "definition": "Polynomials that cannot be factored are prime polynomials."
+    },
+    {
+     "term": "quadratic equations",
+     "definition": "are equations in which the variable is squared."
+    },
+    {
+     "term": "Zero Product Property",
+     "definition": "The Zero Product Property states that, if the product of two quantities is zero, at least one of the quantities is zero."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Rational Expressions and Equations",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "complex rational expression",
+     "definition": "A complex rational expression is a rational expression in which the numerator or denominator contains a rational expression."
+    },
+    {
+     "term": "rational equation",
+     "definition": "A rational equation is two rational expressions connected by an equal sign."
+    },
+    {
+     "term": "extraneous solution to a rational equation",
+     "definition": "An extraneous solution to a rational equation is an algebraic solution that would cause any of the expressions in the original equation to be undefined."
+    },
+    {
+     "term": "similar figures",
+     "definition": "Two figures are similar if the measures of their corresponding angles are equal and their corresponding sides are in the same ratio."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Roots and Radicals",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "like square roots",
+     "definition": "Square roots with the same radicand are called like square roots."
+    },
+    {
+     "term": "rationalizing the denominator",
+     "definition": "The process of converting a fraction with a radical in the denominator to an equivalent fraction whose denominator is an integer is called rationalizing the denominator."
+    },
+    {
+     "term": "radical equation",
+     "definition": "An equation in which the variable is in the radicand of a square root is called a radical equation"
+    },
+    {
+     "term": "like radicals",
+     "definition": "Radicals with the same index and same radicand are called like radicals."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Quadratic Equations",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "completing the square",
+     "definition": "Completing the square is a method used to solve quadratic equations."
+    },
+    {
+     "term": "parabola",
+     "definition": "The graph of a quadratic equation in two variables is a parabola."
+    },
+    {
+     "term": "vertex",
+     "definition": "The point on the parabola that is on the axis of symmetry is called the vertex of the parabola; it is the lowest or highest point on the parabola, depending on whether the parabola opens upwards or downwards."
+    }
+   ]
+  }
+ ]
+}

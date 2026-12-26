@@ -1,0 +1,2377 @@
+{
+ "slug": "introduction-political-science",
+ "title": "Introduction to Political Science",
+ "authors": [
+  "Mark Carl Rom",
+  "Masaki Hidaka",
+  "Rachel Bzostek Walker",
+  "Emilia B. Carvalho",
+  "Rebecca Eissler",
+  "Terri Susan Fine",
+  "Cassandra Khatri",
+  "Timothy Lim",
+  "Brenda Norton",
+  "Robert Postic",
+  "Joseph Prud’homme",
+  "Shyam Krishnan Sriram",
+  "Victoria Williams"
+ ],
+ "subject": "social-sciences",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/introduction-political-science/pages/1-introduction",
+ "attribution": "Introduction to Political Science by Mark Carl Rom, Masaki Hidaka, Rachel Bzostek Walker, Emilia B. Carvalho, Rebecca Eissler, Terri Susan Fine, Cassandra Khatri, Timothy Lim, Brenda Norton, Robert Postic, Joseph Prud’homme, Shyam Krishnan Sriram, Victoria Williams, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-political-science/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "What Is Politics and What Is Political Science?",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "constitution",
+     "definition": "a collection of the most basic principles of a country (or state)"
+    },
+    {
+     "term": "democracy",
+     "definition": "a system of government in which citizens elect their leaders"
+    },
+    {
+     "term": "fact",
+     "definition": "something that is true because it can be verified by evidence"
+    },
+    {
+     "term": "institutions",
+     "definition": "organizations with a set of rules and practices that inform their members about their relationships with one another and how they should interact"
+    },
+    {
+     "term": "politics",
+     "definition": "“who gets what, where, when, and how”—the process for resolving disputes and allocating scarce resources"
+    },
+    {
+     "term": "reality",
+     "definition": "the world as it is, as verified by observations and measurements"
+    },
+    {
+     "term": "rules",
+     "definition": "instructions regarding what behaviors are required, forbidden, or allowed"
+    },
+    {
+     "term": "authority",
+     "definition": "the entity (person or institution) holding legitimate power in a specific realm"
+    },
+    {
+     "term": "bargaining",
+     "definition": "the process of negotiating with the goal of reaching agreement"
+    },
+    {
+     "term": "compromise",
+     "definition": "in bargaining over a single issue, each participant agrees to move in the direction of those they are bargaining with (for example, the car seller lowers the price and the car buyer increases what they are willing to pay)"
+    },
+    {
+     "term": "conflict",
+     "definition": "disagreements between individuals, groups, institutions, or states regarding the allocation of resources or the determination of values"
+    },
+    {
+     "term": "country",
+     "definition": "a populated geographic area with a sovereign government"
+    },
+    {
+     "term": "government",
+     "definition": "the set of institutions that make and implement decisions for a political collective, most often for a specific geographic area"
+    },
+    {
+     "term": "legitimate",
+     "definition": "authority used in ways that are true to the rules"
+    },
+    {
+     "term": "nation",
+     "definition": "a population connected by history, culture, and beliefs that generally lives in a specific area"
+    },
+    {
+     "term": "power",
+     "definition": "the ability to compel someone to do something they would not otherwise choose to do"
+    },
+    {
+     "term": "public interest",
+     "definition": "that which benefits a state and those who reside there"
+    },
+    {
+     "term": "public policy",
+     "definition": "any decision by a government, such as a law, regulation, or ruling, that attempts to guide human behavior"
+    },
+    {
+     "term": "sovereign",
+     "definition": "the entity (person or institution) that holds supreme authority over a domain"
+    },
+    {
+     "term": "state",
+     "definition": "a defined geographic area with unified political authority"
+    },
+    {
+     "term": "status quo",
+     "definition": "the existing state of affairs"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "a tentative explanation for a reality that can be tested"
+    },
+    {
+     "term": "political science",
+     "definition": "the systematic study of political phenomena using empirical or philosophical methods"
+    },
+    {
+     "term": "scientific method",
+     "definition": "the processes used to conduct empirical research"
+    },
+    {
+     "term": "normative political science",
+     "definition": "the systematic study of ideal goals, principles, and behaviors in politics; also called political philosophy"
+    },
+    {
+     "term": "empirical political science",
+     "definition": "the systematic study of political behavior, generally based on developing hypotheses and testing whether these hypotheses are supported based on the evidence"
+    },
+    {
+     "term": "civil liberties",
+     "definition": "human freedoms with which the government may not interfere"
+    },
+    {
+     "term": "civil rights",
+     "definition": "opportunities to which all humans are entitled that governments must act to protect"
+    },
+    {
+     "term": "collective action problem",
+     "definition": "a collective dilemma in which the group would benefit if its members cooperated, but they have incentives not to do so, and these incentives ultimately harm not only the group but the individuals themselves"
+    },
+    {
+     "term": "collective dilemmas",
+     "definition": "problems that arise when multiple individuals interact with one another to make a group decision"
+    },
+    {
+     "term": "courts",
+     "definition": "an institution for resolving disputes"
+    },
+    {
+     "term": "executives",
+     "definition": "the persons responsible for leading an institution"
+    },
+    {
+     "term": "human rights",
+     "definition": "liberties and opportunities that humans have by virtue of their humanity"
+    },
+    {
+     "term": "legislature",
+     "definition": "an institution composed of individuals who have the power to propose, deliberate, adopt, and alter the laws of a state"
+    },
+    {
+     "term": "political ideology",
+     "definition": "a set of beliefs (or a systematic set of concepts) that helps individuals determine how they see the proper roles of citizens and their governments"
+    },
+    {
+     "term": "public opinion",
+     "definition": "in empirical political science, the sum of individual opinions on the question being asked"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Political Behavior Is Human Behavior",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "authoritarianism",
+     "definition": "a nondemocratic form of government with centralized power and limited civil rights and liberties"
+    },
+    {
+     "term": "capitalism",
+     "definition": "an economic system in which the means of producing and distributing goods are privately owned and individuals are assumed to be motivated by acquisitiveness"
+    },
+    {
+     "term": "civil liberties",
+     "definition": "individual freedoms, such as free speech or freedom of religion, that are protected from governmental interference"
+    },
+    {
+     "term": "civil rights",
+     "definition": "rights that governments must act to protect for individuals in certain groups (such as ethnic groups or sexual identities); for example, for voting rights to exist, the government must provide ballots in a language that the voter can understand"
+    },
+    {
+     "term": "communism",
+     "definition": "an economic system in which property is collectively owned and assumed to be used for the common good"
+    },
+    {
+     "term": "direct democracy",
+     "definition": "a system of government in which all decisions are made, usually by voting, through the participation of all citizens"
+    },
+    {
+     "term": "human rights",
+     "definition": "the fundamental, inalienable rights individuals have by virtue of being persons"
+    },
+    {
+     "term": "inalienable",
+     "definition": "that which cannot be taken, transferred, or withdrawn from a person"
+    },
+    {
+     "term": "libertarianism",
+     "definition": "the political philosophy that holds that individual rights or liberties should not be restricted unless an individual’s behavior causes direct harm to others"
+    },
+    {
+     "term": "Marxism",
+     "definition": "the term that is used to label the political philosophy of Karl Marx and Friedrich Engels, which holds that a society is just when both economic and labor contributions and needed resources are distributed properly, without discrimination"
+    },
+    {
+     "term": "public goods",
+     "definition": "resources that benefit everyone because they cannot be withheld from anyone and are not used up when individuals benefit from them"
+    },
+    {
+     "term": "representative democracy",
+     "definition": "a system of government in which citizens elect individuals to represent their interests within a legislature"
+    },
+    {
+     "term": "social contract",
+     "definition": "a hypothetical contract in which individuals collectively give up some of their freedoms in return for receiving protection"
+    },
+    {
+     "term": "social justice",
+     "definition": "the equitable distribution of opportunities, resources, and rights within a community"
+    },
+    {
+     "term": "utilitarianism",
+     "definition": "the political philosophy holding that the goal of society is to maximize human happiness"
+    },
+    {
+     "term": "fake news",
+     "definition": "stories masquerading as actual news that lack any basis in fact"
+    },
+    {
+     "term": "heuristics",
+     "definition": "a cognitive shortcut for making decisions in which simple, practical rules are substituted for more complex methods"
+    },
+    {
+     "term": "irrational",
+     "definition": "human behavior that is not devoted to maximizing individual self-interest"
+    },
+    {
+     "term": "rational",
+     "definition": "behavior that strategically seeks to maximize an individual’s own well-being, however the individual defines it"
+    },
+    {
+     "term": "motivated reasoning",
+     "definition": "the human tendency to embrace ideas that we want to believe while rejecting evidence that challenges those beliefs"
+    },
+    {
+     "term": "game",
+     "definition": "a competition between participants who make strategic choices, under known rules, aiming to win"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Political Ideology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "political ideologies",
+     "definition": "consciously held ideas about both how political life is structured and how it should be structured"
+    },
+    {
+     "term": "civil religion",
+     "definition": "a common religious sentiment, usually promoted by the state, that defines citizens as brothers and sisters and teaches respect for religious differences"
+    },
+    {
+     "term": "general will",
+     "definition": "Rousseau’s term for laws that advance the true good of every person in society"
+    },
+    {
+     "term": "laws of nature",
+     "definition": "according to Hobbes, rules based on human reason that would allow people to achieve peace and live free from worries in the state of nature"
+    },
+    {
+     "term": "mercantilist",
+     "definition": "economic policies that discriminate against other countries’ imports and subsidize exports"
+    },
+    {
+     "term": "natural rights",
+     "definition": "according to Locke and other thinkers, rights that individuals have as a consequence of the natural law"
+    },
+    {
+     "term": "social contract",
+     "definition": "according to Hobbes, an agreement among the people to give power to an authority that can ensure that everyone follows the laws of nature and can punish those who do not"
+    },
+    {
+     "term": "state of nature",
+     "definition": "a term used by thinkers such as Hobbes, Locke, and Rousseau to describe what they suppose life would be like if there were no government ruling over the people"
+    },
+    {
+     "term": "classical liberalism",
+     "definition": "an ideology emphasizing natural rights, limited government, and capitalism"
+    },
+    {
+     "term": "harm principle",
+     "definition": "the idea advanced by John Stuart Mill that laws should not restrict the freedom of adults, even if adults exercise their freedom in ways that cause them personal physical or moral harm, as long as that exercise does not harm another person"
+    },
+    {
+     "term": "authoritarianism",
+     "definition": "an ideology that may allow freedoms in nonpolitical life but does not permit any political challenge to the ruler"
+    },
+    {
+     "term": "class consciousness",
+     "definition": "a recognition of one’s membership in an economic class, which Marx argued can engender a sense of profound camaraderie among the proletariat based on the recognition of common economic conditions"
+    },
+    {
+     "term": "communism",
+     "definition": "in Marxism, the eventual condition that will emerge from the fall of capitalism, characterized by peace, justice, freedom from repressive laws and political supervision, and equality of material resources in a society without economic classes"
+    },
+    {
+     "term": "dictatorship of the proletariat",
+     "definition": "in Marxist thought, a temporary period in which workers would organize, take control of the state, and engage in the cleanup operations needed to usher in communism"
+    },
+    {
+     "term": "fascism",
+     "definition": "an ideology that combines reverence for the state with nationalism, anti-communism, and skepticism of the parliamentary form of government"
+    },
+    {
+     "term": "hegemony",
+     "definition": "the prevailing cultural norms that serve to reinforce the economic domination of the upper class"
+    },
+    {
+     "term": "Maoism",
+     "definition": "the ideology advanced by Mao Zedong that the Chinese peasantry, and not the industrial workers, could and should be the agents ushering in communism and that the peasants need only to be led by a powerful political party"
+    },
+    {
+     "term": "nationalism",
+     "definition": "pride in and celebration of a national identity based on shared blood, history, and soil, usually to the exclusion or detriment of other identities"
+    },
+    {
+     "term": "Nazism",
+     "definition": "a form of fascism that governed Germany from 1934 to 1945"
+    },
+    {
+     "term": "social relations of production",
+     "definition": "social norms, such as marriage, that have been shaped by the capitalist economy"
+    },
+    {
+     "term": "totalitarianism",
+     "definition": "a political system in which the state seeks to control the totality of its citizens’ lives as a means to achieve state objectives"
+    },
+    {
+     "term": "democratic liberalism",
+     "definition": "an ideology that merges elements of classical liberalism, especially its endorsement of capitalism and individual rights, with a high regard for equality of treatment and democratic decision-making through elected representatives"
+    },
+    {
+     "term": "direct democracy",
+     "definition": "a system in which the populace decides political matters by direct majority vote"
+    },
+    {
+     "term": "fusionism",
+     "definition": "a political movement combining moderate economic libertarianism and moderate social conservatism"
+    },
+    {
+     "term": "social conservatism",
+     "definition": "a school of political thought that emphasizes the need for the government to uphold traditional moral standards based on the natural law or on the long-standing traditions of a given area"
+    },
+    {
+     "term": "cosmopolitanism",
+     "definition": "the idea that one should define oneself primarily as a citizen of the world and not of any particular nation"
+    },
+    {
+     "term": "critical race and gender theory",
+     "definition": "a contemporary movement to expand rights and equity by compensating past victims of injustice through law and public policy in order to achieve a current condition that is judged to be fairer"
+    },
+    {
+     "term": "democratic socialism",
+     "definition": "a New Left movement defined by a deep appreciation of socialist ideology and democracy"
+    },
+    {
+     "term": "environmentalism",
+     "definition": "a movement that aims to preserve and protect the natural environment"
+    },
+    {
+     "term": "first-wave feminism",
+     "definition": "a movement in the 19th and 20th centuries to advance women’s rights, such as the rights to vote, to enter into contracts, and to work in all professional fields"
+    },
+    {
+     "term": "globalism",
+     "definition": "an ideology that calls for either enhancing the power of existing global institutions, such as the United Nations, or creating new international bodies with effective governing authority"
+    },
+    {
+     "term": "indigenism",
+     "definition": "a movement asserting that Indigenous tribal communities have special virtues and deserve to be preserved by the state"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "the belief that individuals may have characteristics that make them members of more than one oppressed group and that these groups intersect, exacerbating the oppression that such individuals experience"
+    },
+    {
+     "term": "multiculturalism",
+     "definition": "an ideology arguing that all or almost all of the cultures in the world are valid and should be respected, that many individuals derive a great sense of their identity and self-worth through their membership in a particular culture, and that the state should affirm this diversity of cultures"
+    },
+    {
+     "term": "neoliberalism",
+     "definition": "a movement to encourage developing countries to adopt a free market, open their economies to international trade, avoid significant inflation, and enhance the rule of law and the rights of individuals"
+    },
+    {
+     "term": "second-wave feminism",
+     "definition": "a form of feminism that emerged in the 1970s and focused primarily on bodily freedoms and safety surrounding sex and personal relationships, especially the right to abortion, the right to a divorce without having to show cause, prevention of domestic violence, and critiques of pornography"
+    },
+    {
+     "term": "socialism",
+     "definition": "an ideology committed to remaking society to ensure more or less equal material wealth, and especially equal possession of the goods that individuals need to reach their full potential"
+    },
+    {
+     "term": "structural racism",
+     "definition": "a form of racism thought to be manifest when actions are taken within a legal, political, and cultural context that has been shaped by the past racist decisions of others, regardless of the individual actors’ personal beliefs or intent"
+    },
+    {
+     "term": "third-wave feminism",
+     "definition": "a form of feminism that argues that society is marked by embedded cultural patriarchy and works to upend these patriarchal norms"
+    },
+    {
+     "term": "conservative populism",
+     "definition": "an ideology on the right that calls for winning elections so that the government can regulate media and corporate elites in order to protect traditional Western culture and what adherents see as “ordinary” citizens"
+    },
+    {
+     "term": "political secularism",
+     "definition": "the view that explicitly religious sets of principles should not administer government"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Civil Liberties",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bill of rights",
+     "definition": "a list or summary of the fundamental rights guaranteed to the individual by the state; in the United States, the first 10 amendments to the US Constitution"
+    },
+    {
+     "term": "civil liberties",
+     "definition": "guarantees of freedom from government interference"
+    },
+    {
+     "term": "civil rights",
+     "definition": "guarantees of equal treatment by government without discrimination based on characteristics an individual shares with a particular subset of the population"
+    },
+    {
+     "term": "community",
+     "definition": "a group of people with shared interests and values, e.g., a family, a religion, or a political group"
+    },
+    {
+     "term": "community responsibilities",
+     "definition": "an individual’s duties or obligations as a part of a community, including cooperation, respect, and participation; goes beyond thinking and acting as individuals to common beliefs about society’s order and the treatment of others"
+    },
+    {
+     "term": "human rights",
+     "definition": "inherent rights that, philosophically, can be neither given nor taken away by any government; the basis for freedom, justice, and peace in the world"
+    },
+    {
+     "term": "inalienable",
+     "definition": "describes rights that are due to all persons and, philosophically, can be neither given nor taken away by any government"
+    },
+    {
+     "term": "authoritarian",
+     "definition": "a style of government that enforces obedience to government authority by strongly limiting personal freedom"
+    },
+    {
+     "term": "communitarian",
+     "definition": "describes a worldview that emphasizes the need for community and its values and the positive role that government plays in the lives of citizens; the idea that government exists to protect rights but also to form a political community to solve public problems"
+    },
+    {
+     "term": "constitution",
+     "definition": "a framework, blueprint, or foundation for the operation of a government"
+    },
+    {
+     "term": "constitutionalism",
+     "definition": "a system of government with three elements: the rule of law, limited government, and an element of individualism"
+    },
+    {
+     "term": "due process",
+     "definition": "a legal requirement that the government respect the rights of the people; a demonstration of the rule of law and the balancing of government power with individual rights"
+    },
+    {
+     "term": "individualist",
+     "definition": "describes a minimalist government system wherein individuals take precedence"
+    },
+    {
+     "term": "liberalism",
+     "definition": "a system in which government actively protects individual rights"
+    },
+    {
+     "term": "libertarianism",
+     "definition": "a system in which government exists to provide a means to assist individuals in achieving their private interests"
+    },
+    {
+     "term": "negative rights",
+     "definition": "statements of individual rights that emphasize limitations on the government’s ability to infringe on those rights"
+    },
+    {
+     "term": "positive rights",
+     "definition": "statements of individual rights that emphasize the government’s obligation to guarantee those rights"
+    },
+    {
+     "term": "responsive communitarianism",
+     "definition": "a system that seeks to blend the common good with individual autonomy while not allowing either to take precedence over the other"
+    },
+    {
+     "term": "rule of law",
+     "definition": "a philosophy of how society should be ordered in which all leaders are held accountable to the law; a higher law than majority rule"
+    },
+    {
+     "term": "privacy",
+     "definition": "in a liberal democratic system, a space separate from public life where the individual has personal autonomy to think, speak, and behave without being monitored or surveilled by another person or the government"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Political Participation and Public Opinion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "eligible voters",
+     "definition": "voters who meet the requirements of their localities or states to cast a ballot in an election"
+    },
+    {
+     "term": "political participation",
+     "definition": "activities that express opinions on public officials and public policy; the ways in which people can influence political outcomes"
+    },
+    {
+     "term": "self-government",
+     "definition": "when the people of a given country are the ones who grant the power to govern that country, through either direct or indirect representation"
+    },
+    {
+     "term": "suffrage",
+     "definition": "the right to vote in political elections"
+    },
+    {
+     "term": "voter turnout",
+     "definition": "the percentage of eligible voters who cast a ballot in an election"
+    },
+    {
+     "term": "gerrymandering",
+     "definition": "the manipulation of voting districts in order to favor candidates from one party over another"
+    },
+    {
+     "term": "Jim Crow laws",
+     "definition": "a set of laws enforced mostly in the southern United States from the late 1800s until 1965 that legalized discrimination based on race, preventing Black Americans from enjoying fundamental rights such as equal access to education and voting"
+    },
+    {
+     "term": "voter fatigue",
+     "definition": "feelings of apathy that the electorate can experience under certain circumstances—for example, when they are required to vote too often or are exposed to too much political information or negative news"
+    },
+    {
+     "term": "voter suppression",
+     "definition": "discouraging or preventing specific groups of people from voting in order to alter the outcome of an election"
+    },
+    {
+     "term": "social capital",
+     "definition": "the effects of relationships among people who live and work in a particular society, enabling that society to function effectively"
+    },
+    {
+     "term": "conservative",
+     "definition": "politically speaking, an individual who generally does not believe in government intervention and tends to maintain that governmental control means fewer individual freedoms"
+    },
+    {
+     "term": "elite opinion",
+     "definition": "the opinion not of the broader public but of business, political, and other cultural elites"
+    },
+    {
+     "term": "issue publics",
+     "definition": "small segments of the overall public that express interest or vote based on a single issue"
+    },
+    {
+     "term": "liberal",
+     "definition": "politically speaking, an individual who supports government intervention and social welfare programs"
+    },
+    {
+     "term": "majority opinion",
+     "definition": "the opinion of the majority of those polled"
+    },
+    {
+     "term": "opinion leaders",
+     "definition": "individuals who can affect the opinions of other individuals, whether through their prominence, influence, or experience"
+    },
+    {
+     "term": "political ideology",
+     "definition": "a set of beliefs, principles, or doctrines that guide one’s views of how government should work"
+    },
+    {
+     "term": "public opinion",
+     "definition": "views that individuals are willing to express openly at a specific point in time"
+    },
+    {
+     "term": "cluster sampling",
+     "definition": "when researchers divide the overall population into clusters, based on characteristics such as shared cities or schools, then randomly select people to poll from within those clusters"
+    },
+    {
+     "term": "convenience sample",
+     "definition": "a sample based on convenience rather than probability"
+    },
+    {
+     "term": "interviewer bias",
+     "definition": "when individual characteristics such as the race or gender of the interviewer affect a person’s survey response"
+    },
+    {
+     "term": "measurement error",
+     "definition": "limitations in response validity due to survey design problems"
+    },
+    {
+     "term": "probability sampling",
+     "definition": "when researchers choose samples at random from the larger population"
+    },
+    {
+     "term": "question wording effects",
+     "definition": "when the wording of the questions on a survey affects how individuals respond"
+    },
+    {
+     "term": "random digit dialing",
+     "definition": "a survey method that selects people for involvement by generating telephone numbers at random"
+    },
+    {
+     "term": "response bias",
+     "definition": "when respondents to a survey inaccurately report their true opinions for one reason or another"
+    },
+    {
+     "term": "sample",
+     "definition": "a group selected by researchers to represent the characteristics of the entire population"
+    },
+    {
+     "term": "sampling errors",
+     "definition": "errors that occur in a statistical analysis due to the unrepresentativeness of the sample"
+    },
+    {
+     "term": "selection bias",
+     "definition": "when the method by which a sample is chosen causes the sample to be unrepresentative of the population being studied"
+    },
+    {
+     "term": "social desirability bias",
+     "definition": "when respondents answer survey questions in a manner intended to cause them to be viewed favorably by others"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "The Fundamentals of Group Political Activity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "collective action",
+     "definition": "the activities of a group as it makes and implements a decision regarding a group goal"
+    },
+    {
+     "term": "political socialization",
+     "definition": "the gradual development, from youth through adulthood, of a political personality"
+    },
+    {
+     "term": "socialization",
+     "definition": "the gradual process through which a person develops the values and beliefs that determine who they will be as an adult"
+    },
+    {
+     "term": "elite culture",
+     "definition": "those in a country who, by virtue of their wealth, education, and position, have the dominant influence over politics and policy"
+    },
+    {
+     "term": "mass culture",
+     "definition": "the most popular views, attitudes, preferences, and behaviors within a society"
+    },
+    {
+     "term": "minority cultures",
+     "definition": "the views, attitudes, preferences, and behaviors of subsets of a society that produce group identity"
+    },
+    {
+     "term": "political culture",
+     "definition": "the set of shared political attitudes, values, goals, and practices within a country"
+    },
+    {
+     "term": "political elites",
+     "definition": "those within a society who, by virtue of their wealth, status, positions, and power, have the greatest influence over the country’s political agenda, its policy decisions, and its decision-making cadre"
+    },
+    {
+     "term": "collective action problems",
+     "definition": "the broad category of activities in which participating individuals have incentives to maximize their own self-interest in ways that harm the group interest"
+    },
+    {
+     "term": "collective dilemma",
+     "definition": "any situation in which a group must make difficult choices"
+    },
+    {
+     "term": "conformity costs",
+     "definition": "the difference between what an individual wants from a policy decision and what the individual actually receives"
+    },
+    {
+     "term": "coordination problems",
+     "definition": "the challenges groups face when there is general agreement on goals but disagreement on the specific ways in which to achieve them"
+    },
+    {
+     "term": "majority rule",
+     "definition": "a form of decision-making by voting, in which the proposition that receives more than 50 percent of the votes wins"
+    },
+    {
+     "term": "quorum",
+     "definition": "the minimum number of the group that must be present for a vote to be held"
+    },
+    {
+     "term": "status quo",
+     "definition": "the current situation"
+    },
+    {
+     "term": "supermajority",
+     "definition": "a voting rule in which more than a majority is needed for a measure to pass"
+    },
+    {
+     "term": "transaction costs",
+     "definition": "the time, money, and effort required to make a group decision"
+    },
+    {
+     "term": "free rider problem",
+     "definition": "when individuals in groups have incentives not to contribute to the group’s goals because they will receive the same outcome whether they contribute or not"
+    },
+    {
+     "term": "prisoner’s dilemma",
+     "definition": "a scenario in which two individuals would benefit from cooperating, but each has strong incentives to defect, leaving both individuals worse off than if they had cooperated"
+    },
+    {
+     "term": "tragedy of the commons",
+     "definition": "a situation in which individuals have incentives to take as much as they can from a public resource, thereby depleting the resource"
+    },
+    {
+     "term": "carbon tax",
+     "definition": "a fee imposed on the use of fossil fuels based on the amount of carbon dioxide that use emits into the atmosphere"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Civil Rights",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "civil liberties",
+     "definition": "limits on the government’s ability to restrict individual freedoms; in the United States, these are mentioned in the Bill of Rights"
+    },
+    {
+     "term": "civil rights",
+     "definition": "government guarantees of equal protection under the law, regardless of membership in a group based on a shared characteristic, such as race, national origin, ethnicity, sex, gender, age, or ability"
+    },
+    {
+     "term": "constitutionalism",
+     "definition": "the set of political values and norms derived from a country’s constitution that serve as the basis for a government’s authority"
+    },
+    {
+     "term": "negative rights",
+     "definition": "rights stated as freedoms the government cannot infringe upon"
+    },
+    {
+     "term": "positive rights",
+     "definition": "rights stated as freedoms the government must protect"
+    },
+    {
+     "term": "suffrage",
+     "definition": "the right to vote, which is a civil right in the United States"
+    },
+    {
+     "term": "Universal Declaration of Human Rights (UDHR)",
+     "definition": "a 1948 document created by the United Nations General Assembly after World War II that outlines a definition of human rights; established global standards that have since been adopted by many countries"
+    },
+    {
+     "term": "majoritarianism",
+     "definition": "a feature of government that emphasizes the role of majorities and how the strength of the majority will shapes political decisions, outcomes, and division of resources"
+    },
+    {
+     "term": "Obergefell v. Hodges",
+     "definition": "a landmark Supreme Court ruling that ended state bans on same-sex marriage equality and recognized the right to marriage as a federal right for same-sex couples"
+    },
+    {
+     "term": "political culture",
+     "definition": "the idea that a country’s politics and policies derive in large part from its unique political culture, which is itself a product of history, geography, religion, and other characteristics"
+    },
+    {
+     "term": "political minority",
+     "definition": "any group of individuals sharing some characteristic(s) or trait(s) who have relatively less power than and whose rights may not be protected automatically by a majority group in power"
+    },
+    {
+     "term": "13th Amendment",
+     "definition": "the first new amendment to the US Constitution after the Civil War; made slavery and involuntary servitude unconstitutional"
+    },
+    {
+     "term": "democracy",
+     "definition": "a system of government where power is derived from the political participation of citizens and/or residents"
+    },
+    {
+     "term": "Korematsu v. United States",
+     "definition": "a landmark Supreme Court decision that supported the wartime relocation and incarceration of Japanese Americans despite many being American citizens by birth"
+    },
+    {
+     "term": "LGBTQ+",
+     "definition": "an acronym for lesbian, gay, bisexual, transgender, queer/questioning, and other identities (including intersex and asexual)"
+    },
+    {
+     "term": "Three-Fifths Compromise",
+     "definition": "a component of the original United States Constitution that allowed enslaved people to count toward political representation according to the formula that one slave was equal to three-fifths of a free White person"
+    },
+    {
+     "term": "Arab Spring",
+     "definition": "a series of citizen protests against the governments of Middle Eastern countries between 2010 and 2012"
+    },
+    {
+     "term": "Black Lives Matter",
+     "definition": "a civil rights movement founded in 2013 to create public awareness of and accountability for police misconduct in the deaths of Black people"
+    },
+    {
+     "term": "civil disobedience",
+     "definition": "the nonviolent refusal to comply with a law or laws in protest of governmental policies"
+    },
+    {
+     "term": "Me Too",
+     "definition": "a global civil rights movement publicizing endemic sexual harassment and sexual violence in order to raise awareness, empower those who have been affected, and instigate policy change"
+    },
+    {
+     "term": "Plessy v. Ferguson",
+     "definition": "a landmark Supreme Court decision that denied equal access to African Americans and reinforced segregation between White people and Black people by allowing separate accommodations and access to housing, transportation, education, etc."
+    },
+    {
+     "term": "political participation",
+     "definition": "activities like voting, running for office, contributing to campaigns and parties, protesting, lobbying, attending political events, and other processes that allow residents and citizens of a country to be actively involved in their government"
+    },
+    {
+     "term": "separate but equal",
+     "definition": "the idea, used to justify the segregation of Black people and White people in the United States from the late 19th century into the first half of the 20th century, that separate accommodations for individuals of different races can be equal; most often associated with Plessy v. Ferguson (1896)"
+    },
+    {
+     "term": "Velvet Revolution",
+     "definition": "a 1989 nonviolent, primarily student-led civil rights movement in the former Czechoslovakia (now the Czech Republic and Slovakia) in response to communist rule"
+    },
+    {
+     "term": "14th Amendment",
+     "definition": "created birthright citizenship for anyone born in the United States, guaranteed equal protection under the law, and mandated due process by the states"
+    },
+    {
+     "term": "Dred Scott v. Sandford",
+     "definition": "a Supreme Court decision that denied citizenship to all enslaved people of African American descent, even those born in the United States"
+    },
+    {
+     "term": "Equal Protection Clause",
+     "definition": "a feature of the 14th Amendment that requires the state governments must treat all people the same"
+    },
+    {
+     "term": "formal executive power",
+     "definition": "the power of presidents and governors derived from constitutions; may also be generated by laws, executive orders, and other agreements"
+    },
+    {
+     "term": "informal executive power",
+     "definition": "the power of presidents and governors derived from their ability to influence political and civil discourse through rhetoric and symbolic representation"
+    },
+    {
+     "term": "institutional racism",
+     "definition": "the idea that, because government institutions are built and run by those in power, whose worldviews and goals aim to perpetuate the status quo from which they benefit, government institutions therefore reinforce norms and values that enshrine racist attitudes, policies, and practices to the detriment of marginalized groups"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "the theory that individuals may embody multiple minority traits that compound the discrimination they experience"
+    },
+    {
+     "term": "Loving v. Virginia",
+     "definition": "a landmark Supreme Court decision that overturned all state laws denying interracial heterosexual couples the right to marry"
+    },
+    {
+     "term": "one-drop rule",
+     "definition": "the now-discredited, racist idea that an individual with even one ancestor of African descent was deemed Black"
+    },
+    {
+     "term": "reparations",
+     "definition": "government-mandated financial compensation for survivors and descendants of people who experienced civil rights violations"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Interest Groups, Political Parties, and Elections",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agricultural groups",
+     "definition": "economic interest groups that work on behalf of agricultural interests"
+    },
+    {
+     "term": "business group",
+     "definition": "an economic interest group that works on behalf of business interests"
+    },
+    {
+     "term": "civil rights groups",
+     "definition": "noneconomic interest groups that work to promote and defend the civil rights of a particular group"
+    },
+    {
+     "term": "collective goods",
+     "definition": "goods or services that all members of a group can share"
+    },
+    {
+     "term": "disturbance theory",
+     "definition": "a political theory that suggests that interest groups form in response to the changing complexity of government and society"
+    },
+    {
+     "term": "economic groups",
+     "definition": "interest groups that focus on economic issues such as wages, industry protections, job creation, and profit maximization"
+    },
+    {
+     "term": "free rider problem",
+     "definition": "the phenomenon that occurs when individual members of an interest group benefit from the group’s activities even if they do not personally participate"
+    },
+    {
+     "term": "ideological group",
+     "definition": "a noneconomic interest group that focuses on promoting interests that align with a particular ideology"
+    },
+    {
+     "term": "interest group",
+     "definition": "a group of people who organize in order to seek to influence a political outcome"
+    },
+    {
+     "term": "labor groups",
+     "definition": "economic interest groups that work on behalf of workers’ interests"
+    },
+    {
+     "term": "noneconomic groups",
+     "definition": "interest groups that work to advance noneconomic issues such as the environment or education"
+    },
+    {
+     "term": "pluralist theory",
+     "definition": "a political theory that posits that multiple and diverse interests compete for attention and resources and that political power is distributed among these various interests"
+    },
+    {
+     "term": "professional groups",
+     "definition": "economic interest groups that work in the interests of a particular profession"
+    },
+    {
+     "term": "public interest group",
+     "definition": "a group that benefits a narrow constituency or policy issue (such as the American Association of Retired People) and works to achieve benefits for the larger population, not just for their own members"
+    },
+    {
+     "term": "single-issue groups",
+     "definition": "groups that focus their work on a single issue in order to acquire or maintain benefits for their members (for example, the National Rifle Association)"
+    },
+    {
+     "term": "transaction theory",
+     "definition": "a political theory, espoused by Robert H. Salisbury, that argues that political actors are not influenced by groups that have mobilized to enact change so much as they are responding to the interests of narrowly focused elites, and that the relationship between interest groups and government is that of an exchange"
+    },
+    {
+     "term": "ballot initiative",
+     "definition": "a mechanism by which voters can directly introduce pieces of legislation and vote to enact them"
+    },
+    {
+     "term": "dark money",
+     "definition": "money received by super PACs from shell corporations or donors who do not disclose their identities"
+    },
+    {
+     "term": "economic bias",
+     "definition": "a system in which interests that may be very narrow or seemingly obscure enjoy considerable influence the more socially, monetarily, or institutionally resourced they are"
+    },
+    {
+     "term": "factionalism",
+     "definition": "when groups of individuals work collectively to promote a narrow, shared interest, possibly at the expense of the majority"
+    },
+    {
+     "term": "golden parachutes",
+     "definition": "exit bonuses that reward executives leaving private companies upon entering federal government positions"
+    },
+    {
+     "term": "grassroots lobbying",
+     "definition": "lobbying that involves groups utilizing public pressure to force governmental action; also called outside lobbying or indirect lobbying"
+    },
+    {
+     "term": "indirect lobbying",
+     "definition": "lobbying that involves groups utilizing public pressure to force governmental action; also called outside lobbying or grassroots lobbying"
+    },
+    {
+     "term": "inside lobbying",
+     "definition": "lobbying in which interest groups cultivate contacts and relationships within government in order to seek to influence a political outcome"
+    },
+    {
+     "term": "interest group liberalism",
+     "definition": "the theory that officials respond to well-organized groups not because they are good for society, but because well-organized interests simply do a better job of demanding governmental action"
+    },
+    {
+     "term": "lobbying",
+     "definition": "the attempt by a group to influence a political outcome"
+    },
+    {
+     "term": "outside lobbying",
+     "definition": "lobbying that rallies public support in order to pressure political actors to consider a cause; also known as indirect or grassroots lobbying"
+    },
+    {
+     "term": "political action committee (PAC)",
+     "definition": "an interest group’s official fundraising arm"
+    },
+    {
+     "term": "social capital",
+     "definition": "relationships forged in political and other social networks, resulting from citizen mobilization, that help citizens resolve collective problems"
+    },
+    {
+     "term": "super PACs",
+     "definition": "independent political action committees that can raise unlimited funds in order to campaign for candidates but are barred from directly coordinating with either candidates or parties"
+    },
+    {
+     "term": "multiparty system",
+     "definition": "a system of government where multiple political parties take part in national elections"
+    },
+    {
+     "term": "political parties",
+     "definition": "groups that organize around a shared political ideology, with the primary goal of electing party members to positions in government"
+    },
+    {
+     "term": "single-party system",
+     "definition": "an electoral system where one party makes up the government"
+    },
+    {
+     "term": "two-party system",
+     "definition": "an electoral system where two main parties control power in government"
+    },
+    {
+     "term": "candidate-centered campaign",
+     "definition": "the idea that the declining influence of political parties and their decreased ability to mobilize voters’ opinions and actions has set voters politically adrift and that candidates themselves have stepped in to fill the power vacuum"
+    },
+    {
+     "term": "patronage",
+     "definition": "the act of hiring or using state resources in a partisan manner in order to reward political support"
+    },
+    {
+     "term": "populism",
+     "definition": "the appeal on the part of public leaders to the belief of ordinary people that established elite groups disregard their concerns"
+    },
+    {
+     "term": "adverse selection",
+     "definition": "the concept, borrowed from economic theory, that voters cannot fully educate themselves on everything they must vote on and that this information asymmetry can often benefit the candidate or issue group that controls the distribution of information"
+    },
+    {
+     "term": "elections",
+     "definition": "formal group decision-making processes that elect individuals to public office or, in certain states and countries, allow citizens to select among policy preferences"
+    },
+    {
+     "term": "Election Day holiday",
+     "definition": "where voting day is a national holiday or voters vote on a weekend"
+    },
+    {
+     "term": "eligible voters",
+     "definition": "those United States citizens who are aged 18 and older and meet state residency requirements and rules for voting"
+    },
+    {
+     "term": "moral hazard",
+     "definition": "the risk a voter takes that a chosen candidate may not, once elected, act in the way the voter hopes"
+    },
+    {
+     "term": "registered voters",
+     "definition": "voters who have fulfilled the necessary requirements set by the government in order to be able to cast a vote"
+    },
+    {
+     "term": "voting eligible population (VEP)",
+     "definition": "the population that is eligible to vote, regardless of registration status, not including persons that are not eligible to vote, such as noncitizens and, in certain US states, convicted felons"
+    },
+    {
+     "term": "voter fatigue",
+     "definition": "a phenomenon in which the demands of multiple elections leave voters feeling apathetic or disengaged"
+    },
+    {
+     "term": "voter registration requirements",
+     "definition": "a set of conditions voters must meet and be able to prove in order to be eligible to vote"
+    },
+    {
+     "term": "voter suppression",
+     "definition": "a strategy or in some instances local laws that work to prohibit certain groups from voting"
+    },
+    {
+     "term": "voter turnout",
+     "definition": "the number of eligible voters who cast a ballot in an election"
+    },
+    {
+     "term": "congressional district method",
+     "definition": "a method of allocating electoral votes, used in Maine and Nebraska, where the winner of each congressional district is awarded one electoral vote and the winner of the statewide vote is awarded the state’s two remaining electoral votes"
+    },
+    {
+     "term": "direct democracy",
+     "definition": "a democratic system in which citizens make direct policy choices rather than leaving them to elected officials"
+    },
+    {
+     "term": "Electoral College",
+     "definition": "the system of electors, based on the total number of United States Senators, House members, and electors from Washington, DC, by which the president of the United States is chosen"
+    },
+    {
+     "term": "electoral districts",
+     "definition": "in the United States, districts of roughly equal population size in which Americans vote"
+    },
+    {
+     "term": "majority rule",
+     "definition": "a system in which candidates for statewide office must win at least 50 percent of the vote to win an election"
+    },
+    {
+     "term": "plurality rule",
+     "definition": "an election system in which the candidate with the most votes wins an election"
+    },
+    {
+     "term": "proportional representation",
+     "definition": "an electoral system in which votes cast by the electorate are reflected by the same proportions within the governing body"
+    },
+    {
+     "term": "recall",
+     "definition": "an election in which voters decide whether or not to end the term of an elected official"
+    },
+    {
+     "term": "referendum",
+     "definition": "an election in which voters decide whether to overturn existing law or policy"
+    },
+    {
+     "term": "snap election",
+     "definition": "in Britain, an election the prime minister can call at any time"
+    },
+    {
+     "term": "vote of no confidence",
+     "definition": "a way for a legislative body to indicate that they no longer support the leader of the government (such as a prime minister) and their cabinet"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Legislatures",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "appropriations process",
+     "definition": "the process by which governments decide how they will spend money"
+    },
+    {
+     "term": "coalition",
+     "definition": "two or more different parties that decide to cooperate in order to form a majority in a legislative chamber"
+    },
+    {
+     "term": "constituents",
+     "definition": "the people whom a legislator represents"
+    },
+    {
+     "term": "cloture motion",
+     "definition": "a vote to end a filibuster and force a vote; typically requires a supermajority to enact"
+    },
+    {
+     "term": "delegate",
+     "definition": "a model of representation in which a legislator acts based on the preferences of their constituents"
+    },
+    {
+     "term": "descriptive representation",
+     "definition": "a type of representation in which the representative shares demographic characteristics with the people they represent"
+    },
+    {
+     "term": "filibuster",
+     "definition": "a set of parliamentary rules designed to extend debate to delay or stop legislation from receiving a vote"
+    },
+    {
+     "term": "hearings",
+     "definition": "sessions in which members of a legislature talk to and question a panel of people, likely made up of experts and bureaucrats, about a particular issue or piece of legislation"
+    },
+    {
+     "term": "legislative committees",
+     "definition": "groups of lawmakers who work together on a particular policy area"
+    },
+    {
+     "term": "legislative delegation",
+     "definition": "a system of cooperation between members of the same political party for when a legislator must vote on an issue outside their areas of expertise; rather than doing additional research, the legislator can rely on the opinions of members on the relevant policy committee"
+    },
+    {
+     "term": "legislature",
+     "definition": "a deliberative body that is granted the authority to create laws that govern a society"
+    },
+    {
+     "term": "majority party",
+     "definition": "the party that holds more than 50 percent of seats in a chamber"
+    },
+    {
+     "term": "majority rule",
+     "definition": "the idea that the support of more than 50 percent of a voting body is required to come to any decision"
+    },
+    {
+     "term": "minority party",
+     "definition": "any party that does not hold more than 50 percent of seats in a chamber"
+    },
+    {
+     "term": "multimember districts",
+     "definition": "legislative districts that are represented by multiple legislators"
+    },
+    {
+     "term": "nonprofessional legislatures",
+     "definition": "legislatures that meet for limited periods of time and provide members only limited pay, reflecting the part-time nature of the job"
+    },
+    {
+     "term": "oversight",
+     "definition": "the process of regularly monitoring and reviewing the actions of agencies or other political actors"
+    },
+    {
+     "term": "parliamentary procedures",
+     "definition": "the rules that are followed in a political system to structure and guide debate"
+    },
+    {
+     "term": "partisan representation",
+     "definition": "a model of representation in which legislators are expected to vote with their political party"
+    },
+    {
+     "term": "politico",
+     "definition": "a model of representation in which a legislator seeks a balance between delegate and trustee approaches"
+    },
+    {
+     "term": "professional legislatures",
+     "definition": "legislatures that meet year-round, have professional staff, and pay legislators a professional wage so that legislating is their primary job"
+    },
+    {
+     "term": "public laws",
+     "definition": "laws governing the relationship between a government and individuals that apply to all people"
+    },
+    {
+     "term": "single-member district",
+     "definition": "a legislative district that is represented by only one legislator"
+    },
+    {
+     "term": "specialization",
+     "definition": "the idea that individual legislators will focus on one or two policy areas to develop expertise on those issues, rather than learning about all issues"
+    },
+    {
+     "term": "sponsor",
+     "definition": "a legislator who introduces a piece of legislation and who is often instrumental in its passage"
+    },
+    {
+     "term": "substantive representation",
+     "definition": "a type of representation in which a representative shares policy and ideological beliefs with the people they represent"
+    },
+    {
+     "term": "supermajority",
+     "definition": "a given proportion of a voting body greater than 50 percent that is required to agree in order to come to a decision; typically reserved for especially important or consequential decisions"
+    },
+    {
+     "term": "trustee",
+     "definition": "a model of representation in which a legislator relies on their own judgment when it differs from that of their constituents"
+    },
+    {
+     "term": "Duverger’s law",
+     "definition": "a principle that states that electoral systems with plurality systems of voting and single-member districts will have two main political parties"
+    },
+    {
+     "term": "mixed systems",
+     "definition": "electoral systems that combine features of proportional representation and plurality election systems"
+    },
+    {
+     "term": "parliamentary system",
+     "definition": "a political system in which the executive, often a prime minister, is also a part of the legislature"
+    },
+    {
+     "term": "plurality",
+     "definition": "an electoral system in which the candidate who receives the most votes wins the election"
+    },
+    {
+     "term": "proportional representation",
+     "definition": "an electoral system in which the relative support that political parties receive from the population is reflected in the makeup of the legislature"
+    },
+    {
+     "term": "presidential system",
+     "definition": "a political system in which the executive, often a president, is separate from the legislature"
+    },
+    {
+     "term": "semi-presidential systems",
+     "definition": "political systems that have some characteristics of presidential systems and some characteristics of parliamentary systems"
+    },
+    {
+     "term": "bicameral",
+     "definition": "describes a legislature with two chambers, usually an upper chamber and a lower chamber"
+    },
+    {
+     "term": "unicameral",
+     "definition": "describes a legislature with a single chamber"
+    },
+    {
+     "term": "executive dominance",
+     "definition": "a phenomenon in which leaders expand their powers beyond their prior limits and are able to justify those expanded powers so that they are seen by many as legitimate and acceptable"
+    },
+    {
+     "term": "legislative deference",
+     "definition": "a phenomenon in which legislatures cede power to another branch of government, either by refusing to take action or by approving anything the other branch wants"
+    },
+    {
+     "term": "polarization",
+     "definition": "the division of people or groups between two extremes on an issue or position"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Executives, Cabinets, and Bureaucracies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "head of government",
+     "definition": "performed by a country’s leader, a political role in which the individual leads the country’s government"
+    },
+    {
+     "term": "head of state",
+     "definition": "performed by country’s leader, a ceremonial role in which the individual symbolically represents the country"
+    },
+    {
+     "term": "parliamentary regimes",
+     "definition": "democratic government systems in which the chief executive is selected by the legislative body and is a member of that legislature"
+    },
+    {
+     "term": "presidential regimes",
+     "definition": "democratic governments in which the chief executive is selected separately from the legislative body and there exists a separation of powers between the presidency and the legislature"
+    },
+    {
+     "term": "prime minister",
+     "definition": "the chief executive and head of government in a parliamentary regime"
+    },
+    {
+     "term": "semi-presidential regimes",
+     "definition": "democratic government systems in which executive power is split between a prime minister (selected by the legislature) and a president (directly elected by the citizenry)"
+    },
+    {
+     "term": "bully pulpit",
+     "definition": "the national podium presidents have to speak on issues they believe are important and from which they can attempt to gain support for their position"
+    },
+    {
+     "term": "formal powers",
+     "definition": "powers specifically granted an executive by statute or by the country’s constitution"
+    },
+    {
+     "term": "informal powers",
+     "definition": "powers that emerge through tradition or custom or are inherent in the office"
+    },
+    {
+     "term": "populism",
+     "definition": "political approach that uses emotional appeals to promise the masses a political voice in a system that has been perceived to be run by elites"
+    },
+    {
+     "term": "coalition government",
+     "definition": "within a parliamentary regime, a government in which two or more parties have aligned together to rule"
+    },
+    {
+     "term": "confidence vote",
+     "definition": "a procedural move in a parliamentary regime in which ministers vote on whether to continue to support the prime minister; sometimes called a “no confidence vote”"
+    },
+    {
+     "term": "majority government",
+     "definition": "within a parliamentary regime, when one party holds a clear majority and forms the government"
+    },
+    {
+     "term": "gridlock",
+     "definition": "a stalemate between competing parties that prevents governments from passing major legislation"
+    },
+    {
+     "term": "plurality voting",
+     "definition": "a voting system in which the winning candidate is the one who receives the most votes even if the candidate does not receive more than 50 percent of the vote; also known as “first-past-the-post”"
+    },
+    {
+     "term": "single-member districts",
+     "definition": "electoral districts in which only a single individual is elected to represent an area"
+    },
+    {
+     "term": "cabinets",
+     "definition": "formal groups of advisors to the chief executive"
+    },
+    {
+     "term": "kitchen cabinet",
+     "definition": "an informal group of advisors to a chief executive"
+    },
+    {
+     "term": "bureaucracy",
+     "definition": "an institution that is hierarchal in nature and exists to formulate, enact, and enforce public policy in an efficient and equitable manner"
+    },
+    {
+     "term": "formalized rules",
+     "definition": "established regulations within a bureaucracy, often called standard operating procedures (SOP)"
+    },
+    {
+     "term": "hierarchical authority",
+     "definition": "the chain of command that exists within a bureaucracy; officials at the top have authority over those in the middle, who have authority over those at the bottom"
+    },
+    {
+     "term": "impersonality",
+     "definition": "within bureaucracies, treating individuals fairly, equally, and impartially"
+    },
+    {
+     "term": "iron triangle",
+     "definition": "the relationship among bureaucratic agencies, interest groups, and Congress that works to fashion public policy; focuses on the shared interest the members have and protecting that interest"
+    },
+    {
+     "term": "issue networks",
+     "definition": "relationships among varied actors—policy experts, bureaucrats, and media—that form to address an issue and affect public policy; unlike iron triangles that form around a shared interest, issue networks form around an issue and attempt to address the issue through public policy"
+    },
+    {
+     "term": "job specialization",
+     "definition": "the explicit definition of job responsibilities within bureaucratic organizations; also referred to as division of labor"
+    },
+    {
+     "term": "merit system",
+     "definition": "the hiring and promotion of individuals based upon formal, competitive examination"
+    },
+    {
+     "term": "neutral competence",
+     "definition": "the idea that bureaucrats are policy experts who follow set procedures and do not consider personal, political, or professional loyalties in performing their responsibilities"
+    },
+    {
+     "term": "patronage",
+     "definition": "the hiring and promotion of individuals based upon political loyalty"
+    },
+    {
+     "term": "spoils system",
+     "definition": "primarily used in the 1800s, this system filled government positions based on party loyalty; see patronage"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Courts and Law",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "authoritarian-populist judiciary",
+     "definition": "a system that has transitioned from a rule-of-law system to a rule-by-law authoritarian subsystem through changes instituted by one ruling person or political party"
+    },
+    {
+     "term": "hybrid system",
+     "definition": "in government, a mixture of any two or more types of legal or judicial selection systems"
+    },
+    {
+     "term": "judicial branch",
+     "definition": "the system of courts that interprets, defends, and applies the law in the name of the government; also called judicial system"
+    },
+    {
+     "term": "judicial independence",
+     "definition": "the concept that the judicial branch is independent of undue influence or pressure from other branches of government, partisanship, or other interests and that it is free to interpret cases using certain principles or laws, such as the nation’s constitution, without fear of reprisal"
+    },
+    {
+     "term": "judicial review",
+     "definition": "a process in which the judicial branch reviews actions by the other branches of government to ensure that they are following the country’s constitution and its principles"
+    },
+    {
+     "term": "judicial system",
+     "definition": "the system of courts that interprets, defends, and applies the law in the name of the government; also called judicial branch"
+    },
+    {
+     "term": "judiciary",
+     "definition": "the people who work in the judicial branch of a government; also used as a synonym for judicial branch"
+    },
+    {
+     "term": "jurisdiction",
+     "definition": "the authority, in the form of a written constitution or a statute, that authorizes a court to hear a case; includes both the geographical region and the topics of the court’s authority"
+    },
+    {
+     "term": "rule by law",
+     "definition": "describes political systems in which the judicial branch and the judiciary help impose the government’s approved viewpoint on the citizens; the judiciary has little independence and acts as a source of government control over individual citizens"
+    },
+    {
+     "term": "rule of law",
+     "definition": "the principle that the government is one of law, not of any individual or group"
+    },
+    {
+     "term": "social contract",
+     "definition": "a voluntary agreement whereby the people consent to abide by specific rules while living in a territory and the government of that territory consents to limit itself to acting in accordance with certain standards"
+    },
+    {
+     "term": "sovereignty",
+     "definition": "the power of a governmental body to exercise authority by creating and imposing rules on people within the area it controls"
+    },
+    {
+     "term": "court case",
+     "definition": "a specific dispute about a law brought before a court; for a court to act, parties with standing who allege specific issues based on written laws must file a case"
+    },
+    {
+     "term": "criminal law",
+     "definition": "a system of laws establishing minimum conduct of the individual and permitting the government to punish any person who violates such laws"
+    },
+    {
+     "term": "evidence",
+     "definition": "the materials or statements a court can consider as the proof necessary for any alleged matter in a case"
+    },
+    {
+     "term": "issues",
+     "definition": "the questions to be answered in a court case; a court cannot decide anything other than the issues raised by the parties"
+    },
+    {
+     "term": "judgment",
+     "definition": "the binding decision in a court case, issued as a legal document"
+    },
+    {
+     "term": "nullification",
+     "definition": "the willful refusal to obey or enforce a court order or statute"
+    },
+    {
+     "term": "standing",
+     "definition": "the status necessary for an individual or group to complain about a law before the court, created by a direct injury to that individual or group as a result of government action"
+    },
+    {
+     "term": "civil law system",
+     "definition": "a legal system that relies heavily on codes of statutes, in which the judicial process is mainly investigatory rather than adversarial"
+    },
+    {
+     "term": "common law system",
+     "definition": "a legal system that relies on precedent, in which the judicial process is adversarial"
+    },
+    {
+     "term": "customary law system",
+     "definition": "a legal system based on long-standing traditions in a particular community"
+    },
+    {
+     "term": "precedent",
+     "definition": "prior court decisions that provide guidance in a current case"
+    },
+    {
+     "term": "religious law system",
+     "definition": "a legal system that bases its laws on religious texts or beliefs"
+    },
+    {
+     "term": "arraignment",
+     "definition": "the initial court hearing in which an arrested individual is informed of the specific criminal charges against them, bail is set, and the individual is appointed an attorney if they have not already secured one"
+    },
+    {
+     "term": "bail",
+     "definition": "court-determined conditions that must be met for an arrested individual to be released from jail, designed to ensure that the individual will appear for all hearings and the trial in a criminal case; may include fines or restrictions on activity"
+    },
+    {
+     "term": "capital punishment",
+     "definition": "the imposition of the death penalty on persons convicted of specific crimes"
+    },
+    {
+     "term": "civil law",
+     "definition": "a system of laws concerned with the peaceful resolution of disputes between individuals rather than with criminal conduct"
+    },
+    {
+     "term": "felonies",
+     "definition": "serious crimes that carry more severe sentences than misdemeanor crimes"
+    },
+    {
+     "term": "grand jury",
+     "definition": "a body of citizens that reviews evidence to determine if there is probable cause to charge a person with a felony"
+    },
+    {
+     "term": "guilt beyond a reasonable doubt",
+     "definition": "the standard required to convict someone of a crime in a rule-of-law system"
+    },
+    {
+     "term": "misdemeanors",
+     "definition": "minor criminal offenses that are often punishable by a fine"
+    },
+    {
+     "term": "probable cause",
+     "definition": "the amount of evidence required for the government to take specific actions against a defendant in a criminal investigation or case; determined on a case-by-case basis"
+    },
+    {
+     "term": "appeal",
+     "definition": "a higher court’s review of a lower court’s decision to determine if an error of law caused the rendition of an improper judgment by the lower court"
+    },
+    {
+     "term": "due process",
+     "definition": "a legal requirement that the government respect the rights of the accused and take procedural steps to create a fair system of government action against the accused"
+    },
+    {
+     "term": "procedural due process",
+     "definition": "the process, procedures, and rules that the government must follow when taking any legal action against an individual so that their rights under the constitution are protected"
+    },
+    {
+     "term": "substantive due process",
+     "definition": "the principle that due process applies not only to legal procedures but also to broader government actions, such as the passing of laws, and that such actions are subject to review to ensure that they do not infringe on individuals’ constitutional rights"
+    },
+    {
+     "term": "executive sovereignty system",
+     "definition": "a system in which the actions of a parliament or the executive cannot be reviewed for their constitutionality"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "The Media",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agenda-setting theory",
+     "definition": "the theory that the media’s power rests in its ability to decide which topics the public will see and which ones they won’t"
+    },
+    {
+     "term": "altruistic democracy",
+     "definition": "the ideal held up by the media that politics should be based on public service and serve the public interest"
+    },
+    {
+     "term": "Cato’s letters",
+     "definition": "a collection of essays written in the 1720s by British writers John Trenchard and Thomas Gordon under the pseudonym Cato in order to criticize the British monarchy for its corruption and tyrannical practices"
+    },
+    {
+     "term": "ethnocentrism",
+     "definition": "in the context of the news, the idea that the media of a country values that country above all other nations"
+    },
+    {
+     "term": "fourth estate",
+     "definition": "a term for the media that casts it as an unofficial fourth branch of government that checks the other branches of government"
+    },
+    {
+     "term": "framing theory",
+     "definition": "the theory that the way the media frames political information can affect people’s understanding of it"
+    },
+    {
+     "term": "gatekeeping",
+     "definition": "the process by which information and topics are filtered and selected by the media"
+    },
+    {
+     "term": "mediated information",
+     "definition": "information that is not received directly from the source, such as the government, but comes via a third party, such as the media"
+    },
+    {
+     "term": "pack journalism",
+     "definition": "the idea that journalists sharing professional values can lead to the homogeneous nature of news content"
+    },
+    {
+     "term": "watchdog",
+     "definition": "the role of the press to act as a check on the government to make sure that it is appropriately serving its purpose"
+    },
+    {
+     "term": "Federal Communications Commission (FCC)",
+     "definition": "the US government commission that currently oversees radio, television, wire, and Internet"
+    },
+    {
+     "term": "media concentration",
+     "definition": "the idea that ownership of the media rests in the hands of the few, taking the form of an oligopoly"
+    },
+    {
+     "term": "movable type",
+     "definition": "a system of movable letters that can be reused to repeatedly print text"
+    },
+    {
+     "term": "oligopoly",
+     "definition": "ownership by a few individuals or entities"
+    },
+    {
+     "term": "free media",
+     "definition": "media coverage that political candidates do not pay for, such as news coverage by local reporters"
+    },
+    {
+     "term": "horse-race coverage",
+     "definition": "media coverage of political campaigns that focuses on winners and losers rather than policy issues"
+    },
+    {
+     "term": "paid media",
+     "definition": "media that political candidates pay for, such as campaign ads on television or the Internet"
+    },
+    {
+     "term": "algorithms",
+     "definition": "mathematical sets of rules that, when applied to the Internet or social media (for example), search, sort, and rank things based on predictions about what users should see"
+    },
+    {
+     "term": "asynchronous content",
+     "definition": "content that can be shared among a network of people outside the constraints of time and space"
+    },
+    {
+     "term": "barriers to entry",
+     "definition": "the economic cost to newcomers in a marketplace"
+    },
+    {
+     "term": "echo chambers",
+     "definition": "online environments in which the same opinions are repeatedly voiced and promoted to the exclusion of opposing views"
+    },
+    {
+     "term": "misinformation",
+     "definition": "incorrect information that is spread regardless of intent to mislead"
+    },
+    {
+     "term": "political polarization",
+     "definition": "the divergence of political attitudes toward ideological extremes"
+    },
+    {
+     "term": "Organization for Security and Co-operation in Europe (OSCE)",
+     "definition": "the world’s largest intergovernmental organization dedicated to security, elections, human rights, and press freedom"
+    },
+    {
+     "term": "polarization feedback loop",
+     "definition": "the theory that rising polarization among political elites and the media amplifies the worst of both sides, ultimately feeding into mistrust of the media and polarization of the electorate"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Governing Regimes",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "authority",
+     "definition": "the permission, conferred by the laws of a governing regime, to exercise power"
+    },
+    {
+     "term": "broad legitimacy",
+     "definition": "the trait a government has of being seen by the broad population subject to its authority as rightfully exercising its power"
+    },
+    {
+     "term": "bully pulpit",
+     "definition": "the potential power of the president to influence legislators and the broad population"
+    },
+    {
+     "term": "charismatic legitimacy",
+     "definition": "the accumulation of legitimacy through forceful leaders whose personal characteristics captivate the people"
+    },
+    {
+     "term": "civil disobedience",
+     "definition": "the nonviolent refusal to follow authorized exercises of governmental power with the purpose of demanding political change"
+    },
+    {
+     "term": "failed state",
+     "definition": "a condition where a state has collapsed so thoroughly that the area it once ruled experiences the absence or near absence of governmental power altogether or becomes an empty shell ruled by an unauthorized group"
+    },
+    {
+     "term": "fragile state",
+     "definition": "a condition where the capacity of a state to exercise control over an area such that it can provide minimal conditions of law, order, and social stability deteriorates to a precariously low level"
+    },
+    {
+     "term": "governing regime",
+     "definition": "a set of organizations, and their associated rules and procedures, that has the authority to exercise the widest scope of power—including the power to have the final say over when the use of force is acceptable—over a defined area, and which seeks to exercise its authority with legitimacy"
+    },
+    {
+     "term": "judgments about legitimacy",
+     "definition": "the perspective of individual citizens or groups of citizens who make determinations about whether their government is or is not legitimate"
+    },
+    {
+     "term": "manufactured consent",
+     "definition": "support for a regime that results from state programs and activities designed to indoctrinate the people and instill that support"
+    },
+    {
+     "term": "monopoly on the right to use violence",
+     "definition": "a government claim to the right to use violence or to approve its use by others"
+    },
+    {
+     "term": "police state",
+     "definition": "a state that uses its police or military force to exercise unrestrained power (see also: security state)"
+    },
+    {
+     "term": "power",
+     "definition": "the ability to impose one’s will on others to secure desired outcomes"
+    },
+    {
+     "term": "propaganda",
+     "definition": "misleading statements and depictions meant to persuade by means other than rational engagement"
+    },
+    {
+     "term": "rational-legal legitimacy",
+     "definition": "a type of legitimacy that develops as a result of the clarity and even-handedness with which a regime relates to the people"
+    },
+    {
+     "term": "rightfulness",
+     "definition": "the property a constitution, law, policy, or electoral outcome has of being morally appropriate and consistent with basic justice and social welfare"
+    },
+    {
+     "term": "rule of law",
+     "definition": "a condition where states operate within clearly defined legal rules"
+    },
+    {
+     "term": "security state",
+     "definition": "a state that uses its police or military force to exercise unrestrained power (see also: police state)"
+    },
+    {
+     "term": "shadow government",
+     "definition": "an organization, not authorized or desired by the government asserting rule over an area, that effectively displaces and serves the same function as the official government"
+    },
+    {
+     "term": "theocracy",
+     "definition": "a system of government in which religious leaders have authorized governmental power and possess either direct control over the government or enough authorized governmental power to be able to control the government’s policies"
+    },
+    {
+     "term": "traditional legitimacy",
+     "definition": "a form of legitimacy that accrues when the governing regime embraces traditional cultural myths and accepted folkways"
+    },
+    {
+     "term": "coalition government",
+     "definition": "an alliance of individual parties that by themselves do not have the support of the majority of a parliament but that, by agreeing to work together, can form a team of ministers that can acquire the support of the majority of parliament"
+    },
+    {
+     "term": "federalism",
+     "definition": "a regime type that authorizes a national government to exercise some powers and governments whose laws cover only a small region, such as a state or province, to exercise other powers"
+    },
+    {
+     "term": "hard authoritarianism",
+     "definition": "the condition where a regime acts without any consultation with the broad majority of citizens"
+    },
+    {
+     "term": "head of state",
+     "definition": "a political leader who represents the unity of the country"
+    },
+    {
+     "term": "Juche",
+     "definition": "the North Korean regime’s ideology of national self-reliance"
+    },
+    {
+     "term": "Knesset",
+     "definition": "the unitary national parliament of the State of Israel"
+    },
+    {
+     "term": "soft authoritarianism",
+     "definition": "a condition where a regime affirms its right to rule apart from consultation with or approval from the public but nevertheless frequently seeks the input of the people and frequently attempts to advance what the people desire"
+    },
+    {
+     "term": "Supreme Leader",
+     "definition": "in Iran, an office vested with ultimate political authority that must be held by a Shi‘a cleric of the Twelver school who is respected among the leading clerics of Iran; in North Korea, the popular name used for the nation’s most powerful leader"
+    },
+    {
+     "term": "third wave of democratization",
+     "definition": "a movement that began in the 1970s that saw democratically accountable structures of government emerge in Spain, Portugal, South Korea, and, somewhat later, in Latin American countries such as Chile"
+    },
+    {
+     "term": "unicameral",
+     "definition": "a legislative body that has only one house or chamber"
+    },
+    {
+     "term": "unitary system",
+     "definition": "a system of government in which all major electorally accountable officials are responsive to the entire citizenry and make and enforce laws for the entire country (often with the exception of minor local-level matters that are handled by locally elected assemblies)"
+    },
+    {
+     "term": "Arab Spring",
+     "definition": "a movement across the Arab world in the early 2010s seeking to expand democracy"
+    },
+    {
+     "term": "blasphemy",
+     "definition": "insulting speech or publications about a religion or its tenets"
+    },
+    {
+     "term": "Fidesz",
+     "definition": "an ideologically conservative, nationalist party that enjoys popular support in Hungary"
+    },
+    {
+     "term": "Hindu nationalism",
+     "definition": "a political movement that sees India as an inherently Hindu country"
+    },
+    {
+     "term": "political freedom",
+     "definition": "the freedom to participate in a meaningful way in democratic elections that can shape the actions of one’s government"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "International Relations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "international relations",
+     "definition": "a subfield of political science that focuses on the ways different states interact with one another"
+    },
+    {
+     "term": "comparative advantage",
+     "definition": "when one state can create a particular good or service in a more cost-effective manner than a second state"
+    },
+    {
+     "term": "deterrence",
+     "definition": "the buildup of military might to such a level that an adversary state or states reconsider the use of their own military against the primary state"
+    },
+    {
+     "term": "factors of production",
+     "definition": "the land and physical resources, the labor force, and the capital needed for investment in the facilities and processes of an economy, and the entrepreneurship and creativity that drives economic growth and diversification"
+    },
+    {
+     "term": "power",
+     "definition": "the ability of a state to prompt its preferred outcome in a given situation"
+    },
+    {
+     "term": "reciprocity",
+     "definition": "the idea that all countries that have diplomatic relationships with a state accept, in equal measure, what that state accepts"
+    },
+    {
+     "term": "security pact",
+     "definition": "an agreement among multiple states to support each other in case of a military attack"
+    },
+    {
+     "term": "soft power",
+     "definition": "friendly interactions that seek to win over rather than force a state or states to comply with the wishes of one or more other states"
+    },
+    {
+     "term": "sovereignty",
+     "definition": "the ability of a state to run its institutions without fear of interference from other states or entities and to respond to threats as they emerge"
+    },
+    {
+     "term": "intergovernmental organizations",
+     "definition": "institutions made up of multiple state actors that work within a specific set of rules to enact solutions to problems common among multiple states"
+    },
+    {
+     "term": "lender of last resort",
+     "definition": "a financial institution, such as the IMF, that a country turns to only after it has exhausted all of its other funding options"
+    },
+    {
+     "term": "nation",
+     "definition": "a shared group identity gleaned from a common culture or ethnicity"
+    },
+    {
+     "term": "nongovernmental organizations (NGOs)",
+     "definition": "non-state actors focused on solving problems or filling policy gaps states can’t or won’t handle themselves"
+    },
+    {
+     "term": "state",
+     "definition": "one of the foundational institutions in the international system; an institutional infrastructure that allows a society to function"
+    },
+    {
+     "term": "anarchy",
+     "definition": "a lack of a general sense of order in the international system"
+    },
+    {
+     "term": "selectors",
+     "definition": "people that a leader in any type of government relies on to legitimize their power and position"
+    },
+    {
+     "term": "balance of power",
+     "definition": "the ability of one or more states to act as a counterweight to another country or group of countries in order to protect themselves"
+    },
+    {
+     "term": "bipolar system",
+     "definition": "an international environment where two states of comparable power create a situation in which neither is willing to attack the other"
+    },
+    {
+     "term": "defensive realism",
+     "definition": "a type of neorealism that advocates for transparency in order to avoid conflict and maintain the status quo"
+    },
+    {
+     "term": "game theory",
+     "definition": "a way of conceptualizing what motivates a political actor in terms of the steps the actor takes to reach what they deem to be the optimal outcome for themselves"
+    },
+    {
+     "term": "hegemon",
+     "definition": "the country that possesses the most power in a unipolar world"
+    },
+    {
+     "term": "multipolar system",
+     "definition": "an international environment in which three or more states have relatively similar power that they can project out to other countries"
+    },
+    {
+     "term": "neorealism",
+     "definition": "an offshoot of realism that contends that it is the structure of the system rather than the people who make up the state that drives the system forward"
+    },
+    {
+     "term": "offensive realism",
+     "definition": "the theory that interstate conflict is the product of the overt actions states take in order to grow and project their power"
+    },
+    {
+     "term": "proxy wars",
+     "definition": "conflicts in which each of the warring parties is supported and funded by a larger party who has a vested interest in the outcome"
+    },
+    {
+     "term": "realism",
+     "definition": "a theory of international relations that holds that states embark on policy initiatives with a go-it-alone attitude that aims solely to preserve their own safety and security"
+    },
+    {
+     "term": "security dilemma",
+     "definition": "a situation in which changes in a state’s policies related to its own safety and security, because they appear aggressive to other states, may lead those other states to take preemptive action that ratchets up tensions between two or more states"
+    },
+    {
+     "term": "unipolar system",
+     "definition": "an international environment in which only one country possesses the political, economic, and military strength to exert its power and preferences on all the other countries in the world"
+    },
+    {
+     "term": "zero-sum game",
+     "definition": "an interaction between two players in which there is only one round of play where one player takes everything available and leaves nothing for the second player"
+    },
+    {
+     "term": "collective security",
+     "definition": "a cooperation agreement between multiple countries aimed at providing military power for all"
+    },
+    {
+     "term": "complex interdependence",
+     "definition": "a theory of international relations that holds that all parts of the international system have competing interests but that these parts form networks to meet common goals"
+    },
+    {
+     "term": "constructivism",
+     "definition": "in international relations, the theory that expected patterns of behavior among states are the glue that holds the international system together"
+    },
+    {
+     "term": "fiat currency",
+     "definition": "government-issued, physical currency, the value of which is not linked to some other commodity (such as the gold standard)"
+    },
+    {
+     "term": "institutionalism",
+     "definition": "a branch of liberalism that sees international institutions in which states take part as essential to the functioning of the international system"
+    },
+    {
+     "term": "liberalism",
+     "definition": "a theory of international relations that sees investment in the system as a whole, by working within institutions and their constraints to carve out a secure space, as the best way for a state to ensure its protection"
+    },
+    {
+     "term": "core countries",
+     "definition": "countries with developed economic systems and stable political and social systems"
+    },
+    {
+     "term": "core-periphery model",
+     "definition": "a model of international relations that views the world as divided between two types of countries, core countries and periphery countries, where core countries depend on periphery countries to maintain their status"
+    },
+    {
+     "term": "dependency theory",
+     "definition": "a theory of international relations that argues that the stratification of countries in the international system is based on core countries and periphery countries, where core countries depend on periphery countries to maintain their status"
+    },
+    {
+     "term": "feminist theory",
+     "definition": "a theory of international relations that supports creating institutions and norms that prioritize equality among all people, regardless of biological sex or sociological gender"
+    },
+    {
+     "term": "Marxism",
+     "definition": "in the context of international relations, the idea that the role of states is to ensure equal access to the factors of production in an economy and an equitable distribution of the benefits of the goods and services that economy produces"
+    },
+    {
+     "term": "periphery countries",
+     "definition": "countries with less stable political and social systems that are rich in the resources that more developed states require to maintain their power"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "International Law and International Organizations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "collective goods",
+     "definition": "goods available to all, regardless of individual contribution"
+    },
+    {
+     "term": "global governance",
+     "definition": "the bringing together of state and non-state actors to coordinate collective action for the purpose of providing global public goods such as peace and security, economic prosperity, conflict mediation, human rights, and environmental protection"
+    },
+    {
+     "term": "tragedy of the commons",
+     "definition": "the depletion of common resources when the incentives for states to act selfishly are greater than the incentives to cooperate to achieve a collective good"
+    },
+    {
+     "term": "genocide",
+     "definition": "an intentional and systematic attempt to destroy a national, ethnic, racial, or religious group, in whole or in part"
+    },
+    {
+     "term": "International Criminal Court (ICC)",
+     "definition": "a permanent court established to try individuals accused of war crimes and crimes against humanity"
+    },
+    {
+     "term": "International Court of Justice (ICJ)",
+     "definition": "the judicial body of the United Nations that hears cases between states; also called the World Court"
+    },
+    {
+     "term": "international law",
+     "definition": "the rules, drawn from treaties and customs, that govern the way states interact with each other"
+    },
+    {
+     "term": "responsibility to protect (R2P)",
+     "definition": "a principle that states have a responsibility to protect all people, whether they are citizens of their own state or of other states, from genocide and crimes against humanity"
+    },
+    {
+     "term": "collective security",
+     "definition": "a broad alliance of states for the purpose of jointly opposing outside aggression"
+    },
+    {
+     "term": "Economic and Social Council (ECOSOC)",
+     "definition": "the organ of the United Nations responsible for forming and coordinating state policies on economic and social issues"
+    },
+    {
+     "term": "General Assembly",
+     "definition": "the main deliberative body of the United Nations; each member country has one vote"
+    },
+    {
+     "term": "intergovernmental organizations (IGOs)",
+     "definition": "organizations whose members are state governments"
+    },
+    {
+     "term": "League of Nations",
+     "definition": "a global intergovernmental organization established after World War I; predecessor to the United Nations"
+    },
+    {
+     "term": "Permanent 5 (P5)",
+     "definition": "the five states that have permanent membership on the United Nations Security Council: the United States, United Kingdom, Russia, China, and France"
+    },
+    {
+     "term": "Secretariat",
+     "definition": "the administrative and bureaucratic organ of the United Nations, headed by the Secretary-General"
+    },
+    {
+     "term": "Secretary-General",
+     "definition": "chief administrative officer of the United Nations and head of the Secretariat"
+    },
+    {
+     "term": "Security Council",
+     "definition": "the organ of the United Nations responsible for peace and security, with 5 permanent members and 10 rotating members"
+    },
+    {
+     "term": "sustainable development",
+     "definition": "development that meets the needs of the present without compromising the ability of future generations to meet their own needs"
+    },
+    {
+     "term": "United Nations (UN)",
+     "definition": "a global intergovernmental organization established after World War II and comprised of nearly every state in the world"
+    },
+    {
+     "term": "UN peacekeepers",
+     "definition": "international troops operating under the auspices of the United Nations that can be deployed into conflict zones to help create conditions that favor lasting peace"
+    },
+    {
+     "term": "burden sharing",
+     "definition": "the distribution among group members of the costs a group incurs"
+    },
+    {
+     "term": "European Union (EU)",
+     "definition": "a treaty-backed organization of European states that promotes policy coordination, trade, and peaceful relations"
+    },
+    {
+     "term": "functionalism",
+     "definition": "a theory of political integration based on the assumption that interstate cooperation on technical issues builds a foundation for cooperation and unification on larger, more complex issues"
+    },
+    {
+     "term": "North Atlantic Treaty Organization (NATO)",
+     "definition": "a US-led military alliance with Western European states, originally formed in 1949 to deter Soviet military aggression"
+    },
+    {
+     "term": "regional economic organization (REO)",
+     "definition": "an intergovernmental organization with a mission to improve economic coordination, trade, and development in a region"
+    },
+    {
+     "term": "civil society",
+     "definition": "organizations working for the common good outside the control of government or business interests"
+    },
+    {
+     "term": "nongovernmental organization (NGO)",
+     "definition": "a transnational group or entity whose members are private citizens working together on a common interest"
+    },
+    {
+     "term": "transnational",
+     "definition": "interactions across state boundaries"
+    },
+    {
+     "term": "multinational corporations (MNCs)",
+     "definition": "companies based in one state but with operations in other states"
+    },
+    {
+     "term": "national identity groups",
+     "definition": "groups that share a common language, ancestry, and culture and that seek political independence"
+    },
+    {
+     "term": "religious non-state actors (RNAs)",
+     "definition": "transnational organizations or entities that promote a certain religion and engage in international politics on behalf of or in accordance with that religion’s views"
+    },
+    {
+     "term": "terrorism",
+     "definition": "the use of violence by non-state actors against civilians in order to achieve a political goal"
+    },
+    {
+     "term": "terrorist organizations",
+     "definition": "non-state organizations that use terrorism to achieve political goals"
+    },
+    {
+     "term": "transnational organized crime (TOC)",
+     "definition": "groups that employ violence and corruption in for-profit criminal activity that crosses state boundaries"
+    },
+    {
+     "term": "weak states",
+     "definition": "states that have difficulty fulfilling basic tasks such as managing the economy and enforcing laws"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "International Political Economy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "constituents",
+     "definition": "voting members of a community"
+    },
+    {
+     "term": "environmental regulations",
+     "definition": "the body of taxes and tariffs, quotas, subsidies, and regulations governments issue to promote environmental protection"
+    },
+    {
+     "term": "international political economy (IPE)",
+     "definition": "field of study occupied with the investigation of political processes and their economic consequences, which have both domestic and international impacts"
+    },
+    {
+     "term": "absolutism",
+     "definition": "the centralization of political power in the hands of the monarch in Western Europe during the 17th and 18th centuries"
+    },
+    {
+     "term": "balance of trade",
+     "definition": "in a given period, the difference between the value of exports and imports in a country"
+    },
+    {
+     "term": "mercantilism",
+     "definition": "an economic theory based on capital accumulation, or the increase of wealth, which according to mercantilists can be achieved through trade and protectionist policies"
+    },
+    {
+     "term": "political factors",
+     "definition": "domestic and international components of politics and the policy-making process that result in specific public policies"
+    },
+    {
+     "term": "protectionist policies",
+     "definition": "restrictions on imports by means of tariff and non-tariff barriers"
+    },
+    {
+     "term": "anthropocentrism",
+     "definition": "the idea that human beings are the most important component of the universe"
+    },
+    {
+     "term": "laissez-faire",
+     "definition": "free-market approach in which governments do not interfere in the market and let things take their own course"
+    },
+    {
+     "term": "rationalism",
+     "definition": "the belief that reason rather than experience is the foundation of knowledge"
+    },
+    {
+     "term": "scientism",
+     "definition": "the view that inductive methods of the natural sciences are the only source of genuine knowledge"
+    },
+    {
+     "term": "absolute poverty",
+     "definition": "living conditions under which basic human necessities like food, clean drinking water, sanitation, and shelter are not met"
+    },
+    {
+     "term": "balance of payment",
+     "definition": "in a given period, the difference in value between all payments made to a country and the payments the country has made to the rest of the world"
+    },
+    {
+     "term": "competitive devaluation",
+     "definition": "the devaluation of a country’s currency in relation to other countries’ currencies followed by other countries’ devaluation of their currencies"
+    },
+    {
+     "term": "conditionalities",
+     "definition": "conditions attached to IMF loans prescribing the policy actions a country agrees to take in exchange for the loans"
+    },
+    {
+     "term": "debt crises",
+     "definition": "situations in which governments are unable to pay their debts"
+    },
+    {
+     "term": "environmental, social, and governance (ESG)",
+     "definition": "standards investors use to screen potential investments; environmental criteria describe a company’s performance as a steward of nature, social criteria report the company’s relationships where it operates, and governance is associated with executive pay, internal controls, and shareholder rights"
+    },
+    {
+     "term": "foreign direct investment (FDI)",
+     "definition": "a company’s investment in a business based in another country"
+    },
+    {
+     "term": "General Agreement on Tariffs and Trade (GATT)",
+     "definition": "legal agreement signed on October 30, 1947, by 23 countries to reduce international trade barriers through the elimination or reduction of quotas, tariffs, and subsidies in some sectors while preserving regulations in others"
+    },
+    {
+     "term": "gold standard",
+     "definition": "the monetary system in which the standard unit of account is a fixed quantity of gold"
+    },
+    {
+     "term": "Great Depression",
+     "definition": "the severe financial crisis sparked by the 1929 stock market crash in New York that led to bank closures and high unemployment"
+    },
+    {
+     "term": "international financial institutions",
+     "definition": "institutions established by several governments to regulate international finance issues, such as trade and investments"
+    },
+    {
+     "term": "international liquidity",
+     "definition": "the amount of money or gold available in the international market"
+    },
+    {
+     "term": "International Monetary Fund (IMF)",
+     "definition": "international institution with 190 member countries that promotes international financial stability and monetary cooperation, facilitates international trade, promotes employment and sustainable economic growth, and helps to reduce global poverty"
+    },
+    {
+     "term": "International Trade Organization (ITO)",
+     "definition": "proposed international institution for the regulation of trade in the Bretton Woods conference; was never established"
+    },
+    {
+     "term": "knowledge institution",
+     "definition": "the World Bank’s role as an institution that collects and publishes data and reports"
+    },
+    {
+     "term": "Marshall Plan",
+     "definition": "war recovery program through which the United States provided USD 26 billion between 1946 and 1949 to European countries and Japan to assist in the war recovery"
+    },
+    {
+     "term": "Millennium Development Goals (MDGs)",
+     "definition": "a set of eight goals agreed to by all the world’s countries and all the world’s leading development institutions to halve extreme poverty rates, halt the spread of HIV/AIDS, and provide universal primary education by the year 2015"
+    },
+    {
+     "term": "non-tariff barriers",
+     "definition": "non-tariff barriers to international trade, such as regulations, including environmental regulations, that specify how a product can be manufactured, handled, or advertised or a quota that limits the amount of a certain product that can be imported to a market"
+    },
+    {
+     "term": "oil shocks",
+     "definition": "shortages of oil and oil derivatives in the Western world that resulted from oil-exporting countries’ decision to reduce oil production"
+    },
+    {
+     "term": "plurilateral agreements",
+     "definition": "agreements between a small number of GATT member states in the 1970s"
+    },
+    {
+     "term": "reserves",
+     "definition": "money, gold, and other highly liquid assets that a country’s central bank or other monetary authority could dispose of to meet financial obligations"
+    },
+    {
+     "term": "special drawing rights (SDR)",
+     "definition": "the IMF’s unit of account; SDRs represent a claim to currency held by IMF member countries for which they may be exchanged"
+    },
+    {
+     "term": "subsidies",
+     "definition": "payments or incentives the government grants to firms in the form of cash payments or tax cuts"
+    },
+    {
+     "term": "Sustainable Development Goals (SDGs)",
+     "definition": "17 global goals established in 2015 focused on achieving a better and more sustainable future for all by the year 2030"
+    },
+    {
+     "term": "tariff concessions",
+     "definition": "removal or reduction of a tariff"
+    },
+    {
+     "term": "trade rounds",
+     "definition": "meetings of GATT signatories in a series of multilateral negotiations to discuss international trade"
+    },
+    {
+     "term": "Washington Consensus",
+     "definition": "a program designed by the IMF to promote economic stability in borrowing countries and increase the odds that the countries pay their debts"
+    },
+    {
+     "term": "World Bank",
+     "definition": "international financial institution that provides loans and grants with the objective of promoting development"
+    },
+    {
+     "term": "World Trade Organization",
+     "definition": "international institution that promotes and regulates trade between nations; member state governments rely on the organization to establish, revise, and enforce the rules that govern international trade"
+    },
+    {
+     "term": "Cold War",
+     "definition": "a period of geopolitical tension between the two world powers at the time, the United States and the Union of Soviet Socialist Republics, from after World War II until the late 1980s"
+    },
+    {
+     "term": "modernization theory",
+     "definition": "theoretical model to explain the transition from a traditional to a modern society"
+    },
+    {
+     "term": "capital flight",
+     "definition": "the large-scale exit of money from a country as a result of market uncertainty, decreased investments, unemployment, and economic contraction"
+    },
+    {
+     "term": "capital mobility",
+     "definition": "the ability investors have to move capital from one country to another"
+    },
+    {
+     "term": "exchange rate",
+     "definition": "the price of a currency against the value of another currency, basket of currencies, or gold"
+    },
+    {
+     "term": "financial integration",
+     "definition": "the process that connects financial markets all over the world"
+    },
+    {
+     "term": "fixed (pegged) exchange rate",
+     "definition": "situation in which the value of a currency is fixed against the value of another currency, basket of currencies, or gold"
+    },
+    {
+     "term": "floating (flexible) exchange rate",
+     "definition": "situation in which the supply and demand of a currency in the market determine its value"
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "sum of everything produced in a country in a given period"
+    },
+    {
+     "term": "multilateral exchange rate",
+     "definition": "exchange rate regime in which governments allow their currencies to fluctuate within margins"
+    },
+    {
+     "term": "degrowth",
+     "definition": "a decrease in economic production and consumption levels"
+    }
+   ]
+  }
+ ]
+}

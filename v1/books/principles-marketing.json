@@ -1,0 +1,3255 @@
+{
+ "slug": "principles-marketing",
+ "title": "Principles of Marketing",
+ "authors": [
+  "Dr. Maria Gomez Albrecht",
+  "Dr. Mark Green",
+  "Linda Hoffman",
+  "Jacqueline Babb",
+  "Lauren M. Donovan",
+  "Debra Ellerbrook",
+  "Lisa S. Goolsby",
+  "Jaciel Keltgen",
+  "Sarah M. Shepler",
+  "Deborah Toomey"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
+ "attribution": "Principles of Marketing by Dr. Maria Gomez Albrecht, Dr. Mark Green, Linda Hoffman, Jacqueline Babb, Lauren M. Donovan, Debra Ellerbrook, Lisa S. Goolsby, Jaciel Keltgen, Sarah M. Shepler, Deborah Toomey, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Marketing and Customer Value",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "customer-driven marketing strategy",
+     "definition": "a marketing strategy that shifts the focus from the product or service to its users"
+    },
+    {
+     "term": "customer equity",
+     "definition": "total combined customer lifetime values of all the company’s customers"
+    },
+    {
+     "term": "customer value",
+     "definition": "the ratio of the perceived benefits relative to the costs incurred by the customer in acquiring the product or service"
+    },
+    {
+     "term": "external interested parties",
+     "definition": "a person or organization that does not have a direct relationship with a company but is affected by the operations of the business"
+    },
+    {
+     "term": "form utility",
+     "definition": "the value given to a product by virtue of the fact that the materials and components that comprise it have been combined to make the finished product"
+    },
+    {
+     "term": "interested parties",
+     "definition": "a group that has an interest in a company or organization and can either affect or be affected by it; often referred to as “stakeholders”"
+    },
+    {
+     "term": "internal marketing",
+     "definition": "the promotion of a company’s objectives, products, and services to internal parties, such as employees, owners, managers, and shareholders"
+    },
+    {
+     "term": "internal interested parties",
+     "definition": "those persons whose interest in a company comes through a direct relationship such as employment, ownership, or investment"
+    },
+    {
+     "term": "marketing",
+     "definition": "the activities a company undertakes to promote the buying or selling of a product or service"
+    },
+    {
+     "term": "marketing process",
+     "definition": "the series of steps that assist businesses in planning, analyzing, implementing, and adjusting their marketing strategy"
+    },
+    {
+     "term": "marketing strategy",
+     "definition": "a plan of action designed to promote or sell a product or service"
+    },
+    {
+     "term": "place utility",
+     "definition": "making goods and/or services physically available or accessible to potential customers"
+    },
+    {
+     "term": "possession utility",
+     "definition": "the amount of usefulness or perceived value from owning a product"
+    },
+    {
+     "term": "time utility",
+     "definition": "adding value to the consumer by having the product or service available when the consumer needs it"
+    },
+    {
+     "term": "utility",
+     "definition": "how a product can be useful to customers in a way that convinces them to make a purchase"
+    },
+    {
+     "term": "value proposition",
+     "definition": "a promise of value to be delivered, communicated, and acknowledged"
+    },
+    {
+     "term": "internet advertising",
+     "definition": "a set of tools for delivering promotional messages to people worldwide, using the internet as a global marketing platform"
+    },
+    {
+     "term": "marketing mix",
+     "definition": "the set of actions or tactics that a company uses to promote its brand or product in the market"
+    },
+    {
+     "term": "place",
+     "definition": "the geographical location in which the company sells its products and/or provides its services"
+    },
+    {
+     "term": "price",
+     "definition": "the cost that consumers pay in order to acquire a product or service"
+    },
+    {
+     "term": "product",
+     "definition": "anything that can be offered to a market that might satisfy a want or need"
+    },
+    {
+     "term": "promotion",
+     "definition": "any type of marketing communication used to inform audiences of the relative merits or a product, service, or brand"
+    },
+    {
+     "term": "5Ms of marketing",
+     "definition": "internal elements of a marketing plan that need to be resolved if the plan is successful"
+    },
+    {
+     "term": "macroenvironment",
+     "definition": "the set of external factors and forces, not controlled by the company, that influence its operations"
+    },
+    {
+     "term": "marketing environment",
+     "definition": "all of the internal and external factors that drive and influence an organization’s marketing activities"
+    },
+    {
+     "term": "microenvironment",
+     "definition": "those factors or elements in a firm’s immediate environment that affect its performance and decision-making"
+    },
+    {
+     "term": "organizational culture",
+     "definition": "beliefs and behaviors that determine how a company’s employees and management interact and handle customer relationships"
+    },
+    {
+     "term": "PESTLE analysis",
+     "definition": "a strategic framework used to assess the political, economic, social, technological, legal, and environmental factors affecting an organization"
+    },
+    {
+     "term": "retailers",
+     "definition": "companies that purchase large quantities of goods from producers and then sell smaller quantities to end customers for personal use or consumption"
+    },
+    {
+     "term": "suppliers",
+     "definition": "sometimes also called vendors, these are partners from whom we receive the parts and products necessary for our business"
+    },
+    {
+     "term": "wholesalers",
+     "definition": "companies that purchase large quantities of products from producers and then sell to smaller businesses, such as retail stores"
+    },
+    {
+     "term": "marketing concept",
+     "definition": "marketing philosophy that firms should analyze the needs of their customers and then make decisions to satisfy those needs better than the competition"
+    },
+    {
+     "term": "product concept",
+     "definition": "the orientation that consumers will favor those products that offer the most quality, performance, or innovative features"
+    },
+    {
+     "term": "production concept",
+     "definition": "the orientation that consumers will always acquire products that are cheaper and more readily available"
+    },
+    {
+     "term": "sales concept",
+     "definition": "orientation that analyzes buying and selling effects to place the focus primarily on generating sales transactions"
+    },
+    {
+     "term": "societal marketing concept",
+     "definition": "philosophy that a company should make marketing decisions by considering not only consumers’ wants and the company’s capabilities but also society’s long-term interests"
+    },
+    {
+     "term": "buyer",
+     "definition": "a person or institution that purchases goods or services"
+    },
+    {
+     "term": "consumer",
+     "definition": "the final user of a purchased product or service"
+    },
+    {
+     "term": "customer",
+     "definition": "a person who purchases a product or service"
+    },
+    {
+     "term": "delight needs",
+     "definition": "an added value that a customer might receive from a seller without prior expectation or request for the same"
+    },
+    {
+     "term": "desired object",
+     "definition": "a physical good, service, or experience that consumers expect will satisfy their wants and/or needs"
+    },
+    {
+     "term": "exchange process",
+     "definition": "the process of satisfying a need or want by giving something of value in exchange"
+    },
+    {
+     "term": "real needs",
+     "definition": "the value the customer is going to derive from the stated good or service"
+    },
+    {
+     "term": "secret needs",
+     "definition": "the needs that the consumer feels reluctant to admit"
+    },
+    {
+     "term": "seller",
+     "definition": "the individual or organization that supplies the need-satisfying product, service, or experience"
+    },
+    {
+     "term": "stated needs",
+     "definition": "those product or service needs that are clearly specified by the customer"
+    },
+    {
+     "term": "unstated needs",
+     "definition": "those needs that are not obvious but are expected by the customer"
+    },
+    {
+     "term": "value",
+     "definition": "the difference between a customer’s evaluation of the benefits and costs of one product when compared with others"
+    },
+    {
+     "term": "customer loyalty",
+     "definition": "an ongoing positive relationship between a customer and a business"
+    },
+    {
+     "term": "customer relationship management (CRM)",
+     "definition": "all strategies, techniques, tools, and technologies used by companies to develop, acquire, and retain customers"
+    },
+    {
+     "term": "customer retention",
+     "definition": "the ability of a company to turn customers into repeat buyers and prevent them from switching to a competitor"
+    },
+    {
+     "term": "ethical marketing",
+     "definition": "process that emphasizes trustworthy, transparent, social, and culturally sensitive marketing policies"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Strategic Planning in Marketing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business-level strategy",
+     "definition": "outline of the actions and decisions a company plans to take to reach its goals and objectives"
+    },
+    {
+     "term": "corporate-level strategy",
+     "definition": "strategy that establishes the overall value of a business through setting strategic goals and motivating employees to achieve them"
+    },
+    {
+     "term": "functional strategy",
+     "definition": "actions and goals assigned to business units that support the overall business strategy"
+    },
+    {
+     "term": "gap analysis",
+     "definition": "an internal analysis of a company or organization to identify and review its inherent deficiencies that may hinder its ability to meet its goals"
+    },
+    {
+     "term": "goals",
+     "definition": "the outcomes one intends to achieve"
+    },
+    {
+     "term": "marketing dashboard",
+     "definition": "summarizes important marketing metrics and key performance indicators into easy-to-understand measurements"
+    },
+    {
+     "term": "mission statement",
+     "definition": "action-based statement declaring the purpose of an organization"
+    },
+    {
+     "term": "objectives",
+     "definition": "specific targets to be achieved within a specified period of time"
+    },
+    {
+     "term": "strategic business unit",
+     "definition": "a relatively autonomous division of a large company that operates as an independent enterprise with responsibility for a particular range of products or activities"
+    },
+    {
+     "term": "strategy",
+     "definition": "set of plans, actions, and goals that outlines how a business will compete"
+    },
+    {
+     "term": "vision statement",
+     "definition": "aspirational statement that articulates what an organization aims to achieve"
+    },
+    {
+     "term": "BCG matrix",
+     "definition": "Boston Consulting Group’s framework for analyzing an organization’s strategic business units"
+    },
+    {
+     "term": "business portfolio",
+     "definition": "the group of products, services, and business units that a company possesses"
+    },
+    {
+     "term": "concentric diversification",
+     "definition": "the addition of similar products or services to an existing business"
+    },
+    {
+     "term": "conglomerate diversification",
+     "definition": "the development and addition of new products or services that are significantly unrelated to a company’s current offerings"
+    },
+    {
+     "term": "horizontal diversification",
+     "definition": "the development of new and perhaps even unrelated products or services to market to existing customers so that a company can garner a larger customer base"
+    },
+    {
+     "term": "market development strategy",
+     "definition": "a growth strategy that identifies and develops new market segments for current products"
+    },
+    {
+     "term": "market penetration strategy",
+     "definition": "a strategy used when a company focuses on growing its market share in its existing markets"
+    },
+    {
+     "term": "product development strategy",
+     "definition": "complete process of delivering a new product or improving an existing one for customers"
+    },
+    {
+     "term": "product diversification strategy",
+     "definition": "strategy to increase profitability and achieve higher sales volume through new products"
+    },
+    {
+     "term": "SWOT analysis",
+     "definition": "identification of internal strengths and weaknesses and external opportunities and threats impacting a business"
+    },
+    {
+     "term": "buyer persona",
+     "definition": "a semi-fictional representation of your ideal customers based on data and research"
+    },
+    {
+     "term": "executive summary",
+     "definition": "a brief overview of a marketing plan"
+    },
+    {
+     "term": "product positioning",
+     "definition": "strategic exercise that defines where a product or service fits in the marketplace"
+    },
+    {
+     "term": "customer acquisition cost",
+     "definition": "the amount an organization invests in attracting a new customer"
+    },
+    {
+     "term": "customer lifetime value (CLV)",
+     "definition": "an estimate of how much a single customer is worth to a company over their customer life span"
+    },
+    {
+     "term": "key performance indicators (KPIs)",
+     "definition": "quantifiable measure gauging a company’s performance against a set of targets, objectives, or competitors"
+    },
+    {
+     "term": "marketing metrics",
+     "definition": "what marketers use to monitor, record, and measure progress over time; are varied and can change from platform to platform"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "the concept that a company should integrate social and environmental concerns into its business operations and practices"
+    },
+    {
+     "term": "marketing ethics",
+     "definition": "area of applied ethics dealing with the moral principles behind the operation and regulation of marketing"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Consumer Markets and Purchasing Behavior",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "4Ps",
+     "definition": "the “marketing mix”—product, price, promotion, and place"
+    },
+    {
+     "term": "buyer’s black box",
+     "definition": "a model used in the study of the buying behavior of consumers"
+    },
+    {
+     "term": "complex buying behavior",
+     "definition": "the consumer buying behavior that occurs when the consumer is highly involved with the purchase and perceives significant differences between brands"
+    },
+    {
+     "term": "consumer buying behavior",
+     "definition": "the actions taken by consumers before buying a product or service"
+    },
+    {
+     "term": "consumer market",
+     "definition": "a market where consumers purchase products and/or services for consumption"
+    },
+    {
+     "term": "cultural factors",
+     "definition": "a set of values or ideologies of a particular community or group of individuals that include culture, subcultures, social class, and gender"
+    },
+    {
+     "term": "dissonance-reducing buying behavior",
+     "definition": "any activity aimed at decreasing the tension or feelings of discomfort and unease that accompany an unfamiliar purchase"
+    },
+    {
+     "term": "habitual buying behavior",
+     "definition": "consumer buying decisions made out of “habit” and without much deliberation or product comparison"
+    },
+    {
+     "term": "variety-seeking buying behavior",
+     "definition": "the buying tendencies of consumers who do not have a high involvement with a product when there are significant differences between brands"
+    },
+    {
+     "term": "attitudes",
+     "definition": "a learned set of emotions, beliefs, and behaviors developed toward a particular brand, object, person, thing, or event"
+    },
+    {
+     "term": "beliefs",
+     "definition": "ideas that a person holds as being true"
+    },
+    {
+     "term": "culture",
+     "definition": "the pattern of learned and shared behavior and beliefs of a particular social, ethnic, or age group"
+    },
+    {
+     "term": "economic situation",
+     "definition": "a measure of a consumer’s income and financial situation"
+    },
+    {
+     "term": "environmental factors",
+     "definition": "factors such as music, lighting, ambient noise, and smell that can either discourage or encourage a consumer’s purchase decision"
+    },
+    {
+     "term": "family",
+     "definition": "a group of persons united by ties of marriage, blood, or adoption, or those who live in the same household"
+    },
+    {
+     "term": "gender",
+     "definition": "the socially constructed roles, behaviors, and norms of individuals, which vary between societies and over time"
+    },
+    {
+     "term": "learning",
+     "definition": "the acquisition of knowledge or skills through experience, study, or being taught"
+    },
+    {
+     "term": "life cycle stages",
+     "definition": "various stages in a human’s life, including fetus, baby, childhood, adolescence, adulthood, and elderly"
+    },
+    {
+     "term": "lifestyle",
+     "definition": "the habits, attitudes, tastes, moral standards, economic level, etc. that together constitute the mode of living for an individual or group"
+    },
+    {
+     "term": "Maslow’s hierarchy of needs",
+     "definition": "a theory of motivation by Abraham Maslow which states that five categories of human needs dictate an individual’s behavior"
+    },
+    {
+     "term": "motivation",
+     "definition": "the process that initiates, guides, and maintains goal-oriented behaviors"
+    },
+    {
+     "term": "occupation",
+     "definition": "an activity or task with which one occupies oneself, usually the productive activity, service, trade, or craft for which one is regularly paid"
+    },
+    {
+     "term": "perception",
+     "definition": "the manner in which sensory information is organized, interpreted, and consciously experienced"
+    },
+    {
+     "term": "personality",
+     "definition": "the combination of characteristics or qualities that form an individual’s distinctive character"
+    },
+    {
+     "term": "product differentiation",
+     "definition": "a marketing strategy in which a brand identifies the one thing that makes it genuinely different from competitors"
+    },
+    {
+     "term": "reference groups",
+     "definition": "groups that consumers compare themselves to or associate with"
+    },
+    {
+     "term": "roles",
+     "definition": "the set of norms, values, behaviors, and personality characteristics attached to a status"
+    },
+    {
+     "term": "selective attention",
+     "definition": "the process of directing one’s awareness to relevant stimuli while ignoring irrelevant stimuli in the environment"
+    },
+    {
+     "term": "selective distortion",
+     "definition": "a tendency of people to interpret information in a manner that supports what they already believe"
+    },
+    {
+     "term": "selective retention",
+     "definition": "the tendency of people to retain only part of the information to which they are exposed"
+    },
+    {
+     "term": "social class",
+     "definition": "a group of people within a society that possesses the same or similar socioeconomic status"
+    },
+    {
+     "term": "social factors",
+     "definition": "factors that are prevalent in the society where a consumer lives"
+    },
+    {
+     "term": "status",
+     "definition": "the relative social, professional, or other standing of an individual"
+    },
+    {
+     "term": "subculture",
+     "definition": "a cultural group within a larger culture, often having beliefs or interests at variance with those in the larger culture"
+    },
+    {
+     "term": "cognitive dissonance",
+     "definition": "the mental conflict that occurs when a person’s behaviors and beliefs do not align; also referred to as buyer’s remorse"
+    },
+    {
+     "term": "consumer decision process",
+     "definition": "the process through which consumers become aware of and identify their needs, collect information on how to best solve those needs, evaluate alternative options, make a purchasing decision, and evaluate their purchase"
+    },
+    {
+     "term": "heuristics",
+     "definition": "mental shortcuts that allow people to solve problems and make judgments quickly and efficiently"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Business Markets and Purchasing Behavior",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business-to-business (B2B)",
+     "definition": "a transaction or business conducted between one business and another"
+    },
+    {
+     "term": "derived demand",
+     "definition": "market demand for a good or service that results from a demand for a related good or service"
+    },
+    {
+     "term": "direct demand",
+     "definition": "the demand for a commodity for direct consumption purposes"
+    },
+    {
+     "term": "authority",
+     "definition": "the right to give orders, supervise the work of others, and make certain decisions"
+    },
+    {
+     "term": "brokers",
+     "definition": "individuals or businesses that bring buyers and sellers together, usually for a commission"
+    },
+    {
+     "term": "buy classes",
+     "definition": "buying situations that are distinguished on four characteristics: newness to decision makers, number of alternatives to be considered, uncertainty inherent in the buying situation, and the amount of information needed for making a buying decision"
+    },
+    {
+     "term": "buyers",
+     "definition": "the people in the buying center who handle the paperwork of the actual purchase"
+    },
+    {
+     "term": "buying center",
+     "definition": "groups of people within organizations who make purchasing decisions"
+    },
+    {
+     "term": "deciders",
+     "definition": "the people in the buying center who ultimately determine any part of the entire buying decision"
+    },
+    {
+     "term": "gatekeepers",
+     "definition": "individuals in the buying center who control information and/or access to decision makers and influencers"
+    },
+    {
+     "term": "government markets",
+     "definition": "purchases made by the governing bodies of nations, states, or communities"
+    },
+    {
+     "term": "influence",
+     "definition": "the capacity to have an effect on the character, development, or behavior of someone or something"
+    },
+    {
+     "term": "influencers",
+     "definition": "individuals whose views influence other members of the buying center in making the final decision"
+    },
+    {
+     "term": "initiator",
+     "definition": "the person in the buying center who first suggests or thinks of the idea of buying the product or service"
+    },
+    {
+     "term": "institutions",
+     "definition": "organizations, establishments, foundations, societies, or the like devoted to the promotion of a particular cause or program, especially one of a public, educational, or charitable character"
+    },
+    {
+     "term": "modified rebuy",
+     "definition": "a buying situation in which an individual or organization buys goods that have been purchased previously but changes either the supplier or some element of the previous order"
+    },
+    {
+     "term": "new-task buy",
+     "definition": "a complex B2B buying situation in which the organization buys a product or service for the first time"
+    },
+    {
+     "term": "producers",
+     "definition": "those individuals or businesses who buy raw goods to use in the creation of goods or services"
+    },
+    {
+     "term": "resellers",
+     "definition": "companies or individuals (merchants) that purchase goods or services with the intention of selling, leasing, or renting rather than consuming or using them"
+    },
+    {
+     "term": "retailers",
+     "definition": "businesses that sell goods to consumers in relatively small quantities for personal consumption"
+    },
+    {
+     "term": "straight rebuys",
+     "definition": "purchases in which the business customer buys the same goods from the same supplier in the same quantity at the same terms and requires minimal decision making"
+    },
+    {
+     "term": "systems selling",
+     "definition": "selling a complete solution to a problem or need rather than one or more of the component parts"
+    },
+    {
+     "term": "users",
+     "definition": "the people who consume or use the product or service"
+    },
+    {
+     "term": "wholesalers",
+     "definition": "businesses that typically purchase larger quantities from producers and then resell them to retailers"
+    },
+    {
+     "term": "business objectives and goals",
+     "definition": "achievable outcomes that provide a framework for achieving success"
+    },
+    {
+     "term": "competition",
+     "definition": "the rivalry between companies selling similar products and services with the goal of achieving revenue, profit and market share growth"
+    },
+    {
+     "term": "economic factors",
+     "definition": "factors that affect the economy, such as interest rates, tax rates, laws, policies, wages, and government actions"
+    },
+    {
+     "term": "expertise",
+     "definition": "expert skill or knowledge in a particular field"
+    },
+    {
+     "term": "personality",
+     "definition": "the combination of characteristics or qualities that form an individual’s distinctive character"
+    },
+    {
+     "term": "political and legal factors",
+     "definition": "factors such as the political system, the political situation, and government policies that influence B2B buying decisions"
+    },
+    {
+     "term": "social environment",
+     "definition": "the values, attitudes, beliefs, wants, and desires of the consuming public"
+    },
+    {
+     "term": "technology",
+     "definition": "applications of science, data, engineering, and information for business purposes"
+    },
+    {
+     "term": "workforce skills",
+     "definition": "also called employability skills, the basic skills a person must have to succeed in any workplace"
+    },
+    {
+     "term": "bill of materials",
+     "definition": "a comprehensive inventory of the raw materials, assemblies, subassemblies, parts, and components"
+    },
+    {
+     "term": "B2B buying process",
+     "definition": "encompasses 8 stages: problem recognition, need description, product specification, supplier search, proposal selection, supplier selection, order-routine specification, performance review"
+    },
+    {
+     "term": "product specifications",
+     "definition": "a document carrying essential information to keep teams on track when designing and developing a product"
+    },
+    {
+     "term": "Foreign Corrupt Practices Act (FCPA)",
+     "definition": "a US statute that prohibits firms and individuals from paying bribes to foreign officials"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Market Segmentation, Targeting, and Positioning",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "behavioral segmentation",
+     "definition": "method of grouping customers by their behavior patterns or interactions with a brand"
+    },
+    {
+     "term": "demographic segmentation",
+     "definition": "grouping customers and potential customers together by focusing on certain traits such as age, gender, income, occupation, and family status"
+    },
+    {
+     "term": "geographic segmentation",
+     "definition": "marketing strategy used to target products or services at people who live in or shop at a particular location"
+    },
+    {
+     "term": "market segmentation",
+     "definition": "the process of dividing a broad consumer or business market into subgroups based on shared characteristics"
+    },
+    {
+     "term": "multi-segment marketing",
+     "definition": "marketing strategy in which the firm targets several different market segments simultaneously"
+    },
+    {
+     "term": "psychographic segmentation",
+     "definition": "dividing consumers into subgroups based on shared psychological characteristics, including beliefs, motivations, and priorities"
+    },
+    {
+     "term": "firmographics",
+     "definition": "a grouping of B2B customers based on shared company attributes; includes five categories: industry, location, size, legal structure, and performance"
+    },
+    {
+     "term": "needs-based segmentation",
+     "definition": "dividing the market up into smaller groups of people who have approximately the same needs"
+    },
+    {
+     "term": "technographic segmentation",
+     "definition": "organizing B2B prospects by their technology ownership and usage"
+    },
+    {
+     "term": "value-based segmentation",
+     "definition": "evaluating groups of customers in terms of the revenue they generate and the costs of establishing and maintaining relationships with them"
+    },
+    {
+     "term": "ADAMS",
+     "definition": "the essential factors in effective market segmentation—accessible, differentiable, actionable, measurable, and substantial"
+    },
+    {
+     "term": "buyer persona",
+     "definition": "semi-fictional representation of an organization’s ideal customers based on data and research"
+    },
+    {
+     "term": "concentrated marketing",
+     "definition": "marketing segmentation strategy in which the firm concentrates its efforts and resources on serving one segment of the market"
+    },
+    {
+     "term": "differentiated marketing",
+     "definition": "marketing strategy that involves creating marketing campaigns that appeal to two or more different target audiences, demographics, or marketing segments"
+    },
+    {
+     "term": "micromarketing",
+     "definition": "marketing strategy used on a targeted group of customers in a niche market"
+    },
+    {
+     "term": "target market",
+     "definition": "group of people with some shared characteristics that a company has identified as potential customers for its products"
+    },
+    {
+     "term": "undifferentiated marketing",
+     "definition": "also called mass marketing, a strategy that entails creating one message for an entire audience"
+    },
+    {
+     "term": "determinant attributes",
+     "definition": "those attributes of a product or service that consumers rely upon when making a purchase decision"
+    },
+    {
+     "term": "differentiation positioning",
+     "definition": "product/service positioning based on the differentiating characteristics or qualities that make an organization better than its competitors in the mind of the target audience"
+    },
+    {
+     "term": "head-to-head positioning",
+     "definition": "directly competing with competitors on similar product attributes in the same market"
+    },
+    {
+     "term": "perceptual map",
+     "definition": "visual depiction of how target customers view and feel about a given brand or product"
+    },
+    {
+     "term": "positioning statement",
+     "definition": "short description of an organization’s target market(s) and the product(s) provided to them"
+    },
+    {
+     "term": "product positioning",
+     "definition": "the process of deciding and communicating how an organization wants its market to think and feel about a product or service"
+    },
+    {
+     "term": "STP model",
+     "definition": "three-step marketing framework in which an organization segments the market, selects target market(s), and positions its products or services"
+    },
+    {
+     "term": "affinity audience",
+     "definition": "a group of potential customers who have interests or hobbies in common"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Marketing Research and Market Intelligence",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "big data",
+     "definition": "the countless number of records that continues in an increasing capacity and at a faster rate; often described as volume, velocity, and variety of data generated"
+    },
+    {
+     "term": "marketing information",
+     "definition": "also known as business intelligence, competitive intelligence, or marketing intelligence; information about the market that helps to identify opportunities available"
+    },
+    {
+     "term": "marketing information system",
+     "definition": "a system used to collect, analyze, and report interesting findings from internal and external data of the company"
+    },
+    {
+     "term": "marketing research",
+     "definition": "the function that links the consumer, customer, and public to the marketer through information"
+    },
+    {
+     "term": "competitive intelligence",
+     "definition": "a collection of information about competitors from the marketplace"
+    },
+    {
+     "term": "database",
+     "definition": "a collection of related data"
+    },
+    {
+     "term": "external data",
+     "definition": "data that originates from outside the organization"
+    },
+    {
+     "term": "internal data",
+     "definition": "critical marketing intelligence that already exists in the company’s records"
+    },
+    {
+     "term": "aided awareness",
+     "definition": "when a product, brand, or company list is provided to select from to measure awareness"
+    },
+    {
+     "term": "awareness",
+     "definition": "a consumer’s familiarity with a product, brand, or company"
+    },
+    {
+     "term": "causal research",
+     "definition": "studies that define a cause-and-effect relationship between two factors"
+    },
+    {
+     "term": "census",
+     "definition": "when all potential target population members are included in the research"
+    },
+    {
+     "term": "convenience sample",
+     "definition": "a nonprobability sample type where potential respondents to the research are selected by convenience rather than through any scientific method"
+    },
+    {
+     "term": "cross tabulation",
+     "definition": "an analysis of two variables and the frequency of each answer in relation to the other variable"
+    },
+    {
+     "term": "customer acquisition cost",
+     "definition": "the total expenses a company spends to gain a new customer"
+    },
+    {
+     "term": "customer effort score",
+     "definition": "a survey used to measure ease of service experience with an organization"
+    },
+    {
+     "term": "customer satisfaction score",
+     "definition": "also known as a CES, a survey used to measure ease of service experience with an organization"
+    },
+    {
+     "term": "data analysis",
+     "definition": "the distillation of information into a more understandable and actionable format"
+    },
+    {
+     "term": "data collection",
+     "definition": "systematic gathering of information that addresses an identified problem"
+    },
+    {
+     "term": "descriptive research",
+     "definition": "data collected to describe the situation in the market and help define an opinion, attitude, or behavior"
+    },
+    {
+     "term": "electronic surveys",
+     "definition": "surveys sent through digital means to respondents; respondents also reply to the survey digitally"
+    },
+    {
+     "term": "ethnographic research",
+     "definition": "method of collecting data that is conducted by observing people’s natural behavior"
+    },
+    {
+     "term": "experimental research",
+     "definition": "studies that define a cause-and-effect relationship between two factors"
+    },
+    {
+     "term": "exploratory research",
+     "definition": "research conducted that is more general to learn more about the industry or market"
+    },
+    {
+     "term": "focus group",
+     "definition": "a small group, typically 8 to 12 people, who are asked several questions by a moderator and encouraged to build upon each other’s responses"
+    },
+    {
+     "term": "frequency",
+     "definition": "a report of the number of each answer received"
+    },
+    {
+     "term": "infographic",
+     "definition": "a representation of data in a variety of visual presentations"
+    },
+    {
+     "term": "in-person surveys",
+     "definition": "surveys conducted when the respondent and data collector are face-to-face"
+    },
+    {
+     "term": "judgment sample",
+     "definition": "a nonprobability sample type where the potential participants are selected based on a perceived match to the sample frame"
+    },
+    {
+     "term": "mailed surveys",
+     "definition": "surveys sent to potential participants through a mail service, such as the US Postal Service"
+    },
+    {
+     "term": "mean",
+     "definition": "an arithmetic average of values"
+    },
+    {
+     "term": "mechanical observation",
+     "definition": "the use of electronic monitoring to record the actions of the observed"
+    },
+    {
+     "term": "median",
+     "definition": "the middle number when all answers are organized from smallest to largest; if an even number of data, the mean of the two middle answers is the median"
+    },
+    {
+     "term": "mode",
+     "definition": "the most common response"
+    },
+    {
+     "term": "nonprobability sample",
+     "definition": "a situation which each member of the population has an unknown chance of being selected to be part of the sample"
+    },
+    {
+     "term": "observational research",
+     "definition": "data collected by watching consumers and recording actions"
+    },
+    {
+     "term": "one-on-one interview",
+     "definition": "an interview that happens on an individual level between researcher and respondent"
+    },
+    {
+     "term": "personal observations",
+     "definition": "observations that are collected by human recorders"
+    },
+    {
+     "term": "phone surveys",
+     "definition": "surveys conducted through the use of a telephone that can be completed through digital or human methods"
+    },
+    {
+     "term": "primary data",
+     "definition": "unique information that is collected by the researcher with the current project in mind"
+    },
+    {
+     "term": "probability sample",
+     "definition": "a sample in which everyone has a known chance of being included in the research"
+    },
+    {
+     "term": "problem definition",
+     "definition": "the realization that there is an issue that needs to be addressed"
+    },
+    {
+     "term": "qualitative data",
+     "definition": "data that cannot be distilled into number of responses, such as responses to an interview"
+    },
+    {
+     "term": "qualitative research",
+     "definition": "data shared through words, descriptions, and open-ended comments"
+    },
+    {
+     "term": "quantitative data",
+     "definition": "data that can be reduced to number of responses, such as number of responses to each answer on a multiple-choice question"
+    },
+    {
+     "term": "quantify the research",
+     "definition": "to take a variety of data and compile it into a quantity that is easily understood"
+    },
+    {
+     "term": "questionnaire",
+     "definition": "also known as a survey, a series of several questions that can collect a variety of qualitative and quantitative data; can be distributed through several different methods"
+    },
+    {
+     "term": "sample",
+     "definition": "a portion of the entire population that is included in the research"
+    },
+    {
+     "term": "sample frame",
+     "definition": "a parameter that defines who will be included in the sample and who would not be included"
+    },
+    {
+     "term": "sample size",
+     "definition": "the number of respondents that are to be included in the research"
+    },
+    {
+     "term": "sampling unit",
+     "definition": "each individual entities that is included in the sample"
+    },
+    {
+     "term": "secondary data",
+     "definition": "any research that was completed, within the organization or outside of the organization, for another purpose"
+    },
+    {
+     "term": "simple random sample",
+     "definition": "a type of probability sample where every entity has an equal chance of being selected"
+    },
+    {
+     "term": "stratified random sample",
+     "definition": "a probability sample type where the population is divided into groups and then participants are selected from each stratum randomly"
+    },
+    {
+     "term": "survey",
+     "definition": "also known as a questionnaire, a series of several questions that can collect a variety of qualitative and quantitative data; can be distributed through several different methods"
+    },
+    {
+     "term": "syndicated data",
+     "definition": "a type of secondary data that is available through a subscription service"
+    },
+    {
+     "term": "target population",
+     "definition": "the group of people that are of interest for a study"
+    },
+    {
+     "term": "unaided awareness",
+     "definition": "when no prompts or lists of potential products, brands, or companies are given to test awareness"
+    },
+    {
+     "term": "unobtrusive observation",
+     "definition": "a type of observation research where the observed is not aware they are being monitored"
+    },
+    {
+     "term": "verbatims",
+     "definition": "exact quotations of responses to a qualitative question"
+    },
+    {
+     "term": "anonymous data",
+     "definition": "data in which the respondent is not identified"
+    },
+    {
+     "term": "breach of confidentiality",
+     "definition": "a situation where the researcher promises to hold private information but discloses it in an unethical manner without permission"
+    },
+    {
+     "term": "confidential data",
+     "definition": "data that is tied back to a respondent, but the respondent’s personal information is not shared"
+    },
+    {
+     "term": "privacy",
+     "definition": "maintaining the data of research participants discretely and holding confidentiality"
+    },
+    {
+     "term": "sugging",
+     "definition": "suggesting a purchase disguised as research"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Marketing in a Global Environment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business landscape",
+     "definition": "everything internal and external to the business, its industry, and its environment"
+    },
+    {
+     "term": "cultural sensitivity",
+     "definition": "awareness and appreciation of and the ability to adapt to a cultural, ethnic, racial, or another group other than one’s own"
+    },
+    {
+     "term": "ethnocentrism",
+     "definition": "an assumption that the business landscape or culture of an international market is the same as the home country or personal culture"
+    },
+    {
+     "term": "global market opportunities",
+     "definition": "conditions that are favorable for a company to expand into the global marketplace"
+    },
+    {
+     "term": "risk",
+     "definition": "any situation or condition that leads a company to decreased profits or even failure"
+    },
+    {
+     "term": "consumer income",
+     "definition": "the amount of money a household or individual earns"
+    },
+    {
+     "term": "cultural symbols",
+     "definition": "physical representations of a culture’s language, values, and traditions"
+    },
+    {
+     "term": "cultural values",
+     "definition": "unspoken aesthetics, socialization, and religious aspects woven throughout a culture"
+    },
+    {
+     "term": "customs",
+     "definition": "mannerisms or behaviors that are considered characteristics within a social system"
+    },
+    {
+     "term": "discretionary income",
+     "definition": "the money individuals and households are left with after paying taxes and other living expenses, such as food and shelter"
+    },
+    {
+     "term": "disposable income",
+     "definition": "the money individuals and households are left with after paying taxes"
+    },
+    {
+     "term": "economic infrastructure",
+     "definition": "the physical facilities of an economy that benefit product and distribution"
+    },
+    {
+     "term": "embargoes",
+     "definition": "trading bans on a product with a specific country; imposed between countries that have different political ideologies"
+    },
+    {
+     "term": "exchange rate",
+     "definition": "the rate at which one country’s currency can be exchanged for that of another country"
+    },
+    {
+     "term": "lifestyle",
+     "definition": "the way a person or group lives"
+    },
+    {
+     "term": "purchasing power",
+     "definition": "the goods that can be purchased with one unit of currency"
+    },
+    {
+     "term": "quotas",
+     "definition": "maximum allowable units (usually in currency) to be imported into or exported out of a specific country"
+    },
+    {
+     "term": "sociocultural factors",
+     "definition": "values, behaviors, culture, lifestyle, and language that shape a person’s or group’s way of living"
+    },
+    {
+     "term": "stereotypes",
+     "definition": "oversimplified images, perceptions, or ideas of a person or group"
+    },
+    {
+     "term": "tariffs",
+     "definition": "taxes that governments impose on imports into the country"
+    },
+    {
+     "term": "trade blocs",
+     "definition": "intergovernmental agreements that remove barriers to trade within regions of the world"
+    },
+    {
+     "term": "exporting",
+     "definition": "when a firm makes a product or service in one country and sells it in others"
+    },
+    {
+     "term": "foreign direct investment (FDI)",
+     "definition": "the process of establishing operations within a foreign country"
+    },
+    {
+     "term": "franchising",
+     "definition": "a business strategy in which the owner (the franchisor) allows another person or entity (the franchisee) to operate a business using the franchisor’s products, branding, and knowledge in exchange for a fee"
+    },
+    {
+     "term": "international firm",
+     "definition": "a company that operates on a global level regardless of intensity of involvement"
+    },
+    {
+     "term": "joint venture",
+     "definition": "a business arrangement whereby two or more companies create a single enterprise or project"
+    },
+    {
+     "term": "licensing",
+     "definition": "a contract in which one organization permits another to use its name brand or trademark on its own items"
+    },
+    {
+     "term": "strategic alliance",
+     "definition": "when two companies from different countries agree to invest resources in a mutually beneficial way"
+    },
+    {
+     "term": "transnational firm",
+     "definition": "a company that allows for a higher degree of localization"
+    },
+    {
+     "term": "adapted global marketing strategy",
+     "definition": "a strategy in which a company utilizes different marketing strategies in different global markets"
+    },
+    {
+     "term": "product adaptation",
+     "definition": "when companies modify products to align with the local culture"
+    },
+    {
+     "term": "product invention",
+     "definition": "when companies create entirely new products for a global market"
+    },
+    {
+     "term": "standardized global marketing strategy",
+     "definition": "a strategy in which a company uses the same marketing strategy in all markets"
+    },
+    {
+     "term": "straight product extension",
+     "definition": "a strategy that entails maintaining the same product for both the home and foreign markets"
+    },
+    {
+     "term": "whole channel",
+     "definition": "the design of the international channels that incorporates all members, including the manufacturing, retailer, and wholesaler sites as well as transportation"
+    },
+    {
+     "term": "dumping",
+     "definition": "the practice in which a company manufactures a very large of number of goods and exports them to a foreign market to see cheaply"
+    },
+    {
+     "term": "outsourcing",
+     "definition": "the process of moving some of a business’s operations to a foreign country for the purpose of saving money and time or to increase volume and quality"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Marketing in a Diverse Marketplace",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptation",
+     "definition": "the process of adjusting a company’s work efforts, goods, or services in response to specific needs, tastes, or expectations—whether real or perceived—from different groups of consumers"
+    },
+    {
+     "term": "marketing mix",
+     "definition": "the four key elements—product, price, place, and promotion—that shape the development and execution of marketing objectives to reach a target market"
+    },
+    {
+     "term": "standardization",
+     "definition": "the process of purposefully applying identical or consistent guidelines to goods or services to achieve uniformity"
+    },
+    {
+     "term": "Asian population",
+     "definition": "third largest multicultural group in the United States; made up of 22 different subethnicities from the Asian continent, Hawaii, and islands of the Pacific; can belong to a single race or mixed races"
+    },
+    {
+     "term": "Black population",
+     "definition": "second largest multicultural group in the United States; made up of three different subethnicities: single race, Black Hispanic, or Black mixed with another race (White or Native American)"
+    },
+    {
+     "term": "company centric",
+     "definition": "a company’s approach to focusing decisions and execution from the perspective of the organization rather than the customers"
+    },
+    {
+     "term": "consumers with disabilities",
+     "definition": "sociodemographic group living with some type of disability related to mobility, learning, intellectual, or other types of functions; a very diverse group because disabilities span cultural, social, and demographic factors"
+    },
+    {
+     "term": "customer centric",
+     "definition": "a company’s focus on putting targeted customers first regarding any decisions about its goods, services, or experiences to create satisfaction and strengthen loyalty"
+    },
+    {
+     "term": "diversity marketing",
+     "definition": "a strategic approach that involves identifying different subsegments of the population—based on shared cultural and sociodemographic characteristics—and creating intentional marketing efforts to connect with these consumer groups"
+    },
+    {
+     "term": "diversity marketing intelligence (DMiQ)",
+     "definition": "the capability of identifying, accepting, and valuing the diverseness of consumers within a market and using this knowledge to tailor the marketing mix accordingly"
+    },
+    {
+     "term": "generational population",
+     "definition": "sociodemographic category based on birth year clusters that includes Lost Generation (1883–1900), Greatest Generation (1901–1927), Traditionalist/Silent Generation (1928–1945), baby boomers (1946–1964), Generation X (1965–1980), millennials/Generation Y (1981–1996), Zoomers/Generation Z (1997–2009), and Generation Alpha (2010–2024)"
+    },
+    {
+     "term": "Hispanic population",
+     "definition": "largest multicultural group in the United States; made up of diverse subethnicities and races originating from 20 different Spanish-speaking countries in North America, Central America, the Caribbean, South America, and Europe"
+    },
+    {
+     "term": "LGBTQIA+ population",
+     "definition": "community composed of individuals who express a diversity of genders, preferences, and sexual orientations that include lesbian, gay, bisexual, transsexual, queer/questioning, intersex, asexual, and other sexual identities"
+    },
+    {
+     "term": "marginalized consumers",
+     "definition": "populations of consumers that have been pushed to the margins of society and are often excluded in mainstream advertising"
+    },
+    {
+     "term": "multicultural identity",
+     "definition": "having an affinity with multiple racial or ethnic groups that a person has been exposed to and self-categorizing as being part of more than one of them"
+    },
+    {
+     "term": "multicultural marketing",
+     "definition": "a subcategory of diversity marketing aimed at intentionally targeting audiences based on different racial, ethnic, and cultural identities and backgrounds"
+    },
+    {
+     "term": "Native American, Alaska Native population",
+     "definition": "multicultural group of individuals of a single race and mixed races who are native to the United States and its territories including American Indians, Alaska Natives, Native Hawaiians, and American Samoans"
+    },
+    {
+     "term": "sociodemographic marketing",
+     "definition": "a subcategory of diversity marketing aimed at intentionally targeting audiences based on shared social and demographic characteristics such as gender and sexual orientation, age or generation, family structure, religion, education, income level, and disability"
+    },
+    {
+     "term": "sociodemographics",
+     "definition": "the combination of social and demographic factors that characterize specific consumer groups in the market"
+    },
+    {
+     "term": "socioeconomically disadvantaged population",
+     "definition": "disadvantaged community that lacks social resources and infrastructure to reduce poverty; members tend to be in low-income households, experience financial insecurity, and have less access to education"
+    },
+    {
+     "term": "culture",
+     "definition": "objective and subjective elements like social norms, beliefs, behaviors, accomplishments, customs, arts, language, foods, and skills that characterize a particular group of individuals’ way of life"
+    },
+    {
+     "term": "acculturation",
+     "definition": "the process by which a person’s family cultural patterns change because of direct and constant contact with a different culture"
+    },
+    {
+     "term": "cultural duality",
+     "definition": "characteristic of a multicultural individual for whom cultures overlap with each other and the person feels a sense of belonging to both at the same time"
+    },
+    {
+     "term": "cultural identity",
+     "definition": "how a person identifies with a given culture, ethnicity, or social group, which instills a sense of belonging that influences personal thinking and actions"
+    },
+    {
+     "term": "tokenism",
+     "definition": "the practice of including an individual from either a minority group or an underrepresented community in marketing efforts simply as a symbol"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Products: Consumer Offerings",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "actual product",
+     "definition": "product available for purchase"
+    },
+    {
+     "term": "augmented product",
+     "definition": "product having unseen aspects essential to customers"
+    },
+    {
+     "term": "capital items",
+     "definition": "assets valuable to a business that also have tangible value"
+    },
+    {
+     "term": "convenience products",
+     "definition": "products that consumers can purchase easily, quickly, and without a lot of thoughtful decision-making"
+    },
+    {
+     "term": "core product",
+     "definition": "product solution that the customer is actually buying: convenience, ego, ease, flexibility, etc."
+    },
+    {
+     "term": "customer experience",
+     "definition": "the overarching impression that customers have of a brand"
+    },
+    {
+     "term": "manufactured materials and parts",
+     "definition": "products used to create a product"
+    },
+    {
+     "term": "products",
+     "definition": "tangible items that are part of an exchange between a buyer and a seller"
+    },
+    {
+     "term": "raw materials",
+     "definition": "products that a business needs to purchase in order to make a consumer good"
+    },
+    {
+     "term": "services",
+     "definition": "intangible solutions that are an exchange between buyer and seller"
+    },
+    {
+     "term": "shopping products",
+     "definition": "products that require more thought from the consumer as they seek the best quality or price"
+    },
+    {
+     "term": "specialty products",
+     "definition": "products that have unique qualities that consumers will make an extra effort to seek out"
+    },
+    {
+     "term": "supplies and services",
+     "definition": "goods and services that are typically disposed of and do not contain a tangible value"
+    },
+    {
+     "term": "unsought products",
+     "definition": "consumer goods that a buyer doesn’t anticipate purchasing"
+    },
+    {
+     "term": "product item",
+     "definition": "a particular good that a company sells"
+    },
+    {
+     "term": "product line",
+     "definition": "a set of products that are similar or complementary"
+    },
+    {
+     "term": "product line depth",
+     "definition": "the number of products in a line"
+    },
+    {
+     "term": "product line filling",
+     "definition": "products added to a product line to keep competitors from entering the market"
+    },
+    {
+     "term": "product line stretching",
+     "definition": "addition of product lines"
+    },
+    {
+     "term": "product mix",
+     "definition": "all the products a company sells"
+    },
+    {
+     "term": "product mix width",
+     "definition": "the number of product lines a brand carries"
+    },
+    {
+     "term": "decline stage",
+     "definition": "part of the product life cycle characterized by a significant decrease in sales and profitability"
+    },
+    {
+     "term": "growth stage",
+     "definition": "part of the product life cycle characterized by increasing sales; stage when copycat brands may enter the market"
+    },
+    {
+     "term": "introduction stage",
+     "definition": "part of the product life cycle when consumer awareness is building and sales are starting to grow"
+    },
+    {
+     "term": "maturity stage",
+     "definition": "part of the product life cycle when sales growth slows and profitability levels off"
+    },
+    {
+     "term": "product life cycle",
+     "definition": "the stages a product goes through, tracking its sales and profitability"
+    },
+    {
+     "term": "divest",
+     "definition": "to sell a brand or discontinue a product to protect a portfolio"
+    },
+    {
+     "term": "harvest",
+     "definition": "to reduce all unnecessary expenses to retain any remaining revenue"
+    },
+    {
+     "term": "market modification",
+     "definition": "an extension of a product to new customers"
+    },
+    {
+     "term": "product modification",
+     "definition": "alteration of products to fit the market"
+    },
+    {
+     "term": "rapid penetration pricing strategy",
+     "definition": "strategy that sets a lower-price strategy; appropriate when volume sales will increase market share quickly"
+    },
+    {
+     "term": "rapid skimming strategy",
+     "definition": "strategy that sets a high price along with extensive advertising and sales promotion to establish a product in the marketplace"
+    },
+    {
+     "term": "slow penetration pricing strategy",
+     "definition": "strategy that sets low prices and little promotion to capture market share slowly in a market not susceptible to promotion"
+    },
+    {
+     "term": "slow skimming strategy",
+     "definition": "strategy that sets high prices with low advertising and sales promotion investment"
+    },
+    {
+     "term": "brand",
+     "definition": "an intangible asset with tangible value; made up of promotion efforts and customer meaning"
+    },
+    {
+     "term": "brand equity",
+     "definition": "the additional value that a brand has over a substitute"
+    },
+    {
+     "term": "branding",
+     "definition": "the process of developing a brand"
+    },
+    {
+     "term": "brand name",
+     "definition": "the official name of a brand"
+    },
+    {
+     "term": "brand positioning",
+     "definition": "the way a brand signals emotions in consumers’ minds"
+    },
+    {
+     "term": "brand value",
+     "definition": "the financial asset associated with a brand"
+    },
+    {
+     "term": "co-brand",
+     "definition": "to bring the equity of two brands together for greater value"
+    },
+    {
+     "term": "licensed brands",
+     "definition": "brands that provide the likeness of their brand as a fee for use"
+    },
+    {
+     "term": "national brands",
+     "definition": "name brands that sell a product or service under its corporate name and identity"
+    },
+    {
+     "term": "private-label brands",
+     "definition": "store brands that are similar products to a national brand and labeled privately"
+    },
+    {
+     "term": "trademarks (service marks)",
+     "definition": "symbols that show legal ownership of a brand name or brand mark"
+    },
+    {
+     "term": "brand engagement",
+     "definition": "measure of how deeply the customer identifies emotionally with a brand"
+    },
+    {
+     "term": "brand extensions",
+     "definition": "products that leverage the brand name to new product categories"
+    },
+    {
+     "term": "brand lift",
+     "definition": "measure of customer and noncustomer perception of a product over time"
+    },
+    {
+     "term": "brand preference",
+     "definition": "measure of the degree to which a brand is preferred over others in the category"
+    },
+    {
+     "term": "cost of goods sold",
+     "definition": "expenses directly attributable to the product or service"
+    },
+    {
+     "term": "gross profit margin",
+     "definition": "comparison of profit before expenses to total revenue"
+    },
+    {
+     "term": "hard-core loyals",
+     "definition": "tried-and-true customers who will generally only purchase one brand in a category"
+    },
+    {
+     "term": "line extensions",
+     "definition": "products that create new opportunities for an existing product and brand"
+    },
+    {
+     "term": "multibrands",
+     "definition": "new brand names within a company’s existing product category"
+    },
+    {
+     "term": "net profit margin",
+     "definition": "calculation that deducts all expenses from profitability"
+    },
+    {
+     "term": "new brands",
+     "definition": "an entirely different brand entity from a parent company"
+    },
+    {
+     "term": "profit margins",
+     "definition": "a widely used financial measure to determine the profitability of a business; considers costs to manufacture and sell a product or service"
+    },
+    {
+     "term": "shifting loyals",
+     "definition": "customers who are loyal to one product or service for a time, then turn their loyalty to a different product or service at another time"
+    },
+    {
+     "term": "split loyals",
+     "definition": "customers who have a consideration set of two or three products or services in a category"
+    },
+    {
+     "term": "switchers",
+     "definition": "customers who continually change their purchasing behaviors"
+    },
+    {
+     "term": "cradle-to-cradle packaging design",
+     "definition": "product design that eliminates waste from the life cycle of package"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Maintaining a Competitive Edge with New Offerings",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "additions to existing product lines",
+     "definition": "product line extensions that involve changes to styles or flavors"
+    },
+    {
+     "term": "continuous innovation",
+     "definition": "category of “newness” in which the existing product undergoes only marginal changes that do not alter consumer habits"
+    },
+    {
+     "term": "discontinuous innovation",
+     "definition": "new-to-the-world products that require a significant change in consumer behavior when adopted"
+    },
+    {
+     "term": "dynamically continuous innovation",
+     "definition": "changes to a product or service that require little change to consumer habits"
+    },
+    {
+     "term": "improvements and revisions to existing products",
+     "definition": "improvements to existing products that fine tune or perfect them"
+    },
+    {
+     "term": "new-to-the-firm products",
+     "definition": "products that are new to a company but not to the world"
+    },
+    {
+     "term": "new-to-the-world products",
+     "definition": "new product inventions that create new markets"
+    },
+    {
+     "term": "repositioned products",
+     "definition": "products that are retargeted for a new use"
+    },
+    {
+     "term": "revenue streams",
+     "definition": "all the ways in which a company can generate cash flow from the sale of its products or services"
+    },
+    {
+     "term": "business analysis",
+     "definition": "the fifth step in the new product development process, in which a potential new product is evaluated"
+    },
+    {
+     "term": "commercialization",
+     "definition": "the eighth step in the new product development process, in which the product is launched with full-scale production, distribution, advertising, and sales promotion"
+    },
+    {
+     "term": "concept development and testing",
+     "definition": "the third step in the new product development process, in which a product concept is developed into a detailed idea"
+    },
+    {
+     "term": "concept testing",
+     "definition": "market research method in which customers are presented with a description of a product or service"
+    },
+    {
+     "term": "crowdsourcing",
+     "definition": "using the input of a large group of people for market testing"
+    },
+    {
+     "term": "evaluation of results",
+     "definition": "the ninth and final step in the new product development process, in which a company evaluates product launch performance based on predetermined metrics"
+    },
+    {
+     "term": "external sources",
+     "definition": "in product development, sources of ideas for new products or services from those outside the organization"
+    },
+    {
+     "term": "idea generation",
+     "definition": "the first step in the new product development process, in which many new ideas for a product are developed"
+    },
+    {
+     "term": "idea screening and evaluation",
+     "definition": "the second step in the new product development process, in which ideas are filtered to those most likely to turn a profit"
+    },
+    {
+     "term": "internal sources",
+     "definition": "in product development, sources of ideas for new products or services from those inside the organization"
+    },
+    {
+     "term": "market strategy development",
+     "definition": "the fourth step in the new product development process, in which a preliminary marketing strategy is developed"
+    },
+    {
+     "term": "product concepts",
+     "definition": "perceptions of a new idea or innovation"
+    },
+    {
+     "term": "product development",
+     "definition": "the sixth step in the new product development process, in which a potential new product undergoes development; may include the creation of a prototype"
+    },
+    {
+     "term": "product idea",
+     "definition": "concept of a new product that a company could potentially offer to the market"
+    },
+    {
+     "term": "prototype",
+     "definition": "in new product development, the creation of a physical version of the product"
+    },
+    {
+     "term": "test-marketing",
+     "definition": "the seventh step in the new product development process, in which a product concept is test-marketed to determine its viability before launch to market"
+    },
+    {
+     "term": "product metrics",
+     "definition": "quantifiable data that a business tracks and analyzes to determine how successful its new products are"
+    },
+    {
+     "term": "return on investment (ROI)",
+     "definition": "a metric formula used to evaluate the profitability of an investment and, in marketing, the measurement of the profitability of a new product launch"
+    },
+    {
+     "term": "market attractiveness",
+     "definition": "the measure of potential value; considers factors like short- and long-term profit, market growth rate, how much competition currently exists in the market, the cost of entry into the market, and how much the product satisfies the needs of customers in the target market"
+    },
+    {
+     "term": "marketing synergy",
+     "definition": "the fit between the needs of the new product development project and the company’s marketing capabilities"
+    },
+    {
+     "term": "technological synergy",
+     "definition": "the extent to which a new product is built on the firm’s existing technological resources"
+    },
+    {
+     "term": "communicability",
+     "definition": "the ability to communicate to the audience the benefits of using a particular product or service"
+    },
+    {
+     "term": "consumer adoption process",
+     "definition": "stages consumers go through in adopting a new product"
+    },
+    {
+     "term": "diffusion of innovation",
+     "definition": "theory about how products gain momentum and spread through a population or society"
+    },
+    {
+     "term": "divisibility",
+     "definition": "the ability of a consumer to give a product a “test run” before purchasing it"
+    },
+    {
+     "term": "early adopters",
+     "definition": "consumers who are willing to try new products typically before others but not as early as innovators"
+    },
+    {
+     "term": "early majority",
+     "definition": "consumers who are initially reluctant to risk trying a new product but accept innovation"
+    },
+    {
+     "term": "innovators",
+     "definition": "consumers who are the first to take a risk and buy new products as soon as they are available"
+    },
+    {
+     "term": "laggards",
+     "definition": "consumers who are skeptical of new ideas and are reluctant to try new products"
+    },
+    {
+     "term": "late majority",
+     "definition": "consumers who are slow to catch on to the popularity of new services, products, ideas, or solutions"
+    },
+    {
+     "term": "personal influence",
+     "definition": "communication between individuals in which individuals can affect the purchasing decision of others because of their authority, knowledge, or position"
+    },
+    {
+     "term": "product adoption",
+     "definition": "the fifth stage in the consumer adoption process, also known as user adoption, in which people learn about a product and start using its features"
+    },
+    {
+     "term": "product awareness",
+     "definition": "the first stage in the consumer adoption process, in which a company creates awareness that the product is available"
+    },
+    {
+     "term": "product evaluation",
+     "definition": "the third stage in the consumer adoption process, in which consumers examine, compare, and evaluate the product prior to purchase"
+    },
+    {
+     "term": "product interest",
+     "definition": "stage in the consumer adoption process in which the product has piqued the consumer’s interest"
+    },
+    {
+     "term": "product trial",
+     "definition": "the fourth stage in the consumer adoption process, in which the consumer tries the product out"
+    },
+    {
+     "term": "copyrights",
+     "definition": "original works of authorship that include software, songs, television shows, and motion pictures"
+    },
+    {
+     "term": "intellectual property",
+     "definition": "collective term used to describe patents, copyrights, and trademarks"
+    },
+    {
+     "term": "patents",
+     "definition": "the right to exclude others from making, using, or offering for sale an invention"
+    },
+    {
+     "term": "trademarks",
+     "definition": "words or symbols legally registered or established by use as representing a company or product"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Services: The Intangible Product",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "equipment-based services",
+     "definition": "when machinery or equipment plays the primary role in the service delivery"
+    },
+    {
+     "term": "information processing",
+     "definition": "intangible actions directed at a customer’s assets, such as insurance or consulting"
+    },
+    {
+     "term": "intangible",
+     "definition": "unable to be seen, tasted, felt, smelled, or heard"
+    },
+    {
+     "term": "mental stimulus processing",
+     "definition": "situation in which the services interact with the customer’s mind rather than the body"
+    },
+    {
+     "term": "people-based services",
+     "definition": "tasks in which people, rather than equipment or machinery, play a major role in the delivery of the service"
+    },
+    {
+     "term": "people processing",
+     "definition": "services in which the customer is the direct recipient of the service and production and consumption are simultaneous"
+    },
+    {
+     "term": "possession processing",
+     "definition": "services in which the service is directed toward the customer’s physical possessions"
+    },
+    {
+     "term": "services",
+     "definition": "nonphysical, intangible economic activities"
+    },
+    {
+     "term": "service inseparability",
+     "definition": "concept where services must be produced and consumed concurrently"
+    },
+    {
+     "term": "service perishability",
+     "definition": "concept that states services cannot be stored in inventory for future use or sale"
+    },
+    {
+     "term": "service variability",
+     "definition": "concept that states the quality of the service depends on who, when, where, and how it is provided"
+    },
+    {
+     "term": "customer loyalty",
+     "definition": "an ongoing positive relationship between a customer and a business that drives repeat purchases"
+    },
+    {
+     "term": "customer satisfaction",
+     "definition": "a measurement that determines how happy customers are with a company’s products, services, and capabilities"
+    },
+    {
+     "term": "employee retention",
+     "definition": "an organization’s ability to retain its employees and stop employees from leaving"
+    },
+    {
+     "term": "employee satisfaction",
+     "definition": "the level of happiness and contentment employees have about their jobs and the work environment"
+    },
+    {
+     "term": "external service marketing",
+     "definition": "the action of promoting or selling services to customers and potential customers"
+    },
+    {
+     "term": "external value proposition",
+     "definition": "the value companies promise to deliver to customers post-purchase"
+    },
+    {
+     "term": "interactive service marketing",
+     "definition": "the communication between the service provider and the customer; also called a service encounter"
+    },
+    {
+     "term": "internal service marketing",
+     "definition": "satisfying employees to motivate them to work as a team to satisfy customers"
+    },
+    {
+     "term": "internal service quality",
+     "definition": "the perceived level of satisfaction an employee experiences with services offered by internal service providers"
+    },
+    {
+     "term": "productivity",
+     "definition": "the efficiency and output of employees"
+    },
+    {
+     "term": "service encounter",
+     "definition": "a consumer’s direct contact with a service provider"
+    },
+    {
+     "term": "Service Marketing Triangle",
+     "definition": "a visual representation of a strategic model that outlines the importance of people in a company’s ability to keep its service promises"
+    },
+    {
+     "term": "service-profit chain model",
+     "definition": "model that establishes relationships between profitability, employee satisfaction, loyalty, and productivity"
+    },
+    {
+     "term": "assurance",
+     "definition": "in terms of the RATER model, the degree to which an organization inspires trust in its customers"
+    },
+    {
+     "term": "communication gap",
+     "definition": "in the Gap Model of Service Quality, the variance between what is communicated to the customer and their actual experience"
+    },
+    {
+     "term": "customer gap",
+     "definition": "in the Gap Model of Service Quality, the variance between the customer’s expectations and their perception of the service"
+    },
+    {
+     "term": "delivery gap",
+     "definition": "in the Gap Model of Service Quality, the difference between the experience specification and the actual delivery of the service"
+    },
+    {
+     "term": "empathy",
+     "definition": "in terms of the RATER model, focusing on customers attentively to assure they receive caring and distinguished service"
+    },
+    {
+     "term": "GAP Model of Service Quality",
+     "definition": "theoretical marketing model that helps to identify the gaps between the perceived service and the expected service"
+    },
+    {
+     "term": "knowledge gap",
+     "definition": "in the GAP Model of Service Quality, the difference between what customers expect and what managers think they expect"
+    },
+    {
+     "term": "policy gap",
+     "definition": "in the GAP Model of Service Quality, the difference between managers understanding customer needs and being able to turn that into service delivery practices"
+    },
+    {
+     "term": "RATER framework of service quality",
+     "definition": "theoretical model that focuses on the five dimensions of service excellence: reliability, assurance, tangibles, empathy, and responsiveness"
+    },
+    {
+     "term": "reliability",
+     "definition": "in terms of the RATER model, the organization’s capability to produce an accurate, dependable, and on-time service"
+    },
+    {
+     "term": "responsiveness",
+     "definition": "in terms of the RATER model, promptness and willingness to provide satisfactory and quick service"
+    },
+    {
+     "term": "tangibles",
+     "definition": "in terms of the RATER model, the physical appearance of both the facility and its employees"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Pricing Products and Services",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "artificial time constraints",
+     "definition": "pricing strategy that creates a sense of urgency in buyers’ minds"
+    },
+    {
+     "term": "customer-driven objective",
+     "definition": "product pricing based on what a customer is willing to pay for a product or service"
+    },
+    {
+     "term": "fixed costs",
+     "definition": "costs of doing business that do not change based on number of units produced"
+    },
+    {
+     "term": "price",
+     "definition": "the exchange of something of value between a buyer and seller"
+    },
+    {
+     "term": "price anchoring",
+     "definition": "a frame of reference for a buyer to set an expectation of a price"
+    },
+    {
+     "term": "price appearance",
+     "definition": "the way in which a customer perceives a price based on how it is visually represented"
+    },
+    {
+     "term": "price gouging",
+     "definition": "when companies take advantage of a situation, typically an emergency or natural disaster, and charge exceptionally high prices for products or services"
+    },
+    {
+     "term": "profit",
+     "definition": "the financial gain of a company"
+    },
+    {
+     "term": "total costs",
+     "definition": "total expenses of doing business"
+    },
+    {
+     "term": "total revenue",
+     "definition": "the money generated from normal business operations"
+    },
+    {
+     "term": "competition-based objective",
+     "definition": "product pricing based on the prices of a company’s competitors"
+    },
+    {
+     "term": "consumer confidence",
+     "definition": "an economic indicator that measures the degree of optimism that consumers have regarding the overall state of the country’s economy and their own financial situations"
+    },
+    {
+     "term": "cost-based objective",
+     "definition": "product pricing based on the costs of doing business"
+    },
+    {
+     "term": "cross-elasticity of demand",
+     "definition": "the change in price of one good or service as a similar good or service’s price changes"
+    },
+    {
+     "term": "customer value–based objective",
+     "definition": "product pricing based on a company’s understanding of the value-added benefits of a product"
+    },
+    {
+     "term": "demand",
+     "definition": "a buyer’s ability and willingness to purchase a specific product or service"
+    },
+    {
+     "term": "demand curve",
+     "definition": "a graph that illustrates the relationship between demand and price"
+    },
+    {
+     "term": "demand elasticity",
+     "definition": "measure of the change in the quantity demanded in relation to the change in its price"
+    },
+    {
+     "term": "discretionary income",
+     "definition": "a household’s money that is left over after all taxes and necessities are paid"
+    },
+    {
+     "term": "income effect",
+     "definition": "the perception buyers have of how price changes will affect their income"
+    },
+    {
+     "term": "inflation",
+     "definition": "an economic measure of the rate of rising prices of goods and services in an economy"
+    },
+    {
+     "term": "market share–oriented objective",
+     "definition": "setting prices at, below, or above competitors in an effort to increase market share"
+    },
+    {
+     "term": "prestige pricing",
+     "definition": "a strategy marketers use to set high prices knowing that demand will increase with higher prices because the higher price increases the perceived value of the product"
+    },
+    {
+     "term": "sales-oriented objective",
+     "definition": "setting prices based on the goal of increasing the volume of sales"
+    },
+    {
+     "term": "substitutes",
+     "definition": "products and services that are similar to the one being offered"
+    },
+    {
+     "term": "target return objective",
+     "definition": "setting prices so they return a specific profit during a given period of time"
+    },
+    {
+     "term": "unemployment rate",
+     "definition": "measure of the number of people not employed in an economy during a given period of time"
+    },
+    {
+     "term": "variable costs",
+     "definition": "costs that vary based on the number of units produced"
+    },
+    {
+     "term": "break-even pricing",
+     "definition": "pricing strategy in which marketers choose a price that will cover all the costs of manufacturing"
+    },
+    {
+     "term": "penetration pricing",
+     "definition": "new product or service strategy that sets the lowest price possible in order to reach the majority of the market in the introduction stage"
+    },
+    {
+     "term": "price skimming",
+     "definition": "pricing strategy in which a company initially sets a high price for a product or service and lowers it over time as new segments of the market are reached"
+    },
+    {
+     "term": "bundle pricing",
+     "definition": "pricing strategy that promotes purchasing multiple items at once; used to prod customers to purchase (and spend) more than they may have otherwise"
+    },
+    {
+     "term": "economy pricing",
+     "definition": "setting a price much lower than competitors to sell high volumes of a product"
+    },
+    {
+     "term": "odd-even pricing",
+     "definition": "psychological pricing strategy that uses prices that end with odd or even numbers to attract customers"
+    },
+    {
+     "term": "product line pricing",
+     "definition": "setting a higher price for some product lines and lower price points for others in order to capture various target markets"
+    },
+    {
+     "term": "deceptive price advertising",
+     "definition": "an unethical pricing practice in which the advertised price of a product is misleading to consumers"
+    },
+    {
+     "term": "monopoly gouging",
+     "definition": "when a seller increases the prices of goods and services that are not considered fair or competitive"
+    },
+    {
+     "term": "predatory pricing",
+     "definition": "when a company prices goods or services so low that other companies cannot compete"
+    },
+    {
+     "term": "price discrimination",
+     "definition": "selling goods and services at different prices to different customers"
+    },
+    {
+     "term": "price fixing",
+     "definition": "two or more companies agreeing to set certain prices in the market"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Integrated Marketing Communications",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advertising",
+     "definition": "a paid form of nonpersonal communication about a product, service, or idea"
+    },
+    {
+     "term": "buy one get one (BOGO)",
+     "definition": "promotion strategy in which consumers are offered the opportunity to buy one product at regular price and get a second item free"
+    },
+    {
+     "term": "coupons",
+     "definition": "sales promotion strategy that works to induce a consumer to buy a product based on a price reduction"
+    },
+    {
+     "term": "direct marketing",
+     "definition": "method of promotion that directly connects with the customer and generally requires a response or transaction"
+    },
+    {
+     "term": "enter to win",
+     "definition": "promotion strategy where consumers must complete entry requirements for a chance to win something of value from a company"
+    },
+    {
+     "term": "frequency",
+     "definition": "number of times the target market is exposed to a promotion"
+    },
+    {
+     "term": "Internet/digital marketing",
+     "definition": "promotional method that utilizes the Internet and digital technology such as text messaging, phone applications, and social media to reach consumers"
+    },
+    {
+     "term": "personal selling",
+     "definition": "one-to-one communication between the seller and the buyer; used to inform and persuade the buyer"
+    },
+    {
+     "term": "promotional mix elements",
+     "definition": "tactics to communicate with the customer including advertising, sales promotion, personal selling, public relations, and direct marketing"
+    },
+    {
+     "term": "promotion mix",
+     "definition": "tactics marketers use to communicate with the customer"
+    },
+    {
+     "term": "public relations",
+     "definition": "nonpaid, nonpersonal communication"
+    },
+    {
+     "term": "rebates",
+     "definition": "sales promotion strategy in which consumers must provide key information to a company in exchange for dollars off the product"
+    },
+    {
+     "term": "sales promotion",
+     "definition": "promotion that creates an incentive to purchase; provides for a fairly immediate increase in sales in the short term"
+    },
+    {
+     "term": "decoding",
+     "definition": "method of transforming and interpreting a message"
+    },
+    {
+     "term": "encoding",
+     "definition": "process of putting ideas and thoughts into a transmittable form"
+    },
+    {
+     "term": "feedback loop",
+     "definition": "notification that the message has been received between the sender and the receiver"
+    },
+    {
+     "term": "medium",
+     "definition": "various methods of communicating with a target audience; may include broadcast, print, outdoor, and other forms"
+    },
+    {
+     "term": "noise",
+     "definition": "unplanned distractions that interfere with the communication between a sender and a receiver"
+    },
+    {
+     "term": "receiver",
+     "definition": "intended message recipient"
+    },
+    {
+     "term": "sender",
+     "definition": "source of a message; can be an organization or person"
+    },
+    {
+     "term": "integrated marketing communications",
+     "definition": "development and execution of multiple promotional methods that include a coordinated message"
+    },
+    {
+     "term": "5A framework",
+     "definition": "map of the consumer’s various need states as they find out about a product and finally decide to purchase"
+    },
+    {
+     "term": "communication channel",
+     "definition": "delivery mechanism that takes the message from the company to the consumer"
+    },
+    {
+     "term": "continuous promotional schedule",
+     "definition": "process of conducting promotions year-round on a regular schedule"
+    },
+    {
+     "term": "creative strategy",
+     "definition": "method of translating a message into words, images, and sounds"
+    },
+    {
+     "term": "emotional appeals",
+     "definition": "advertising messages that appeal to human emotions"
+    },
+    {
+     "term": "fear appeals",
+     "definition": "campaigns that seek to change behavior through fear"
+    },
+    {
+     "term": "flighting promotion schedule",
+     "definition": "process of running a period of heavy promotions and then going for a period of time without any promotional messaging"
+    },
+    {
+     "term": "key performance indicators (KPIs)",
+     "definition": "methods of evaluating promotional campaigns"
+    },
+    {
+     "term": "message strategy",
+     "definition": "method of developing a message based on how the message will best tie the brand to the target market"
+    },
+    {
+     "term": "moral appeal",
+     "definition": "information communicated to the consumer to appeal to their sense of right and wrong"
+    },
+    {
+     "term": "pulsing schedule",
+     "definition": "process of running steady promotions followed by a period of heavy promotions"
+    },
+    {
+     "term": "rational appeals",
+     "definition": "information communicated to the consumer based on how they will benefit"
+    },
+    {
+     "term": "return on customer investment (ROCI)",
+     "definition": "a marginal analysis that shows the efficiency of marketing communication spending"
+    },
+    {
+     "term": "paid sponsorship",
+     "definition": "when a person promoting a product is paid by the company to make the endorsement"
+    },
+    {
+     "term": "puffery",
+     "definition": "providing unrealistic and unsubstantiated claims about a product"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "The Promotion Mix: Advertising and Public Relations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advertising",
+     "definition": "paid communication messages that identify a brand or organization and are intended to reach a large number of recipients"
+    },
+    {
+     "term": "institutional advertisements",
+     "definition": "advertisements intended to create a positive image or support for an entire organization"
+    },
+    {
+     "term": "product advertisements",
+     "definition": "advertisements that promote a specific product within the organization’s product mix"
+    },
+    {
+     "term": "aided recall",
+     "definition": "a type of advertising posttest that uses cues to assist a sample audience in recalling brands and products in an advertisement"
+    },
+    {
+     "term": "all-you-can-afford approach",
+     "definition": "advertising budget approach that ensures everything else in the organization is budgeted for and then sets aside the remaining funds for advertising"
+    },
+    {
+     "term": "attitude tests",
+     "definition": "a type of advertising posttest that investigates the attitudes of a sample target audience toward a product or service"
+    },
+    {
+     "term": "comparative advertising",
+     "definition": "type of advertising that showcases the benefits and values of one product as compared to its competitors"
+    },
+    {
+     "term": "competitive-parity approach",
+     "definition": "advertising budget strategy that relies on setting budgets based on the expected budgets of competitors"
+    },
+    {
+     "term": "engagement",
+     "definition": "any interaction with advertising content"
+    },
+    {
+     "term": "frequency",
+     "definition": "how many times someone is exposed to an advertisement in a given time period or how many times an advertisement is shown in a time period"
+    },
+    {
+     "term": "impact",
+     "definition": "how quickly members of the audience receive an advertising message"
+    },
+    {
+     "term": "informative advertising",
+     "definition": "a type of advertising intended to raise awareness of a product through educational communication to increase demand of the product"
+    },
+    {
+     "term": "inquiry test",
+     "definition": "a type of advertising posttest that runs two or more similar ads on a limited scale and determines which of the ads are most recalled by and effective for respondents"
+    },
+    {
+     "term": "jury tests",
+     "definition": "a form of pretesting in which the respondents discuss the advertisements that are most likely to induce a purchase"
+    },
+    {
+     "term": "objective-and-task approach",
+     "definition": "advertising budget strategy that is based on the objectives set previously for the advertising plan"
+    },
+    {
+     "term": "percentage-of-sales approach",
+     "definition": "advertising budget strategy that utilizes prior years’ sales or predicted year’s sales and sets a percentage of those sales aside for advertising"
+    },
+    {
+     "term": "persuasive advertising",
+     "definition": "a type of advertising that aims to highlight the benefits of a product or service being advertised"
+    },
+    {
+     "term": "portfolio tests",
+     "definition": "a type of advertising pretest that consists of respondents browsing through various versions of an advertisement and then being asked to recall certain details from each"
+    },
+    {
+     "term": "pretesting advertising",
+     "definition": "research that predicts the performance of an advertisement before it airs"
+    },
+    {
+     "term": "pull strategy",
+     "definition": "advertising strategy intended to bring audiences to the product"
+    },
+    {
+     "term": "push strategy",
+     "definition": "advertising strategy aimed at pushing the brand in front of an audience"
+    },
+    {
+     "term": "reach",
+     "definition": "the estimated number of potential customers you can reach with an advertising campaign"
+    },
+    {
+     "term": "reminder advertising",
+     "definition": "advertising aimed at bringing a product back into the forefront of the consumer’s mind"
+    },
+    {
+     "term": "return-on-investment (ROI) approach",
+     "definition": "advertising budget strategy that focuses on every dollar spent on advertising; a return of that dollar—plus some—is expected"
+    },
+    {
+     "term": "sales test",
+     "definition": "a type of posttest in advertising that determines how many sales will be made based on a test market"
+    },
+    {
+     "term": "theater tests",
+     "definition": "a form of advertising pretest in which the audience is shown advertisements—usually television ads—in the context that they would be shown to the entire market"
+    },
+    {
+     "term": "unaided recall",
+     "definition": "a type of advertising posttest that does not use any cues or prompts to test the recollection of the advertisement message"
+    },
+    {
+     "term": "brand awareness",
+     "definition": "metric used to determine if audiences can recall information about a brand"
+    },
+    {
+     "term": "brand recognition",
+     "definition": "the ability of a campaign audience to recognize and identify a specific brand"
+    },
+    {
+     "term": "conversion rate",
+     "definition": "the percentage of an audience that has completed a desired action"
+    },
+    {
+     "term": "impressions",
+     "definition": "quantifying how many times an advertisement appears in a medium"
+    },
+    {
+     "term": "key performance indicators (KPIs)",
+     "definition": "indicators (metrics) that measure how an advertising campaign is achieving certain goals or objectives"
+    },
+    {
+     "term": "return on ad spend (ROAS)",
+     "definition": "metric that measures the amount of revenue earned for every dollar spent on advertising"
+    },
+    {
+     "term": "lobbying",
+     "definition": "networking and other efforts that have the intention of influencing public policy and law"
+    },
+    {
+     "term": "press relations",
+     "definition": "efforts to establish and maintain positive relationships with those in the media by sending press releases and other stories that help to maintain a positive image of the brand"
+    },
+    {
+     "term": "public affairs",
+     "definition": "efforts to influence public policy and engage with public officials and trade associations"
+    },
+    {
+     "term": "publicity",
+     "definition": "notice or attention given by the media"
+    },
+    {
+     "term": "public relations",
+     "definition": "any actions that help to create and maintain a favorable public image"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "The Promotion Mix: Personal Selling and Sales Promotion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "personal selling",
+     "definition": "communication between a buyer and seller. The primary responsibility is to build a relationship with the buyer."
+    },
+    {
+     "term": "relationship selling",
+     "definition": "a method of personal selling used to better understand the needs and wants of the buyer"
+    },
+    {
+     "term": "inside order taker",
+     "definition": "a salesclerk or order clerk that is employed for a company that address questions and complete the final sale"
+    },
+    {
+     "term": "missionary salespeople",
+     "definition": "individuals who have the power to influence the customer to purchase a product or service"
+    },
+    {
+     "term": "order getters",
+     "definition": "highly trained salespeople who know their products, services involved, and competition across the street"
+    },
+    {
+     "term": "order takers",
+     "definition": "sales personnel that are responsible for taking orders from customers by identifying the customer and finding the right product fit"
+    },
+    {
+     "term": "outside order takers",
+     "definition": "salespeople out in the trenches, visiting customers and delivering inventory to retailers and wholesalers"
+    },
+    {
+     "term": "support personnel",
+     "definition": "fulfill the responsibilities that assist the sales team in supporting the customer and completing the sale"
+    },
+    {
+     "term": "team selling",
+     "definition": "the practice of involving a group of people familiar with the viewpoints and concerns of a customer’s key decision makers to sell and service a major account"
+    },
+    {
+     "term": "technical specialist",
+     "definition": "a salesperson who has extensive product knowledge and uses this knowledge as the focal aspect of the sales presentation"
+    },
+    {
+     "term": "adaptive selling",
+     "definition": "an approach to personal selling in which selling behaviors are altered during the sales interaction or across customer interactions, based on information about the nature of the selling situation"
+    },
+    {
+     "term": "AIDA model",
+     "definition": "the model consumers go through when becoming interested in a product. First the product must grab their attention, then they gain interest, they have a desire for the product, and they act to acquire the product"
+    },
+    {
+     "term": "approach",
+     "definition": "the stage of the sales process where the salesperson makes the initial approach to introduce the product to the customer"
+    },
+    {
+     "term": "consultative selling",
+     "definition": "focuses on the expertise of a salesperson with problem solving"
+    },
+    {
+     "term": "customer relationship management",
+     "definition": "the process sales personnel undertake to work with the customer to build the relationship and move into the role of a trusted advisor"
+    },
+    {
+     "term": "formula selling",
+     "definition": "an approach in which the sales presentation is designed to move the customer through the stages in the decision-making process, such as get the customer’s attention, develop interest, build desire, and secure action"
+    },
+    {
+     "term": "need/satisfaction format",
+     "definition": "a type of customized sales presentation in which the salesperson first identifies the prospective customer’s needs and then tries to offer a solution that satisfies those needs"
+    },
+    {
+     "term": "pre-approach stage",
+     "definition": "the stage of the sales process where the salesperson will work to understand the needs of the customer and begin working with them to become a customer"
+    },
+    {
+     "term": "presentation",
+     "definition": "the stage of the sales process where the salesperson showcases the features about a product that will be of most benefit to the prospect based on the needs uncovered during the pre-approach and approach stages"
+    },
+    {
+     "term": "prospect",
+     "definition": "a potential qualified customer who has the willingness, financial capacity, authority, and eligibility to buy the salesperson’s offering"
+    },
+    {
+     "term": "qualification",
+     "definition": "the process the salesperson undertakes to make sure the sales lead is a good fit for the product they are selling"
+    },
+    {
+     "term": "sales force automation",
+     "definition": "a software tool that helps organizations acquire customers"
+    },
+    {
+     "term": "sales leads",
+     "definition": "a database of potential customers that sales professionals work to create and develop through lead generation"
+    },
+    {
+     "term": "selling process",
+     "definition": "includes all of the steps the salesperson will implement as they work with the buyer to become a customer"
+    },
+    {
+     "term": "commission",
+     "definition": "the compensation paid to salespeople based on a fixed formula related to the salesperson’s activity or performance"
+    },
+    {
+     "term": "lead response time",
+     "definition": "the activity of evaluating factors through data analytics, demographics, buyer behavior, competitor analysis, and economics"
+    },
+    {
+     "term": "opportunity win rate",
+     "definition": "the number of sales closed divided by the total number of opportunities created; calculates another opportunity to track sales"
+    },
+    {
+     "term": "quantitative assessments",
+     "definition": "numbers driven and based on inputs and outputs of the sales cycle"
+    },
+    {
+     "term": "contest",
+     "definition": "a marketing or consumer sales promotion technique that involves collection, matching, or use of skill to complete a project or activity with the goal of a prize or reward for the player"
+    },
+    {
+     "term": "cooperative advertising",
+     "definition": "an approach to paying for local advertising or retail advertising whereby the details are handled by a local retail store but is partly or fully paid for by a national manufacturer whose product is featured in the ad"
+    },
+    {
+     "term": "coupon",
+     "definition": "a printed certificate entitling the bearer to a stated price reduction or special value on a specific product"
+    },
+    {
+     "term": "credit terms",
+     "definition": "credit terms of the agreement between the buyer and seller with length of time and payments to be made"
+    },
+    {
+     "term": "loyalty programs",
+     "definition": "a form of promotion focused on repeat purchases and frequently attached to a sales receipt, punch card, or stamp card"
+    },
+    {
+     "term": "point-of-purchase displays",
+     "definition": "displays that allow manufacturers to showcase their products in a way that stands out from all the other products in the store"
+    },
+    {
+     "term": "premiums",
+     "definition": "a promotional tool that is often defined in three forms: merchandise offered at a lower price or free; an item of value, other than the product; souvenir merchandise"
+    },
+    {
+     "term": "rebates",
+     "definition": "a form of promotion that rewards consumers for sending information to the company"
+    },
+    {
+     "term": "sales promotion",
+     "definition": "a short-term way of enticing the consumer to purchase a product or service"
+    },
+    {
+     "term": "samples",
+     "definition": "providing consumers with a free sample of a product is a form of promotion"
+    },
+    {
+     "term": "sweepstakes",
+     "definition": "a marketing or consumer sales promotion that involves the offering of prizes to participants, where winners are selected by chance and no consideration is required"
+    },
+    {
+     "term": "ambiguous terms and conditions",
+     "definition": "when a contract is unclear and misleading"
+    },
+    {
+     "term": "hidden fees",
+     "definition": "also called undisclosed fees and are fees that are not made known to the buyer"
+    },
+    {
+     "term": "kickbacks",
+     "definition": "illegal payment for preferential or improper service"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Direct, Online, Social Media, and Mobile Marketing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "blog",
+     "definition": "an online journal of interests, beliefs, and other topics published by a person, a group of people, or an organization"
+    },
+    {
+     "term": "call center",
+     "definition": "a centralized space where agents or representatives answer inbound calls and place outbound calls"
+    },
+    {
+     "term": "catalog marketing",
+     "definition": "also known as direct mail order and is one of the oldest forms of promotion, which typically includes a variety of products often vividly displayed in a high-gloss magazine-like format"
+    },
+    {
+     "term": "content marketing",
+     "definition": "creating and distributing online content that is valuable and relevant to a company’s target customers"
+    },
+    {
+     "term": "direct marketing",
+     "definition": "using communication tools that directly engage with individual consumers for the ultimate purpose of calling them to take some marketing action"
+    },
+    {
+     "term": "direct-mail marketing",
+     "definition": "a type of direct marketing that involves marketers sending mail directly to people’s homes or places of business; for example, catalogs and postcards"
+    },
+    {
+     "term": "direct-response television marketing",
+     "definition": "a type of direct marketing that is designed to compel viewers to take some immediate action such, as calling a phone number or visiting a website presented during a television commercial"
+    },
+    {
+     "term": "email marketing",
+     "definition": "a type of direct marketing that is highly personal and designed to build relationships with consumers"
+    },
+    {
+     "term": "marketing emails",
+     "definition": "emails that are promotional in nature and typically involve a marketing offer"
+    },
+    {
+     "term": "online direct marketing",
+     "definition": "uses a rich collection of online tools, such as websites and email, to target individual consumers with an offer designed to compel consumers to take some action, such as visit a website or make an online purchase"
+    },
+    {
+     "term": "online video marketing",
+     "definition": "involves creating videos that tell a story about a product, company, or brand that is designed to drive consumer engagement through activities such as liking, sharing, and retweeting"
+    },
+    {
+     "term": "seminars",
+     "definition": "a tool that allows companies to share their expertise and knowledge related to a topic, issue, or industry; can be done in person or virtually"
+    },
+    {
+     "term": "telemarketing",
+     "definition": "a type of direct marketing that involves a company representative placing or answering customer phone calls with the intention of guiding the consumer toward making a purchase"
+    },
+    {
+     "term": "trade shows",
+     "definition": "exhibition events that provide companies the opportunity to present themselves and their products and services to industry peers"
+    },
+    {
+     "term": "website marketing",
+     "definition": "The promotion of a website that results in driving traffic or visitors to the site to learn more about the product or company or to make a purchase"
+    },
+    {
+     "term": "integrated social media marketing",
+     "definition": "involves creating a clear, consistent, and synergistic message across all social media platforms"
+    },
+    {
+     "term": "mobile-friendly emails",
+     "definition": "emails whose images, text, and links display in a way that is easy to read when accessed via a mobile device"
+    },
+    {
+     "term": "mobile marketing",
+     "definition": "using multiple digital marketing channels that are designed to reach consumers on their smartphones and tablets"
+    },
+    {
+     "term": "podcasts",
+     "definition": "often free, on-demand, downloadable audio recordings that cover a variety of topics and are typically made available on a weekly or monthly basis"
+    },
+    {
+     "term": "responsive web design",
+     "definition": "designing a website that is configured to adapt to any device, making it easy for visitors to read and interact with its features"
+    },
+    {
+     "term": "social media marketing",
+     "definition": "using social media platforms, such as Facebook, Instagram, LinkedIn, and Twitter, to deliver content that drives engagement with your brand"
+    },
+    {
+     "term": "affiliates",
+     "definition": "people or companies that earn a commission for driving traffic to another person’s or company’s website where they make a purchase"
+    },
+    {
+     "term": "bounce rate",
+     "definition": "a metric that online marketers use to measure what percentage of visitors who visit the site, view one page, and then leave"
+    },
+    {
+     "term": "click-through rate (CTR)",
+     "definition": "the percentage of people who click on an online ad"
+    },
+    {
+     "term": "conversions",
+     "definition": "happen when a company turns a visitor into a customer"
+    },
+    {
+     "term": "cost per acquisition (CPA)",
+     "definition": "also known as cost per action or cost per conversion, relates to the aggregate or cumulative cost of acquiring a customer and can be measured by channel or campaign"
+    },
+    {
+     "term": "cost per click (CPC)",
+     "definition": "the cost companies pay search engines for each click that a search advertisement receives, which is based on the keywords a company bids on"
+    },
+    {
+     "term": "impression",
+     "definition": "when users see an online ad"
+    },
+    {
+     "term": "new visitors",
+     "definition": "people who are first visiting your website, also known as new users"
+    },
+    {
+     "term": "organic search",
+     "definition": "the list of websites on a search engine results page that have not been paid for by marketers"
+    },
+    {
+     "term": "page views",
+     "definition": "a metric related to how many total pages have been viewed on your website"
+    },
+    {
+     "term": "paid search",
+     "definition": "a type of digital advertising where marketers pay search engines like Google and Bing to place their ads in sponsored spots at the top or bottom of a search results page"
+    },
+    {
+     "term": "paid social",
+     "definition": "a type of digital marketing advertising where a company pays a social media company to display a digital advertisement to targeted customers on its platform"
+    },
+    {
+     "term": "returning visitors",
+     "definition": "visitors or users who have been to your website before"
+    },
+    {
+     "term": "sales funnel",
+     "definition": "a visual representation of the customer journey from product awareness to product purchase"
+    },
+    {
+     "term": "search trends",
+     "definition": "data points that indicate how frequently a term is searched"
+    },
+    {
+     "term": "SERP (Search Engine Results Page)",
+     "definition": "the list of search results that displays on a search engine’s page after someone enters key search terms into a search query box"
+    },
+    {
+     "term": "session",
+     "definition": "a collection of interactions that occur on a company’s website"
+    },
+    {
+     "term": "social engagement",
+     "definition": "relates to the number of actions that social media users take in direct relation to your company, brand, or product"
+    },
+    {
+     "term": "traffic by source",
+     "definition": "means paying attention to the site from which the website traffic came"
+    },
+    {
+     "term": "website traffic",
+     "definition": "the total number of visitors to a company’s website"
+    },
+    {
+     "term": "client reviews",
+     "definition": "involve feedback that a customer or client posts directly to a platform that can accessed by consumers during the buying process"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Distribution: Delivering Customer Value",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accumulating",
+     "definition": "relates to intermediaries buying in bulk from different manufacturers"
+    },
+    {
+     "term": "adjusting for discrepancy of assortment",
+     "definition": "occurs when an intermediary buys from manufacturers, then regroups products into different assortments based on what consumers are demanding from retailers"
+    },
+    {
+     "term": "agent",
+     "definition": "a type of intermediary who acts as an extension to the manufacturer"
+    },
+    {
+     "term": "bulk-breaking",
+     "definition": "occurs when an intermediary takes a large bundling of a manufacturer’s product and breaks it down into single units to be distributed to retailers based on the retailer’s order"
+    },
+    {
+     "term": "distribution",
+     "definition": "the process of making products and services available and accessible to consumers to purchase"
+    },
+    {
+     "term": "distributor",
+     "definition": "a type of intermediary that takes ownership of the product and tends to align itself closely with a manufacturer"
+    },
+    {
+     "term": "facilitating functions",
+     "definition": "activities such as financing and information sharing in the marketing channel"
+    },
+    {
+     "term": "final consumer",
+     "definition": "the end user of a good or service"
+    },
+    {
+     "term": "logistical functions",
+     "definition": "the handling, packing, inventorying, transporting, warehousing, and ensuring the security of products as they make their way to the customer"
+    },
+    {
+     "term": "marketing channel",
+     "definition": "system of people, organizations, and activities that work together to make goods and services available to consumers for use"
+    },
+    {
+     "term": "retailer",
+     "definition": "a type of intermediary where retailers take ownership of the product and their sole focus is on reaching the end user or customer directly"
+    },
+    {
+     "term": "transactional functions",
+     "definition": "buying, selling, and risk-bearing that goes along with the movement of products along the marketing channel"
+    },
+    {
+     "term": "wholesaler",
+     "definition": "similar to distributors in that they take ownership of products; buys products in large quantities for the purpose of distributing an assortment of products to retailers"
+    },
+    {
+     "term": "administered VMS",
+     "definition": "one type of vertical marketing system where there is no ownership of channel members but instead one member who is large enough to coordinate and manage the distribution activities of other channels members"
+    },
+    {
+     "term": "business-to-business (B2B)",
+     "definition": "a market comprised of companies who buy from and/or sell to other companies"
+    },
+    {
+     "term": "business-to-consumer (B2C)",
+     "definition": "a market comprised of companies that manufacture and sell products or services directly to a final consumer or end user"
+    },
+    {
+     "term": "contractual VMS",
+     "definition": "independent companies that have joined together by contract for a mutually beneficial purpose"
+    },
+    {
+     "term": "corporate VMS",
+     "definition": "when one member of the distribution channel owns the other members"
+    },
+    {
+     "term": "direct channel",
+     "definition": "when companies sell and distribute their products directly to consumers"
+    },
+    {
+     "term": "direct marketing channel",
+     "definition": "when a manufacturer does not use intermediaries but rather involves the manufacturer distributing its market offering directly to consumers"
+    },
+    {
+     "term": "horizontal marketing system",
+     "definition": "a group of unrelated companies that offer products and services in a shared space"
+    },
+    {
+     "term": "indirect channel",
+     "definition": "involves the utilization of one or more intermediaries to distribute a market offering to consumers"
+    },
+    {
+     "term": "multichannel distribution system",
+     "definition": "where a single company sets up multiple distribution channels to reach customers"
+    },
+    {
+     "term": "omnichannel marketing system",
+     "definition": "multichannel approach whereby companies give consumers a variety of ways to purchase, receive, and return products"
+    },
+    {
+     "term": "producer",
+     "definition": "a company that supplies the raw materials that manufacturers need to create consumer products"
+    },
+    {
+     "term": "producer to retailer to consumer channel",
+     "definition": "when manufacturers or producers sell to retailers without the use of wholesalers or distributors"
+    },
+    {
+     "term": "vertical marketing system",
+     "definition": "companies in the marketing channel that work together in a coordinated, collaborative, and customer-centric way"
+    },
+    {
+     "term": "bulk and weight",
+     "definition": "the density and heaviness of one unit of product"
+    },
+    {
+     "term": "channel length",
+     "definition": "relates to the number of intermediaries in the marketing channel"
+    },
+    {
+     "term": "customer-perceived value",
+     "definition": "the overall perception that a consumer has about a company, brand, or product and is measured by what the consumer is willing to pay in return for the features and benefits in the market offering"
+    },
+    {
+     "term": "exclusive distribution",
+     "definition": "a strategy that involves allowing a limited number of intermediaries to distribute a company’s market offering"
+    },
+    {
+     "term": "intensive distribution",
+     "definition": "a distribution strategy that entails distributing a company’s market offering through all possible intermediaries"
+    },
+    {
+     "term": "perishability",
+     "definition": "relates to the likelihood that a product will spoil, decay, or expire if not used in a timely manner"
+    },
+    {
+     "term": "post-sale service",
+     "definition": "all activities provided by a company that reinforce the value of the product or service for the buyer"
+    },
+    {
+     "term": "pre-sale service",
+     "definition": "all activities provided by a company that help a buyer make a purchase decision"
+    },
+    {
+     "term": "product life cycle",
+     "definition": "the various stages that a product goes through from its introduction phase, to its growth and maturity phase, and in some cases to its decline phase"
+    },
+    {
+     "term": "selective distribution",
+     "definition": "a strategy that includes choosing more than one, but fewer than all possible intermediaries to distribute a company’s market offering"
+    },
+    {
+     "term": "standardized",
+     "definition": "products that have no difference in how they are manufactured"
+    },
+    {
+     "term": "target market coverage",
+     "definition": "resources and capabilities needed to reach consumers in a company’s target market"
+    },
+    {
+     "term": "unit value",
+     "definition": "the price that a company charges for one unit or item"
+    },
+    {
+     "term": "channel conflict",
+     "definition": "disagreements between companies in the marketing channel due to a competitive versus a collaborative mindset"
+    },
+    {
+     "term": "channel member (intermediary)",
+     "definition": "a company that works in a network with other companies to help gets products from manufacturers to final consumers"
+    },
+    {
+     "term": "disintermediation",
+     "definition": "the process of removing an intermediary from a marketing channel"
+    },
+    {
+     "term": "horizontal conflict",
+     "definition": "when there is disagreement among firms at the same level in the marketing channel"
+    },
+    {
+     "term": "inventory turnover rate",
+     "definition": "a metric that measures how quickly inventory is turned over, or sold"
+    },
+    {
+     "term": "order accuracy rate",
+     "definition": "a metric that measures the percentage of orders that are processed, fulfilled, and shipped to consumers without any errors"
+    },
+    {
+     "term": "percentage of on-time shipments",
+     "definition": "a metric used to evaluate how well a channel member meets its promise of delivering goods on time"
+    },
+    {
+     "term": "time to ship",
+     "definition": "also known as order cycle time, the length of time from when a customer places an order to when it reaches them"
+    },
+    {
+     "term": "total number of orders",
+     "definition": "the sum of all orders that a company received in a given time period"
+    },
+    {
+     "term": "total units in storage",
+     "definition": "a metric used to evaluate warehouse efficiency that changes as items are sold and leave the warehouse and new inventory moves in"
+    },
+    {
+     "term": "vertical conflict",
+     "definition": "a conflict that exists between different levels of a vertical channel"
+    },
+    {
+     "term": "logistics",
+     "definition": "the coordination of all supply chain activities, such as warehousing, inventory management, and transportation"
+    },
+    {
+     "term": "purchasing",
+     "definition": "the process of buying materials needed to manufacture products"
+    },
+    {
+     "term": "supply chain",
+     "definition": "a network between a company and its suppliers to produce and distribute a specific product to the final buyer"
+    },
+    {
+     "term": "supply chain management",
+     "definition": "all members and activities from the procurement and transformation of raw materials into finished goods through their distribution to targeted consumers"
+    },
+    {
+     "term": "inventory management",
+     "definition": "a function that involves identifying the type of inventory and how much a company has on hand at any given time"
+    },
+    {
+     "term": "third-party logistics (3PL) provider",
+     "definition": "a company that is contracted by a channel member to handle one or more of the functional areas of logistics; often warehouses, distribution centers, or fulfillment centers that have expertise in managing certain logistical activities"
+    },
+    {
+     "term": "warehousing",
+     "definition": "the stocking, maintaining, and controlling of products while they await the next step in their journey to the final consumer"
+    },
+    {
+     "term": "sustainability",
+     "definition": "a company’s effort to reduce its impact on the environment as products move from source procurement through production through distribution to final consumers"
+    },
+    {
+     "term": "sustainable sourcing",
+     "definition": "the process of considering suppliers’ social, ethical, and environmental performance"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Retailing and Wholesaling",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "discount store",
+     "definition": "retailer that sells a broad range of products at lower prices than competitors"
+    },
+    {
+     "term": "intermediaries",
+     "definition": "companies that act as liaisons between the buyer and seller"
+    },
+    {
+     "term": "omnichannel strategy",
+     "definition": "manufacturer strategy that uses multiple distribution channels to distribute a product"
+    },
+    {
+     "term": "retailing",
+     "definition": "the process of selling goods and services to consumers"
+    },
+    {
+     "term": "automatic vending",
+     "definition": "the use of an electronic device that dispenses a product"
+    },
+    {
+     "term": "category killers",
+     "definition": "large superstores, most often chains stores, that are bigger, cheaper, and more convenient than competitors"
+    },
+    {
+     "term": "convenience store",
+     "definition": "a small retail business that stocks a limited range of everyday items such as groceries, snacks, soft drinks, tobacco, toiletries, and lottery tickets"
+    },
+    {
+     "term": "department stores",
+     "definition": "larger retailers that have separated areas—or departments—for similar product lines"
+    },
+    {
+     "term": "direct mail",
+     "definition": "solicited or unsolicited advertising of products and services to prospective customers through the mail"
+    },
+    {
+     "term": "direct selling",
+     "definition": "a marketing strategy that involves selling products and services directly to the consumer in a non-retail setting"
+    },
+    {
+     "term": "factory outlets",
+     "definition": "retailers that offer overstocked merchandise at discounted prices"
+    },
+    {
+     "term": "non-store retailers",
+     "definition": "retailers that operate outside of traditional brick-and-mortar locations"
+    },
+    {
+     "term": "off-price retailers",
+     "definition": "retailers that provide high-quality goods at lower prices"
+    },
+    {
+     "term": "online retailing",
+     "definition": "a business model that allows consumers to search and purchase products remotely over the Internet"
+    },
+    {
+     "term": "specialty stores",
+     "definition": "retailers that focus on selling a single type of product or a single product line"
+    },
+    {
+     "term": "store retailer",
+     "definition": "a traditional brick-and-mortar establishment where products are displayed for customers to purchase"
+    },
+    {
+     "term": "supermarket",
+     "definition": "retailer that mostly focuses on a product mix of grocery items but also carries household and personal items and offers limited services"
+    },
+    {
+     "term": "superstores",
+     "definition": "very large retailers that have characteristics of both supermarkets and department stores"
+    },
+    {
+     "term": "telemarketing",
+     "definition": "the attempted sale, or marketing, of goods and services to potential customers via telephone"
+    },
+    {
+     "term": "television home shopping",
+     "definition": "a business practice in which products or services are sold via television"
+    },
+    {
+     "term": "warehouse clubs",
+     "definition": "retailers that sell goods in bulk at discounted prices"
+    },
+    {
+     "term": "category management",
+     "definition": "grouping similar products into categories based on customer usage"
+    },
+    {
+     "term": "central business district (CBD)",
+     "definition": "the commercial and business center of a given city or town"
+    },
+    {
+     "term": "freestanding retail locations",
+     "definition": "store retailers that are not attached to any other retailer or establishment"
+    },
+    {
+     "term": "gross margin",
+     "definition": "net sales minus the cost of goods sold"
+    },
+    {
+     "term": "keystone pricing",
+     "definition": "a pricing strategy that doubles the price from the wholesaler or manufacturer"
+    },
+    {
+     "term": "maintained markup",
+     "definition": "the actual markup on the merchandise that is sold to the consumer"
+    },
+    {
+     "term": "markdown",
+     "definition": "a price decrease for a product that is at the end of its life cycle or season"
+    },
+    {
+     "term": "markup",
+     "definition": "the amount added to the cost retailers purchase goods for"
+    },
+    {
+     "term": "merchandise",
+     "definition": "the goods that are being offered for sale by a retailer"
+    },
+    {
+     "term": "omnichannel marketing",
+     "definition": "utilization of multiple distribution channels"
+    },
+    {
+     "term": "original markup",
+     "definition": "the markup a business has decided upon at the onset of the offering, which includes planned sales and overhead"
+    },
+    {
+     "term": "regional shopping centers",
+     "definition": "commonly referred to as “malls”; collection of stores that offer general merchandise or fashion-oriented offerings"
+    },
+    {
+     "term": "strip malls",
+     "definition": "classified by an attached row of retail stores offering both products and services"
+    },
+    {
+     "term": "digital wallets",
+     "definition": "software-based systems that allow for secure transactions"
+    },
+    {
+     "term": "social commerce",
+     "definition": "a blend of e-commerce and social media"
+    },
+    {
+     "term": "cash-and-carry wholesalers",
+     "definition": "wholesalers that offer a limited line of fast-moving goods that they sell to retailers for cash"
+    },
+    {
+     "term": "drop shippers",
+     "definition": "a wholesaler business model where retailers use suppliers to ship products directly to the end consumer"
+    },
+    {
+     "term": "full-service wholesalers",
+     "definition": "wholesalers that offer retailers the most complete range of services, such as buying, selling, storage, transportation, sorting, and financing"
+    },
+    {
+     "term": "general-merchandise (full-line) wholesalers",
+     "definition": "wholesalers that offer an extensive list of merchandise for sale"
+    },
+    {
+     "term": "limited-service wholesalers",
+     "definition": "wholesalers that offer a limited range of services to retailers to increase value"
+    },
+    {
+     "term": "manufacturer’s agents",
+     "definition": "independent contractors who act as salespeople for multiple manufacturers to sell similar (but not competing) products to retailers"
+    },
+    {
+     "term": "merchant wholesalers",
+     "definition": "wholesalers that engage in buying, storing, and physically handling products in large quantities and selling those products in smaller quantities to retailers"
+    },
+    {
+     "term": "rack jobbers",
+     "definition": "wholesalers (or manufacturers) that agree with retailers to display and sell a product in a retail store"
+    },
+    {
+     "term": "specialty wholesalers",
+     "definition": "wholesalers that focus on a limited line of products but carry the line in some depth"
+    },
+    {
+     "term": "truck jobbers",
+     "definition": "wholesalers that make calls to retailers carrying goods on a truck"
+    },
+    {
+     "term": "wholesaling",
+     "definition": "the business of buying goods in bulk at a discount from a manufacturer or other distribution channel member and selling them retailers for a higher price"
+    },
+    {
+     "term": "product traceability",
+     "definition": "the ability to track all processes for a product from the procurement of raw materials to production, consumption, and disposal"
+    },
+    {
+     "term": "false or misleading advertising",
+     "definition": "an unethical marketing practice by which consumers are given false or misleading information about a product or service"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Sustainable Marketing: The New Paradigm",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "economic pillar (governance pillar)",
+     "definition": "the sustainability pillar that concerns profitability and business ethics"
+    },
+    {
+     "term": "environmental pillar",
+     "definition": "the sustainability pillar that focuses on reducing a company’s impact on the environment"
+    },
+    {
+     "term": "ESG pillars",
+     "definition": "the three pillars of environmental, social, and governance that guide corporate sustainability work"
+    },
+    {
+     "term": "social pillar",
+     "definition": "the sustainability pillar that focuses on creating an inclusive environment for the community"
+    },
+    {
+     "term": "sustainable marketing",
+     "definition": "a marketing strategy that infuses purpose into socially conscious products and services"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "sustainable business strategy where companies use their platform to do good, improve the world, and be socially accountable to their customers and other interested parties"
+    },
+    {
+     "term": "environmental, social, and governance strategy",
+     "definition": "a strategy that holds companies accountable for a sustainability strategy"
+    },
+    {
+     "term": "purpose-driven strategy",
+     "definition": "strategy in which companies work to make a difference in their communities through their decisions and support of environmental programs"
+    },
+    {
+     "term": "consumer-oriented marketing",
+     "definition": "marketing strategies focused on customer needs and solving their problems"
+    },
+    {
+     "term": "customer-value marketing",
+     "definition": "marketing strategies in which a company works to provide the customer with maximum value compared to competitors"
+    },
+    {
+     "term": "innovative marketing",
+     "definition": "marketing strategies that use media as the method for capturing prospects’ attention and converting them into customers"
+    },
+    {
+     "term": "mission-driven marketing",
+     "definition": "marketing strategies that align purpose and brand by using the corporate core mission and purpose as their focus"
+    },
+    {
+     "term": "societal marketing",
+     "definition": "a marketing strategy focused on fulfilling social responsibility obligations while also satisfying customer needs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "quizaroni-textbooks",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "bun src/build.ts",
+        "test": "bun test",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "domhandler": "6.0.1",
+        "domutils": "4.1.2",
+        "htmlparser2": "12.0.0"
+    },
+    "devDependencies": {
+        "@types/bun": "1.5.0",
+        "typescript": "7.1.2"
+    }
+}

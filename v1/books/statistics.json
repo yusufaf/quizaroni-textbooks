@@ -1,0 +1,629 @@
+{
+ "slug": "statistics",
+ "title": "Statistics",
+ "authors": [
+  "Barbara Illowsky",
+  "Susan Dean",
+  "Daniel Birmajer",
+  "Bryan Blount",
+  "Sheri Boyd",
+  "Matthew Einsohn",
+  "James Helmreich",
+  "Lynette Kenyon",
+  "Sheldon Lee",
+  "Jeff Taub"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "url": "https://openstax.org/books/statistics/pages/1-introduction",
+ "attribution": "Statistics by Barbara Illowsky, Susan Dean, Daniel Birmajer, Bryan Blount, Sheri Boyd, Matthew Einsohn, James Helmreich, Lynette Kenyon, Sheldon Lee, Jeff Taub, OpenStax, CC BY 4.0. Access for free at https://openstax.org/books/statistics/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Sampling and Data",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "average",
+     "definition": "also called mean; a number that describes the central tendency of the data"
+    },
+    {
+     "term": "categorical variable",
+     "definition": "variables that take on values that are names or labels"
+    },
+    {
+     "term": "data",
+     "definition": "a set of observations (a set of possible outcomes); most data can be put into two groups: qualitative (an attribute whose value is indicated by a label) or quantitative (an attribute whose value is indicated by a number) Quantitative data can be separated into two subgroups: discrete and continuous. Data is discrete if it is the result of counting (such as the number of students of a given ethnic group in a class or the number of books on a shelf). Data is continuous if it is the result of measuring (such as distance traveled or weight of luggage)"
+    },
+    {
+     "term": "numerical Variable",
+     "definition": "variables that take on values that are indicated by numbers"
+    },
+    {
+     "term": "parameter",
+     "definition": "a number that is used to represent a population characteristic and that generally cannot be determined easily"
+    },
+    {
+     "term": "population",
+     "definition": "all individuals, objects, or measurements whose properties are being studied"
+    },
+    {
+     "term": "probability",
+     "definition": "a number between zero and one, inclusive, that gives the likelihood that a specific event will occur"
+    },
+    {
+     "term": "proportion",
+     "definition": "the number of successes divided by the total number in the sample"
+    },
+    {
+     "term": "reliability",
+     "definition": "the consistency of a measure; a measure is reliable when the same results are produced given the same circumstances"
+    },
+    {
+     "term": "representative sample",
+     "definition": "a subset of the population that has the same characteristics as the population"
+    },
+    {
+     "term": "sample",
+     "definition": "a subset of the population studied"
+    },
+    {
+     "term": "statistic",
+     "definition": "a numerical characteristic of the sample; a statistic estimates the corresponding population parameter"
+    },
+    {
+     "term": "validity",
+     "definition": "refers to how much a measure or conclusion accurately reflects real world"
+    },
+    {
+     "term": "variable",
+     "definition": "a characteristic of interest for each person or object in a population"
+    },
+    {
+     "term": "mathematical models",
+     "definition": "a description of a phenomenon using mathematical concepts, such as equations, inequalities, distributions, etc."
+    },
+    {
+     "term": "statistical models",
+     "definition": "a description of a phenomenon using probability distributions that describe the expected behavior of the phenomenon and the variability in the expected observations"
+    },
+    {
+     "term": "cluster sampling",
+     "definition": "a method for selecting a random sample and dividing the population into groups (clusters); use simple random sampling to select a set of clusters; every individual in the chosen clusters is included in the sample"
+    },
+    {
+     "term": "continuous random variable",
+     "definition": "a random variable (RV) whose outcomes are measured; the height of trees in the forest is a continuous RV"
+    },
+    {
+     "term": "convenience sampling",
+     "definition": "a nonrandom method of selecting a sample; this method selects individuals that are easily accessible and may result in biased data"
+    },
+    {
+     "term": "discrete random variable",
+     "definition": "a random variable (RV) whose outcomes are counted"
+    },
+    {
+     "term": "nonsampling error",
+     "definition": "an issue that affects the reliability of sampling data other than natural variation; it includes a variety of human errors including poor study design, biased sampling methods, inaccurate information provided by study participants, data entry errors, and poor analysis"
+    },
+    {
+     "term": "random sampling",
+     "definition": "a method of selecting a sample that gives every member of the population an equal chance of being selected"
+    },
+    {
+     "term": "sampling bias",
+     "definition": "not all members of the population are equally likely to be selected"
+    },
+    {
+     "term": "sampling error",
+     "definition": "the natural variation that results from selecting a sample to represent a larger population; this variation decreases as the sample size increases, so selecting larger samples reduces sampling error"
+    },
+    {
+     "term": "sampling with replacement",
+     "definition": "once a member of the population is selected for inclusion in a sample, that member is returned to the population for the selection of the next individual"
+    },
+    {
+     "term": "sampling without replacement",
+     "definition": "a member of the population may be chosen for inclusion in a sample only once; if chosen, the member is not returned to the population before the next selection"
+    },
+    {
+     "term": "simple random sampling",
+     "definition": "a straightforward method for selecting a random sample; give each member of the population a number Use a random number generator to select a set of labels. These randomly selected labels identify the members of your sample"
+    },
+    {
+     "term": "stratified sampling",
+     "definition": "a method for selecting a random sample used to ensure that subgroups of the population are represented adequately; divide the population into groups (strata). Use simple random sampling to identify a proportionate number of individuals from each stratum"
+    },
+    {
+     "term": "systematic sampling",
+     "definition": "a method for selecting a random sample; list the members of the population Use simple random sampling to select a starting point in the population. Let k = (number of individuals in the population)/(number of individuals needed in the sample). Choose every kth individual in the list starting with the one that was randomly selected. If necessary, return to the beginning of the population list to complete your sample"
+    },
+    {
+     "term": "cumulative relative frequency",
+     "definition": "the term applies to an ordered set of observations from smallest to largest. The cumulative relative frequency is the sum of the relative frequencies for all values that are less than or equal to the given value"
+    },
+    {
+     "term": "frequency",
+     "definition": "the number of times a value of the data occurs"
+    },
+    {
+     "term": "relative frequency",
+     "definition": "the ratio of the number of times a value of the data occurs in the set of all outcomes to the number of all outcomes to the total number of outcomes"
+    },
+    {
+     "term": "explanatory variable",
+     "definition": "the independent variable in an experiment; the value controlled by researchers"
+    },
+    {
+     "term": "treatments",
+     "definition": "different values or components of the explanatory variable applied in an experiment"
+    },
+    {
+     "term": "response variable",
+     "definition": "the dependent variable in an experiment; the value that is measured for change at the end of an experiment"
+    },
+    {
+     "term": "experimental unit",
+     "definition": "any individual or object to be measured"
+    },
+    {
+     "term": "lurking variable",
+     "definition": "a variable that has an effect on a study even though it is neither an explanatory variable nor a response variable"
+    },
+    {
+     "term": "random assignment",
+     "definition": "the act of organizing experimental units into treatment groups using random methods"
+    },
+    {
+     "term": "control group",
+     "definition": "a group in a randomized experiment that receives an inactive treatment but is otherwise managed exactly as the other groups"
+    },
+    {
+     "term": "informed consent",
+     "definition": "any human subject in a research study must be cognizant of any risks or costs associated with the study; the subject has the right to know the nature of the treatments included in the study, their potential risks, and their potential benefits; consent must be given freely by an informed, fit participant"
+    },
+    {
+     "term": "institutional review board",
+     "definition": "a committee tasked with oversight of research programs that involve human subjects"
+    },
+    {
+     "term": "placebo",
+     "definition": "an inactive treatment that has no real effect on the explanatory variable"
+    },
+    {
+     "term": "blinding",
+     "definition": "not telling participants which treatment a subject is receiving"
+    },
+    {
+     "term": "double-blinding",
+     "definition": "the act of blinding both the subjects of an experiment and the researchers who work with the subjects"
+    },
+    {
+     "term": "observational study",
+     "definition": "a study in which the independent variable is not manipulated by the researcher"
+    },
+    {
+     "term": "survey",
+     "definition": "a study in which data is collected as reported by individuals."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Descriptive Statistics",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "frequency",
+     "definition": "the number of times a value of the data occurs"
+    },
+    {
+     "term": "histogram",
+     "definition": "a graphical representation in x-y form of the distribution of data in a data set; x represents the data and y represents the frequency, or relative frequency; the graph consists of contiguous rectangles"
+    },
+    {
+     "term": "relative frequency",
+     "definition": "the ratio of the number of times a value of the data occurs in the set of all outcomes to the number of all outcomes"
+    },
+    {
+     "term": "interquartile range",
+     "definition": "or IQR, is the range of the middle 50 percent of the data values; the IQR is found by subtracting the first quartile from the third quartile"
+    },
+    {
+     "term": "outlier",
+     "definition": "an observation that does not fit the rest of the data"
+    },
+    {
+     "term": "percentile",
+     "definition": "a number that divides ordered data into hundredths; percentiles may or may not be part of the data. The median of the data is the second quartile and the 50th percentile The first and third quartiles are the 25th and the 75th percentiles, respectively."
+    },
+    {
+     "term": "quartiles",
+     "definition": "the numbers that separate the data into quarters; quartiles may or may not be part of the data; the second quartile is the median of the data"
+    },
+    {
+     "term": "box plot",
+     "definition": "a graph that gives a quick picture of the middle 50 percent of the data"
+    },
+    {
+     "term": "first quartile",
+     "definition": "the value that is the median of the lower half of the ordered data set"
+    },
+    {
+     "term": "frequency polygon",
+     "definition": "a data display that looks like a line graph but uses intervals to display ranges of large amounts of data"
+    },
+    {
+     "term": "interval",
+     "definition": "also called a class interval; an interval represents a range of data and is used when displaying large data sets"
+    },
+    {
+     "term": "paired data set",
+     "definition": "two data sets that have a one-to-one relationship so that both data sets are the same size, and; each data point in one data set is matched with exactly one point from the other set"
+    },
+    {
+     "term": "skewed",
+     "definition": "used to describe data that is not symmetrical; when the right side of a graph looks chopped off compared to the left side, we say it is skewed to the left. When the left side of the graph looks chopped off compared to the right side, we say the data are skewed to the right. Alternatively, when the lower values of the data are more spread out, we say the data are skewed to the left. When the greater values are more spread out, the data are skewed to the right."
+    },
+    {
+     "term": "frequency table",
+     "definition": "a data representation in which grouped data are displayed along with the corresponding frequencies"
+    },
+    {
+     "term": "median",
+     "definition": "a number that separates ordered data into halves; half the values are the same number or smaller than the median, and half the values are the same number or larger than the median The median may or may not be part of the data."
+    },
+    {
+     "term": "midpoint",
+     "definition": "the mean of an interval in a frequency table"
+    },
+    {
+     "term": "mode",
+     "definition": "the value that appears most frequently in a set of data"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Probability Topics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conditional probability",
+     "definition": "the likelihood that an event will occur given that another event has already occurred"
+    },
+    {
+     "term": "equally likely",
+     "definition": "each outcome of an experiment has the same probability"
+    },
+    {
+     "term": "event",
+     "definition": "a subset of the set of all outcomes of an experiment; the set of all outcomes of an experiment is called a sample space and is usually denoted by S. An event is an arbitrary subset in S. It can contain one outcome, two outcomes, no outcomes (empty subset), the entire sample space, and the like. Standard notations for events are capital letters such as A, B, C, and so on"
+    },
+    {
+     "term": "experiment",
+     "definition": "a planned activity carried out under controlled conditions"
+    },
+    {
+     "term": "outcome",
+     "definition": "a particular result of an experiment"
+    },
+    {
+     "term": "probability",
+     "definition": "a number between zero and one, inclusive, that gives the likelihood that a specific event will occur; the foundation of statistics is given by the following three axioms (by A.N. Kolmogorov, 1930s): Let S denote the sample space and A and B are two events in S; then 0 ≤ P(A) ≤ 1,; If A and B are any two mutually exclusive events, then P(A OR B) = P(A) + P(B), and; P(S) = 1"
+    },
+    {
+     "term": "sample space",
+     "definition": "the set of all possible outcomes of an experiment"
+    },
+    {
+     "term": "the AND event",
+     "definition": "an outcome is in the event A AND B if the outcome is in both A AND B at the same time"
+    },
+    {
+     "term": "the complement event",
+     "definition": "the complement of event A consists of all outcomes that are NOT in A"
+    },
+    {
+     "term": "the OR event",
+     "definition": "an outcome is in the event A OR B if the outcome is in A or is in B or is in both A and B"
+    },
+    {
+     "term": "dependent events",
+     "definition": "if two events are NOT independent, then we say that they are dependent"
+    },
+    {
+     "term": "sampling with replacement",
+     "definition": "if each member of a population is replaced after it is picked, then that member has the possibility of being chosen more than once"
+    },
+    {
+     "term": "sampling without replacement",
+     "definition": "when sampling is done without replacement, each member of a population may be chosen only once"
+    },
+    {
+     "term": "the conditional probability of one event GIVEN another event",
+     "definition": "P(A|B) is the probability that event A will occur given that the event B has already occurred"
+    },
+    {
+     "term": "the OR of two events",
+     "definition": "an outcome is in the event A OR B if the outcome is in A, is in B, or is in both A and B"
+    },
+    {
+     "term": "independent events",
+     "definition": "The occurrence of one event has no effect on the probability of the occurrence of another event; events A and B are independent if one of the following is true: P(A|B) = P(A); P(B|A) = P(B); P(A AND B) = P(A)P(B)"
+    },
+    {
+     "term": "mutually exclusive",
+     "definition": "two events are mutually exclusive if the probability that they both happen at the same time is zero; if events A and B are mutually exclusive, then P(A AND B) = 0"
+    },
+    {
+     "term": "contingency table",
+     "definition": "the method of displaying a frequency distribution as a table with rows and columns to show how two variables may be dependent (contingent) upon each other; the table provides an easy way to calculate conditional probabilities"
+    },
+    {
+     "term": "tree diagram",
+     "definition": "the useful visual representation of a sample space and events in the form of a tree with branches marked by possible outcomes together with associated probabilities (frequencies, relative frequencies)"
+    },
+    {
+     "term": "Venn diagram",
+     "definition": "the visual representation of a sample space and events in the form of circles or ovals showing their intersections"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Discrete Random Variables",
+   "skipped": 5,
+   "cards": [
+    {
+     "term": "random variable (RV)",
+     "definition": "a characteristic of interest in a population being studied; common notation for variables are uppercase Latin letters X, Y, Z, . . . ; common notation for a specific value from the domain (set of all possible values of a variable) are lowercase Latin letters x, y, and z For example, if X is the number of children in a family, then x represents a specific integer 0, 1, 2, 3, . . . ; variables in statistics differ from variables in intermediate algebra in the two following ways: The domain of the random variable (RV) is not necessarily a numerical set; the domain may be expressed in words; for example, if X = hair color then the domain is {black, blond, gray, green, orange}; We can tell what specific value x the random variable X takes only after performing the experiment"
+    },
+    {
+     "term": "probability distribution function (PDF)",
+     "definition": "a mathematical description of a discrete random variable (RV), given either in the form of an equation (formula) or in the form of a table listing all the possible outcomes of an experiment and the probability associated with each outcome"
+    },
+    {
+     "term": "mean of a probability distribution",
+     "definition": "the long-term average of many trials of a statistical experiment"
+    },
+    {
+     "term": "standard deviation of a probability distribution",
+     "definition": "a number that measures how far the outcomes of a statistical experiment are from the mean of the distribution"
+    },
+    {
+     "term": "the law of large numbers",
+     "definition": "as the number of trials in a probability experiment increases, the difference between the theoretical probability of an event and the relative frequency probability approaches zero"
+    },
+    {
+     "term": "binomial experiment",
+     "definition": "a statistical experiment that satisfies the following three conditions: There are a fixed number of trials, n; There are only two possible outcomes, called success and, failure, for each trial; the letter p denotes the probability of a success on one trial, and q denotes the probability of a failure on one trial; The n trials are independent and are repeated using identical conditions"
+    },
+    {
+     "term": "Bernoulli trials",
+     "definition": "an experiment with the following characteristics: There are only two possible outcomes called success and failure for each trial; The probability p of a success is the same for any trial (so the probability q = 1 − p of a failure is the same for any trial)"
+    },
+    {
+     "term": "geometric experiment",
+     "definition": "a statistical experiment with the following properties: There are one or more Bernoulli trials with all failures except the last one, which is a success; In theory, the number of trials could go on forever; there must be at least one trial; The probability, p, of a success and the probability, q, of a failure do not change from trial to trial"
+    },
+    {
+     "term": "hypergeometric experiment",
+     "definition": "a statistical experiment with the following properties: You take samples from two groups; You are concerned with a group of interest, called the first group; You sample without replacement from the combined groups; Each pick is not independent, since sampling is without replacement; You are not dealing with Bernoulli trials"
+    },
+    {
+     "term": "hypergeometric probability",
+     "definition": "a discrete random variable (RV) that is characterized by the following: The experiment uses a fixed number of trials.; The probability of success is not the same from trial to trial We sample from two groups of items when we are interested in only one group. X is defined as the number of successes out of the total number of items chosen. Notation X ~ H(r, b, n), where r = the number of items in the group of interest, b = the number of items in the group not of interest, and n = the number of items chosen."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Continuous Random Variables",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "conditional probability",
+     "definition": "the likelihood that an event will occur given that another event has already occurred"
+    },
+    {
+     "term": "memoryless property",
+     "definition": "for an exponential random variable X, the statement that knowledge of what has occurred in the past has no effect on future probabilities This means that the probability that X exceeds x + k, given that it has exceeded x, is the same as the probability that X would exceed k if we had no knowledge about it. In symbols we say that P(X > x + k|X > x) = P(X > k)."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "The Normal Distribution",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "normal distribution",
+     "definition": "a continuous random variable (RV) where μ is the mean of the distribution and σ is the standard deviation; notation: X ~ N(μ, σ). If μ = 0 and σ = 1, the RV is called the standard normal distribution."
+    },
+    {
+     "term": "standard normal distribution",
+     "definition": "a continuous random variable (RV) X ~ N(0, 1); when X follows the standard normal distribution, it is often noted as Z ~ N(0, 1)."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "The Central Limit Theorem",
+   "skipped": 6,
+   "cards": [
+    {
+     "term": "sampling distribution",
+     "definition": "given simple random samples of size n from a given population with a measured characteristic such as mean, proportion, or standard deviation for each sample, the probability distribution of all the measured characteristics is called a sampling distribution."
+    },
+    {
+     "term": "average",
+     "definition": "a number that describes the central tendency of the data; there are a number of specialized averages, including the arithmetic mean, weighted mean, median, mode, and geometric mean"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Confidence Intervals",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "confidence interval (CI)",
+     "definition": "an interval estimate for an unknown population parameter. This depends on the following: the desired confidence level,; information that is known about the distribution (for example, known standard deviation), and; the sample and its size."
+    },
+    {
+     "term": "inferential statistics",
+     "definition": "also called statistical inference or inductive statistics; this facet of statistics deals with estimating a population parameter based on a sample statistic For example, if four out of the 100 calculators sampled are defective, we might infer that 4 percent of the production is defective."
+    },
+    {
+     "term": "parameter",
+     "definition": "a numerical characteristic of a population"
+    },
+    {
+     "term": "point estimate",
+     "definition": "a single number computed from a sample and used to estimate a population parameter"
+    },
+    {
+     "term": "confidence level (CL)",
+     "definition": "the percentage expression for the probability that the confidence interval contains the true population parameter; for example, if the CL = 90 percent, then in 90 out of 100 samples, the interval estimate will enclose the true population parameter"
+    },
+    {
+     "term": "error bound for a population mean (EBM)",
+     "definition": "the margin of error; depends on the confidence level, sample size, and known or estimated population standard deviation"
+    },
+    {
+     "term": "degrees of freedom (df)",
+     "definition": "the number of objects in a sample that are free to vary"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
+    },
+    {
+     "term": "Student's t-distribution",
+     "definition": "investigated and reported by William S. Gossett in 1908 and published under the pseudonym Student the major characteristics of the random variable (RV) are as follows: It is continuous and assumes any real values.; The pdf is symmetrical about its mean of zero. However, it is more spread out and flatter at the apex than the normal distribution.; It approaches the standard normal distribution as n get larger.; There is a family of t-distributions: Each representative of the family is completely defined by the number of degrees of freedom, which is one less than the number of data."
+    },
+    {
+     "term": "error bound for a population proportion (EBP)",
+     "definition": "the margin of error; depends on the confidence level, the sample size, and the estimated (from the sample) proportion of successes"
+    },
+    {
+     "term": "plus-four confidence interval",
+     "definition": "plus-four confidence interval when you add two imaginary successes and two imaginary failures (four overall) to your sample"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Hypothesis Testing with One Sample",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "confidence interval (CI)",
+     "definition": "an interval estimate for an unknown population parameter This depends on the following: The desired confidence level.; Information that is known about the distribution (for example, known standard deviation).; The sample and its size."
+    },
+    {
+     "term": "hypothesis testing",
+     "definition": "based on sample evidence, a procedure for determining whether the hypothesis stated is a reasonable statement and should not be rejected, or is unreasonable and should be rejected"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "a statement about the value of a population parameter; in the case of two hypotheses, the statement assumed to be true is called the null hypothesis (notation H₀) and the contradictory statement is called the alternative hypothesis (notation Hₐ)"
+    },
+    {
+     "term": "Type 1 error",
+     "definition": "the decision is to reject the null hypothesis when, in fact, the null hypothesis is true"
+    },
+    {
+     "term": "Type 2 error",
+     "definition": "the decision is not to reject the null hypothesis when, in fact, the null hypothesis is false"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
+    },
+    {
+     "term": "Student's t-distribution",
+     "definition": "investigated and reported by William S. Gosset in 1908 and published under the pseudonym Student The major characteristics of the random variable (RV) are as follows It is continuous and assumes any real values.; The pdf is symmetrical about its mean of zero. However, it is more spread out and flatter at the apex than the normal distribution.; It approaches the standard normal distribution as n gets larger.; There is a family of t-distributions: every representative of the family is completely defined by the number of degrees of freedom, which is one less than the number of data items."
+    },
+    {
+     "term": "level of significance of the test",
+     "definition": "probability of a Type I error (reject the null hypothesis when it is true) Notation: α. In hypothesis testing, the level of significance is called the preconceived α or the preset α."
+    },
+    {
+     "term": "p-value",
+     "definition": "the probability that an event will happen purely by chance assuming the null hypothesis is true; the smaller the p-value, the stronger the evidence is against the null hypothesis"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Hypothesis Testing with Two Samples",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "degrees of freedom (df)",
+     "definition": "the number of objects in a sample that are free to vary"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
+    },
+    {
+     "term": "variable (random variable)",
+     "definition": "a characteristic of interest in a population being studied. Common notation for variables are uppercase Latin letters X, Y, Z,... Common notation for a specific value from the domain (set of all possible values of a variable) are lowercase Latin letters x, y, z,.... For example, if X is the number of children in a family, then x represents a specific integer 0, 1, 2, 3, .... Variables in statistics differ from variables in intermediate algebra in two ways: The domain of the random variable (RV) is not necessarily a numerical set; the domain may be expressed in words; for example, if X = hair color, then the domain is {black, blond, gray, green, orange}.; We can tell what specific value x of the random variable X takes only after performing the experiment."
+    },
+    {
+     "term": "pooled proportion",
+     "definition": "estimate of the common value of p₁ and p₂"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "The Chi-Square Distribution",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contingency table",
+     "definition": "a table that displays sample values for two different factors that may be dependent or contingent on each other; facilitates determining conditional probabilities"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Linear Regression and Correlation",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "outlier",
+     "definition": "an observation that does not fit the rest of the data"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "F Distribution and One-way Anova",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "analysis of variance",
+     "definition": "also referred to as ANOVA; a method of testing whether the means of three or more populations are equal The method is applicable if all populations of interest are normally distributed,; the populations have equal standard deviations, and; samples (not necessarily of the same size) are randomly and independently selected from each population. The test statistic for analysis of variance is the F ratio."
+    },
+    {
+     "term": "one-way ANOVA",
+     "definition": "a method of testing whether the means of three or more populations are equal; the method is applicable if all populations of interest are normally distributed,; the populations have equal standard deviations,; samples (not necessarily of the same size) are randomly and independently selected from each population, and; there is one independent variable and one dependent variable. The test statistic for analysis of variance is the F ratio"
+    }
+   ]
+  }
+ ]
+}

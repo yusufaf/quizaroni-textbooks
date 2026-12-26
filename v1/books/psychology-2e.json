@@ -1,0 +1,3529 @@
+{
+ "slug": "psychology-2e",
+ "title": "Psychology 2e",
+ "authors": [
+  "Rose M. Spielman",
+  "William J. Jenkins",
+  "Marilyn D. Lovett",
+  "Mara Aruguete",
+  "Laura Bryant",
+  "Barbara Chappell",
+  "Kathryn Dumper",
+  "Arlene Lacombe",
+  "Julie Lazzara",
+  "Tammy McClain",
+  "Barbara B. Oswald",
+  "Marion Perlmutter",
+  "Mark D. Thomas"
+ ],
+ "subject": "social-sciences",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/psychology-2e/pages/1-introduction",
+ "attribution": "Psychology 2e by Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett, Mara Aruguete, Laura Bryant, Barbara Chappell, Kathryn Dumper, Arlene Lacombe, Julie Lazzara, Tammy McClain, Barbara B. Oswald, Marion Perlmutter, Mark D. Thomas, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/psychology-2e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Psychology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "empirical method",
+     "definition": "method for acquiring knowledge based on observation, including experimentation, rather than a method based only on forms of logical argument or previous authorities"
+    },
+    {
+     "term": "ology",
+     "definition": "suffix that denotes “scientific study of”"
+    },
+    {
+     "term": "psychology",
+     "definition": "scientific study of the mind and behavior"
+    },
+    {
+     "term": "behaviorism",
+     "definition": "focus on observing and controlling behavior"
+    },
+    {
+     "term": "functionalism",
+     "definition": "focused on how mental activities helped an organism adapt to its environment"
+    },
+    {
+     "term": "humanism",
+     "definition": "perspective within psychology that emphasizes the potential for good that is innate to all humans"
+    },
+    {
+     "term": "introspection",
+     "definition": "process by which someone examines their own conscious experience in an attempt to break it into its component parts"
+    },
+    {
+     "term": "psychoanalytic theory",
+     "definition": "focus on the role of the unconscious in affecting conscious behavior"
+    },
+    {
+     "term": "structuralism",
+     "definition": "understanding the conscious experience through introspection"
+    },
+    {
+     "term": "American Psychological Association (APA)",
+     "definition": "professional organization representing psychologists in the United States"
+    },
+    {
+     "term": "biopsychology",
+     "definition": "study of how biology influences behavior"
+    },
+    {
+     "term": "biopsychosocial model",
+     "definition": "perspective that asserts that biology, psychology, and social factors interact to determine an individual’s health"
+    },
+    {
+     "term": "clinical psychology",
+     "definition": "area of psychology that focuses on the diagnosis and treatment of psychological disorders and other problematic patterns of behavior"
+    },
+    {
+     "term": "cognitive psychology",
+     "definition": "study of cognitions, or thoughts, and their relationship to experiences and actions"
+    },
+    {
+     "term": "counseling psychology",
+     "definition": "area of psychology that focuses on improving emotional, social, vocational, and other aspects of the lives of psychologically healthy individuals"
+    },
+    {
+     "term": "developmental psychology",
+     "definition": "scientific study of development across a lifespan"
+    },
+    {
+     "term": "forensic psychology",
+     "definition": "area of psychology that applies the science and practice of psychology to issues within and related to the justice system"
+    },
+    {
+     "term": "personality psychology",
+     "definition": "study of patterns of thoughts and behaviors that make each individual unique"
+    },
+    {
+     "term": "personality trait",
+     "definition": "consistent pattern of thought and behavior"
+    },
+    {
+     "term": "sport and exercise psychology",
+     "definition": "area of psychology that focuses on the interactions between mental and emotional factors and physical performance in sports, exercise, and other activities"
+    },
+    {
+     "term": "dissertation",
+     "definition": "long research paper about research that was conducted as a part of the candidate’s doctoral training"
+    },
+    {
+     "term": "PhD",
+     "definition": "(doctor of philosophy) doctoral degree conferred in many disciplinary perspectives housed in a traditional college of liberal arts and sciences"
+    },
+    {
+     "term": "postdoctoral training program",
+     "definition": "allows young scientists to further develop their research programs and broaden their research skills under the supervision of other professionals in the field"
+    },
+    {
+     "term": "PsyD",
+     "definition": "(doctor of psychology) doctoral degree that places less emphasis on research-oriented skills and focuses more on application of psychological principles in the clinical context"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Psychological Research",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "deductive reasoning",
+     "definition": "results are predicted based on a general premise"
+    },
+    {
+     "term": "empirical",
+     "definition": "grounded in objective, tangible evidence that can be observed time and time again, regardless of who is observing"
+    },
+    {
+     "term": "fact",
+     "definition": "objective and verifiable observation, established using evidence collected through empirical research"
+    },
+    {
+     "term": "falsifiable",
+     "definition": "able to be disproven by experimental results"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "(plural: hypotheses) a testable prediction about how the world will behave if an idea is correct, often worded as an if-then statement"
+    },
+    {
+     "term": "inductive reasoning",
+     "definition": "conclusions are drawn from observations"
+    },
+    {
+     "term": "opinion",
+     "definition": "personal judgments, conclusions, or attitudes that may or may not be accurate"
+    },
+    {
+     "term": "theory",
+     "definition": "well-developed set of ideas that propose an explanation for observed phenomena"
+    },
+    {
+     "term": "archival research",
+     "definition": "method of research using past records or data sets to answer various research questions, or to search for interesting patterns or relationships"
+    },
+    {
+     "term": "attrition",
+     "definition": "reduction in number of research participants as some drop out of the study over time"
+    },
+    {
+     "term": "clinical or case study",
+     "definition": "observational research study focusing on one or a few people"
+    },
+    {
+     "term": "cross-sectional research",
+     "definition": "compares multiple segments of a population at a single time"
+    },
+    {
+     "term": "generalize",
+     "definition": "inferring that the results for a sample apply to the larger population"
+    },
+    {
+     "term": "inter-rater reliability",
+     "definition": "measure of agreement among observers on how they record and classify a particular event"
+    },
+    {
+     "term": "longitudinal research",
+     "definition": "studies in which the same group of individuals is surveyed or measured repeatedly over an extended period of time"
+    },
+    {
+     "term": "naturalistic observation",
+     "definition": "observation of behavior in its natural setting"
+    },
+    {
+     "term": "observer bias",
+     "definition": "when observations may be skewed to align with observer expectations"
+    },
+    {
+     "term": "population",
+     "definition": "overall group of individuals that the researchers are interested in"
+    },
+    {
+     "term": "sample",
+     "definition": "subset of individuals selected from the larger population"
+    },
+    {
+     "term": "survey",
+     "definition": "list of questions to be answered by research participants—given as paper-and-pencil questionnaires, administered electronically, or conducted verbally—allowing researchers to collect data from a large number of people"
+    },
+    {
+     "term": "cause-and-effect relationship",
+     "definition": "changes in one variable cause the changes in the other variable; can be determined only through an experimental research design"
+    },
+    {
+     "term": "confirmation bias",
+     "definition": "tendency to ignore evidence that disproves ideas or beliefs"
+    },
+    {
+     "term": "confounding variable",
+     "definition": "unanticipated outside factor that affects both variables of interest, often giving the false impression that changes in one variable causes changes in the other variable, when, in actuality, the outside factor causes changes in both variables"
+    },
+    {
+     "term": "control group",
+     "definition": "serves as a basis for comparison and controls for chance factors that might influence the results of the study—by holding such factors constant across groups so that the experimental manipulation is the only difference between groups"
+    },
+    {
+     "term": "correlation",
+     "definition": "relationship between two or more variables; when two variables are correlated, one variable changes as the other does"
+    },
+    {
+     "term": "correlation coefficient",
+     "definition": "number from -1 to +1, indicating the strength and direction of the relationship between variables, and usually represented by r"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "variable that the researcher measures to see how much effect the independent variable had"
+    },
+    {
+     "term": "double-blind study",
+     "definition": "experiment in which both the researchers and the participants are blind to group assignments"
+    },
+    {
+     "term": "experimental group",
+     "definition": "group designed to answer the research question; experimental manipulation is the only difference between the experimental and control groups, so any differences between the two are due to experimental manipulation rather than chance"
+    },
+    {
+     "term": "experimenter bias",
+     "definition": "researcher expectations skew the results of the study"
+    },
+    {
+     "term": "illusory correlation",
+     "definition": "seeing relationships between two things when in reality no such relationship exists"
+    },
+    {
+     "term": "independent variable",
+     "definition": "variable that is influenced or controlled by the experimenter; in a sound experimental study, the independent variable is the only important difference between the experimental and control group"
+    },
+    {
+     "term": "negative correlation",
+     "definition": "two variables change in different directions, with one becoming larger as the other becomes smaller; a negative correlation is not the same thing as no correlation"
+    },
+    {
+     "term": "operational definition",
+     "definition": "description of what actions and operations will be used to measure the dependent variables and manipulate the independent variables"
+    },
+    {
+     "term": "participants",
+     "definition": "subjects of psychological research"
+    },
+    {
+     "term": "peer-reviewed journal article",
+     "definition": "article read by several other scientists (usually anonymously) with expertise in the subject matter, who provide feedback regarding the quality of the manuscript before it is accepted for publication"
+    },
+    {
+     "term": "placebo effect",
+     "definition": "people's expectations or beliefs influencing or determining their experience in a given situation"
+    },
+    {
+     "term": "positive correlation",
+     "definition": "two variables change in the same direction, both becoming either larger or smaller"
+    },
+    {
+     "term": "random assignment",
+     "definition": "method of experimental group assignment in which all participants have an equal chance of being assigned to either group"
+    },
+    {
+     "term": "random sample",
+     "definition": "subset of a larger population in which every member of the population has an equal chance of being selected"
+    },
+    {
+     "term": "reliability",
+     "definition": "consistency and reproducibility of a given result"
+    },
+    {
+     "term": "replicate",
+     "definition": "repeating an experiment using different samples to determine the research’s reliability"
+    },
+    {
+     "term": "single-blind study",
+     "definition": "experiment in which the researcher knows which participants are in the experimental group and which are in the control group"
+    },
+    {
+     "term": "statistical analysis",
+     "definition": "determines how likely any difference between experimental groups is due to chance"
+    },
+    {
+     "term": "validity",
+     "definition": "accuracy of a given result in measuring what it is designed to measure"
+    },
+    {
+     "term": "debriefing",
+     "definition": "when an experiment involved deception, participants are told complete and truthful information about the experiment at its conclusion"
+    },
+    {
+     "term": "deception",
+     "definition": "purposely misleading experiment participants in order to maintain the integrity of the experiment"
+    },
+    {
+     "term": "informed consent",
+     "definition": "process of informing a research participant about what to expect during an experiment, any risks involved, and the implications of the research, and then obtaining the person’s consent to participate"
+    },
+    {
+     "term": "Institutional Animal Care and Use Committee (IACUC)",
+     "definition": "committee of administrators, scientists, veterinarians, and community members that reviews proposals for research involving non-human animals"
+    },
+    {
+     "term": "Institutional Review Board (IRB)",
+     "definition": "committee of administrators, scientists, and community members that reviews proposals for research involving human participants"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Biopsychology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "allele",
+     "definition": "specific version of a gene"
+    },
+    {
+     "term": "chromosome",
+     "definition": "long strand of genetic information"
+    },
+    {
+     "term": "deoxyribonucleic acid (DNA)",
+     "definition": "helix-shaped molecule made of nucleotide base pairs"
+    },
+    {
+     "term": "dominant allele",
+     "definition": "allele whose phenotype will be expressed in an individual that possesses that allele"
+    },
+    {
+     "term": "epigenetics",
+     "definition": "study of gene-environment interactions, such as how the same genotype leads to different phenotypes"
+    },
+    {
+     "term": "fraternal twins",
+     "definition": "twins who develop from two different eggs fertilized by different sperm, so their genetic material varies the same as in non-twin siblings"
+    },
+    {
+     "term": "gene",
+     "definition": "sequence of DNA that controls or partially controls physical characteristics"
+    },
+    {
+     "term": "genetic environmental correlation",
+     "definition": "view of gene-environment interaction that asserts our genes affect our environment, and our environment influences the expression of our genes"
+    },
+    {
+     "term": "genotype",
+     "definition": "genetic makeup of an individual"
+    },
+    {
+     "term": "heterozygous",
+     "definition": "consisting of two different alleles"
+    },
+    {
+     "term": "homozygous",
+     "definition": "consisting of two identical alleles"
+    },
+    {
+     "term": "identical twins",
+     "definition": "twins that develop from the same sperm and egg"
+    },
+    {
+     "term": "mutation",
+     "definition": "sudden, permanent change in a gene"
+    },
+    {
+     "term": "phenotype",
+     "definition": "individual’s inheritable physical characteristics"
+    },
+    {
+     "term": "polygenic",
+     "definition": "multiple genes affecting a given trait"
+    },
+    {
+     "term": "range of reaction",
+     "definition": "asserts our genes set the boundaries within which we can operate, and our environment interacts with the genes to determine where in that range we will fall"
+    },
+    {
+     "term": "recessive allele",
+     "definition": "allele whose phenotype will be expressed only if an individual is homozygous for that allele"
+    },
+    {
+     "term": "theory of evolution by natural selection",
+     "definition": "states that organisms that are better suited for their environments will survive and reproduce compared to those that are poorly suited for their environments"
+    },
+    {
+     "term": "action potential",
+     "definition": "electrical signal that moves down the neuron’s axon"
+    },
+    {
+     "term": "agonist",
+     "definition": "drug that mimics or strengthens the effects of a neurotransmitter"
+    },
+    {
+     "term": "all-or-none",
+     "definition": "phenomenon that incoming signal from another neuron is either sufficient or insufficient to reach the threshold of excitation"
+    },
+    {
+     "term": "antagonist",
+     "definition": "drug that blocks or impedes the normal activity of a given neurotransmitter"
+    },
+    {
+     "term": "axon",
+     "definition": "major extension of the soma"
+    },
+    {
+     "term": "biological perspective",
+     "definition": "view that psychological disorders like depression and schizophrenia are associated with imbalances in one or more neurotransmitter systems"
+    },
+    {
+     "term": "dendrite",
+     "definition": "branch-like extension of the soma that receives incoming signals from other neurons"
+    },
+    {
+     "term": "glial cell",
+     "definition": "nervous system cell that provides physical and metabolic support to neurons, including neuronal insulation and communication, and nutrient and waste transport"
+    },
+    {
+     "term": "membrane potential",
+     "definition": "difference in charge across the neuronal membrane"
+    },
+    {
+     "term": "myelin sheath",
+     "definition": "fatty substance that insulates axons"
+    },
+    {
+     "term": "nervous system",
+     "definition": "made up of billions of neurons and controls our thoughts, responses, and movements; divided into the central nervous system (CNS) and the peripheral nervous system (PNS)"
+    },
+    {
+     "term": "neuron",
+     "definition": "cells in the nervous system that act as interconnected information processors, which are essential for all of the tasks of the nervous system"
+    },
+    {
+     "term": "neuroplasticity",
+     "definition": "nervous system's ability to change"
+    },
+    {
+     "term": "neurotransmitter",
+     "definition": "chemical messenger of the nervous system"
+    },
+    {
+     "term": "psychotropic medication",
+     "definition": "drugs that treat psychiatric symptoms by restoring neurotransmitter balance"
+    },
+    {
+     "term": "receptor",
+     "definition": "protein on the cell surface where neurotransmitters attach"
+    },
+    {
+     "term": "resting potential",
+     "definition": "the state of readiness of a neuron membrane’s potential between signals"
+    },
+    {
+     "term": "reuptake",
+     "definition": "neurotransmitter is pumped back into the neuron that released it"
+    },
+    {
+     "term": "semipermeable membrane",
+     "definition": "cell membrane that allows smaller molecules or molecules without an electrical charge to pass through it, while stopping larger or highly charged molecules"
+    },
+    {
+     "term": "soma",
+     "definition": "cell body"
+    },
+    {
+     "term": "synaptic cleft",
+     "definition": "small gap between two neurons where communication occurs"
+    },
+    {
+     "term": "synaptic vesicle",
+     "definition": "storage site for neurotransmitters"
+    },
+    {
+     "term": "terminal button",
+     "definition": "axon terminal containing synaptic vesicles"
+    },
+    {
+     "term": "threshold of excitation",
+     "definition": "level of charge in the membrane that causes the neuron to become active"
+    },
+    {
+     "term": "autonomic nervous system",
+     "definition": "controls our internal organs and glands"
+    },
+    {
+     "term": "central nervous system (CNS)",
+     "definition": "brain and spinal cord"
+    },
+    {
+     "term": "fight or flight response",
+     "definition": "activation of the sympathetic division of the autonomic nervous system, allowing access to energy reserves and heightened sensory capacity so that we might fight off a given threat or run away to safety"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "state of equilibrium—biological conditions, such as body temperature, are maintained at optimal levels"
+    },
+    {
+     "term": "parasympathetic nervous system",
+     "definition": "associated with routine, day-to-day operations of the body"
+    },
+    {
+     "term": "peripheral nervous system (PNS)",
+     "definition": "connects the brain and spinal cord to the muscles, organs and senses in the periphery of the body"
+    },
+    {
+     "term": "somatic nervous system",
+     "definition": "relays sensory and motor information to and from the CNS"
+    },
+    {
+     "term": "sympathetic nervous system",
+     "definition": "involved in stress-related activities and functions"
+    },
+    {
+     "term": "amygdala",
+     "definition": "structure in the limbic system involved in our experience of emotion and tying emotional meaning to our memories"
+    },
+    {
+     "term": "auditory cortex",
+     "definition": "strip of cortex in the temporal lobe that is responsible for processing auditory information"
+    },
+    {
+     "term": "Broca’s area",
+     "definition": "region in the left hemisphere that is essential for language production"
+    },
+    {
+     "term": "cerebellum",
+     "definition": "hindbrain structure that controls our balance, coordination, movement, and motor skills, and it is thought to be important in processing some types of memory"
+    },
+    {
+     "term": "cerebral cortex",
+     "definition": "surface of the brain that is associated with our highest mental capabilities"
+    },
+    {
+     "term": "computerized tomography (CT) scan",
+     "definition": "imaging technique in which a computer coordinates and integrates multiple x-rays of a given area"
+    },
+    {
+     "term": "corpus callosum",
+     "definition": "thick band of neural fibers connecting the brain’s two hemispheres"
+    },
+    {
+     "term": "electroencephalography (EEG)",
+     "definition": "recording the electrical activity of the brain via electrodes on the scalp"
+    },
+    {
+     "term": "forebrain",
+     "definition": "largest part of the brain, containing the cerebral cortex, the thalamus, and the limbic system, among other structures"
+    },
+    {
+     "term": "frontal lobe",
+     "definition": "part of the cerebral cortex involved in reasoning, motor control, emotion, and language; contains motor cortex"
+    },
+    {
+     "term": "functional magnetic resonance imaging (fMRI)",
+     "definition": "MRI that shows changes in metabolic activity over time"
+    },
+    {
+     "term": "gyrus",
+     "definition": "(plural: gyri) bump or ridge on the cerebral cortex"
+    },
+    {
+     "term": "hemisphere",
+     "definition": "left or right half of the brain"
+    },
+    {
+     "term": "hindbrain",
+     "definition": "division of the brain containing the medulla, pons, and cerebellum"
+    },
+    {
+     "term": "hippocampus",
+     "definition": "structure in the temporal lobe associated with learning and memory"
+    },
+    {
+     "term": "hypothalamus",
+     "definition": "forebrain structure that regulates sexual motivation and behavior and a number of homeostatic processes; serves as an interface between the nervous system and the endocrine system"
+    },
+    {
+     "term": "lateralization",
+     "definition": "concept that each hemisphere of the brain is associated with specialized functions"
+    },
+    {
+     "term": "limbic system",
+     "definition": "collection of structures involved in processing emotion and memory"
+    },
+    {
+     "term": "longitudinal fissure",
+     "definition": "deep groove in the brain’s cortex"
+    },
+    {
+     "term": "magnetic resonance imaging (MRI)",
+     "definition": "magnetic fields used to produce a picture of the tissue being imaged"
+    },
+    {
+     "term": "medulla",
+     "definition": "hindbrain structure that controls automated processes like breathing, blood pressure, and heart rate"
+    },
+    {
+     "term": "midbrain",
+     "definition": "division of the brain located between the forebrain and the hindbrain; contains the reticular formation"
+    },
+    {
+     "term": "motor cortex",
+     "definition": "strip of cortex involved in planning and coordinating movement"
+    },
+    {
+     "term": "Nodes of Ranvier",
+     "definition": "open spaces that are found in the myelin sheath that encases the axon"
+    },
+    {
+     "term": "occipital lobe",
+     "definition": "part of the cerebral cortex associated with visual processing; contains the primary visual cortex"
+    },
+    {
+     "term": "parietal lobe",
+     "definition": "part of the cerebral cortex involved in processing various sensory and perceptual information; contains the primary somatosensory cortex"
+    },
+    {
+     "term": "pons",
+     "definition": "hindbrain structure that connects the brain and spinal cord; involved in regulating brain activity during sleep"
+    },
+    {
+     "term": "positron emission tomography (PET) scan",
+     "definition": "involves injecting individuals with a mildly radioactive substance and monitoring changes in blood flow to different regions of the brain"
+    },
+    {
+     "term": "prefrontal cortex",
+     "definition": "area in the frontal lobe responsible for higher-level cognitive functioning"
+    },
+    {
+     "term": "reticular formation",
+     "definition": "midbrain structure important in regulating the sleep/wake cycle, arousal, alertness, and motor activity"
+    },
+    {
+     "term": "somatosensory cortex",
+     "definition": "essential for processing sensory information from across the body, such as touch, temperature, and pain"
+    },
+    {
+     "term": "substantia nigra",
+     "definition": "midbrain structure where dopamine is produced; involved in control of movement"
+    },
+    {
+     "term": "sulcus",
+     "definition": "(plural: sulci) depressions or grooves in the cerebral cortex"
+    },
+    {
+     "term": "temporal lobe",
+     "definition": "part of cerebral cortex associated with hearing, memory, emotion, and some aspects of language; contains primary auditory cortex"
+    },
+    {
+     "term": "thalamus",
+     "definition": "sensory relay for the brain"
+    },
+    {
+     "term": "ventral tegmental area (VTA)",
+     "definition": "midbrain structure where dopamine is produced: associated with mood, reward, and addiction"
+    },
+    {
+     "term": "Wernicke’s area",
+     "definition": "important for speech comprehension"
+    },
+    {
+     "term": "adrenal gland",
+     "definition": "sits atop our kidneys and secretes hormones involved in the stress response"
+    },
+    {
+     "term": "diabetes",
+     "definition": "disease related to insufficient insulin production"
+    },
+    {
+     "term": "endocrine system",
+     "definition": "series of glands that produce chemical substances known as hormones"
+    },
+    {
+     "term": "gonad",
+     "definition": "secretes sexual hormones, which are important for successful reproduction, and mediate both sexual motivation and behavior"
+    },
+    {
+     "term": "hormone",
+     "definition": "chemical messenger released by endocrine glands"
+    },
+    {
+     "term": "pancreas",
+     "definition": "secretes hormones that regulate blood sugar"
+    },
+    {
+     "term": "pituitary gland",
+     "definition": "secretes a number of key hormones, which regulate fluid levels in the body, and a number of messenger hormones, which direct the activity of other glands in the endocrine system"
+    },
+    {
+     "term": "thyroid",
+     "definition": "secretes hormones that regulate growth, metabolism, and appetite"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "States of Consciousness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "biological rhythm",
+     "definition": "internal cycle of biological activity"
+    },
+    {
+     "term": "circadian rhythm",
+     "definition": "biological rhythm that occurs over approximately 24 hours"
+    },
+    {
+     "term": "consciousness",
+     "definition": "awareness of internal and external stimuli"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "tendency to maintain a balance, or optimal level, within a biological system"
+    },
+    {
+     "term": "insomnia",
+     "definition": "consistent difficulty in falling or staying asleep for at least three nights a week over a month’s time"
+    },
+    {
+     "term": "jet lag",
+     "definition": "collection of symptoms brought on by travel from one time zone to another that results from the mismatch between our internal circadian cycles and our environment"
+    },
+    {
+     "term": "melatonin",
+     "definition": "hormone secreted by the endocrine gland that serves as an important regulator of the sleep-wake cycle"
+    },
+    {
+     "term": "meta-analysis",
+     "definition": "study that combines the results of several related studies"
+    },
+    {
+     "term": "pineal gland",
+     "definition": "endocrine structure located inside the brain that releases melatonin"
+    },
+    {
+     "term": "rotating shift work",
+     "definition": "work schedule that changes from early to late on a daily or weekly basis"
+    },
+    {
+     "term": "sleep",
+     "definition": "state marked by relatively low levels of physical activity and reduced sensory awareness that is distinct from periods of rest that occur during wakefulness"
+    },
+    {
+     "term": "sleep debt",
+     "definition": "result of insufficient sleep on a chronic basis"
+    },
+    {
+     "term": "sleep regulation",
+     "definition": "brain’s control of switching between sleep and wakefulness as well as coordinating this cycle with the outside world"
+    },
+    {
+     "term": "suprachiasmatic nucleus (SCN)",
+     "definition": "area of the hypothalamus in which the body’s biological clock is located"
+    },
+    {
+     "term": "wakefulness",
+     "definition": "characterized by high levels of sensory awareness, thought, and behavior"
+    },
+    {
+     "term": "evolutionary psychology",
+     "definition": "discipline that studies how universal patterns of behavior and cognitive processes have evolved over time as a result of natural selection"
+    },
+    {
+     "term": "sleep rebound",
+     "definition": "sleep-deprived individuals will experience shorter sleep latencies during subsequent opportunities for sleep"
+    },
+    {
+     "term": "alpha wave",
+     "definition": "type of brain wave characteristic during the early part of NREM stage 1 sleep, which has fairly low amplitude and a frequency of 8–12 Hz"
+    },
+    {
+     "term": "beta wave",
+     "definition": "type of brain wave characteristic during wakefulness, which has a very low amplitude and a frequency of 13–30 Hz"
+    },
+    {
+     "term": "delta wave",
+     "definition": "type of brain wave characteristic during stage 3 NREM sleep, which has a high amplitude and low frequency of less than 3 Hz"
+    },
+    {
+     "term": "collective unconscious",
+     "definition": "theoretical repository of information shared by all people across cultures, as described by Carl Jung"
+    },
+    {
+     "term": "K-complex",
+     "definition": "very high amplitude pattern of brain activity associated with stage 2 sleep that may occur in response to environmental stimuli"
+    },
+    {
+     "term": "latent content",
+     "definition": "hidden meaning of a dream, per Sigmund Freud’s view of the function of dreams"
+    },
+    {
+     "term": "lucid dream",
+     "definition": "people become aware that they are dreaming and can control the dream’s content"
+    },
+    {
+     "term": "manifest content",
+     "definition": "storyline of events that occur during a dream, per Sigmund Freud’s view of the function of dreams"
+    },
+    {
+     "term": "non-REM (NREM)",
+     "definition": "period of sleep outside periods of rapid eye movement (REM) sleep"
+    },
+    {
+     "term": "rapid eye movement (REM) sleep",
+     "definition": "period of sleep characterized by brain waves very similar to those during wakefulness and by darting movements of the eyes under closed eyelids"
+    },
+    {
+     "term": "sleep spindle",
+     "definition": "rapid burst of high frequency brain waves during stage 2 sleep that may be important for learning and memory"
+    },
+    {
+     "term": "stage 1 sleep",
+     "definition": "first stage of sleep; transitional phase that occurs between wakefulness and sleep; the period during which a person drifts off to sleep"
+    },
+    {
+     "term": "stage 2 sleep",
+     "definition": "second stage of sleep; the body goes into deep relaxation; characterized by the appearance of sleep spindles"
+    },
+    {
+     "term": "stage 3 sleep",
+     "definition": "third stage of sleep; deep sleep characterized by low frequency, high amplitude delta waves"
+    },
+    {
+     "term": "theta wave",
+     "definition": "type of brain wave characteristic of the end of stage 1 NREM sleep, which has a moderately low amplitude and a frequency of 4–7 Hz"
+    },
+    {
+     "term": "cataplexy",
+     "definition": "lack of muscle tone or muscle weakness, and in some cases complete paralysis of the voluntary muscles"
+    },
+    {
+     "term": "central sleep apnea",
+     "definition": "sleep disorder with periods of interrupted breathing due to a disruption in signals sent from the brain that regulate breathing"
+    },
+    {
+     "term": "cognitive-behavioral therapy",
+     "definition": "psychotherapy that focuses on cognitive processes and problem behaviors that is sometimes used to treat sleep disorders such as insomnia"
+    },
+    {
+     "term": "continuous positive airway pressure (CPAP)",
+     "definition": "device used to treat sleep apnea; includes a mask that fits over the sleeper’s nose and mouth, which is connected to a pump that pumps air into the person’s airways, forcing them to remain open"
+    },
+    {
+     "term": "narcolepsy",
+     "definition": "sleep disorder in which the sufferer cannot resist falling to sleep at inopportune times"
+    },
+    {
+     "term": "night terror",
+     "definition": "sleep disorder in which the sleeper experiences a sense of panic and may scream or attempt to escape from the immediate environment"
+    },
+    {
+     "term": "obstructive sleep apnea",
+     "definition": "sleep disorder defined by episodes when breathing stops during sleep as a result of blockage of the airway"
+    },
+    {
+     "term": "parasomnia",
+     "definition": "one of a group of sleep disorders characterized by unwanted, disruptive motor activity and/or experiences during sleep"
+    },
+    {
+     "term": "REM sleep behavior disorder (RBD)",
+     "definition": "sleep disorder in which the muscle paralysis associated with the REM sleep phase does not occur; sleepers have high levels of physical activity during REM sleep, especially during disturbing dreams"
+    },
+    {
+     "term": "restless leg syndrome",
+     "definition": "sleep disorder in which the sufferer has uncomfortable sensations in the legs when trying to fall asleep that are relieved by moving the legs"
+    },
+    {
+     "term": "sleep apnea",
+     "definition": "sleep disorder defined by episodes during which breathing stops during sleep"
+    },
+    {
+     "term": "sleepwalking",
+     "definition": "(also, somnambulism) sleep disorder in which the sleeper engages in relatively complex behaviors"
+    },
+    {
+     "term": "sudden infant death syndrome (SIDS)",
+     "definition": "infant (one year old or younger) with no apparent medical condition suddenly dies during sleep"
+    },
+    {
+     "term": "codeine",
+     "definition": "opiate with relatively low potency often prescribed for minor pain"
+    },
+    {
+     "term": "depressant",
+     "definition": "drug that tends to suppress central nervous system activity"
+    },
+    {
+     "term": "euphoric high",
+     "definition": "feelings of intense elation and pleasure from drug use"
+    },
+    {
+     "term": "hallucinogen",
+     "definition": "one of a class of drugs that results in profound alterations in sensory and perceptual experiences, often with vivid hallucinations"
+    },
+    {
+     "term": "methadone",
+     "definition": "synthetic opioid that is less euphorigenic than heroin and similar drugs; used to manage withdrawal symptoms in opiate users"
+    },
+    {
+     "term": "methadone clinic",
+     "definition": "uses methadone to treat withdrawal symptoms in opiate users"
+    },
+    {
+     "term": "methamphetamine",
+     "definition": "type of amphetamine that can be made from pseudoephedrine, an over-the-counter drug; widely manufactured and abused"
+    },
+    {
+     "term": "opiate/opioid",
+     "definition": "one of a category of drugs that has strong analgesic properties; opiates are produced from the resin of the opium poppy; includes heroin, morphine, methadone, and codeine"
+    },
+    {
+     "term": "physical dependence",
+     "definition": "changes in normal bodily functions that cause a drug user to experience withdrawal symptoms upon cessation of use"
+    },
+    {
+     "term": "psychological dependence",
+     "definition": "emotional, rather than a physical, need for a drug which may be used to relieve psychological distress"
+    },
+    {
+     "term": "stimulant",
+     "definition": "drug that tends to increase overall levels of neural activity; includes caffeine, nicotine, amphetamines, and cocaine"
+    },
+    {
+     "term": "tolerance",
+     "definition": "state of requiring increasing quantities of the drug to gain the desired effect"
+    },
+    {
+     "term": "withdrawal",
+     "definition": "variety of negative symptoms experienced when drug use is discontinued"
+    },
+    {
+     "term": "hypnosis",
+     "definition": "state of extreme self-focus and attention in which minimal attention is given to external stimuli"
+    },
+    {
+     "term": "meditation",
+     "definition": "clearing the mind in order to achieve a state of relaxed awareness and focus"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Sensation and Perception",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absolute threshold",
+     "definition": "minimum amount of stimulus energy that must be present for the stimulus to be detected 50% of the time"
+    },
+    {
+     "term": "bottom-up processing",
+     "definition": "system in which perceptions are built from sensory input"
+    },
+    {
+     "term": "inattentional blindness",
+     "definition": "failure to notice something that is completely visible because of a lack of attention"
+    },
+    {
+     "term": "just noticeable difference",
+     "definition": "difference in stimuli required to detect a difference between the stimuli"
+    },
+    {
+     "term": "perception",
+     "definition": "way that sensory information is interpreted and consciously experienced"
+    },
+    {
+     "term": "sensation",
+     "definition": "what happens when sensory information is detected by a sensory receptor"
+    },
+    {
+     "term": "sensory adaptation",
+     "definition": "not perceiving stimuli that remain relatively constant over prolonged periods of time"
+    },
+    {
+     "term": "signal detection theory",
+     "definition": "change in stimulus detection as a function of current mental state"
+    },
+    {
+     "term": "subliminal message",
+     "definition": "message presented below the threshold of conscious awareness"
+    },
+    {
+     "term": "top-down processing",
+     "definition": "interpretation of sensations is influenced by available knowledge, experiences, and thoughts"
+    },
+    {
+     "term": "transduction",
+     "definition": "conversion from sensory stimulus energy to action potential"
+    },
+    {
+     "term": "amplitude",
+     "definition": "height of a wave"
+    },
+    {
+     "term": "decibel (dB)",
+     "definition": "logarithmic unit of sound intensity"
+    },
+    {
+     "term": "electromagnetic spectrum",
+     "definition": "all the electromagnetic radiation that occurs in our environment"
+    },
+    {
+     "term": "frequency",
+     "definition": "number of waves that pass a given point in a given time period"
+    },
+    {
+     "term": "hertz (Hz)",
+     "definition": "cycles per second; measure of frequency"
+    },
+    {
+     "term": "peak",
+     "definition": "(also, crest) highest point of a wave"
+    },
+    {
+     "term": "pitch",
+     "definition": "perception of a sound’s frequency"
+    },
+    {
+     "term": "timbre",
+     "definition": "descriptive term which refers to a sound’s quality; impacted by the interplay of frequency, amplitude, and timing of sound waves"
+    },
+    {
+     "term": "trough",
+     "definition": "lowest point of a wave"
+    },
+    {
+     "term": "visible spectrum",
+     "definition": "portion of the electromagnetic spectrum that we can see"
+    },
+    {
+     "term": "wavelength",
+     "definition": "length of a wave from one peak to the next peak"
+    },
+    {
+     "term": "afterimage",
+     "definition": "continuation of a visual sensation after removal of the stimulus"
+    },
+    {
+     "term": "binocular cue",
+     "definition": "cue that relies on the use of both eyes"
+    },
+    {
+     "term": "binocular disparity",
+     "definition": "slightly different view of the world that each eye receives"
+    },
+    {
+     "term": "blind spot",
+     "definition": "point where we cannot respond to visual information in that portion of the visual field"
+    },
+    {
+     "term": "cone",
+     "definition": "specialized photoreceptor that works best in bright light conditions and detects color"
+    },
+    {
+     "term": "cornea",
+     "definition": "transparent covering over the eye"
+    },
+    {
+     "term": "depth perception",
+     "definition": "ability to perceive depth"
+    },
+    {
+     "term": "fovea",
+     "definition": "small indentation in the retina that contains cones"
+    },
+    {
+     "term": "iris",
+     "definition": "colored portion of the eye"
+    },
+    {
+     "term": "lens",
+     "definition": "curved, transparent structure that provides additional focus for light entering the eye"
+    },
+    {
+     "term": "linear perspective",
+     "definition": "perceive depth in an image when two parallel lines seem to converge"
+    },
+    {
+     "term": "monocular cue",
+     "definition": "cue that requires only one eye"
+    },
+    {
+     "term": "opponent-process theory of color perception",
+     "definition": "color is coded in opponent pairs: black-white, yellow-blue, and red-green"
+    },
+    {
+     "term": "optic chiasm",
+     "definition": "X-shaped structure that sits just below the brain’s ventral surface; represents the merging of the optic nerves from the two eyes and the separation of information from the two sides of the visual field to the opposite side of the brain"
+    },
+    {
+     "term": "optic nerve",
+     "definition": "carries visual information from the retina to the brain"
+    },
+    {
+     "term": "ossicles",
+     "definition": "three tiny bones in the middle ear consisting of the malleus, incus, and stapes"
+    },
+    {
+     "term": "photoreceptor",
+     "definition": "light-detecting cell"
+    },
+    {
+     "term": "pupil",
+     "definition": "small opening in the eye through which light passes"
+    },
+    {
+     "term": "retina",
+     "definition": "light-sensitive lining of the eye"
+    },
+    {
+     "term": "rod",
+     "definition": "specialized photoreceptor that works well in low light conditions"
+    },
+    {
+     "term": "trichromatic theory of color perception",
+     "definition": "color vision is mediated by the activity across the three groups of cones"
+    },
+    {
+     "term": "basilar membrane",
+     "definition": "thin strip of tissue within the cochlea that contains the hair cells which serve as the sensory receptors for the auditory system"
+    },
+    {
+     "term": "binaural cue",
+     "definition": "two-eared cue to localize sound"
+    },
+    {
+     "term": "cochlea",
+     "definition": "fluid-filled, snail-shaped structure that contains the sensory receptor cells of the auditory system"
+    },
+    {
+     "term": "cochlear implant",
+     "definition": "electronic device that consists of a microphone, a speech processor, and an electrode array to directly stimulate the auditory nerve to transmit information to the brain"
+    },
+    {
+     "term": "conductive hearing loss",
+     "definition": "failure in the vibration of the eardrum and/or movement of the ossicles"
+    },
+    {
+     "term": "congenital deafness",
+     "definition": "deafness from birth"
+    },
+    {
+     "term": "deafness",
+     "definition": "partial or complete inability to hear"
+    },
+    {
+     "term": "hair cell",
+     "definition": "auditory receptor cell of the inner ear"
+    },
+    {
+     "term": "incus",
+     "definition": "middle ear ossicle; also known as the anvil"
+    },
+    {
+     "term": "interaural level difference",
+     "definition": "sound coming from one side of the body is more intense at the closest ear because of the attenuation of the sound wave as it passes through the head"
+    },
+    {
+     "term": "interaural timing difference",
+     "definition": "small difference in the time at which a given sound wave arrives at each ear"
+    },
+    {
+     "term": "malleus",
+     "definition": "middle ear ossicle; also known as the hammer"
+    },
+    {
+     "term": "Ménière's disease",
+     "definition": "results in a degeneration of inner ear structures that can lead to hearing loss, tinnitus, vertigo, and an increase in pressure within the inner ear"
+    },
+    {
+     "term": "monaural cue",
+     "definition": "one-eared cue to localize sound"
+    },
+    {
+     "term": "pinna",
+     "definition": "visible part of the ear that protrudes from the head"
+    },
+    {
+     "term": "place theory of pitch perception",
+     "definition": "different portions of the basilar membrane are sensitive to sounds of different frequencies"
+    },
+    {
+     "term": "sensorineural hearing loss",
+     "definition": "failure to transmit neural signals from the cochlea to the brain"
+    },
+    {
+     "term": "stapes",
+     "definition": "middle ear ossicle; also known as the stirrup"
+    },
+    {
+     "term": "temporal theory of pitch perception",
+     "definition": "sound’s frequency is coded by the activity level of a sensory neuron"
+    },
+    {
+     "term": "tympanic membrane",
+     "definition": "eardrum"
+    },
+    {
+     "term": "vertigo",
+     "definition": "spinning sensation"
+    },
+    {
+     "term": "congenital insensitivity to pain (congenital analgesia)",
+     "definition": "genetic disorder that results in the inability to experience pain"
+    },
+    {
+     "term": "inflammatory pain",
+     "definition": "signal that some type of tissue damage has occurred"
+    },
+    {
+     "term": "kinesthesia",
+     "definition": "perception of the body’s movement through space"
+    },
+    {
+     "term": "Meissner’s corpuscle",
+     "definition": "touch receptor that responds to pressure and lower frequency vibrations"
+    },
+    {
+     "term": "Merkel’s disk",
+     "definition": "touch receptor that responds to light touch"
+    },
+    {
+     "term": "neuropathic pain",
+     "definition": "pain from damage to neurons of either the peripheral or central nervous system"
+    },
+    {
+     "term": "nociception",
+     "definition": "sensory signal indicating potential harm and maybe pain"
+    },
+    {
+     "term": "olfactory bulb",
+     "definition": "bulb-like structure at the tip of the frontal lobe, where the olfactory nerves begin"
+    },
+    {
+     "term": "olfactory receptor",
+     "definition": "sensory cell for the olfactory system"
+    },
+    {
+     "term": "Pacinian corpuscle",
+     "definition": "touch receptor that detects transient pressure and higher frequency vibrations"
+    },
+    {
+     "term": "pheromone",
+     "definition": "chemical message sent by another individual"
+    },
+    {
+     "term": "proprioception",
+     "definition": "perception of body position"
+    },
+    {
+     "term": "Ruffini corpuscle",
+     "definition": "touch receptor that detects stretch"
+    },
+    {
+     "term": "taste bud",
+     "definition": "grouping of taste receptor cells with hair-like extensions that protrude into the central pore of the taste bud"
+    },
+    {
+     "term": "thermoception",
+     "definition": "temperature perception"
+    },
+    {
+     "term": "umami",
+     "definition": "taste for monosodium glutamate"
+    },
+    {
+     "term": "vestibular sense",
+     "definition": "contributes to our ability to maintain balance and body posture"
+    },
+    {
+     "term": "closure",
+     "definition": "organizing our perceptions into complete objects rather than as a series of parts"
+    },
+    {
+     "term": "figure-ground relationship",
+     "definition": "segmenting our visual world into figure and ground"
+    },
+    {
+     "term": "Gestalt psychology",
+     "definition": "field of psychology based on the idea that the whole is different from the sum of its parts"
+    },
+    {
+     "term": "good continuation",
+     "definition": "(also, continuity) we are more likely to perceive continuous, smooth flowing lines rather than jagged, broken lines"
+    },
+    {
+     "term": "pattern perception",
+     "definition": "ability to discriminate among different figures and shapes"
+    },
+    {
+     "term": "perceptual hypothesis",
+     "definition": "educated guess used to interpret sensory information"
+    },
+    {
+     "term": "principle of closure",
+     "definition": "organize perceptions into complete objects rather than as a series of parts"
+    },
+    {
+     "term": "proximity",
+     "definition": "things that are close to one another tend to be grouped together"
+    },
+    {
+     "term": "similarity",
+     "definition": "things that are alike tend to be grouped together"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Learning",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "associative learning",
+     "definition": "form of learning that involves connecting certain stimuli or events that occur together in the environment (classical and operant conditioning)"
+    },
+    {
+     "term": "instinct",
+     "definition": "unlearned knowledge, involving complex patterns of behavior; instincts are thought to be more prevalent in lower animals than in humans"
+    },
+    {
+     "term": "learning",
+     "definition": "change in behavior or knowledge that is the result of experience"
+    },
+    {
+     "term": "radical behaviorism",
+     "definition": "staunch form of behaviorism developed by B. F. Skinner that suggested that even complex higher mental functions like human language are nothing more than stimulus-outcome associations"
+    },
+    {
+     "term": "reflex",
+     "definition": "unlearned, automatic response by an organism to a stimulus in the environment"
+    },
+    {
+     "term": "acquisition",
+     "definition": "period of initial learning in classical conditioning in which a human or an animal begins to connect a neutral stimulus and an unconditioned stimulus so that the neutral stimulus will begin to elicit the conditioned response"
+    },
+    {
+     "term": "classical conditioning",
+     "definition": "learning in which the stimulus or experience occurs before the behavior and then gets paired or associated with the behavior"
+    },
+    {
+     "term": "conditioned response (CR)",
+     "definition": "response caused by the conditioned stimulus"
+    },
+    {
+     "term": "conditioned stimulus (CS)",
+     "definition": "stimulus that elicits a response due to its being paired with an unconditioned stimulus"
+    },
+    {
+     "term": "extinction",
+     "definition": "decrease in the conditioned response when the unconditioned stimulus is no longer paired with the conditioned stimulus"
+    },
+    {
+     "term": "higher-order conditioning",
+     "definition": "(also, second-order conditioning) using a conditioned stimulus to condition a neutral stimulus"
+    },
+    {
+     "term": "neutral stimulus (NS)",
+     "definition": "stimulus that does not initially elicit a response"
+    },
+    {
+     "term": "spontaneous recovery",
+     "definition": "return of a previously extinguished conditioned response"
+    },
+    {
+     "term": "stimulus discrimination",
+     "definition": "ability to respond differently to similar stimuli"
+    },
+    {
+     "term": "stimulus generalization",
+     "definition": "demonstrating the conditioned response to stimuli that are similar to the conditioned stimulus"
+    },
+    {
+     "term": "unconditioned response (UCR)",
+     "definition": "natural (unlearned) behavior to a given stimulus"
+    },
+    {
+     "term": "unconditioned stimulus (UCS)",
+     "definition": "stimulus that elicits a reflexive response"
+    },
+    {
+     "term": "cognitive map",
+     "definition": "mental picture of the layout of the environment"
+    },
+    {
+     "term": "continuous reinforcement",
+     "definition": "rewarding a behavior every time it occurs"
+    },
+    {
+     "term": "fixed interval reinforcement schedule",
+     "definition": "behavior is rewarded after a set amount of time"
+    },
+    {
+     "term": "fixed ratio reinforcement schedule",
+     "definition": "set number of responses must occur before a behavior is rewarded"
+    },
+    {
+     "term": "latent learning",
+     "definition": "learning that occurs, but it may not be evident until there is a reason to demonstrate it"
+    },
+    {
+     "term": "law of effect",
+     "definition": "behavior that is followed by consequences satisfying to the organism will be repeated and behaviors that are followed by unpleasant consequences will be discouraged"
+    },
+    {
+     "term": "negative punishment",
+     "definition": "taking away a pleasant stimulus to decrease or stop a behavior"
+    },
+    {
+     "term": "negative reinforcement",
+     "definition": "taking away an undesirable stimulus to increase a behavior"
+    },
+    {
+     "term": "operant conditioning",
+     "definition": "form of learning in which the stimulus/experience happens after the behavior is demonstrated"
+    },
+    {
+     "term": "partial reinforcement",
+     "definition": "rewarding behavior only some of the time"
+    },
+    {
+     "term": "positive punishment",
+     "definition": "adding an undesirable stimulus to stop or decrease a behavior"
+    },
+    {
+     "term": "positive reinforcement",
+     "definition": "adding a desirable stimulus to increase a behavior"
+    },
+    {
+     "term": "primary reinforcer",
+     "definition": "has innate reinforcing qualities (e.g., food, water, shelter, sex)"
+    },
+    {
+     "term": "punishment",
+     "definition": "implementation of a consequence in order to decrease a behavior"
+    },
+    {
+     "term": "reinforcement",
+     "definition": "implementation of a consequence in order to increase a behavior"
+    },
+    {
+     "term": "secondary reinforcer",
+     "definition": "has no inherent value unto itself and only has reinforcing qualities when linked with something else (e.g., money, gold stars, poker chips)"
+    },
+    {
+     "term": "shaping",
+     "definition": "rewarding successive approximations toward a target behavior"
+    },
+    {
+     "term": "variable interval reinforcement schedule",
+     "definition": "behavior is rewarded after unpredictable amounts of time have passed"
+    },
+    {
+     "term": "variable ratio reinforcement schedule",
+     "definition": "number of responses differ before a behavior is rewarded"
+    },
+    {
+     "term": "model",
+     "definition": "person who performs a behavior that serves as an example (in observational learning)"
+    },
+    {
+     "term": "observational learning",
+     "definition": "type of learning that occurs by watching others"
+    },
+    {
+     "term": "vicarious punishment",
+     "definition": "process where the observer sees the model punished, making the observer less likely to imitate the model’s behavior"
+    },
+    {
+     "term": "vicarious reinforcement",
+     "definition": "process where the observer sees the model rewarded, making the observer more likely to imitate the model’s behavior"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Thinking and Intelligence",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "artificial concept",
+     "definition": "concept that is defined by a very specific set of characteristics"
+    },
+    {
+     "term": "cognition",
+     "definition": "thinking, including perception, learning, problem solving, judgment, and memory"
+    },
+    {
+     "term": "cognitive psychology",
+     "definition": "field of psychology dedicated to studying every aspect of how people think"
+    },
+    {
+     "term": "concept",
+     "definition": "category or grouping of linguistic information, objects, ideas, or life experiences"
+    },
+    {
+     "term": "cognitive script",
+     "definition": "set of behaviors that are performed the same way each time; also referred to as an event schema"
+    },
+    {
+     "term": "event schema",
+     "definition": "set of behaviors that are performed the same way each time; also referred to as a cognitive script"
+    },
+    {
+     "term": "natural concept",
+     "definition": "mental groupings that are created “naturally” through your experiences"
+    },
+    {
+     "term": "prototype",
+     "definition": "best representation of a concept"
+    },
+    {
+     "term": "role schema",
+     "definition": "set of expectations that define the behaviors of a person occupying a particular role"
+    },
+    {
+     "term": "schema",
+     "definition": "(plural = schemata) mental construct consisting of a cluster or collection of related concepts"
+    },
+    {
+     "term": "grammar",
+     "definition": "set of rules that are used to convey meaning through the use of a lexicon"
+    },
+    {
+     "term": "language",
+     "definition": "communication system that involves using words to transmit information from one individual to another"
+    },
+    {
+     "term": "lexicon",
+     "definition": "the words of a given language"
+    },
+    {
+     "term": "morpheme",
+     "definition": "smallest unit of language that conveys some type of meaning"
+    },
+    {
+     "term": "overgeneralization",
+     "definition": "extension of a rule that exists in a given language to an exception to the rule"
+    },
+    {
+     "term": "phoneme",
+     "definition": "basic sound unit of a given language"
+    },
+    {
+     "term": "semantics",
+     "definition": "process by which we derive meaning from morphemes and words"
+    },
+    {
+     "term": "syntax",
+     "definition": "manner by which words are organized into sentences"
+    },
+    {
+     "term": "algorithm",
+     "definition": "problem-solving strategy characterized by a specific set of instructions"
+    },
+    {
+     "term": "anchoring bias",
+     "definition": "faulty heuristic in which you fixate on a single aspect of a problem to find a solution"
+    },
+    {
+     "term": "availability heuristic",
+     "definition": "faulty heuristic in which you make a decision based on information readily available to you"
+    },
+    {
+     "term": "confirmation bias",
+     "definition": "faulty heuristic in which you focus on information that confirms your beliefs"
+    },
+    {
+     "term": "functional fixedness",
+     "definition": "inability to see an object as useful for any other use other than the one for which it was intended"
+    },
+    {
+     "term": "heuristic",
+     "definition": "mental shortcut that saves time when solving a problem"
+    },
+    {
+     "term": "hindsight bias",
+     "definition": "belief that the event just experienced was predictable, even though it really wasn’t"
+    },
+    {
+     "term": "mental set",
+     "definition": "continually using an old solution to a problem without results"
+    },
+    {
+     "term": "problem-solving strategy",
+     "definition": "method for solving problems"
+    },
+    {
+     "term": "representative bias",
+     "definition": "faulty heuristic in which you stereotype someone or something without a valid basis for your judgment"
+    },
+    {
+     "term": "trial and error",
+     "definition": "problem-solving strategy in which multiple solutions are attempted until the correct one is found"
+    },
+    {
+     "term": "working backwards",
+     "definition": "heuristic in which you begin to solve a problem by focusing on the end result"
+    },
+    {
+     "term": "analytical intelligence",
+     "definition": "aligned with academic problem solving and computations"
+    },
+    {
+     "term": "convergent thinking",
+     "definition": "providing correct or established answers to problems"
+    },
+    {
+     "term": "creative intelligence",
+     "definition": "ability to produce new products, ideas, or inventing a new, novel solution to a problem"
+    },
+    {
+     "term": "creativity",
+     "definition": "ability to generate, create, or discover new ideas, solutions, and possibilities"
+    },
+    {
+     "term": "crystallized intelligence",
+     "definition": "characterized by acquired knowledge and the ability to retrieve it"
+    },
+    {
+     "term": "cultural intelligence",
+     "definition": "ability with which people can understand and relate to those in another culture"
+    },
+    {
+     "term": "dyscalculia",
+     "definition": "learning disability that causes difficulty in learning or comprehending mathematics"
+    },
+    {
+     "term": "divergent thinking",
+     "definition": "ability to think “outside the box” to arrive at novel solutions to a problem"
+    },
+    {
+     "term": "emotional intelligence",
+     "definition": "ability to understand emotions and motivations in yourself and others"
+    },
+    {
+     "term": "fluid intelligence",
+     "definition": "ability to see complex relationships and solve problems"
+    },
+    {
+     "term": "Multiple Intelligences Theory",
+     "definition": "Gardner’s theory that each person possesses at least eight types of intelligence"
+    },
+    {
+     "term": "practical intelligence",
+     "definition": "aka “street smarts”"
+    },
+    {
+     "term": "triarchic theory of intelligence",
+     "definition": "Sternberg’s theory of intelligence; three facets of intelligence: practical, creative, and analytical"
+    },
+    {
+     "term": "Flynn effect",
+     "definition": "observation that each generation has a significantly higher IQ than the previous generation"
+    },
+    {
+     "term": "intelligence quotient",
+     "definition": "(also, IQ) score on a test designed to measure intelligence"
+    },
+    {
+     "term": "norming",
+     "definition": "administering a test to a large population so data can be collected to reference the normal scores for a population and its groups"
+    },
+    {
+     "term": "representative sample",
+     "definition": "subset of the population that accurately represents the general population"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "measure of variability that describes the difference between a set of scores and their mean"
+    },
+    {
+     "term": "standardization",
+     "definition": "method of testing in which administration, scoring, and interpretation of results are consistent"
+    },
+    {
+     "term": "dysgraphia",
+     "definition": "learning disability that causes extreme difficulty in writing legibly"
+    },
+    {
+     "term": "dyslexia",
+     "definition": "common learning disability in which letters are not processed properly by the brain"
+    },
+    {
+     "term": "range of reaction",
+     "definition": "each person’s response to the environment is unique based on their genetic make-up"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Memory",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acoustic encoding",
+     "definition": "input of sounds, words, and music"
+    },
+    {
+     "term": "Atkinson-Shiffrin model",
+     "definition": "memory model that states we process information through three systems: sensory memory, short-term memory, and long-term memory"
+    },
+    {
+     "term": "automatic processing",
+     "definition": "encoding of informational details like time, space, frequency, and the meaning of words"
+    },
+    {
+     "term": "declarative memory",
+     "definition": "type of long-term memory of facts and events we personally experience"
+    },
+    {
+     "term": "effortful processing",
+     "definition": "encoding of information that takes effort and attention"
+    },
+    {
+     "term": "encoding",
+     "definition": "input of information into the memory system"
+    },
+    {
+     "term": "episodic memory",
+     "definition": "type of declarative memory that contains information about events we have personally experienced, also known as autobiographical memory"
+    },
+    {
+     "term": "explicit memory",
+     "definition": "memories we consciously try to remember and recall"
+    },
+    {
+     "term": "implicit memory",
+     "definition": "memories that are not part of our consciousness"
+    },
+    {
+     "term": "long-term memory (LTM)",
+     "definition": "continuous storage of information"
+    },
+    {
+     "term": "memory",
+     "definition": "set of processes used to encode, store, and retrieve information over different periods of time"
+    },
+    {
+     "term": "procedural memory",
+     "definition": "type of long-term memory for making skilled actions, such as how to brush your teeth, how to drive a car, and how to swim"
+    },
+    {
+     "term": "recall",
+     "definition": "accessing information without cues"
+    },
+    {
+     "term": "recognition",
+     "definition": "identifying previously learned information after encountering it again, usually in response to a cue"
+    },
+    {
+     "term": "rehearsal",
+     "definition": "repetition of information to be remembered"
+    },
+    {
+     "term": "relearning",
+     "definition": "learning information that was previously learned"
+    },
+    {
+     "term": "retrieval",
+     "definition": "act of getting information out of long-term memory storage and back into conscious awareness"
+    },
+    {
+     "term": "self-reference effect",
+     "definition": "tendency for an individual to have better memory for information that relates to oneself in comparison to material that has less personal relevance"
+    },
+    {
+     "term": "semantic encoding",
+     "definition": "input of words and their meaning"
+    },
+    {
+     "term": "semantic memory",
+     "definition": "type of declarative memory about words, concepts, and language-based knowledge and facts"
+    },
+    {
+     "term": "sensory memory",
+     "definition": "storage of brief sensory events, such as sights, sounds, and tastes"
+    },
+    {
+     "term": "short-term memory (STM)",
+     "definition": "holds about seven bits of information before it is forgotten or stored, as well as information that has been retrieved and is being used"
+    },
+    {
+     "term": "storage",
+     "definition": "creation of a permanent record of information"
+    },
+    {
+     "term": "visual encoding",
+     "definition": "input of images"
+    },
+    {
+     "term": "arousal theory",
+     "definition": "strong emotions trigger the formation of strong memories and weaker emotional experiences form weaker memories"
+    },
+    {
+     "term": "engram",
+     "definition": "physical trace of memory"
+    },
+    {
+     "term": "equipotentiality hypothesis",
+     "definition": "some parts of the brain can take over for damaged parts in forming and storing memories"
+    },
+    {
+     "term": "flashbulb memory",
+     "definition": "exceptionally clear recollection of an important event"
+    },
+    {
+     "term": "absentmindedness",
+     "definition": "lapses in memory that are caused by breaks in attention or our focus being somewhere else"
+    },
+    {
+     "term": "amnesia",
+     "definition": "loss of long-term memory that occurs as the result of disease, physical trauma, or psychological trauma"
+    },
+    {
+     "term": "anterograde amnesia",
+     "definition": "loss of memory for events that occur after the brain trauma"
+    },
+    {
+     "term": "bias",
+     "definition": "how feelings and view of the world distort memory of past events"
+    },
+    {
+     "term": "blocking",
+     "definition": "memory error in which you cannot access stored information"
+    },
+    {
+     "term": "construction",
+     "definition": "formulation of new memories"
+    },
+    {
+     "term": "false memory syndrome",
+     "definition": "recall of false autobiographical memories"
+    },
+    {
+     "term": "forgetting",
+     "definition": "loss of information from long-term memory"
+    },
+    {
+     "term": "misattribution",
+     "definition": "memory error in which you confuse the source of your information"
+    },
+    {
+     "term": "misinformation effect paradigm",
+     "definition": "after exposure to additional and possibly inaccurate information, a person may misremember the original event"
+    },
+    {
+     "term": "persistence",
+     "definition": "failure of the memory system that involves the involuntary recall of unwanted memories, particularly unpleasant ones"
+    },
+    {
+     "term": "proactive interference",
+     "definition": "old information hinders the recall of newly learned information"
+    },
+    {
+     "term": "reconstruction",
+     "definition": "process of bringing up old memories that might be distorted by new information"
+    },
+    {
+     "term": "retroactive interference",
+     "definition": "information learned more recently hinders the recall of older information"
+    },
+    {
+     "term": "retrograde amnesia",
+     "definition": "loss of memory for events that occurred prior to brain trauma"
+    },
+    {
+     "term": "suggestibility",
+     "definition": "effects of misinformation from external sources that leads to the creation of false memories"
+    },
+    {
+     "term": "transience",
+     "definition": "memory error in which unused memories fade with the passage of time"
+    },
+    {
+     "term": "chunking",
+     "definition": "organizing information into manageable bits or chunks"
+    },
+    {
+     "term": "elaborative rehearsal",
+     "definition": "thinking about the meaning of new information and its relation to knowledge already stored in your memory"
+    },
+    {
+     "term": "levels of processing",
+     "definition": "information that is thought of more deeply becomes more meaningful and thus better committed to memory"
+    },
+    {
+     "term": "memory-enhancing strategy",
+     "definition": "technique to help make sure information goes from short-term memory to long-term memory"
+    },
+    {
+     "term": "mnemonic device",
+     "definition": "memory aids that help organize information for encoding"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Lifespan Development",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cognitive development",
+     "definition": "domain of lifespan development that examines learning, attention, memory, language, thinking, reasoning, and creativity"
+    },
+    {
+     "term": "continuous development",
+     "definition": "view that development is a cumulative process: gradually improving on existing skills"
+    },
+    {
+     "term": "developmental milestone",
+     "definition": "approximate ages at which children reach specific normative events"
+    },
+    {
+     "term": "discontinuous development",
+     "definition": "view that development takes place in unique stages, which happen at specific times or ages"
+    },
+    {
+     "term": "nature",
+     "definition": "genes and biology"
+    },
+    {
+     "term": "normative approach",
+     "definition": "study of development using norms, or average ages, when most children reach specific developmental milestones"
+    },
+    {
+     "term": "nurture",
+     "definition": "environment and culture"
+    },
+    {
+     "term": "physical development",
+     "definition": "domain of lifespan development that examines growth and changes in the body and brain, the senses, motor skills, and health and wellness"
+    },
+    {
+     "term": "psychosocial development",
+     "definition": "domain of lifespan development that examines emotions, personality, and social relationships"
+    },
+    {
+     "term": "assimilation",
+     "definition": "adjustment of a schema by adding information similar to what is already known"
+    },
+    {
+     "term": "accommodation",
+     "definition": "adjustment of a schema by changing a scheme to accommodate new information different from what was already known"
+    },
+    {
+     "term": "concrete operational stage",
+     "definition": "third stage in Piaget’s theory of cognitive development; from about 7 to 11 years old, children can think logically about real (concrete) events"
+    },
+    {
+     "term": "conservation",
+     "definition": "idea that even if you change the appearance of something, it is still equal in size, volume, or number as long as nothing is added or removed"
+    },
+    {
+     "term": "egocentrism",
+     "definition": "preoperational child’s difficulty in taking the perspective of others"
+    },
+    {
+     "term": "formal operational stage",
+     "definition": "final stage in Piaget’s theory of cognitive development; from age 11 and up, children are able to deal with abstract ideas and hypothetical situations"
+    },
+    {
+     "term": "object permanence",
+     "definition": "idea that even if something is out of sight, it still exists"
+    },
+    {
+     "term": "preoperational stage",
+     "definition": "second stage in Piaget’s theory of cognitive development; from ages 2 to 7, children learn to use symbols and language but do not understand mental operations and often think illogically"
+    },
+    {
+     "term": "psychosexual development",
+     "definition": "process proposed by Freud in which pleasure-seeking urges focus on different erogenous zones of the body as humans move through five stages of life"
+    },
+    {
+     "term": "psychosocial development",
+     "definition": "process proposed by Erikson in which social tasks are mastered as humans move through eight stages of life from infancy to adulthood"
+    },
+    {
+     "term": "reversibility",
+     "definition": "principle that objects can be changed, but then returned back to their original form or condition"
+    },
+    {
+     "term": "schema",
+     "definition": "(plural = schemata) concept (mental model) that is used to help us categorize and interpret information"
+    },
+    {
+     "term": "sensorimotor stage",
+     "definition": "first stage in Piaget’s theory of cognitive development; from birth through age 2, a child learns about the world through senses and motor behavior"
+    },
+    {
+     "term": "stage of moral reasoning",
+     "definition": "process proposed by Kohlberg; humans move through three stages of moral development"
+    },
+    {
+     "term": "adolescence",
+     "definition": "period of development that begins at puberty and ends at early adulthood"
+    },
+    {
+     "term": "adrenarche",
+     "definition": "maturing of the adrenal glands"
+    },
+    {
+     "term": "attachment",
+     "definition": "long-standing connection or bond with others"
+    },
+    {
+     "term": "authoritarian parenting style",
+     "definition": "parents place a high value on conformity and obedience, are often rigid, and express little warmth to the child"
+    },
+    {
+     "term": "authoritative parenting style",
+     "definition": "parents give children reasonable demands and consistent limits, express warmth and affection, and listen to the child’s point of view"
+    },
+    {
+     "term": "avoidant attachment",
+     "definition": "characterized by child’s unresponsiveness to parent, does not use the parent as a secure base, and does not care if parent leaves"
+    },
+    {
+     "term": "cognitive empathy",
+     "definition": "ability to take the perspective of others and to feel concern for others"
+    },
+    {
+     "term": "conception",
+     "definition": "when a sperm fertilizes an egg and forms a zygote"
+    },
+    {
+     "term": "critical (sensitive) period",
+     "definition": "time during fetal growth when specific parts or organs develop"
+    },
+    {
+     "term": "disorganized attachment",
+     "definition": "characterized by the child’s odd behavior when faced with the parent; type of attachment seen most often with kids that are abused"
+    },
+    {
+     "term": "embryo",
+     "definition": "multi-cellular organism in its early stages of development"
+    },
+    {
+     "term": "emerging adulthood",
+     "definition": "newly defined period of lifespan development from 18 years old to the mid-20s; young people are taking longer to complete college, get a job, get married, and start a family"
+    },
+    {
+     "term": "fine motor skills",
+     "definition": "use of muscles in fingers, toes, and eyes to coordinate small actions"
+    },
+    {
+     "term": "gonadarche",
+     "definition": "maturing of the sex glands"
+    },
+    {
+     "term": "gross motor skills",
+     "definition": "use of large muscle groups to control arms and legs for large body movements"
+    },
+    {
+     "term": "menarche",
+     "definition": "beginning of menstrual period; around 12–13 years old"
+    },
+    {
+     "term": "mitosis",
+     "definition": "process of cell division"
+    },
+    {
+     "term": "motor skills",
+     "definition": "ability to move our body and manipulate objects"
+    },
+    {
+     "term": "newborn reflexes",
+     "definition": "inborn automatic response to a particular form of stimulation that all healthy babies are born with"
+    },
+    {
+     "term": "permissive parenting style",
+     "definition": "parents make few demands and rarely use punishment"
+    },
+    {
+     "term": "placenta",
+     "definition": "structure connected to the uterus that provides nourishment and oxygen to the developing baby"
+    },
+    {
+     "term": "prenatal care",
+     "definition": "medical care during pregnancy that monitors the health of both the mother and the fetus"
+    },
+    {
+     "term": "primary sexual characteristics",
+     "definition": "organs specifically needed for reproduction"
+    },
+    {
+     "term": "resistant attachment",
+     "definition": "characterized by the child’s tendency to show clingy behavior and rejection of the parent when they attempt to interact with the child"
+    },
+    {
+     "term": "secondary sexual characteristics",
+     "definition": "physical signs of sexual maturation that do not directly involve sex organs"
+    },
+    {
+     "term": "secure attachment",
+     "definition": "characterized by the child using the parent as a secure base from which to explore"
+    },
+    {
+     "term": "secure base",
+     "definition": "parental presence that gives the infant/toddler a sense of safety as they explore their surroundings"
+    },
+    {
+     "term": "socioemotional selectivity theory",
+     "definition": "social support/friendships dwindle in number, but remain as close, if not more close than in earlier years"
+    },
+    {
+     "term": "spermarche",
+     "definition": "first male ejaculation"
+    },
+    {
+     "term": "temperament",
+     "definition": "innate traits that influence how one thinks, behaves, and reacts with the environment"
+    },
+    {
+     "term": "teratogen",
+     "definition": "biological, chemical, or physical environmental agent that causes damage to the developing embryo or fetus"
+    },
+    {
+     "term": "uninvolved parenting style",
+     "definition": "parents are indifferent, uninvolved, and sometimes referred to as neglectful; they don’t respond to the child’s needs and make relatively few demands"
+    },
+    {
+     "term": "zygote",
+     "definition": "structure created when a sperm and egg merge at conception; begins as a single cell and rapidly divides to form the embryo and placenta"
+    },
+    {
+     "term": "hospice",
+     "definition": "service that provides a death with dignity; pain management in a humane and comfortable environment; usually outside of a hospital setting"
+    },
+    {
+     "term": "advance directive",
+     "definition": "a written legal document that details specific interventions a person wants (see living will)"
+    },
+    {
+     "term": "do not resuscitate (DNR)",
+     "definition": "a legal document stating that if a person stops breathing or their heart stops, medical personnel such as doctors and nurses are not to take steps to revive or resuscitate the patient"
+    },
+    {
+     "term": "health care proxy",
+     "definition": "a legal document that appoints a specific person to make medical decisions for a patient if they are unable to speak for themselves"
+    },
+    {
+     "term": "living will",
+     "definition": "a written legal document that details specific interventions a person wants; may include health care proxy"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Emotion and Motivation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "drive theory",
+     "definition": "deviations from homeostasis create physiological needs that result in psychological drive states that direct behavior to meet the need and ultimately bring the system back to homeostasis"
+    },
+    {
+     "term": "extrinsic motivation",
+     "definition": "motivation that arises from external factors or rewards"
+    },
+    {
+     "term": "habit",
+     "definition": "pattern of behavior in which we regularly engage"
+    },
+    {
+     "term": "hierarchy of needs",
+     "definition": "spectrum of needs ranging from basic biological needs to social needs to self-actualization"
+    },
+    {
+     "term": "instinct",
+     "definition": "species-specific pattern of behavior that is unlearned"
+    },
+    {
+     "term": "intrinsic motivation",
+     "definition": "motivation based on internal feelings rather than external rewards"
+    },
+    {
+     "term": "motivation",
+     "definition": "wants or needs that direct behavior toward some goal"
+    },
+    {
+     "term": "self-efficacy",
+     "definition": "individual’s belief in their own capabilities or capacities to complete a task"
+    },
+    {
+     "term": "Yerkes-Dodson law",
+     "definition": "simple tasks are performed best when arousal levels are relatively high, while complex tasks are best performed when arousal is lower"
+    },
+    {
+     "term": "anorexia nervosa",
+     "definition": "eating disorder characterized by an individual maintaining body weight that is well below average through starvation and/or excessive exercise"
+    },
+    {
+     "term": "bariatric surgery",
+     "definition": "type of surgery that modifies the gastrointestinal system to reduce the amount of food that can be eaten and/or limiting how much of the digested food can be absorbed"
+    },
+    {
+     "term": "binge eating disorder",
+     "definition": "type of eating disorder characterized by binge eating and associated distress"
+    },
+    {
+     "term": "bulimia nervosa",
+     "definition": "type of eating disorder characterized by binge eating followed by purging"
+    },
+    {
+     "term": "distorted body image",
+     "definition": "individuals view themselves as overweight even though they are not"
+    },
+    {
+     "term": "leptin",
+     "definition": "satiety hormone"
+    },
+    {
+     "term": "metabolic rate",
+     "definition": "amount of energy that is expended in a given period of time"
+    },
+    {
+     "term": "severe obesity",
+     "definition": "adult with a BMI over 40"
+    },
+    {
+     "term": "obese",
+     "definition": "adult with a BMI of 30 or higher"
+    },
+    {
+     "term": "overweight",
+     "definition": "adult with a BMI between 25 and 29.9"
+    },
+    {
+     "term": "satiation",
+     "definition": "fullness; satisfaction"
+    },
+    {
+     "term": "set point theory",
+     "definition": "assertion that each individual has an ideal body weight, or set point, that is resistant to change"
+    },
+    {
+     "term": "bisexual",
+     "definition": "emotional, romantic, and/or erotic attraction to those of the same gender or to those of another gender"
+    },
+    {
+     "term": "excitement",
+     "definition": "phase of the sexual response cycle that involves sexual arousal"
+    },
+    {
+     "term": "gender dysphoria",
+     "definition": "diagnostic category in DSM-5 for individuals who experience enduring distress as a result of their gender identity not aligning with their sex assigned at birth"
+    },
+    {
+     "term": "gender identity",
+     "definition": "individual’s sense of being male, female, neither of these, both of these, or another gender"
+    },
+    {
+     "term": "heterosexual",
+     "definition": "emotional, romantic, and/or erotic attractions to opposite-sex individuals"
+    },
+    {
+     "term": "orgasm",
+     "definition": "peak phase of the sexual response cycle associated with rhythmic muscle contractions (and ejaculation)"
+    },
+    {
+     "term": "plateau",
+     "definition": "phase of the sexual response cycle that falls between excitement and orgasm"
+    },
+    {
+     "term": "refractory period",
+     "definition": "time immediately following an orgasm during which an individual is incapable of experiencing another orgasm"
+    },
+    {
+     "term": "resolution",
+     "definition": "phase of the sexual response cycle following orgasm during which the body returns to its unaroused state"
+    },
+    {
+     "term": "sexual orientation",
+     "definition": "emotional, romantic, and/or erotic attraction to other people or no people"
+    },
+    {
+     "term": "sexual response cycle",
+     "definition": "divided into 4 phases including excitement, plateau, orgasm, and resolution"
+    },
+    {
+     "term": "transgender hormone therapy",
+     "definition": "use of hormones to make one’s body look more like a different sex or gender"
+    },
+    {
+     "term": "basolateral complex",
+     "definition": "part of the brain with dense connections with a variety of sensory areas of the brain; it is critical for classical conditioning and attaching emotional value to memory"
+    },
+    {
+     "term": "body language",
+     "definition": "emotional expression through body position or movement"
+    },
+    {
+     "term": "Cannon-Bard theory of emotion",
+     "definition": "physiological arousal and emotional experience occur at the same time"
+    },
+    {
+     "term": "central nucleus",
+     "definition": "part of the brain involved in attention and has connections with the hypothalamus and various brainstem areas to regulate the autonomic nervous and endocrine systems’ activity"
+    },
+    {
+     "term": "cognitive-mediational theory",
+     "definition": "our emotions are determined by our appraisal of the stimulus"
+    },
+    {
+     "term": "components of emotion",
+     "definition": "physiological arousal, psychological appraisal, and subjective experience"
+    },
+    {
+     "term": "cultural display rule",
+     "definition": "one of the culturally specific standards that govern the types and frequencies of emotions that are acceptable"
+    },
+    {
+     "term": "emotion",
+     "definition": "subjective state of being often described as feelings"
+    },
+    {
+     "term": "facial feedback hypothesis",
+     "definition": "facial expressions are capable of influencing our emotions"
+    },
+    {
+     "term": "James-Lange theory of emotion",
+     "definition": "emotions arise from physiological arousal"
+    },
+    {
+     "term": "polygraph",
+     "definition": "lie detector test that measures physiological arousal of individuals as they answer a series of questions"
+    },
+    {
+     "term": "Schachter-Singer two-factor theory of emotion",
+     "definition": "emotions consist of two factors: physiological and cognitive"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Personality",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "personality",
+     "definition": "long-standing traits and patterns that propel individuals to consistently think, feel, and behave in specific ways"
+    },
+    {
+     "term": "anal stage",
+     "definition": "psychosexual stage in which children experience pleasure in their bowel and bladder movements"
+    },
+    {
+     "term": "conscious",
+     "definition": "mental activity (thoughts, feelings, and memories) that we can access at any time"
+    },
+    {
+     "term": "defense mechanism",
+     "definition": "unconscious protective behaviors designed to reduce ego anxiety"
+    },
+    {
+     "term": "displacement",
+     "definition": "ego defense mechanism in which a person transfers inappropriate urges or behaviors toward a more acceptable or less threatening target"
+    },
+    {
+     "term": "ego",
+     "definition": "aspect of personality that represents the self, or the part of one’s personality that is visible to others"
+    },
+    {
+     "term": "genital stage",
+     "definition": "psychosexual stage in which the focus is on mature sexual interests"
+    },
+    {
+     "term": "id",
+     "definition": "aspect of personality that consists of our most primitive drives or urges, including impulses for hunger, thirst, and sex"
+    },
+    {
+     "term": "latency period",
+     "definition": "psychosexual stage in which sexual feelings are dormant"
+    },
+    {
+     "term": "neurosis",
+     "definition": "tendency to experience negative emotions"
+    },
+    {
+     "term": "oral stage",
+     "definition": "psychosexual stage in which an infant’s pleasure is focused on the mouth"
+    },
+    {
+     "term": "phallic stage",
+     "definition": "psychosexual stage in which the focus is on the genitals"
+    },
+    {
+     "term": "projection",
+     "definition": "ego defense mechanism in which a person confronted with anxiety disguises their unacceptable urges or behaviors by attributing them to other people"
+    },
+    {
+     "term": "psychosexual stages of development",
+     "definition": "stages of child development in which a child’s pleasure-seeking urges are focused on specific areas of the body called erogenous zones"
+    },
+    {
+     "term": "rationalization",
+     "definition": "ego defense mechanism in which a person confronted with anxiety makes excuses to justify behavior"
+    },
+    {
+     "term": "reaction formation",
+     "definition": "ego defense mechanism in which a person confronted with anxiety swaps unacceptable urges or behaviors for their opposites"
+    },
+    {
+     "term": "regression",
+     "definition": "ego defense mechanism in which a person confronted with anxiety returns to a more immature behavioral state"
+    },
+    {
+     "term": "repression",
+     "definition": "ego defense mechanism in which anxiety-related thoughts and memories are kept in the unconscious"
+    },
+    {
+     "term": "sublimation",
+     "definition": "ego defense mechanism in which unacceptable urges are channeled into more appropriate activities"
+    },
+    {
+     "term": "superego",
+     "definition": "aspect of the personality that serves as one’s moral compass, or conscience"
+    },
+    {
+     "term": "unconscious",
+     "definition": "mental activity of which we are unaware and unable to access"
+    },
+    {
+     "term": "analytical psychology",
+     "definition": "Jung’s theory focusing on the balance of opposing forces within one’s personality and the significance of the collective unconscious"
+    },
+    {
+     "term": "archetype",
+     "definition": "pattern that exists in our collective unconscious across cultures and societies"
+    },
+    {
+     "term": "collective unconscious",
+     "definition": "common psychological tendencies that have been passed down from one generation to the next"
+    },
+    {
+     "term": "individual psychology",
+     "definition": "school of psychology proposed by Adler that focuses on our drive to compensate for feelings of inferiority"
+    },
+    {
+     "term": "inferiority complex",
+     "definition": "refers to a person’s feelings that they lack worth and don’t measure up to others’ or to society’s standards"
+    },
+    {
+     "term": "locus of control",
+     "definition": "beliefs about the power we have over our lives; an external locus of control is the belief that our outcomes are outside of our control; an internal locus of control is the belief that we control our own outcomes"
+    },
+    {
+     "term": "reciprocal determinism",
+     "definition": "belief that one’s environment can determine behavior, but at the same time, people can influence the environment with both their thoughts and behaviors"
+    },
+    {
+     "term": "self-efficacy",
+     "definition": "someone’s level of confidence in their own abilities"
+    },
+    {
+     "term": "social-cognitive theory",
+     "definition": "Bandura’s theory of personality that emphasizes both cognition and learning as sources of individual differences in personality"
+    },
+    {
+     "term": "congruence",
+     "definition": "state of being in which our thoughts about our real and ideal selves are very similar"
+    },
+    {
+     "term": "ideal self",
+     "definition": "person we would like to be"
+    },
+    {
+     "term": "incongruence",
+     "definition": "state of being in which there is a great discrepancy between our real and ideal selves"
+    },
+    {
+     "term": "real self",
+     "definition": "person who we actually are"
+    },
+    {
+     "term": "self-concept",
+     "definition": "our thoughts and feelings about ourselves"
+    },
+    {
+     "term": "heritability",
+     "definition": "proportion of difference among people that is attributed to genetics"
+    },
+    {
+     "term": "temperament",
+     "definition": "how a person reacts to the world, including their activity level, starting when they are very young"
+    },
+    {
+     "term": "Five Factor Model",
+     "definition": "theory that personality is composed of five factors, including openness, conscientiousness, extroversion, agreeableness, and neuroticism"
+    },
+    {
+     "term": "traits",
+     "definition": "characteristic ways of behaving"
+    },
+    {
+     "term": "culture",
+     "definition": "all of the beliefs, customs, art, and traditions of a particular society"
+    },
+    {
+     "term": "selective migration",
+     "definition": "concept that people choose to move to places that are compatible with their personalities and needs"
+    },
+    {
+     "term": "Contemporized-Themes Concerning Blacks Test (C-TCB)",
+     "definition": "projective test designed to be culturally relevant to African Americans, using images that relate to African-American culture"
+    },
+    {
+     "term": "Minnesota Multiphasic Personality Inventory (MMPI)",
+     "definition": "personality test composed of a series of true/false questions in order to establish a clinical profile of an individual"
+    },
+    {
+     "term": "Projective test",
+     "definition": "personality assessment in which a person responds to ambiguous stimuli, revealing hidden feelings, impulses, and desires"
+    },
+    {
+     "term": "Rorschach Inkblot Test",
+     "definition": "projective test that employs a series of symmetrical inkblot cards that are presented to a client by a psychologist in an effort to reveal the person’s unconscious desires, fears, and struggles"
+    },
+    {
+     "term": "Rotter Incomplete Sentence Blank (RISB)",
+     "definition": "projective test that is similar to a word association test in which a person completes sentences in order to reveal their unconscious desires, fears, and struggles"
+    },
+    {
+     "term": "TEMAS Multicultural Thematic Apperception Test",
+     "definition": "projective test designed to be culturally relevant to minority groups, especially Hispanic youths, using images and storytelling that relate to minority culture"
+    },
+    {
+     "term": "Thematic Apperception Test (TAT)",
+     "definition": "projective test in which people are presented with ambiguous images, and they then make up stories to go with the images in an effort to uncover their unconscious desires, fears, and struggles"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Social Psychology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "actor-observer bias",
+     "definition": "phenomenon of explaining other people’s behaviors are due to internal factors and our own behaviors are due to situational forces"
+    },
+    {
+     "term": "attribution",
+     "definition": "explanation for the behavior of other people"
+    },
+    {
+     "term": "collectivist culture",
+     "definition": "culture that focuses on communal relationships with others such as family, friends, and community"
+    },
+    {
+     "term": "dispositionism",
+     "definition": "describes a perspective common to personality psychologists, which asserts that our behavior is determined by internal factors, such as personality traits and temperament"
+    },
+    {
+     "term": "fundamental attribution error",
+     "definition": "tendency to overemphasize internal factors as attributions for behavior and underestimate the power of the situation"
+    },
+    {
+     "term": "individualistic culture",
+     "definition": "culture that focuses on individual achievement and autonomy"
+    },
+    {
+     "term": "internal factor",
+     "definition": "internal attribute of a person, such as personality traits or temperament"
+    },
+    {
+     "term": "just-world hypothesis",
+     "definition": "ideology common in the United States that people get the outcomes they deserve"
+    },
+    {
+     "term": "self-serving bias",
+     "definition": "tendency for individuals to take credit by making dispositional or internal attributions for positive outcomes and situational or external attributions for negative outcomes"
+    },
+    {
+     "term": "situationism",
+     "definition": "describes a perspective that behavior and actions are determined by the immediate environment and surroundings; a view promoted by social psychologists"
+    },
+    {
+     "term": "social psychology",
+     "definition": "field of psychology that examines how people impact or affect each other, with particular focus on the power of the situation"
+    },
+    {
+     "term": "script",
+     "definition": "person’s knowledge about the sequence of events in a specific setting"
+    },
+    {
+     "term": "social norm",
+     "definition": "group’s expectations regarding what is appropriate and acceptable for the thoughts and behavior of its members"
+    },
+    {
+     "term": "social role",
+     "definition": "socially defined pattern of behavior that is expected of a person in a given setting or group"
+    },
+    {
+     "term": "stanford prison experiment",
+     "definition": "Stanford University conducted an experiment in a mock prison that demonstrated the power of social roles, social norms, and scripts"
+    },
+    {
+     "term": "attitude",
+     "definition": "evaluations of or feelings toward a person, idea, or object that are typically positive or negative"
+    },
+    {
+     "term": "central route persuasion",
+     "definition": "logic-driven arguments using data and facts to convince people of an argument’s worthiness"
+    },
+    {
+     "term": "cognitive dissonance",
+     "definition": "psychological discomfort that arises from a conflict in a person’s behaviors, attitudes, or beliefs that runs counter to one’s positive self-perception"
+    },
+    {
+     "term": "foot-in-the-door technique",
+     "definition": "persuasion of one person by another person, encouraging a person to agree to a small favor, or to buy a small item, only to later request a larger favor or purchase of a larger item"
+    },
+    {
+     "term": "peripheral route persuasion",
+     "definition": "one person persuades another person; an indirect route that relies on association of peripheral cues (such as positive emotions and celebrity endorsement) to associate positivity with a message"
+    },
+    {
+     "term": "persuasion",
+     "definition": "process of changing our attitude toward something based on some form of communication"
+    },
+    {
+     "term": "Asch effect",
+     "definition": "group majority influences an individual’s judgment, even when that judgment is inaccurate"
+    },
+    {
+     "term": "confederate",
+     "definition": "person who works for a researcher and is aware of the experiment, but who acts as a participant; used to manipulate social situations as part of the research design"
+    },
+    {
+     "term": "conformity",
+     "definition": "when individuals change their behavior to go along with the group even if they do not agree with the group"
+    },
+    {
+     "term": "group polarization",
+     "definition": "strengthening of the original group attitude after discussing views within the group"
+    },
+    {
+     "term": "groupthink",
+     "definition": "group members modify their opinions to match what they believe is the group consensus"
+    },
+    {
+     "term": "informational social influence",
+     "definition": "conformity to a group norm prompted by the belief that the group is competent and has the correct information"
+    },
+    {
+     "term": "justification of effort",
+     "definition": "theory that people value goals and achievements more when they have put more effort into them"
+    },
+    {
+     "term": "normative social influence",
+     "definition": "conformity to a group norm to fit in, feel good, and be accepted by the group"
+    },
+    {
+     "term": "obedience",
+     "definition": "change of behavior to please an authority figure or to avoid aversive consequences"
+    },
+    {
+     "term": "social loafing",
+     "definition": "exertion of less effort by a person working in a group because individual performance cannot be evaluated separately from the group, thus causing performance decline on easy tasks"
+    },
+    {
+     "term": "ageism",
+     "definition": "prejudice and discrimination toward individuals based solely on their age"
+    },
+    {
+     "term": "confirmation bias",
+     "definition": "seeking out information that supports our stereotypes while ignoring information that is inconsistent with our stereotypes"
+    },
+    {
+     "term": "discrimination",
+     "definition": "negative actions toward individuals as a result of their membership in a particular group"
+    },
+    {
+     "term": "homophobia",
+     "definition": "prejudice and discrimination against individuals based solely on their sexual orientation"
+    },
+    {
+     "term": "in-group",
+     "definition": "group that we identify with or see ourselves as belonging to"
+    },
+    {
+     "term": "in-group bias",
+     "definition": "preference for our own group over other groups"
+    },
+    {
+     "term": "out-group",
+     "definition": "group that we don’t belong to—one that we view as fundamentally different from us"
+    },
+    {
+     "term": "prejudice",
+     "definition": "negative attitudes and feelings toward individuals based solely on their membership in a particular group"
+    },
+    {
+     "term": "racism",
+     "definition": "prejudice and discrimination toward individuals based solely on their race"
+    },
+    {
+     "term": "scapegoating",
+     "definition": "act of blaming an out-group when the in-group experiences frustration or is blocked from obtaining a goal"
+    },
+    {
+     "term": "self-fulfilling prophecy",
+     "definition": "treating stereotyped group members according to our biased expectations only to have this treatment influence the individual to act according to our stereotypic expectations, thus confirming our stereotypic beliefs"
+    },
+    {
+     "term": "sexism",
+     "definition": "prejudice and discrimination toward individuals based on their sex"
+    },
+    {
+     "term": "stereotype",
+     "definition": "specific beliefs or assumptions about individuals based solely on their membership in a group, regardless of their individual characteristics"
+    },
+    {
+     "term": "aggression",
+     "definition": "seeking to cause harm or pain to another person"
+    },
+    {
+     "term": "bullying",
+     "definition": "a person, often an adolescent, being treated negatively repeatedly and over time"
+    },
+    {
+     "term": "bystander effect",
+     "definition": "situation in which a witness or bystander does not volunteer to help a victim or person in distress"
+    },
+    {
+     "term": "cyberbullying",
+     "definition": "repeated behavior that is intended to cause psychological or emotional harm to another person and that takes place online"
+    },
+    {
+     "term": "diffusion of responsibility",
+     "definition": "tendency for no one in a group to help because the responsibility to help is spread throughout the group"
+    },
+    {
+     "term": "hostile aggression",
+     "definition": "aggression motivated by feelings of anger with intent to cause pain"
+    },
+    {
+     "term": "instrumental aggression",
+     "definition": "aggression motivated by achieving a goal and does not necessarily involve intent to cause pain"
+    },
+    {
+     "term": "altruism",
+     "definition": "humans’ desire to help others even if the costs outweigh the benefits of helping"
+    },
+    {
+     "term": "companionate love",
+     "definition": "type of love consisting of intimacy and commitment, but not passion; associated with close friendships and family relationships"
+    },
+    {
+     "term": "consummate love",
+     "definition": "type of love occurring when intimacy, passion, and commitment are all present"
+    },
+    {
+     "term": "empathy",
+     "definition": "capacity to understand another person’s perspective—to feel what they feel"
+    },
+    {
+     "term": "homophily",
+     "definition": "tendency for people to form social networks, including friendships, marriage, business relationships, and many other types of relationships, with others who are similar"
+    },
+    {
+     "term": "prosocial behavior",
+     "definition": "voluntary behavior with the intent to help other people"
+    },
+    {
+     "term": "reciprocity",
+     "definition": "give and take in relationships"
+    },
+    {
+     "term": "romantic love",
+     "definition": "type of love consisting of intimacy and passion, but no commitment"
+    },
+    {
+     "term": "self-disclosure",
+     "definition": "sharing personal information in relationships"
+    },
+    {
+     "term": "social exchange theory",
+     "definition": "humans act as naïve economists in keeping a tally of the ratio of costs and benefits of forming and maintain a relationship, with the goal to maximize benefits and minimize costs"
+    },
+    {
+     "term": "triangular theory of love",
+     "definition": "model of love based on three components: intimacy, passion, and commitment; several types of love exist, depending on the presence or absence of each of these components"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Industrial-Organizational Psychology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Hawthorne effect",
+     "definition": "increase in performance of individuals who are noticed, watched, and paid attention to by researchers or supervisors"
+    },
+    {
+     "term": "human factors psychology",
+     "definition": "branch of psychology that studies how workers interact with the tools of work and how to design those tools to optimize workers’ productivity, safety, and health"
+    },
+    {
+     "term": "industrial and organizational (I-O) psychology",
+     "definition": "field in psychology that applies scientific principles to the study of work and the workplace"
+    },
+    {
+     "term": "industrial psychology",
+     "definition": "branch of psychology that studies job characteristics, applicant characteristics, and how to match them; also studies employee training and performance appraisal"
+    },
+    {
+     "term": "organizational psychology",
+     "definition": "branch of psychology that studies the interactions between people working in organizations and the effects of those interactions on productivity"
+    },
+    {
+     "term": "Americans with Disabilities Act",
+     "definition": "employers cannot discriminate against any individual based on a disability"
+    },
+    {
+     "term": "bona fide occupational qualification (BFOQ)",
+     "definition": "requirement of certain occupations for which denying an individual employment would otherwise violate the law, such as requirements concerning religion or sex"
+    },
+    {
+     "term": "immutable characteristic",
+     "definition": "traits that employers cannot use to discriminate in hiring, benefits, promotions, or termination; these traits are fundamental to one’s personal identity (e.g. skin color and hair texture)"
+    },
+    {
+     "term": "job analysis",
+     "definition": "determining and listing tasks associated with a particular job"
+    },
+    {
+     "term": "performance appraisal",
+     "definition": "evaluation of an employee’s success or lack of success at performing the duties of the job"
+    },
+    {
+     "term": "U.S. Equal Employment Opportunity Commission (EEOC)",
+     "definition": "responsible for enforcing federal laws that make it illegal to discriminate against a job applicant or an employee because of the person’s race, color, religion, sex (including pregnancy), national origin, age (40 or older), disability, or genetic information"
+    },
+    {
+     "term": "diversity training",
+     "definition": "training employees about cultural differences with the goal of improving teamwork"
+    },
+    {
+     "term": "downsizing",
+     "definition": "process in which an organization tries to achieve greater overall efficiency by reducing the number of employees"
+    },
+    {
+     "term": "job satisfaction",
+     "definition": "degree of pleasure that employees derive from their job"
+    },
+    {
+     "term": "organizational culture",
+     "definition": "values, visions, hierarchies, norms and interactions between its employees; how an organization is run, how it operates, and how it makes decisions"
+    },
+    {
+     "term": "procedural justice",
+     "definition": "fairness by which means are used to achieve results in an organization"
+    },
+    {
+     "term": "sexual harassment",
+     "definition": "sexually-based behavior that is knowingly unwanted and has an adverse effect of a person’s employment status, interferes with a person’s job performance, or creates a hostile or intimidating work environment"
+    },
+    {
+     "term": "scientific management",
+     "definition": "theory of management that analyzed and synthesized workflows with the main objective of improving economic efficiency, especially labor productivity"
+    },
+    {
+     "term": "telecommuting",
+     "definition": "employees’ ability to set their own hours allowing them to work from home at different parts of the day"
+    },
+    {
+     "term": "Theory X",
+     "definition": "assumes workers are inherently lazy and unproductive; managers must have control and use punishments"
+    },
+    {
+     "term": "Theory Y",
+     "definition": "assumes workers are people who seek to work hard and productively; managers and workers can find creative solutions to problems; workers do not need to be controlled and punished"
+    },
+    {
+     "term": "transactional leadership style",
+     "definition": "characteristic of leaders who focus on supervision and organizational goals achieved through a system of rewards and punishments; maintenance of the organizational status quo"
+    },
+    {
+     "term": "transformational leadership style",
+     "definition": "characteristic of leaders who are charismatic role models, inspirational, intellectually stimulating, and individually considerate and who seek to change the organization"
+    },
+    {
+     "term": "work–family balance",
+     "definition": "occurs when people juggle the demands of work life with the demands of family life"
+    },
+    {
+     "term": "workplace violence",
+     "definition": "violence or the threat of violence against workers; can occur inside or outside the workplace"
+    },
+    {
+     "term": "work team",
+     "definition": "group of people within an organization or company given a specific task to achieve together"
+    },
+    {
+     "term": "checklist",
+     "definition": "method used to reduce workplace accidents"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Stress, Lifestyle, and Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alarm reaction",
+     "definition": "first stage of the general adaptation syndrome; characterized as the body’s immediate physiological reaction to a threatening situation or some other emergency; analogous to the fight-or-flight response"
+    },
+    {
+     "term": "cortisol",
+     "definition": "stress hormone released by the adrenal glands when encountering a stressor; helps to provide a boost of energy, thereby preparing the individual to take action"
+    },
+    {
+     "term": "distress",
+     "definition": "bad form of stress; usually high in intensity; often leads to exhaustion, fatigue, feeling burned out; associated with erosions in performance and health"
+    },
+    {
+     "term": "eustress",
+     "definition": "good form of stress; low to moderate in intensity; associated with positive feelings, as well as optimal health and performance"
+    },
+    {
+     "term": "fight-or-flight response",
+     "definition": "set of physiological reactions (increases in blood pressure, heart rate, respiration rate, and sweat) that occur when an individual encounters a perceived threat; these reactions are produced by activation of the sympathetic nervous system and the endocrine system"
+    },
+    {
+     "term": "general adaptation syndrome",
+     "definition": "Hans Selye’s three-stage model of the body’s physiological reactions to stress and the process of stress adaptation: alarm reaction, stage of resistance, and stage of exhaustion"
+    },
+    {
+     "term": "health psychology",
+     "definition": "subfield of psychology devoted to studying psychological influences on health, illness, and how people respond when they become ill"
+    },
+    {
+     "term": "hypothalamic-pituitary-adrenal (HPA) axis",
+     "definition": "set of structures found in both the limbic system (hypothalamus) and the endocrine system (pituitary gland and adrenal glands) that regulate many of the body’s physiological reactions to stress through the release of hormones"
+    },
+    {
+     "term": "primary appraisal",
+     "definition": "judgment about the degree of potential harm or threat to well-being that a stressor might entail"
+    },
+    {
+     "term": "secondary appraisal",
+     "definition": "judgment of options available to cope with a stressor and their potential effectiveness"
+    },
+    {
+     "term": "stage of exhaustion",
+     "definition": "third stage of the general adaptation syndrome; the body’s ability to resist stress becomes depleted; illness, disease, and even death may occur"
+    },
+    {
+     "term": "stage of resistance",
+     "definition": "second stage of the general adaptation syndrome; the body adapts to a stressor for a period of time"
+    },
+    {
+     "term": "stress",
+     "definition": "process whereby an individual perceives and responds to events that one appraises as overwhelming or threatening to one’s well-being"
+    },
+    {
+     "term": "stressors",
+     "definition": "environmental events that may be judged as threatening or demanding; stimuli that initiate the stress process"
+    },
+    {
+     "term": "daily hassles",
+     "definition": "minor irritations and annoyances that are part of our everyday lives and are capable of producing stress"
+    },
+    {
+     "term": "job burnout",
+     "definition": "general sense of emotional exhaustion and cynicism in relation to one’s job; consists of three dimensions: exhaustion, depersonalization, and sense of diminished personal accomplishment"
+    },
+    {
+     "term": "job strain",
+     "definition": "work situation involving the combination of excessive job demands and workload with little decision making latitude or job control"
+    },
+    {
+     "term": "Social Readjustment Rating Scale (SRRS)",
+     "definition": "popular scale designed to measure stress; consists of 43 potentially stressful events, each of which has a numerical value quantifying how much readjustment is associated with the event"
+    },
+    {
+     "term": "asthma",
+     "definition": "psychophysiological disorder in which the airways of the respiratory system become obstructed, leading to great difficulty expelling air from the lungs"
+    },
+    {
+     "term": "cardiovascular disorders",
+     "definition": "disorders that involve the heart and blood circulation system"
+    },
+    {
+     "term": "heart disease",
+     "definition": "several types of adverse heart conditions, including those that involve the heart’s arteries or valves or those involving the inability of the heart to pump enough blood to meet the body’s needs; can include heart attack and stroke"
+    },
+    {
+     "term": "hypertension",
+     "definition": "high blood pressure"
+    },
+    {
+     "term": "immune system",
+     "definition": "various structures, cells, and mechanisms that protect the body from foreign substances that can damage the body’s tissues and organs"
+    },
+    {
+     "term": "immunosuppression",
+     "definition": "decreased effectiveness of the immune system"
+    },
+    {
+     "term": "lymphocytes",
+     "definition": "white blood cells that circulate in the body’s fluids and are especially important in the body’s immune response"
+    },
+    {
+     "term": "negative affectivity",
+     "definition": "tendency to experience distressed emotional states involving anger, contempt, disgust, guilt, fear, and nervousness"
+    },
+    {
+     "term": "psychoneuroimmunology",
+     "definition": "field that studies how psychological factors (such as stress) influence the immune system and immune functioning"
+    },
+    {
+     "term": "psychophysiological disorders",
+     "definition": "physical disorders or diseases in which symptoms are brought about or worsened by stress and emotional factors"
+    },
+    {
+     "term": "Type A",
+     "definition": "psychological and behavior pattern exhibited by individuals who tend to be extremely competitive, impatient, rushed, and hostile toward others"
+    },
+    {
+     "term": "Type B",
+     "definition": "psychological and behavior pattern exhibited by a person who is relaxed and laid back"
+    },
+    {
+     "term": "biofeedback",
+     "definition": "stress-reduction technique using electronic equipment to measure a person’s involuntary (neuromuscular and autonomic) activity and provide feedback to help the person gain a level of voluntary control over these processes"
+    },
+    {
+     "term": "coping",
+     "definition": "mental or behavioral efforts used to manage problems relating to stress, including its cause and the unpleasant feelings and emotions it produces"
+    },
+    {
+     "term": "perceived control",
+     "definition": "peoples’ beliefs concerning their capacity to influence and shape outcomes in their lives"
+    },
+    {
+     "term": "relaxation response technique",
+     "definition": "stress reduction technique combining elements of relaxation and meditation"
+    },
+    {
+     "term": "social support",
+     "definition": "soothing and often beneficial support of others; can take different forms, such as advice, guidance, encouragement, acceptance, emotional comfort, and tangible assistance"
+    },
+    {
+     "term": "flow",
+     "definition": "state involving intense engagement in an activity; usually is experienced when participating in creative, work, and leisure endeavors"
+    },
+    {
+     "term": "happiness",
+     "definition": "enduring state of mind consisting of joy, contentment, and other positive emotions; the sense that one’s life has meaning and value"
+    },
+    {
+     "term": "optimism",
+     "definition": "tendency toward a positive outlook and positive expectations"
+    },
+    {
+     "term": "positive affect",
+     "definition": "state or a trait that involves pleasurable engagement with the environment, the dimensions of which include happiness, joy, enthusiasm, alertness, and excitement"
+    },
+    {
+     "term": "positive psychology",
+     "definition": "scientific area of study seeking to identify and promote those qualities that lead to happy, fulfilled, and contented lives"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Psychological Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atypical",
+     "definition": "describes behaviors or feelings that deviate from the norm"
+    },
+    {
+     "term": "etiology",
+     "definition": "cause or causes of a psychological disorder"
+    },
+    {
+     "term": "harmful dysfunction",
+     "definition": "model of psychological disorders resulting from the inability of an internal mechanism to perform its natural function"
+    },
+    {
+     "term": "psychological disorder",
+     "definition": "condition characterized by abnormal thoughts, feelings, and behaviors"
+    },
+    {
+     "term": "psychopathology",
+     "definition": "study of psychological disorders, including their symptoms, causes, and treatment; manifestation of a psychological disorder"
+    },
+    {
+     "term": "comorbidity",
+     "definition": "co-occurrence of two disorders in the same individual"
+    },
+    {
+     "term": "diagnosis",
+     "definition": "determination of which disorder a set of symptoms represents"
+    },
+    {
+     "term": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+     "definition": "authoritative index of mental disorders and the criteria for their diagnosis; published by the American Psychiatric Association (APA)"
+    },
+    {
+     "term": "International Classification of Diseases (ICD)",
+     "definition": "authoritative index of mental and physical diseases, including infectious diseases, and the criteria for their diagnosis; published by the World Health Organization (WHO)"
+    },
+    {
+     "term": "diathesis-stress model",
+     "definition": "suggests that people with a predisposition for a disorder (a diathesis) are more likely to develop the disorder when faced with stress; model of psychopathology"
+    },
+    {
+     "term": "supernatural",
+     "definition": "describes a force beyond scientific understanding"
+    },
+    {
+     "term": "agoraphobia",
+     "definition": "anxiety disorder characterized by intense fear, anxiety, and avoidance of situations in which it might be difficult to escape if one experiences symptoms of a panic attack"
+    },
+    {
+     "term": "anxiety disorder",
+     "definition": "characterized by excessive and persistent fear and anxiety, and by related disturbances in behavior"
+    },
+    {
+     "term": "generalized anxiety disorder",
+     "definition": "characterized by a continuous state of excessive, uncontrollable, and pointless worry and apprehension"
+    },
+    {
+     "term": "locus coeruleus",
+     "definition": "area of the brainstem that contains norepinephrine, a neurotransmitter that triggers the body’s fight-or-flight response; has been implicated in panic disorder"
+    },
+    {
+     "term": "panic attack",
+     "definition": "period of extreme fear or discomfort that develops abruptly; symptoms of panic attacks are both physiological and psychological"
+    },
+    {
+     "term": "panic disorder",
+     "definition": "anxiety disorder characterized by unexpected panic attacks, along with at least one month of worry about panic attacks or self-defeating behavior related to the attacks"
+    },
+    {
+     "term": "safety behavior",
+     "definition": "mental and behavior acts designed to reduce anxiety in social situations by reducing the chance of negative social outcomes; common in social anxiety disorder"
+    },
+    {
+     "term": "social anxiety disorder",
+     "definition": "characterized by extreme and persistent fear or anxiety and avoidance of social situations in which one could potentially be evaluated negatively by others"
+    },
+    {
+     "term": "specific phobia",
+     "definition": "anxiety disorder characterized by excessive, distressing, and persistent fear or anxiety about a specific object or situation"
+    },
+    {
+     "term": "body dysmorphic disorder",
+     "definition": "involves excessive preoccupation with an imagined defect in physical appearance"
+    },
+    {
+     "term": "hoarding disorder",
+     "definition": "characterized by persistent difficulty in parting with possessions, regardless of their actual value or usefulness"
+    },
+    {
+     "term": "obsessive-compulsive and related disorders",
+     "definition": "group of overlapping disorders listed in the DSM-5 that involves intrusive, unpleasant thoughts and/or repetitive behaviors"
+    },
+    {
+     "term": "obsessive-compulsive disorder",
+     "definition": "characterized by the tendency to experience intrusive and unwanted thoughts and urges (obsession) and/or the need to engage in repetitive behaviors or mental acts (compulsions) in response to the unwanted thoughts and urges"
+    },
+    {
+     "term": "orbitofrontal cortex",
+     "definition": "area of the frontal lobe involved in learning and decision-making"
+    },
+    {
+     "term": "flashback",
+     "definition": "psychological state lasting from a few seconds to several days, during which one relives a traumatic event and behaves as though the event were occurring at that moment"
+    },
+    {
+     "term": "posttraumatic stress disorder (PTSD)",
+     "definition": "experiencing a profoundly traumatic event leads to a constellation of symptoms that include intrusive and distressing memories of the event, avoidance of stimuli connected to the event, negative emotional states, feelings of detachment from others, irritability, proneness toward outbursts, hypervigilance, and a tendency to startle easily; these symptoms must occur for at least one month"
+    },
+    {
+     "term": "bipolar and related disorders",
+     "definition": "group of mood disorders in which mania is the defining feature"
+    },
+    {
+     "term": "bipolar disorder",
+     "definition": "mood disorder characterized by mood states that vacillate between depression and mania"
+    },
+    {
+     "term": "depressive disorder",
+     "definition": "one of a group of mood disorders in which depression is the defining feature"
+    },
+    {
+     "term": "flight of ideas",
+     "definition": "symptom of mania that involves an abruptly switching in conversation from one topic to another"
+    },
+    {
+     "term": "hopelessness theory",
+     "definition": "cognitive theory of depression proposing that a style of thinking that perceives negative life events as having stable and global causes leads to a sense of hopelessness and then to depression"
+    },
+    {
+     "term": "major depressive disorder",
+     "definition": "commonly referred to as “depression” or “major depression,” characterized by sadness or loss of pleasure in usual activities, as well other symptoms"
+    },
+    {
+     "term": "mania",
+     "definition": "state of extreme elation and agitation"
+    },
+    {
+     "term": "manic episode",
+     "definition": "period in which an individual experiences mania, characterized by extremely cheerful and euphoric mood, excessive talkativeness, irritability, increased activity levels, and other symptoms"
+    },
+    {
+     "term": "mood disorder",
+     "definition": "one of a group of disorders characterized by severe disturbances in mood and emotions; the categories of mood disorders listed in the DSM-5 are bipolar and related disorders and depressive disorders"
+    },
+    {
+     "term": "peripartum onset",
+     "definition": "subtype of depression that applies to people who experience an episode of major depression either during pregnancy or in the four weeks following childbirth"
+    },
+    {
+     "term": "persistent depressive disorder",
+     "definition": "depressive disorder characterized by a chronically sad and melancholy mood"
+    },
+    {
+     "term": "rumination",
+     "definition": "in depression, tendency to repetitively and passively dwell on one’s depressed symptoms, their meanings, and their consequences"
+    },
+    {
+     "term": "seasonal pattern",
+     "definition": "subtype of depression in which a person experiences the symptoms of major depressive disorder only during a particular time of year"
+    },
+    {
+     "term": "suicidal ideation",
+     "definition": "thoughts of death by suicide, thinking about or planning suicide, or making a suicide attempt"
+    },
+    {
+     "term": "suicide",
+     "definition": "death caused by intentional, self-directed injurious behavior"
+    },
+    {
+     "term": "catatonic behavior",
+     "definition": "decreased reactivity to the environment; includes posturing and catatonic stupor"
+    },
+    {
+     "term": "delusion",
+     "definition": "belief that is contrary to reality and is firmly held, despite contradictory evidence"
+    },
+    {
+     "term": "disorganized/abnormal motor behavior",
+     "definition": "highly unusual behaviors and movements (such as child-like behaviors), repeated and purposeless movements, and displaying odd facial expressions and gestures"
+    },
+    {
+     "term": "disorganized thinking",
+     "definition": "disjointed and incoherent thought processes, usually detected by what a person says"
+    },
+    {
+     "term": "dopamine hypothesis",
+     "definition": "theory of schizophrenia that proposes that an overabundance of dopamine or dopamine receptors is responsible for the onset and maintenance of schizophrenia"
+    },
+    {
+     "term": "grandiose delusion",
+     "definition": "characterized by beliefs that one holds special power, unique knowledge, or is extremely important"
+    },
+    {
+     "term": "hallucination",
+     "definition": "perceptual experience that occurs in the absence of external stimulation, such as the auditory hallucinations (hearing voices) common to schizophrenia"
+    },
+    {
+     "term": "negative symptom",
+     "definition": "characterized by decreases and absences in certain normal behaviors, emotions, or drives, such as an expressionless face, lack of motivation to engage in activities, reduced speech, lack of social engagement, and inability to experience pleasure"
+    },
+    {
+     "term": "paranoid delusion",
+     "definition": "characterized by beliefs that others are out to harm them"
+    },
+    {
+     "term": "prodromal symptom",
+     "definition": "in schizophrenia, one of the early minor symptoms of psychosis"
+    },
+    {
+     "term": "schizophrenia",
+     "definition": "severe disorder characterized by major disturbances in thought, perception, emotion, and behavior with symptoms that include hallucinations, delusions, disorganized thinking and behavior, and negative symptoms"
+    },
+    {
+     "term": "somatic delusion",
+     "definition": "belief that something highly unusual is happening to one’s body or internal organs"
+    },
+    {
+     "term": "ventricle",
+     "definition": "one of the fluid-filled cavities within the brain"
+    },
+    {
+     "term": "depersonalization/derealization disorder",
+     "definition": "dissociative disorder in which people feel detached from the self (depersonalization), and the world feels artificial and unreal (derealization)"
+    },
+    {
+     "term": "dissociative amnesia",
+     "definition": "dissociative disorder characterized by an inability to recall important personal information, usually following an extremely stressful or traumatic experience"
+    },
+    {
+     "term": "dissociative disorders",
+     "definition": "group of DSM-5 disorders in which the primary feature is that a person becomes dissociated, or split off, from their core sense of self, resulting in disturbances in identity and memory"
+    },
+    {
+     "term": "dissociative fugue",
+     "definition": "symptom of dissociative amnesia in which a person suddenly wanders away from one’s home and experiences confusion about their identity"
+    },
+    {
+     "term": "dissociative identity disorder",
+     "definition": "dissociative disorder (formerly known as multiple personality disorder) in which a person exhibits two or more distinct, well-defined personalities or identities and experiences memory gaps for the time during which another identity emerged"
+    },
+    {
+     "term": "attention deficit/hyperactivity disorder",
+     "definition": "childhood disorder characterized by inattentiveness and/or hyperactive, impulsive behavior"
+    },
+    {
+     "term": "autism spectrum disorder",
+     "definition": "childhood disorder characterized by deficits in social interaction and communication, and repetitive patterns of behavior or interests"
+    },
+    {
+     "term": "neurodevelopmental disorder",
+     "definition": "one of the disorders that are first diagnosed in childhood and involve developmental problems in academic, intellectual, social functioning"
+    },
+    {
+     "term": "antisocial personality disorder",
+     "definition": "characterized by a lack of regard for others’ rights, impulsivity, deceitfulness, irresponsibility, and lack of remorse over misdeeds"
+    },
+    {
+     "term": "borderline personality disorder",
+     "definition": "instability in interpersonal relationships, self-image, and mood, as well as impulsivity; key features include intolerance of being alone and fear of abandonment, unstable relationships, unpredictable behavior and moods, and intense and inappropriate anger"
+    },
+    {
+     "term": "personality disorder",
+     "definition": "group of DSM-5 disorders characterized by an inflexible and pervasive personality style that differs markedly from the expectations of one’s culture and causes distress and impairment; people with these disorders have a personality style that frequently brings them into conflict with others and disrupts their ability to develop and maintain social relationships"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Therapy and Treatment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "asylum",
+     "definition": "institution created for the specific purpose of housing people with psychological disorders"
+    },
+    {
+     "term": "deinstitutionalization",
+     "definition": "process of closing large asylums and integrating people back into the community where they can be treated locally"
+    },
+    {
+     "term": "involuntary treatment",
+     "definition": "therapy that is mandated by the courts or other systems"
+    },
+    {
+     "term": "voluntary treatment",
+     "definition": "therapy that a person chooses to attend in order to obtain relief from her symptoms"
+    },
+    {
+     "term": "aversive conditioning",
+     "definition": "counterconditioning technique that pairs an unpleasant stimulant with an undesirable behavior"
+    },
+    {
+     "term": "behavior therapy",
+     "definition": "therapeutic orientation that employs principles of learning to help clients change undesirable behaviors"
+    },
+    {
+     "term": "biomedical therapy",
+     "definition": "treatment that involves medication and/or medical procedures to treat psychological disorders"
+    },
+    {
+     "term": "cognitive-behavioral therapy",
+     "definition": "form of psychotherapy that aims to change cognitive distortions and self-defeating behaviors"
+    },
+    {
+     "term": "cognitive therapy",
+     "definition": "form of psychotherapy that focuses on how a person’s thoughts lead to feelings of distress, with the aim of helping them change these irrational thoughts"
+    },
+    {
+     "term": "counterconditioning",
+     "definition": "classical conditioning therapeutic technique in which a client learns a new response to a stimulus that has previously elicited an undesirable behavior"
+    },
+    {
+     "term": "dream analysis",
+     "definition": "technique in psychoanalysis in which patients recall their dreams and the psychoanalyst interprets them to reveal unconscious desires or struggles"
+    },
+    {
+     "term": "electroconvulsive therapy (ECT)",
+     "definition": "type of biomedical therapy that involves using an electrical current to induce seizures in a person to help alleviate the effects of severe depression"
+    },
+    {
+     "term": "exposure therapy",
+     "definition": "counterconditioning technique in which a therapist seeks to treat a client’s fear or anxiety by presenting the feared object or situation with the idea that the person will eventually get used to it"
+    },
+    {
+     "term": "free association",
+     "definition": "technique in psychoanalysis in which the patient says whatever comes to mind at the moment"
+    },
+    {
+     "term": "humanistic therapy",
+     "definition": "therapeutic orientation aimed at helping people become more self-aware and accepting of themselves"
+    },
+    {
+     "term": "nondirective therapy",
+     "definition": "therapeutic approach in which the therapist does not give advice or provide interpretations but helps the person identify conflicts and understand feelings"
+    },
+    {
+     "term": "play therapy",
+     "definition": "therapeutic process, often used with children, that employs toys to help them resolve psychological problems"
+    },
+    {
+     "term": "psychoanalysis",
+     "definition": "therapeutic orientation developed by Sigmund Freud that employs free association, dream analysis, and transference to uncover repressed feelings"
+    },
+    {
+     "term": "psychotherapy",
+     "definition": "(also, psychodynamic psychotherapy) psychological treatment that employs various methods to help someone overcome personal problems, or to attain personal growth"
+    },
+    {
+     "term": "rational emotive therapy (RET)",
+     "definition": "form of cognitive-behavioral therapy"
+    },
+    {
+     "term": "Rogerian (client-centered therapy)",
+     "definition": "non-directive form of humanistic psychotherapy developed by Carl Rogers that emphasizes unconditional positive regard and self-acceptance"
+    },
+    {
+     "term": "systematic desensitization",
+     "definition": "form of exposure therapy used to treat phobias and anxiety disorders by exposing a person to the feared object or situation through a stimulus hierarchy"
+    },
+    {
+     "term": "token economy",
+     "definition": "controlled setting where individuals are reinforced for desirable behaviors with tokens (e.g., poker chip) that be exchanged for items or privileges"
+    },
+    {
+     "term": "transference",
+     "definition": "process in psychoanalysis in which the patient transfers all of the positive or negative emotions associated with the patient’s other relationships to the psychoanalyst"
+    },
+    {
+     "term": "unconditional positive regard",
+     "definition": "fundamental acceptance of a person regardless of what they say or do; term associated with humanistic psychology"
+    },
+    {
+     "term": "virtual reality exposure therapy",
+     "definition": "uses a simulation rather than the actual feared object or situation to help people conquer their fears"
+    },
+    {
+     "term": "confidentiality",
+     "definition": "therapist cannot disclose confidential communications to any third party, unless mandated or permitted by law"
+    },
+    {
+     "term": "couples therapy",
+     "definition": "two people in an intimate relationship, such as husband and wife, who are having difficulties and are trying to resolve them with therapy"
+    },
+    {
+     "term": "family therapy",
+     "definition": "special form of group therapy consisting of one or more families"
+    },
+    {
+     "term": "group therapy",
+     "definition": "treatment modality in which 5–10 people with the same issue or concern meet together with a trained clinician"
+    },
+    {
+     "term": "individual therapy",
+     "definition": "treatment modality in which the client and clinician meet one-on-one"
+    },
+    {
+     "term": "intake",
+     "definition": "therapist’s first meeting with the client in which the therapist gathers specific information to address the client’s immediate needs"
+    },
+    {
+     "term": "strategic family therapy",
+     "definition": "therapist guides the therapy sessions and develops treatment plans for each family member for specific problems that can be addressed in a short amount of time"
+    },
+    {
+     "term": "structural family therapy",
+     "definition": "therapist examines and discusses with the family the boundaries and structure of the family: who makes the rules, who sleeps in the bed with whom, how decisions are made, and what are the boundaries within the family"
+    },
+    {
+     "term": "comorbid disorder",
+     "definition": "individual who has two or more diagnoses, which often includes a substance abuse diagnosis and another psychiatric diagnosis, such as depression, bipolar disorder, or schizophrenia"
+    },
+    {
+     "term": "relapse",
+     "definition": "repeated drug use and/or alcohol use after a period of improvement from substance abuse"
+    },
+    {
+     "term": "cultural competence",
+     "definition": "therapist’s understanding and attention to issues of race, culture, and ethnicity in providing treatment"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2791 @@
+{
+ "slug": "introduction-anthropology",
+ "title": "Introduction to Anthropology",
+ "authors": [
+  "Jennifer Hasty",
+  "David G. Lewis",
+  "Marjorie M. Snipes"
+ ],
+ "subject": "social-sciences",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/introduction-anthropology/pages/1-introduction",
+ "attribution": "Introduction to Anthropology by Jennifer Hasty, David G. Lewis, Marjorie M. Snipes, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-anthropology/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "What Is Anthropology?",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anthropology",
+     "definition": "the study of humanity across time and space."
+    },
+    {
+     "term": "Anthropocene",
+     "definition": "the contemporary period of increasing human impact on the ecosystems of our planet."
+    },
+    {
+     "term": "archaeoastronomy",
+     "definition": "the study of how people in the past understood and used celestial objects for navigation, calendars, politics, and the timing of ritual events."
+    },
+    {
+     "term": "ethnobotany",
+     "definition": "the study of how people in different cultures categorize and use plants for food, shelter, tools, transportation, art, and religion."
+    },
+    {
+     "term": "archaeology",
+     "definition": "the field of anthropology that relies on the excavation of artifacts and fossils to explore how environmental and historical conditions have produced a diversity of human cultures."
+    },
+    {
+     "term": "artifacts",
+     "definition": "objects made by humans, such as pottery or tools."
+    },
+    {
+     "term": "biological anthropology",
+     "definition": "the field of anthropology that focuses on the earliest processes in the biological and sociocultural development of human beings as well as the biological diversity of contemporary humans. Biological anthropologists study the origins, evolution, and diversity of our species."
+    },
+    {
+     "term": "cultural anthropology",
+     "definition": "the field of anthropology devoted to describing and understanding the wide variety of human cultures. Cultural anthropologists focus on such things as social thought, action, ritual, values, and institutions."
+    },
+    {
+     "term": "ethnography",
+     "definition": "a written book or article about a particular culture."
+    },
+    {
+     "term": "excavation",
+     "definition": "the removal of fossils and artifacts from the ground in order to learn as much as possible about how people lived in times before and after the development of writing."
+    },
+    {
+     "term": "fieldwork",
+     "definition": "a research method that requires cultural anthropologists to live for many months or years in the societies they study, adopting local ways of living, eating, dressing, and speaking as closely as possible."
+    },
+    {
+     "term": "forensic anthropology",
+     "definition": "the application of the techniques of biological anthropology to solve crimes."
+    },
+    {
+     "term": "fossils",
+     "definition": "the remains of organism preserved in the environment."
+    },
+    {
+     "term": "hominins",
+     "definition": "the evolutionary ancestors of modern humans."
+    },
+    {
+     "term": "linguistic anthropology",
+     "definition": "the field of anthropology that explores the central role of language in human cultural life. Linguistic anthropologists study the origins of language, how language shapes thought, and how language operates as a tool of power."
+    },
+    {
+     "term": "cultural other",
+     "definition": "a stereotype of a person from a different culture, used to create a cultural distinction between “us” and “them.”"
+    },
+    {
+     "term": "enculturation",
+     "definition": "the process of learning and acquiring a particular culture, often intensified in childhood."
+    },
+    {
+     "term": "ethnocentrism",
+     "definition": "the notion that one’s own culture is so superior that no other culture is worth consideration. Ethnocentric people often imagine that the world would be a much better place if the beliefs, values, and practices of their own culture were spread to or imposed on everyone else in the world."
+    },
+    {
+     "term": "orientalism",
+     "definition": "the depiction of some cultural groups, particularly people from the Middle East and Asia, as exotic, irrational, fanatical, and sensuous."
+    },
+    {
+     "term": "primitivism",
+     "definition": "the depiction of some cultural groups, particularly Africans and Native Americans, as exotic, simple, highly sexual, potentially violent, and closer to nature."
+    },
+    {
+     "term": "holism",
+     "definition": "how the elements of human life are bound together to form distinctive cultures."
+    },
+    {
+     "term": "cultural relativism",
+     "definition": "understanding every element of culture within the broader whole of that culture. Cultural relativism highlights how each belief or practice is related to all of the other beliefs and practices in a culture."
+    },
+    {
+     "term": "insider’s point of view",
+     "definition": "a goal of anthropological research, representing the perspectives of people who practice a particular culture."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Methods: Cultural and Archaeological",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absolute dating methods (see also chronometric dating methods)",
+     "definition": "dating methods that use physical and chemical properties of artifacts and structures modified by humans to establish their age without reference to other artifacts. For example, radiocarbon dating is used to date organic materials generally up to 50,000 years old."
+    },
+    {
+     "term": "archaeobotanist",
+     "definition": "a specialist who studies plants and seeds appearing in an archaeology site."
+    },
+    {
+     "term": "archaeological context",
+     "definition": "the place where an object was originally found, along with other associations, such as the stratum it was found in, specific features, and other objects associated with it."
+    },
+    {
+     "term": "archaeological excavation",
+     "definition": "the scientific process of uncovering artifacts and other biological and cultural remains in the historic and prehistoric past of human-inhabited sites."
+    },
+    {
+     "term": "artifacts",
+     "definition": "objects that are portable and show evidence of human cultural activity; for example, bones that show evidence of drawings sketched on them, stone tools, pottery, etc."
+    },
+    {
+     "term": "chronometric dating methods",
+     "definition": "dating methods used to analyze various physical or chemical characteristics of an artifact in order to assign a date or range of dates for its production."
+    },
+    {
+     "term": "cross-cutting relationship",
+     "definition": "a principle in geology and archaeology that suggests that a geologic or cultural feature that cuts across another feature is the more recently deposited of the two."
+    },
+    {
+     "term": "dendrochronology",
+     "definition": "an absolute dating technique that uses patterns of growth of tree rings and cross-dating to determine the approximate age of wood."
+    },
+    {
+     "term": "ecofacts",
+     "definition": "natural objects found at an archaeological site, such as seeds, bone, shells, etc., that show no sign of human craftsmanship."
+    },
+    {
+     "term": "features",
+     "definition": "cultural structures found at an archaeological site that are not movable or portable, such as parts of a temple, altars, tombs, etc."
+    },
+    {
+     "term": "law of superposition",
+     "definition": "the geological principle of stratigraphy that assumes that materials, normally rock layers, found beneath other materials are older that the materials on top."
+    },
+    {
+     "term": "primary context",
+     "definition": "the context of an artifact, feature, or site that has not been disturbed since its original deposition."
+    },
+    {
+     "term": "radiocarbon dating",
+     "definition": "a dating technique for organic substances that measures the decay of radioactive carbon in the sample; also called carbon-14 (¹⁴C or C¹⁴) dating. This is the most widely used technique for dating organic artifacts between 50 and 60,000 years old."
+    },
+    {
+     "term": "relative dating",
+     "definition": "describes methods of determining the relative order of past events through comparisons of two or more artifacts without determining their absolute age; e.g., sample 1 is older than sample 2 because sample 1 was found beneath sample 2."
+    },
+    {
+     "term": "secondary context",
+     "definition": "the context of a cultural or natural objects that has been moved or disturbed from its original location and is thus no longer associated with its place of origin; for example, a burial that has been moved from its original location due to geological shifts or natural disaster."
+    },
+    {
+     "term": "seriation",
+     "definition": "a relative dating method that places similar artifacts from the same area in a chronological sequence."
+    },
+    {
+     "term": "strata",
+     "definition": "plural of stratum; in geology and archaeology, distinct layers of deposited natural or archaeological material."
+    },
+    {
+     "term": "stratigraphic superposition",
+     "definition": "a relative dating method that assumes that any cultural or natural artifact that is found within a stratum, or that cuts across two or more strata in a cross-cutting relationship, is younger than the stratum itself."
+    },
+    {
+     "term": "stratigraphy",
+     "definition": "the process of identifying the order and relative positions of strata."
+    },
+    {
+     "term": "stratum",
+     "definition": "singular of strata; one specific layer of deposited natural or archaeological material."
+    },
+    {
+     "term": "typological sequence",
+     "definition": "a set or group of objects ordered according to their types."
+    },
+    {
+     "term": "zooarchaeologist",
+     "definition": "an archaeologist who specializes in the identification of animal remains at an archaeological site."
+    },
+    {
+     "term": "naturalism",
+     "definition": "an approach that seeks to understand the world and the laws that govern it by direct observation of nature."
+    },
+    {
+     "term": "oral histories",
+     "definition": "histories of previous events, moral or ethical lessons, or stories of creation that are passed down by memorization. Many oral histories are also called mythologies, legends, texts, or folklore."
+    },
+    {
+     "term": "salvage anthropology",
+     "definition": "a particular period in early anthropological practices (1870s–1930s) during which tribal cultures were subject to extreme collecting from researchers. The practice occurred because of fears that Native cultures would go extinct and there would be nothing further to study."
+    },
+    {
+     "term": "armchair anthropology",
+     "definition": "a method of conducting anthropological research without doing fieldwork, relying instead on materials and documents previously collected by others."
+    },
+    {
+     "term": "emic perspective",
+     "definition": "viewing and attempting to evaluate other peoples and cultures according to the standards of those cultures; an “insider’s” point of view."
+    },
+    {
+     "term": "ethnology",
+     "definition": "the study of differences and relationships between various peoples, societies, and cultures."
+    },
+    {
+     "term": "etic (or ethnocentric) perspective",
+     "definition": "viewing a culture from the perspective of an outsider looking in."
+    },
+    {
+     "term": "feminist anthropology",
+     "definition": "an approach to anthropology that seeks to transform research methods and findings by engaging with more diverse perspectives and using insights from feminist theory."
+    },
+    {
+     "term": "Indigenous anthropology",
+     "definition": "the study of one’s own culture or society using anthropological methods. The term has come to mean any application of Indigenous knowledge, perspectives, and scholarship in anthropology."
+    },
+    {
+     "term": "interpretation",
+     "definition": "the act of explaining the meaning of something."
+    },
+    {
+     "term": "institutional review board",
+     "definition": "a university research committee that reviews biomedical or social science research proposals to determine if they appropriately protect human participants, informants, and subjects."
+    },
+    {
+     "term": "interview",
+     "definition": "a method of research in which the researcher asks questions of an informant to gain information about a person, society, or culture."
+    },
+    {
+     "term": "open-ended",
+     "definition": "in the context of anthropological research, describes a research method whereby the researcher allows informants to answer questions without a limit in time or subject."
+    },
+    {
+     "term": "participant observation",
+     "definition": "an anthropological research method in which the researcher enters a cultural community and collects information through observation of and participation in the culture."
+    },
+    {
+     "term": "hypothesis",
+     "definition": "a supposition that is subjected to research in order to be proven or disproven through data collection."
+    },
+    {
+     "term": "qualitative data",
+     "definition": "nonnumerical data, such as language, feelings, or impressions, that is normally collected when the researcher is at the research site."
+    },
+    {
+     "term": "research question",
+     "definition": "a question that can be proved or disproved through research and observation."
+    },
+    {
+     "term": "retesting",
+     "definition": "the scientific practice of conducting experiments or research more than once in order to determine if the findings are accurate. Retesting helps eliminate human and other errors in testing and create a range of accuracy."
+    },
+    {
+     "term": "scientific method",
+     "definition": "a method of expanding knowledge by asking questions, creating a hypothesis, collecting data, and presenting well-reasoned findings based on evidence."
+    },
+    {
+     "term": "statistics",
+     "definition": "the science of collecting and analyzing numerical data in large quantities and inferring proportions in a whole from those in a representative sample, or the numerical data collected and analyzed in this manner."
+    },
+    {
+     "term": "theory",
+     "definition": "a supposition or a system of ideas intended to explain something."
+    },
+    {
+     "term": "NAGPRA",
+     "definition": "the Native American Graves Protection and Repatriation Act (1990), a US law that protects human remains and cultural and ceremonial objects and artifacts from collection and requires the return of such items already collected to the originating tribes. NAGPRA also allows for the repatriation of the same materials from museums and other repositories."
+    },
+    {
+     "term": "provenance",
+     "definition": "the location of an artifact when it is first found. The provenance is normally recorded when the artifact is in situ, or before it has been removed."
+    },
+    {
+     "term": "repatriation",
+     "definition": "the process of returning human remains, associated funerary objects, and ceremonial items to the originating culture."
+    },
+    {
+     "term": "three-dimensional collection",
+     "definition": "a collection of objects or artifacts."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Culture Concept Theory: Theories of Cultural Change",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "culture",
+     "definition": "the whole way of life of a society, combining material objects, technologies, social relationships, everyday practices, deeply held values, and shared ideas."
+    },
+    {
+     "term": "cultural frames",
+     "definition": "patterned, shared ways of interpreting situations."
+    },
+    {
+     "term": "cultural practices",
+     "definition": "routine or habitual forms of behavior."
+    },
+    {
+     "term": "cultural role",
+     "definition": "a conventionalized position in a particular context or situation."
+    },
+    {
+     "term": "ideology",
+     "definition": "a model that depicts how a social realm operates or should operate. An ideology identifies the entities, roles, behaviors, relationships, and processes in a particular realm as well as the rationality behind the whole system."
+    },
+    {
+     "term": "material culture",
+     "definition": "objects made or used by humans, such as buildings, tools, clothing, household items, and art."
+    },
+    {
+     "term": "norm",
+     "definition": "the cultural expectations, including behaviors and attributes, that are associated with a cultural role."
+    },
+    {
+     "term": "technology",
+     "definition": "specialized knowledge or skills required to produce objects of material culture."
+    },
+    {
+     "term": "values",
+     "definition": "cultural notions about what is good, true, correct, appropriate, or beautiful."
+    },
+    {
+     "term": "worldview",
+     "definition": "a very broad ideology that shapes how the members of a culture generally view the world and their place in it. Worldviews tend to span several realms, including religion, economics, and politics."
+    },
+    {
+     "term": "rite of passage",
+     "definition": "a ritual that moves a person or group of people from one social category to another, often more highly valued one. Examples of rites of passage include naming ceremonies, initiations, weddings, and funerals."
+    },
+    {
+     "term": "ritual",
+     "definition": "repeated, patterned action conventionally associated with a particular meaning, often incorporating symbolic objects and actions."
+    },
+    {
+     "term": "social structure",
+     "definition": "the organizational framework for a particular realm of culture, such as the family, the economy, or the political system. Social structures combine material culture with practices and ideas."
+    },
+    {
+     "term": "symbol",
+     "definition": "an object, image, or gesture conventionally associated with a particular meaning."
+    },
+    {
+     "term": "cultural ecology",
+     "definition": "how humans develop culture as an adaptation to various environments."
+    },
+    {
+     "term": "cultural materialism",
+     "definition": "an evolutionary approach that identifies technology and economic factors as fundamental aspects of culture, molding other features of culture such as family life, religion, and politics."
+    },
+    {
+     "term": "cultural evolutionism",
+     "definition": "the study of the origins of human cultural forms and how those forms have changed over long periods of time."
+    },
+    {
+     "term": "diffusion",
+     "definition": "in an anthropological context, the spread of material objects, practices, and ideas among cultures in complex relations of trade, migration, and conquest."
+    },
+    {
+     "term": "functionalism",
+     "definition": "a form of analysis that focuses on the contemporary purposes of culture."
+    },
+    {
+     "term": "historical particularism",
+     "definition": "an approach to cultural change that describes the combination of internal and external factors that shapes the unique historical trajectory of each culture."
+    },
+    {
+     "term": "ontological anthropology",
+     "definition": "an approach that explores how culture constructs our social and natural realities, what we consider real, and how we act on those assumptions. Reaching beyond human realities, ontological anthropology also attempts to include nonhuman perspectives, relationships, and forms of communication."
+    },
+    {
+     "term": "ontology",
+     "definition": "the study of the nature of existence."
+    },
+    {
+     "term": "structural functionalism",
+     "definition": "a form of analysis that describes how various aspects of culture fit together and contribute to the integrated whole of culture."
+    },
+    {
+     "term": "structuralism",
+     "definition": "the study of culture as a system of symbolic categories embedded in the myths, religion, kinship, and other realms of a culture."
+    },
+    {
+     "term": "unilineal evolution",
+     "definition": "the idea that all cultures pass through a single set of developmental stages."
+    },
+    {
+     "term": "cultural appropriation",
+     "definition": "claiming or using elements of another culture in an inappropriate way."
+    },
+    {
+     "term": "friction",
+     "definition": "occurs when two or more elements of culture come into conflict, resulting in alteration or replacement of those elements."
+    },
+    {
+     "term": "innovation",
+     "definition": "the slight alteration of an existing element of culture, such as a new style of dress or dance."
+    },
+    {
+     "term": "invention",
+     "definition": "the independent creation of a new element of culture, such as a new technology, religion, or political form."
+    },
+    {
+     "term": "intellectual property",
+     "definition": "material and nonmaterial products of an individual or group that are protected by national and international laws and cannot be used for profit by others without attribution or compensation."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Biological Evolution and Early Human Evidence",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bioarchaeology",
+     "definition": "the study of bones and other biological materials found in archaeological remains."
+    },
+    {
+     "term": "forensic anthropology",
+     "definition": "a branch of biological anthropology in which scientific techniques are used to determine the sex, age, genetic population, or other relevant characteristics of skeletal or biological materials related to matters of civil or criminal law."
+    },
+    {
+     "term": "genetic anthropology",
+     "definition": "a branch of biological anthropology that uses molecular science to explore questions concerning human origins, early human migrations, and the appearance of disease across time."
+    },
+    {
+     "term": "morphology",
+     "definition": "the physical shape and structural form of an organism or species."
+    },
+    {
+     "term": "paleoanthropology",
+     "definition": "the study of the origins and predecessors of the present human species based fossils and other remains."
+    },
+    {
+     "term": "primatology",
+     "definition": "the branch of biological anthropology dealing with the primates."
+    },
+    {
+     "term": "socioecological system",
+     "definition": "the interrelationship between the diversity of plants and animals, humans’ environments, and the diversity of human culture and language."
+    },
+    {
+     "term": "binomial nomenclature",
+     "definition": "the scientific naming system developed by Carolus Linnaeus that represents two parts of a taxonomic name. The name is italicized, the genus is always capitalized, and the species is always lowercased. For example: Homo sapiens."
+    },
+    {
+     "term": "biological species definition",
+     "definition": "a definition of species as members of populations that actually or potentially interbreed in nature."
+    },
+    {
+     "term": "ecological species definition",
+     "definition": "a definition of species that explains differences in form and behavior as the result of adaptations to the environment and natural selection."
+    },
+    {
+     "term": "ethnotaxonomy",
+     "definition": "the study of organism classifications and taxonomies developed and used largely by Indigenous peoples and other cultural groups."
+    },
+    {
+     "term": "hybrid zones",
+     "definition": "areas where two distinct species mate and produce offspring"
+    },
+    {
+     "term": "intraspecific variation",
+     "definition": "the genetic variation seen within a species."
+    },
+    {
+     "term": "interspecific variation",
+     "definition": "the genetic variation seen between two species."
+    },
+    {
+     "term": "phylogenetic species definition",
+     "definition": "a definition of species based on individuals all possessing specific derived traits."
+    },
+    {
+     "term": "reproductive isolation",
+     "definition": "conditions that prevent potentially interbreeding populations from breeding."
+    },
+    {
+     "term": "species",
+     "definition": "a class of individuals that have some common characteristics or qualities."
+    },
+    {
+     "term": "taxa",
+     "definition": "the plural form of taxon, used to signify all taxonomic groups."
+    },
+    {
+     "term": "taxon",
+     "definition": "a specific group or subgroup of organisms."
+    },
+    {
+     "term": "taxonomy",
+     "definition": "the science or technique of naming and classifying life."
+    },
+    {
+     "term": "allele",
+     "definition": "an alternative form of a gene that arises by mutation and is found in the same place on a chromosome, directly impacting the expression of a genetic trait or phenotype."
+    },
+    {
+     "term": "genotype",
+     "definition": "a complete set of genetic material found in an organism."
+    },
+    {
+     "term": "law of independent assortment",
+     "definition": "a law of inheritance stating that different genes and their alleles are inherited independently."
+    },
+    {
+     "term": "law of segregation",
+     "definition": "a law of inheritance stating that when two alleles for a trait separate during the formation of new zygotes, these alleles will combine at random with other alleles."
+    },
+    {
+     "term": "phenotype",
+     "definition": "the set of observable characteristics or traits of an organism, such as color and structural morphology."
+    },
+    {
+     "term": "polygenic traits",
+     "definition": "traits that are controlled by multiple genes instead of just one."
+    },
+    {
+     "term": "allopatric speciation",
+     "definition": "speciation that occurs when two populations of the same species become isolated from each other due to a change in the environment, such as geographic isolation."
+    },
+    {
+     "term": "analogous structures",
+     "definition": "anatomical similarities between two species that suggest not a common ancestor but rather similar environmental adaptations."
+    },
+    {
+     "term": "ancestral characteristics",
+     "definition": "homologous structures or traits that may also be found in the common ancestor of the species being classified."
+    },
+    {
+     "term": "artificial selection",
+     "definition": "the process of deliberately breeding certain specimens of plants or animals to encourage desired traits."
+    },
+    {
+     "term": "catastrophism",
+     "definition": "the theory that changes in Earth’s fauna and flora were caused by supernatural catastrophic forces rather than evolution."
+    },
+    {
+     "term": "cladistics",
+     "definition": "the classification of organisms based on branchings of descendent lineages from a common ancestor"
+    },
+    {
+     "term": "derived characteristics",
+     "definition": "physical traits that are present in related organisms but absent from their last common ancestor. They are often associated with a speciation event."
+    },
+    {
+     "term": "evolution",
+     "definition": "changes that appear in a species over time. Evolution is dependent on genetic variation and natural selection to pass on beneficial traits that will increase survival of the species."
+    },
+    {
+     "term": "gene flow",
+     "definition": "alteration of the frequencies of alleles in a population that results from interbreeding with organisms from another population."
+    },
+    {
+     "term": "genetic drift",
+     "definition": "random changes in the frequencies of alleles in a gene pool."
+    },
+    {
+     "term": "gradualism",
+     "definition": "the idea that species evolve slowly and continuously over long periods of time."
+    },
+    {
+     "term": "great chain of being",
+     "definition": "a concept detailing a hierarchical structure of all matter and life."
+    },
+    {
+     "term": "homologous structures",
+     "definition": "similar anatomical structures that appear in different species and suggest a common ancestor."
+    },
+    {
+     "term": "industrial melanism",
+     "definition": "the prevalence of dark-colored varieties of animals (for example, peppered moths) in industrial areas where they are better camouflaged against predators than paler forms."
+    },
+    {
+     "term": "inheritance of acquired characteristics",
+     "definition": "the disproved idea that an organism can pass on to its offspring physical characteristics that it has acquired during its lifetime."
+    },
+    {
+     "term": "mutation",
+     "definition": "a change in the structure of a gene that results in a variant form that may be transmitted to subsequent generations."
+    },
+    {
+     "term": "natural selection",
+     "definition": "the process by which a species that is able to adapt and to pass on beneficial traits to its offspring ensures survival of the species; first formally introduced by Charles Darwin."
+    },
+    {
+     "term": "punctuated equilibrium",
+     "definition": "a hypothesis holding that the evolution of species proceeds in a characteristic pattern of relative stability for long periods of time interspersed with much shorter periods during which many species become extinct and new species emerge."
+    },
+    {
+     "term": "survival of the fittest",
+     "definition": "the theory that the most evolutionarily fit members of a species will pass on their traits to later generations."
+    },
+    {
+     "term": "sympatric speciation",
+     "definition": "speciation without a geographic barrier."
+    },
+    {
+     "term": "uniformitarianism",
+     "definition": "the concept that Earth’s surface was shaped in the past by slow-moving geological processes."
+    },
+    {
+     "term": "angiosperm theory",
+     "definition": "a hypothesis that suggests that primate origins and typical primate characteristics developed in response to the emergence of flowering plants."
+    },
+    {
+     "term": "arboreal theory",
+     "definition": "a hypothesis that proposes that primates evolved the traits they did as an adaptation to life in the trees."
+    },
+    {
+     "term": "Catarrhini",
+     "definition": "a subcategory of the primate infraorder Simiiformes that includes any primate considered an Old World monkey, an ape, or in the lineage of humans. This classification features downward-facing nostrils and a 2.1.2.3 dental formula."
+    },
+    {
+     "term": "Cercopithecoidea",
+     "definition": "a superfamily of the primate infraorder Simiiformes, subcategory Catarrhini, that consists of Old World monkeys."
+    },
+    {
+     "term": "Haplorrhini",
+     "definition": "a suborder of primates that contains tarsiers, New World monkeys, Old World monkeys, apes, and humans."
+    },
+    {
+     "term": "Hominoidea",
+     "definition": "a superfamily of the primate infraorder Simiiformes, subcategory Catarrhini, that consists of gibbons, great apes, and humanlike primates, including Homo and related fossil forms."
+    },
+    {
+     "term": "Platyrrhini",
+     "definition": "a subcategory of the primate infraorder Simiiformes that comprises New World monkeys"
+    },
+    {
+     "term": "Strepsirrhini",
+     "definition": "a suborder of primates that includes lemurs, lorises, and galagos (bush babies)."
+    },
+    {
+     "term": "visual predation hypothesis",
+     "definition": "a hypothesis that explains the origins of unique primate traits as adaptations for preying on insects and small animals."
+    },
+    {
+     "term": "fossils",
+     "definition": "any remains, impression, or traces of living things from a former geologic age."
+    },
+    {
+     "term": "Parapithecoidea",
+     "definition": "a superfamily of primates from the early Oligocene that is believed to represent the earliest New World monkeys, though they first evolved in Africa."
+    },
+    {
+     "term": "Proconsul",
+     "definition": "a genus of ape from the early Miocene."
+    },
+    {
+     "term": "Propliopithecoidea",
+     "definition": "a superfamily of primates from the early Oligocene that is related to Old World monkeys and is believed to represent the earliest catarrhine primate."
+    },
+    {
+     "term": "Purgatorius",
+     "definition": "genus of the earliest primate or proto-primate."
+    },
+    {
+     "term": "stratigraphy",
+     "definition": "a branch of geology dealing with the classification, nomenclature, correlation, and interpretation of stratified rocks."
+    },
+    {
+     "term": "diastema",
+     "definition": "a space or gap between the canines and the other teeth that allows for the upper and lower teeth to bite together."
+    },
+    {
+     "term": "foramen magnum",
+     "definition": "the opening at the base of the skull where the spinal column and nerves enter to reach the brain. The position of the foramen magnum can be used to determine if a species was bipedal."
+    },
+    {
+     "term": "hominin",
+     "definition": "the group representing modern humans, extinct human species, and all of humanity’s immediate ancestors, including the genera Homo, Australopithecus, Paranthropus, and Ardipithecus."
+    },
+    {
+     "term": "hominid",
+     "definition": "the group representing all modern and extinct great apes, including humans, chimpanzees, gorillas, orangutans, and all their immediate ancestors."
+    },
+    {
+     "term": "prognathism",
+     "definition": "projection of the face, as seen in many nonhuman primates and early hominins."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "The Genus Homo and the Emergence of Us",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Broca’s area",
+     "definition": "a region in the frontal lobe of the brain (which includes two Brodmann areas) first found in H. habilis and connected with the production of speech."
+    },
+    {
+     "term": "cranial capacity",
+     "definition": "the volume of the interior of the cranium or skull, providing an approximate size of the brain."
+    },
+    {
+     "term": "encephalization",
+     "definition": "increased brain size over time."
+    },
+    {
+     "term": "encephalization quotient",
+     "definition": "a measurement defined as the ratio between brain and body size."
+    },
+    {
+     "term": "endocranial cast",
+     "definition": "an impression taken from the inside of the cranium (braincase), frequently used by paleoanthropologists to determine the shape and approximate size of the brain in hominids and other primates."
+    },
+    {
+     "term": "postcranial features",
+     "definition": "skeletal material found in the body that is not related to the skull (cranial bones)."
+    },
+    {
+     "term": "biface tools",
+     "definition": "a type of tool characteristic of the Acheulean tool industry, with both sides worked."
+    },
+    {
+     "term": "handedness",
+     "definition": "the use of a dominant hand, suggests lateralization of the brain and cognitive development."
+    },
+    {
+     "term": "Oldowan tool Industry",
+     "definition": "the oldest and most primitive tool industry; production and use are largely in association with H. habilis."
+    },
+    {
+     "term": "sexual dimorphism",
+     "definition": "differences in physical characteristics other than reproductive organs that appear between males and females of the same species."
+    },
+    {
+     "term": "Acheulean tool industry",
+     "definition": "the production of more complex tools, including hand axes, by H. erectus from 1.6 million to 200,000 years ago."
+    },
+    {
+     "term": "archaic Homo",
+     "definition": "the period of time that precedes the emergence of the earliest early modern humans (Homo sapiens) around 300,000 years ago."
+    },
+    {
+     "term": "canine fossa",
+     "definition": "a facial depression above the canine tooth found in modern humans."
+    },
+    {
+     "term": "ghost population",
+     "definition": "proposed group for which no fossil evidence has yet been found."
+    },
+    {
+     "term": "hafting",
+     "definition": "the process of attaching stone points to a handle, which increases a tool’s effectiveness for hunting."
+    },
+    {
+     "term": "intentional burials",
+     "definition": "evidence of placing the dead in a specific manner, suggesting ritualistic practice."
+    },
+    {
+     "term": "island dwarfism",
+     "definition": "mainland small animal species that colonize islands might evolve larger bodies if the island does not contain key predators. On the other hand, larger species may become smaller due to more limited resources in an island environment."
+    },
+    {
+     "term": "lithic reduction",
+     "definition": "the process of fashioning stones or rocks into tools or weapons by removing some parts."
+    },
+    {
+     "term": "Mousterian tool industry",
+     "definition": "a complex stone tool technology largely associated with the Neanderthal."
+    },
+    {
+     "term": "occipital bun",
+     "definition": "an anatomical feature seen in the Neanderthal skull that appears in the rear of the skull."
+    },
+    {
+     "term": "coevolution",
+     "definition": "an interaction between different species that influences each species’ evolution; the simplest case of this is predator-prey relationships."
+    },
+    {
+     "term": "evolutionary mismatch",
+     "definition": "a hypothesis that disease and nutritional deficiencies result when people’s bodies are unable to adapt to an environment that they have not spent most of their evolutionary history in."
+    },
+    {
+     "term": "genome",
+     "definition": "the complete set of genes or genetic material present in a cell or organism."
+    },
+    {
+     "term": "melanin",
+     "definition": "substance that determines the color of skin pigmentation and protects people from ultraviolet radiation. Skin will have higher levels of melanin the closer to the equator one lives."
+    },
+    {
+     "term": "mtDNA",
+     "definition": "the DNA located in the mitochondria that can be passed down unchanged from female genetic contributor to child."
+    },
+    {
+     "term": "mtMRCA",
+     "definition": "“mitochondrial most recent common ancestor,” or Mitochondrial Eve, representing the common ancestor of H. sapiens around 200,000 years ago."
+    },
+    {
+     "term": "Mitochondrial Eve",
+     "definition": "genes traced through mitochondrial DNA that represent the female genetic originator of all humans who lived 200,000 years ago in Africa."
+    },
+    {
+     "term": "Out of Africa theory",
+     "definition": "theory that proposes that Homo sapiens developed first in Africa and then spread around the world between 100,000 and 200,000 years ago."
+    },
+    {
+     "term": "thermoregulation",
+     "definition": "an adaptation that allows the body to control and regulate body temperature."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Language and Communication",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "language",
+     "definition": "a complex, systematized form of communication involving the use of vocal or gestural units (words or signs) that can be combined and recombined in larger structures (sentences) that can convey an infinite array of complex meanings."
+    },
+    {
+     "term": "communication",
+     "definition": "the transfer of information from a sender to a receiver; can be voluntary or involuntary, simple or complex."
+    },
+    {
+     "term": "FOXP2",
+     "definition": "a gene on chromosome number seven that is found in many vertebrates; sometimes called “the language gene” because the human mutation seems to be associated with language."
+    },
+    {
+     "term": "mirror neurons",
+     "definition": "special brain cells that seem to enable mimicry."
+    },
+    {
+     "term": "protolanguage",
+     "definition": "a very simple set of gestures or utterances that may have preceded the development of human language."
+    },
+    {
+     "term": "folk taxonomies",
+     "definition": "systems of categories that people use to organize their knowledge of the world."
+    },
+    {
+     "term": "linguistic relativity",
+     "definition": "the way that language varies across cultures, reflecting different environmental, historical, and sociocultural conditions."
+    },
+    {
+     "term": "linguistic universals",
+     "definition": "common elements found in all human languages, attributable to human anatomy, perception, and cognition."
+    },
+    {
+     "term": "metaphor",
+     "definition": "a linguistic idiom using something concrete to think and talk about something more abstract."
+    },
+    {
+     "term": "Sapir-Whorf hypothesis",
+     "definition": "the theory that the particular language you speak influences how you think about reality."
+    },
+    {
+     "term": "code-switching",
+     "definition": "the practice of tacking back and forth between various linguistic styles depending on contexts and interlocutors."
+    },
+    {
+     "term": "dialect",
+     "definition": "a form of language specific to a particular region."
+    },
+    {
+     "term": "language acquisition",
+     "definition": "the process of learning a language."
+    },
+    {
+     "term": "language ideologies",
+     "definition": "specific ideas about language that are widespread in a culture, including how language is acquired, how it varies across social groups, how it changes over time, etc."
+    },
+    {
+     "term": "language socialization",
+     "definition": "the social contexts in which language is learned as well as the role of language in social learning."
+    },
+    {
+     "term": "speech community",
+     "definition": "a community of speakers sharing a common grammar and vocabulary, as well as a set of understandings about how language is used in different situations."
+    },
+    {
+     "term": "vernacular",
+     "definition": "dialects that are not necessarily regional but associated with specific social categories such as groups based on ethnicity, age, or gender."
+    },
+    {
+     "term": "incantation",
+     "definition": "a patterned set of phrases or sentences used to compel a magical result."
+    },
+    {
+     "term": "naming ceremony",
+     "definition": "a public ritual that officially grants personhood by bestowing a name."
+    },
+    {
+     "term": "performativity",
+     "definition": "the functional power of language to make things happen."
+    },
+    {
+     "term": "language revitalization",
+     "definition": "the process of reviving an endangered or dormant language using strategies such as immersion schools and master-apprentice programs."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Work, Life, and Value: Economic Anthropology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "universalism",
+     "definition": "the belief that social systems have operated roughly the same way all over the world at all times past and present."
+    },
+    {
+     "term": "mode of subsistence",
+     "definition": "a way in which people interact with the environment to meet their needs. Each mode of subsistence involves its own forms of knowledge, techniques, technologies, and social organization."
+    },
+    {
+     "term": "band",
+     "definition": "a form of social organization associated with gatherer-hunter societies. Bands are relatively small, often around 50 people, ideal for a nomadic or seminomadic lifestyle."
+    },
+    {
+     "term": "egalitarian",
+     "definition": "emphasizing equality and sharing."
+    },
+    {
+     "term": "gathering-hunting",
+     "definition": "the mode of subsistence in which people rely on resources readily available in their environment. Gathering-hunting peoples collect fruits, nuts, berries, and roots and harvest honey. They also hunt and trap wild animals."
+    },
+    {
+     "term": "seminomadic",
+     "definition": "the practice of settling in one place for a period of time, usually a few weeks, then moving to a new site to find fresh resources."
+    },
+    {
+     "term": "sexual division of labor",
+     "definition": "the assignment of work based on a person’s sex."
+    },
+    {
+     "term": "animal domestication",
+     "definition": "the processing of animal products for use as food, textiles, and tools."
+    },
+    {
+     "term": "nomadism",
+     "definition": "the practice of moving frequently in search of resources."
+    },
+    {
+     "term": "pastoralism",
+     "definition": "the mode of subsistence associated with the care and use of herd animals."
+    },
+    {
+     "term": "transhumance",
+     "definition": "a technique practiced by many pastoralist groups that combines a settled lifestyle with routine movement. Societies that practice transhumance may move between two permanent settlements in an annual cycle. Another transhumance strategy involves most people residing in a settlement and sending a smaller group out to pasture the animals at certain times of the year."
+    },
+    {
+     "term": "cultivation",
+     "definition": "basic manipulation of nature, such as the intentional growing of plants."
+    },
+    {
+     "term": "extensive horticulture",
+     "definition": "a form of plant cultivation in which new plots are regularly cleared, prepared with digging sticks or hoes, and fertilized with animal dung, ash, or other natural products."
+    },
+    {
+     "term": "extensive or shifting cultivation",
+     "definition": "a horticultural practice in which plots of land are farmed for a period of time, then left to lie fallow as farmers move on to cultivate other plots."
+    },
+    {
+     "term": "fallow",
+     "definition": "describes a plot of land that is not cultivated for a period of time so that wild vegetation may grow in naturally."
+    },
+    {
+     "term": "humus",
+     "definition": "organic matter in soil formed by the decomposition of plants."
+    },
+    {
+     "term": "intensive agriculture",
+     "definition": "a form of plant cultivation in which one plot is farmed over and over again using labor-intensive methods such as plowing, terracing, and irrigation."
+    },
+    {
+     "term": "intercropping",
+     "definition": "planting certain species of plants side by side to enhance their health and growth."
+    },
+    {
+     "term": "monumental architecture",
+     "definition": "large structures built for public viewing or use, such as pyramids, temples, sports arenas, and coliseums."
+    },
+    {
+     "term": "peasants",
+     "definition": "small-plot farmers incorporated into larger regional economies, often states."
+    },
+    {
+     "term": "plant domestication",
+     "definition": "the process of adapting wild plants for human use."
+    },
+    {
+     "term": "slash and burn",
+     "definition": "the technique of preparing a new plot by cutting down the trees and shrubs, burning the vegetation to the ground, then tilling the ash into the soil as fertilizer."
+    },
+    {
+     "term": "surplus",
+     "definition": "amount of harvest left over after supplying the needs of the household."
+    },
+    {
+     "term": "usufruct rights",
+     "definition": "rights to use a resource but not to own or sell it."
+    },
+    {
+     "term": "balanced reciprocity",
+     "definition": "the practice building social relationships through the exchange of gifts of roughly equal value."
+    },
+    {
+     "term": "generalized reciprocity",
+     "definition": "the practice of sharing without regard for the value of objects or interest in compensation."
+    },
+    {
+     "term": "general-purpose money",
+     "definition": "money that can be exchanged for a wide variety of goods and services."
+    },
+    {
+     "term": "hxaro",
+     "definition": "a friendship developed through gift exchange, practiced among the Dobe Ju/’hoansi and other San groups of the Kalahari."
+    },
+    {
+     "term": "markets",
+     "definition": "institutions that allow for buyers and sellers to meet for the purposes of economic exchange."
+    },
+    {
+     "term": "money",
+     "definition": "a medium of exchange, unit of account, and store of value."
+    },
+    {
+     "term": "potlatch",
+     "definition": "a feast in which a trove of gifts is presented by the host chief to the guest chief in order to demonstrate wealth and gain prestige."
+    },
+    {
+     "term": "redistribution",
+     "definition": "a system whereby goods are collected and stored by a leader and later given out or used for public benefit."
+    },
+    {
+     "term": "special-purpose money",
+     "definition": "money that is exchanged for specific items or services."
+    },
+    {
+     "term": "alternative modernity",
+     "definition": "versions of modernity shaped by local social and cultural forms."
+    },
+    {
+     "term": "colonialism",
+     "definition": "the political domination of another country in the interest of economic exploitation."
+    },
+    {
+     "term": "commodity fetishism",
+     "definition": "the association of commodities with magical powers of personal transformation."
+    },
+    {
+     "term": "globalization",
+     "definition": "the dramatic increase in global processes of production and consumption since the 1970s."
+    },
+    {
+     "term": "industrialism",
+     "definition": "the mode of subsistence that uses wage labor, machines, and chemical processes to mass-produce commodities."
+    },
+    {
+     "term": "modernity",
+     "definition": "the complex of sociocultural features associated with industrial society."
+    },
+    {
+     "term": "postmodernity",
+     "definition": "the cultural shift associated with postindustrialism."
+    },
+    {
+     "term": "precarity",
+     "definition": "physical and psychological harm caused by lack of secure and stable income."
+    },
+    {
+     "term": "time-space compression",
+     "definition": "the postmodern feeling that time is speeding up and global space is shrinking."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Authority, Decisions, and Power: Political Anthropology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "politics",
+     "definition": "all elements of the sociocultural dynamics of power"
+    },
+    {
+     "term": "authority",
+     "definition": "the exercise of power based on expertise, charisma, or roles of leadership."
+    },
+    {
+     "term": "centralized societies",
+     "definition": "communities in which power is concentrated in formal positions of authority, such as chiefs or kings."
+    },
+    {
+     "term": "power",
+     "definition": "the ability to influence people and/or shape social processes and social structures."
+    },
+    {
+     "term": "acephalous societies",
+     "definition": "communities with no formal positions of leadership."
+    },
+    {
+     "term": "age sets",
+     "definition": "gendered groups of people of roughly the same age who play a distinctive role in society with important social obligations and abilities. Age-grade systems tend to be associated with acephalous societies."
+    },
+    {
+     "term": "band societies",
+     "definition": "communities of gatherer-hunters in which leadership is temporary, situational, and informal."
+    },
+    {
+     "term": "big man",
+     "definition": "an informal leader who has gained power by accumulating wealth, sponsoring feasts, and helping young men pay bride wealth."
+    },
+    {
+     "term": "clans",
+     "definition": "large kin groups that trace their descent from a common ancestor who is either not remembered or possibly mythological."
+    },
+    {
+     "term": "leopard-skin chief",
+     "definition": "an informal mediator in Nuer society who negotiated settlement in the case of homicide."
+    },
+    {
+     "term": "lineage orders",
+     "definition": "societies in which extended family groups provide the primary means of social integration. Leadership in these societies is provided by elders and other temporary or situational figures."
+    },
+    {
+     "term": "persuasive power",
+     "definition": "the ability to influence others without any formal means of enforcement."
+    },
+    {
+     "term": "segmentary lineage",
+     "definition": "a kind of lineage order in which family units called minimal lineages are encompassed by larger groups called maximal lineages, which are subsumed by even larger groups called clans."
+    },
+    {
+     "term": "tribal societies",
+     "definition": "an older term used by anthropologists to refer to pastoralist and horticulturalist societies in which extended family structures provide the primary means of social integration."
+    },
+    {
+     "term": "tribe",
+     "definition": "an old-fashioned term used to describe ethnic groups or groups organized by lineage. Avoided by many anthropologists now because of connotations of primitivism and groupthink."
+    },
+    {
+     "term": "village democracies",
+     "definition": "acephalous societies in which an array of social groups provide arenas for discussion and consensus."
+    },
+    {
+     "term": "asafo",
+     "definition": "in Akan societies, the group of young men charged with protecting the town, performing public works, and representing public opinion. Asafo could depose corrupt and unpopular chiefs."
+    },
+    {
+     "term": "chief",
+     "definition": "the inherited office of leadership in a chiefdom, combining coercive forms of economic, political, judicial, military, and religious authority."
+    },
+    {
+     "term": "chiefdoms",
+     "definition": "societies in which political leadership is regionally organized through an affiliation or hierarchy of chiefs. Chiefdoms are associated with intensive agriculture, militarism, and religious ideologies."
+    },
+    {
+     "term": "chinampas",
+     "definition": "agricultural plots created from layers of mud and vegetation in the shallow part of a lake."
+    },
+    {
+     "term": "coercive power",
+     "definition": "the ability to enforce judgments and commands using socially sanctioned violence."
+    },
+    {
+     "term": "hegemony",
+     "definition": "a powerful ideology that has become generally accepted by most groups in society as common sense. Hegemony emphasizes the norms and values that support the existing social order."
+    },
+    {
+     "term": "ideology",
+     "definition": "an organized set of ideas associated with a particular group or class in society. Ideologies are used to explain how various realms of nature and society work, including such realms as economics, politics, religion, kinship, gender, and sexuality."
+    },
+    {
+     "term": "king",
+     "definition": "hereditary ruler of a multiethnic empire based on a chiefdom."
+    },
+    {
+     "term": "political economy",
+     "definition": "study of the ways in which political and economic realms continually reinforce and sometimes contradict one another over time."
+    },
+    {
+     "term": "social stratification",
+     "definition": "the division of society into groups that are ranked according to wealth, power, or prestige."
+    },
+    {
+     "term": "state societies",
+     "definition": "large, stratified, multiethnic societies with highly centralized leadership, bureaucracies, systems of social control, and military forces exerting exclusive control over a defined territory."
+    },
+    {
+     "term": "colonial states",
+     "definition": "state governments imposed by foreigners to rule over local peoples."
+    },
+    {
+     "term": "failed state",
+     "definition": "a state that cannot perform any of the essential functions of a state."
+    },
+    {
+     "term": "fragile state",
+     "definition": "a state government that cannot adequately perform the essential functions of a state, such as maintaining law and order, building basic infrastructure, guaranteeing basic amenities, and defending its citizens against violence."
+    },
+    {
+     "term": "imagined communities",
+     "definition": "citizens of a nation-state joined together by rituals and practices that give them a collective, imagined sense of community."
+    },
+    {
+     "term": "nation",
+     "definition": "a sense of cultural belonging or peoplehood based on a common language, common origin story, common destiny, and common norms and values. National identities are actively constructed by states."
+    },
+    {
+     "term": "nation-state",
+     "definition": "a political institution joining the apparatus of the state with the notion of cultural belonging or peoplehood."
+    },
+    {
+     "term": "postcolonial studies",
+     "definition": "an interdisciplinary field that combines history, anthropology, political science, and area studies in an effort to understand the diversity, complexity, and legacy of colonialism throughout the world."
+    },
+    {
+     "term": "proto-states",
+     "definition": "societies that exhibit some but not all of the features of state societies."
+    },
+    {
+     "term": "Arab Spring",
+     "definition": "a series of protests that spread throughout the Arab world in the early 2010s, demanding an end to oppressive government and poor living conditions."
+    },
+    {
+     "term": "parrhesia",
+     "definition": "courageous public speech inspired by a moral desire to reveal the truth and demand social change."
+    },
+    {
+     "term": "reform",
+     "definition": "the call for systemic changes to address social problems."
+    },
+    {
+     "term": "resistance",
+     "definition": "the expression of disagreement or dissatisfaction with the social order; may be explicit or implicit."
+    },
+    {
+     "term": "revolution",
+     "definition": "the replacement of one social order with a different one, often to create enhanced justice, equality, stability, or freedom."
+    },
+    {
+     "term": "social movement",
+     "definition": "an organized set of actions by a group outside of government aiming at achieving social change."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Social Inequalities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agency",
+     "definition": "the capability to act and make decisions."
+    },
+    {
+     "term": "ahistorical",
+     "definition": "not acknowledging the specific historical experiences of a group, and thus attempting to understand societies without taking into consideration their connections to other cultures."
+    },
+    {
+     "term": "biopolitics",
+     "definition": "the ways in which populations are divided and categorized as a means of control, often by the state."
+    },
+    {
+     "term": "bourgeoisie",
+     "definition": "the class of people who own the means of production. Historically, the bourgeoisie were descendants of powerful feudal families."
+    },
+    {
+     "term": "color blindness",
+     "definition": "the idea that people “don’t see color,” meaning that they are unaware of the ways in which someone may experience the world because of the color of their skin."
+    },
+    {
+     "term": "diaspora",
+     "definition": "the dispersion of a people from their original home."
+    },
+    {
+     "term": "egalitarian",
+     "definition": "describes a society or other group in which diverse roles are all given the same decision-making power and accorded the same respect among the group."
+    },
+    {
+     "term": "habitus",
+     "definition": "the ingrained habits and dispositions that are socialized into people from birth depending on their status in society; used to explain how individuals uphold cultural systems."
+    },
+    {
+     "term": "hegemony",
+     "definition": "the ways in which people with power keep their power through the subtle dissemination of certain values and beliefs."
+    },
+    {
+     "term": "hierarchy",
+     "definition": "a type of social organization in which certain people or roles are given more power and prestige than others."
+    },
+    {
+     "term": "ideological state apparatuses",
+     "definition": "distinct and specialized institutions such as religious institutions, public and private education systems, legal systems, political parties, communication systems (radio, newspapers, television), family, and culture (literature, arts, and sports)."
+    },
+    {
+     "term": "inequality",
+     "definition": "the unequal distribution of resources."
+    },
+    {
+     "term": "inequity",
+     "definition": "the unequal distribution of resources due to an unjust power imbalance."
+    },
+    {
+     "term": "interpersonal inequalities",
+     "definition": "power imbalances that are rooted in personal biases and occur every day, reifying and naturalizing inequalities that exist at institutional and systemic levels."
+    },
+    {
+     "term": "institutional inequalities",
+     "definition": "power imbalances that stem from the policies and practices of organizations (education, government, companies, etc.) that perpetuate oppression."
+    },
+    {
+     "term": "meritocracy",
+     "definition": "a system in which people succeed entirely through hard work and natural abilities. Someone who believes that they live in a meritocracy consequently overlooks any structural or racial inequities that may keep individuals from accessing the resources necessary for success."
+    },
+    {
+     "term": "Nakba",
+     "definition": "the 1948 displacement of hundreds of thousands of Palestinians from their homes; translates from Arabic as “disaster” or “catastrophe.”"
+    },
+    {
+     "term": "necropolitics",
+     "definition": "an extension of Foucault’s biopolitics that explores the government’s power to decide how certain categories of people live and whose deaths are more acceptable."
+    },
+    {
+     "term": "oppression",
+     "definition": "the unjust exercise of power, either overt or covert, that is often used to control or inflict harm on entire groups of people."
+    },
+    {
+     "term": "paradigms",
+     "definition": "worldviews that often define a scientific discipline during a specific time period."
+    },
+    {
+     "term": "proletariat",
+     "definition": "the class of people who sell their labor and live off a wage, a.k.a. the powerless majority."
+    },
+    {
+     "term": "repressive state apparatuses",
+     "definition": "institutions through which the ruling class enforces its control, including the government, administrators, the army, the police, courts, and prisons."
+    },
+    {
+     "term": "resistance",
+     "definition": "the act of challenging power and domination."
+    },
+    {
+     "term": "social stratification",
+     "definition": "the hierarchical organization of different groups of people, whether based on racial category, socioeconomic status, kinship, religion, birth order, or gender."
+    },
+    {
+     "term": "state apparatus",
+     "definition": "a system consisting of two intertwined but distinct sets of institutions, the repressive state apparatus and the ideological state apparatus, which function together to maintain state order and control."
+    },
+    {
+     "term": "structural inequalities",
+     "definition": "power imbalances that exist at a level above personal interactions and institutions and are based on the accumulated effects of institutional decisions across society and history."
+    },
+    {
+     "term": "systemic inequalities",
+     "definition": "power imbalances created by the confluence of interpersonal, institutional, and structural inequalities."
+    },
+    {
+     "term": "systemic oppression",
+     "definition": "the ways in which political, economic, and social inequalities are normalized and perpetuated."
+    },
+    {
+     "term": "caste",
+     "definition": "a system of social inequality based on an individual’s circumstances of birth, wherein people are not allowed to move out of their social group."
+    },
+    {
+     "term": "class",
+     "definition": "a group of people with the same socioeconomic status and proximity to power."
+    },
+    {
+     "term": "cultural capital",
+     "definition": "competencies, skills, and qualifications people acquire that allow them cultural authority. An institutionalized form of cultural capital is educational attainment."
+    },
+    {
+     "term": "downward social mobility",
+     "definition": "an ongoing loss of capital and the ensuing loss of social status."
+    },
+    {
+     "term": "economic capital",
+     "definition": "monetary assets, including material assets that can be converted to money."
+    },
+    {
+     "term": "microaggressions",
+     "definition": "everyday instances of racism, homophobia, sexism, etc. that are observed in the world as thinly veiled insults directed toward historically excluded groups."
+    },
+    {
+     "term": "patriarchy",
+     "definition": "a system of social inequality based on gender, in which power is assumed to be in the hands of men and characteristics associated with femininity are less valued."
+    },
+    {
+     "term": "power",
+     "definition": "the ability to exert control, authority, or influence over others."
+    },
+    {
+     "term": "racial capitalism",
+     "definition": "the accumulation of capital through existing relations of racial inequality."
+    },
+    {
+     "term": "racial refusal",
+     "definition": "the refusal to mention or talk about race. Racial refusal is a silent form of racism."
+    },
+    {
+     "term": "racism",
+     "definition": "power intertwined with racial prejudice."
+    },
+    {
+     "term": "social capital",
+     "definition": "the nonmonetary resources that people use to gain social status, such as mutual acquaintances, shared cultural knowledge, or shared experiences."
+    },
+    {
+     "term": "social mobility",
+     "definition": "the ability of an individual to move up into higher and thus more powerful classes merely by working hard."
+    },
+    {
+     "term": "symbolic capital",
+     "definition": "the resources available to an individual because of honor, prestige, or recognition."
+    },
+    {
+     "term": "symbolic violence",
+     "definition": "a type of nonphysical violence that is manifested in the power differential between social groups and reinforces ideologies that legitimize and naturalize the status quo."
+    },
+    {
+     "term": "systematic oppression",
+     "definition": "the intentional mistreatment of certain groups."
+    },
+    {
+     "term": "Whiteness",
+     "definition": "an identity based on the maintenance or pursuit of power and proximity to power."
+    },
+    {
+     "term": "White privilege",
+     "definition": "the ways in which White people receive advantages at the expense of other populations."
+    },
+    {
+     "term": "White supremacy",
+     "definition": "the idea that White people are a superior race and should dominate society at the expense of other, historically excluded groups."
+    },
+    {
+     "term": "capitalism",
+     "definition": "an economic mode of production based around markets, ownership of land and resources, and wage labor. Capitalism has produced classes that are grounded in acceptance of the idea that earned wealth or status is the basis for social hierarchy within a nation."
+    },
+    {
+     "term": "colonialism",
+     "definition": "a system through which European (and eventually American) countries exerted power over areas of the world in order to exploit their natural and human resources."
+    },
+    {
+     "term": "intergenerational wealth",
+     "definition": "wealth that is passed down through generations of descendants, accumulating interest over many years."
+    },
+    {
+     "term": "intersectionality",
+     "definition": "the notion that characteristics such as class, race, gender sexuality, age, and ability can all define and complicate one’s experiences, and a single aspect of identity—race, for example—is insufficient to capture the multidimensional nature of people’s experiences of oppression."
+    },
+    {
+     "term": "misogynoir",
+     "definition": "the anti-Black racist misogyny that Black women experience."
+    },
+    {
+     "term": "misogyny",
+     "definition": "the socialized prejudice against women and feminine characteristics."
+    },
+    {
+     "term": "neocolonialism",
+     "definition": "the indirect ways in which modern capitalist interests continue to put pressure on poor nations through economic, political, or military means in order to further exploit wealth for multinational corporations and their allies."
+    },
+    {
+     "term": "neoliberalism",
+     "definition": "an economic model that prioritizes privatization of public services in order to decrease government spending."
+    },
+    {
+     "term": "Sojourner syndrome",
+     "definition": "the interlocking ways in which race, class, gender, and resistance to oppression shape Black women’s bodies and biology. The Sojourner syndrome emphasizes that race, class, and gender are not necessarily multiplied to mean more oppression, but they change the ways people experience oppression."
+    },
+    {
+     "term": "structural violence",
+     "definition": "the experience of intersecting, overlapping structures of discrimination (racism, sexism, classism, ageism, etc.)."
+    },
+    {
+     "term": "systems",
+     "definition": "the powerful, overarching beliefs according to which the world is organized that influence the ways in which individuals interact with their world."
+    },
+    {
+     "term": "decolonizing anthropology",
+     "definition": "an approach to anthropology that emphasizes the responsibility of anthropologists to work for the enhancement and empowerment of those most alienated and dispossessed."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "The Global Impact of Human Migration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "immigrant",
+     "definition": "an individual who moves permanently from one country to another."
+    },
+    {
+     "term": "migrant",
+     "definition": "a person who moves from their place of origin to reestablish a household."
+    },
+    {
+     "term": "migration",
+     "definition": "movement from one place to another that reestablishes a household, whether temporarily or permanently."
+    },
+    {
+     "term": "cultural hybridity",
+     "definition": "the exchange and innovation within cultures that is a product of migration and globalization."
+    },
+    {
+     "term": "diaspora",
+     "definition": "the movement and dispersal of large ethnic groups from their homelands because of warfare, institutionalized violence, or opportunity (usually education or employment)."
+    },
+    {
+     "term": "postcolonialism",
+     "definition": "enduring politico-economic relationships between former colonizers and their former colonies that continue to have negative effects on the former colonies after independence."
+    },
+    {
+     "term": "transnationalism",
+     "definition": "the construction of social, economic, and political networks that originate in one country and then cross or transcend nation-state boundaries."
+    },
+    {
+     "term": "internal migration",
+     "definition": "the domestic movement of people from rural to urban areas."
+    },
+    {
+     "term": "peasants",
+     "definition": "a rural, subsistence-based agricultural class with limited landholdings."
+    },
+    {
+     "term": "asylum",
+     "definition": "legal protection extended by one country to citizens of another."
+    },
+    {
+     "term": "chain migration",
+     "definition": "the process of sequential migration from the same community of origin."
+    },
+    {
+     "term": "circular migration",
+     "definition": "repeated pattern of movement between locations, usually associated with work."
+    },
+    {
+     "term": "displacement",
+     "definition": "migration due to persecution, conflict, or violence; involves refugees and those seeking asylum."
+    },
+    {
+     "term": "environmental migration",
+     "definition": "displacement caused by natural disasters, such as earthquakes, hurricanes, or droughts."
+    },
+    {
+     "term": "epidemic",
+     "definition": "a disease that spreads more than expected among a given group of people."
+    },
+    {
+     "term": "forced labor",
+     "definition": "the recruitment, transportation, transfer, and/or harboring of persons by means of threat or use of force or coercion for the purpose of financial exploitation."
+    },
+    {
+     "term": "forced migration",
+     "definition": "migration due to persecution, conflict, or violence; involves refugees and those seeking asylum."
+    },
+    {
+     "term": "human trafficking",
+     "definition": "the recruitment, transportation, transfer, and/or harboring of persons by means of threat or use of force or coercion for the purpose of exploitation. A form of modern slavery."
+    },
+    {
+     "term": "labor migration",
+     "definition": "the movement of people for the purpose of employment and/or economic stability."
+    },
+    {
+     "term": "modern slavery",
+     "definition": "the recruitment, transportation, transfer, and/or harboring of persons by means of threat or use of force or coercion for the purpose of exploitation."
+    },
+    {
+     "term": "pandemic",
+     "definition": "an outbreak of a disease over a broad area."
+    },
+    {
+     "term": "remittances",
+     "definition": "transfers of money from workers back to their home countries, usually for their families."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Forming Family through Kinship",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "consanguineal tie",
+     "definition": "a biological (bloodline) connection between individuals that is indicated by a single line on a kinship chart; it is considered to be a permanent tie that cannot be broken."
+    },
+    {
+     "term": "kindred",
+     "definition": "the sum of kinship relationships that is defined through EGO."
+    },
+    {
+     "term": "kinship",
+     "definition": "a web of relationships in which people consider themselves related to each other in a social and biological way."
+    },
+    {
+     "term": "sociocultural construction",
+     "definition": "a concept that is defined according to social criteria (not biological) and varies across cultures."
+    },
+    {
+     "term": "terms of address",
+     "definition": "the terms (words) we use to speak directly to our kin."
+    },
+    {
+     "term": "terms of reference",
+     "definition": "the terms (words) that are used to refer to our kin."
+    },
+    {
+     "term": "affinal tie",
+     "definition": "a contractual relationship by marriage or mutual agreement that is depicted as a double line on the kinship chart."
+    },
+    {
+     "term": "blended families",
+     "definition": "a family in which there is more than one origin family for the members."
+    },
+    {
+     "term": "compadrazgo",
+     "definition": "a form of godparent relationship introduced originally as a social institution within the Catholic Church and later adapted as popular Catholicism in Latin America in which godparents are named for a Catholic child or young person during rituals such as baptism, confirmation, and marriage."
+    },
+    {
+     "term": "descent",
+     "definition": "individuals who are believed to be connected by blood or who have an enduring kinship bond across generations."
+    },
+    {
+     "term": "EGO",
+     "definition": "the starting point for the kinship chart; used to read relationships as alignments between EGO and other individuals."
+    },
+    {
+     "term": "extended family",
+     "definition": "two or more family units functioning as a single integrated family; may involve two or more generations."
+    },
+    {
+     "term": "family",
+     "definition": "two or more people in an adaptable social and economic alliance that involves kinship, whether perceived through blood, marriage, or other permanent or semipermanent arrangement."
+    },
+    {
+     "term": "family of orientation",
+     "definition": "the family unit in which EGO was raised and nurtured as a child and adolescent."
+    },
+    {
+     "term": "family of procreation",
+     "definition": "the family that EGO produces, usually as a result of marriage."
+    },
+    {
+     "term": "fictive kin",
+     "definition": "a kinship tie that is socially interpreted to be by blood or marriage and that is based on intentional relationships, such as adoption, godparenthood, or intimate personal ties."
+    },
+    {
+     "term": "household",
+     "definition": "a group of individuals who live within the same residence and share socioeconomic needs associated with production and consumption."
+    },
+    {
+     "term": "nuclear family",
+     "definition": "a family composed of two parents and their immediate offspring."
+    },
+    {
+     "term": "ambilineal descent",
+     "definition": "tracing an individual’s kinship through a single gendered line, with each family choosing either the mother’s or father’s descent line."
+    },
+    {
+     "term": "bifurcate merging kinship",
+     "definition": "a broader chart of EGO family relation that connects kinships by merging EGO’s parents’ same-sex siblings and their offspring into the immediate family (creating parallel cousins) and bifurcating, or cutting off, EGO’s parents’ opposite-sex siblings and their offspring (creating cross cousins); also called Iroquois kinship."
+    },
+    {
+     "term": "bilateral descent",
+     "definition": "tracing an individual’s kinship through both the mother’s and father’s lines."
+    },
+    {
+     "term": "clans",
+     "definition": "a tribal social division in which a group of lineages have a presumed and symbolic kinship."
+    },
+    {
+     "term": "cognatic descent",
+     "definition": "a kinship structure that follows descent through both men and women, although it may vary by family."
+    },
+    {
+     "term": "collateral kin",
+     "definition": "EGO’s siblings and their offspring."
+    },
+    {
+     "term": "cross cousin",
+     "definition": "EGO’s cousins through their parents’ opposite-sex siblings."
+    },
+    {
+     "term": "generational kinship",
+     "definition": "a kinship system in which the terms of reference are for gender and generation only, creating large units of immediate family; also called Hawaiian kinship."
+    },
+    {
+     "term": "lineage",
+     "definition": "a continuous line of descent from an original ancestor."
+    },
+    {
+     "term": "lineal kinship",
+     "definition": "a form of kinship reckoning that highlights the creation of a nuclear family; also called Eskimo kinship."
+    },
+    {
+     "term": "matrilineal (uterine) descent",
+     "definition": "the descent of both males and females traced solely through the female ancestors."
+    },
+    {
+     "term": "moieties",
+     "definition": "the social division of a tribe into two halves."
+    },
+    {
+     "term": "parallel cousin",
+     "definition": "EGO’s brothers and sisters through their parents’ same-sex siblings."
+    },
+    {
+     "term": "patrilineal (agnatic) descent",
+     "definition": "the descent of both males and females traced solely through male ancestors."
+    },
+    {
+     "term": "unilineal descent",
+     "definition": "tracing an individual’s kinship through a single gendered line, either male or female, as a collective social rule for all families within a society."
+    },
+    {
+     "term": "ambilocal residence",
+     "definition": "a postmarital residence pattern in which the couple chooses one lineage for their offspring, either the mother’s or the father’s; associated with ambilineal descent."
+    },
+    {
+     "term": "avunculocal residence",
+     "definition": "a postmarital residence pattern where a newly married couple resides with the groom’s mother’s brother; associated with patrilineal descent."
+    },
+    {
+     "term": "bride service",
+     "definition": "a transfer of wealth from the groom’s to the bride’s family through labor, usually the contracted labor of the groom, either before or after the marriage."
+    },
+    {
+     "term": "bride wealth",
+     "definition": "the transfer of material and symbolic value from the groom’s to the bride’s family in order to legitimize the marriage contract."
+    },
+    {
+     "term": "dowry",
+     "definition": "material value carried by the bride into her own marriage to provide her with symbolic leverage within her husband’s lineage."
+    },
+    {
+     "term": "fraternal polyandry",
+     "definition": "a form of marriage in which biological brothers marry a single wife."
+    },
+    {
+     "term": "ghost marriage",
+     "definition": "a marriage between one or two deceased individuals in order to create an alliance between lineages."
+    },
+    {
+     "term": "incest taboo",
+     "definition": "a prohibition against sexual relations that is universal between parents and their offspring and sometimes extends to other relations considered too close for sexual relationships."
+    },
+    {
+     "term": "levirate",
+     "definition": "a remarriage obligation in which the surviving widow (wife) must marry her deceased husband’s brother; the levirate occurred within polygynous societies."
+    },
+    {
+     "term": "marriage",
+     "definition": "the formation of a new, socially sanctioned family as it is defined across cultures and societies."
+    },
+    {
+     "term": "marriage compensation",
+     "definition": "the transfer of some form of wealth from one family to another to legitimize the marriage as a creation of a new social and economic household."
+    },
+    {
+     "term": "matrilocal residence",
+     "definition": "a postmarital residence pattern in which the newly married couple establishes their new household with or near the bride’s mother or the bride’s mother’s relatives; also called uxorilocal residence."
+    },
+    {
+     "term": "monogamy",
+     "definition": "the formally sanctioned union of two adults."
+    },
+    {
+     "term": "neolocal residence",
+     "definition": "a postmarital residence pattern in which the newly married couple establishes an independent household not connected to either spouse’s family."
+    },
+    {
+     "term": "patrilocal residence",
+     "definition": "a postmarital residence pattern in which a newly married couple establishes their new household with or near the groom’s father or the groom’s father’s relatives; also called virilocal residence."
+    },
+    {
+     "term": "polygamy",
+     "definition": "the formally sanctioned union of more than two adults at the same time."
+    },
+    {
+     "term": "polyandry",
+     "definition": "is the marriage of one wife and more than one husband."
+    },
+    {
+     "term": "polygyny",
+     "definition": "the marriage of one man to more than one woman."
+    },
+    {
+     "term": "postmarital residence rules",
+     "definition": "the social rules that determine where a newly married couple will reside following marriage."
+    },
+    {
+     "term": "remarriage obligations",
+     "definition": "responsibilities to replace a deceased spouse with a new spouse from the same lineage in order to maintain the stability of the family unit."
+    },
+    {
+     "term": "serial monogamy",
+     "definition": "a form of monogamy in which two adults have a series of marriages over a lifetime."
+    },
+    {
+     "term": "sororate",
+     "definition": "a remarriage obligation in which the surviving widower (husband) must marry his deceased wife’s sister or another female relative from her family."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Gender and Sexuality",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "asexual",
+     "definition": "not engaging in sexual thoughts or activities."
+    },
+    {
+     "term": "bisexual",
+     "definition": "engaging in sexual thoughts or activities involving persons of one’s own sex/gender category as well as a different sex/gender category (or multiple other such categories)."
+    },
+    {
+     "term": "heteronormativity",
+     "definition": "the notion that heterosexuality is the most natural and normal form of sexuality."
+    },
+    {
+     "term": "heterosexual",
+     "definition": "engaging in sexual thoughts or activities involving persons of a different sex/gender category."
+    },
+    {
+     "term": "gay",
+     "definition": "people whose enduring physical, romantic, and/ or emotional attractions are to people of the same sex or gender; usually refers to men who are attracted to other men, but may include women who are attracted to other women."
+    },
+    {
+     "term": "gender",
+     "definition": "a set of cultural identities, expressions and roles that are assigned to people, often based upon the interpretation of their bodies, and in some cases, their sexual and reproductive anatomy."
+    },
+    {
+     "term": "lesbian",
+     "definition": "a woman whose enduring physical, romantic, and/or emotional attraction is to other women."
+    },
+    {
+     "term": "pansexual",
+     "definition": "engaging in sexual thoughts or activities with others without regard to biological sex, gender identity, or sexual orientation. Pansexual people may refer to themselves as gender-blind, meaning that sex and gender are not determining factors in their erotic relations."
+    },
+    {
+     "term": "queer",
+     "definition": "originally a pejorative term in American culture for people who did not conform to the rigid norms of heterosexuality; now used as a term of pride among many members of the LGBTQIA+ community to highlight the fluid, constantly changing, and contextual nature of gender and sexuality."
+    },
+    {
+     "term": "sex",
+     "definition": "biological categories of male, female, and intersex."
+    },
+    {
+     "term": "sexual dimorphism",
+     "definition": "a size difference between males and females of a species."
+    },
+    {
+     "term": "sexual orientation",
+     "definition": "sociocultural identities associated with specific forms of sexuality."
+    },
+    {
+     "term": "sexuality",
+     "definition": "erotic thoughts, desires, and practices and the sociocultural identities associated with them."
+    },
+    {
+     "term": "sociobiology",
+     "definition": "a subfield of biology that attempts to explain human behavior by considering evolutionary processes."
+    },
+    {
+     "term": "essentialism",
+     "definition": "a sense that some trait is so profoundly deep and consequential that it creates a common identity for everyone who has that trait."
+    },
+    {
+     "term": "intersectionality",
+     "definition": "the recognition that gender, race, class, ethnicity, age, sexuality, and physical ability all intersect to make the experiences of a person in any category diverse and complex"
+    },
+    {
+     "term": "intersex",
+     "definition": "born with differences in sex characteristics or chromosomes that do not fall within typical conceptions of male or female."
+    },
+    {
+     "term": "multiple gender",
+     "definition": "a gender system that goes beyond male and female, adding one or more other categories."
+    },
+    {
+     "term": "variant female",
+     "definition": "a category of persons who are ascribed female at birth but adopt a masculine identity later on."
+    },
+    {
+     "term": "variant gender",
+     "definition": "a category of gender other than male or female."
+    },
+    {
+     "term": "variant male",
+     "definition": "a category of persons who are ascribed male at birth but adopt a feminine identity later on."
+    },
+    {
+     "term": "gender ideology",
+     "definition": "a coordinated set of ideas about gender categories, relations, behaviors, norms, and ideals."
+    },
+    {
+     "term": "gynocentric",
+     "definition": "woman-centered."
+    },
+    {
+     "term": "matriarchy",
+     "definition": "a hypothetical gender ideology that positions women as rulers of private and public life."
+    },
+    {
+     "term": "patriarchy",
+     "definition": "a widespread gender ideology that positions men as rulers of private and public life."
+    },
+    {
+     "term": "gender nonbinary",
+     "definition": "rejecting strict male and female gender categories in favor of a more flexible and contextual expression of gender."
+    },
+    {
+     "term": "queer anthropology",
+     "definition": "a subfield of anthropology that focuses on areas of sociocultural activity distinguished from the presumed norms of heterosexuality and gender identities."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Religion and Culture",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agnosticism",
+     "definition": "the belief that God or the divine is unknowable and therefore skepticism is appropriate."
+    },
+    {
+     "term": "animism",
+     "definition": "a worldview in which there is believed to be spiritual agency in all things, including natural elements such as rocks and trees."
+    },
+    {
+     "term": "atheism",
+     "definition": "the lack of belief in a god or gods."
+    },
+    {
+     "term": "deity",
+     "definition": "a god, usually named, with individual personalities and interests."
+    },
+    {
+     "term": "doctrine",
+     "definition": "a set of formal and usually rigid principles or teachings of a religious organization."
+    },
+    {
+     "term": "goddesses",
+     "definition": "female deities."
+    },
+    {
+     "term": "gods",
+     "definition": "deities; often, specifically male deities."
+    },
+    {
+     "term": "law of contagion",
+     "definition": "the belief that things that have once been in contact with each other remain connected always; a theory of magic."
+    },
+    {
+     "term": "law of similarity",
+     "definition": "the belief that things that are alike exert a force on each other; a theory of magic."
+    },
+    {
+     "term": "magic",
+     "definition": "a supposed system of natural law, the practice of which causes a transformation to occur."
+    },
+    {
+     "term": "mana",
+     "definition": "an impersonal force that can adhere to people or animate and inanimate objects to make them sacred."
+    },
+    {
+     "term": "monotheistic religion",
+     "definition": "a religion that centers on a single named god or goddess."
+    },
+    {
+     "term": "none",
+     "definition": "a person with no religious affiliation."
+    },
+    {
+     "term": "polytheistic religion",
+     "definition": "a religion that centers on a group of gods and/or goddesses, each devoted to a specific action or behavior."
+    },
+    {
+     "term": "priests",
+     "definition": "full-time religious leaders who manage and administer at a high level within the religious bureaucracy."
+    },
+    {
+     "term": "prophet",
+     "definition": "an individual associated with religious change who calls for a renewal of beliefs or a restructuring of the status quo. A prophet’s leadership is usually temporary or indirect."
+    },
+    {
+     "term": "proselytization",
+     "definition": "a recruitment practice in which members actively seek converts to the group."
+    },
+    {
+     "term": "religion",
+     "definition": "a shared system of beliefs and practices that are highly regarded in society. Most often, religion is focused on the interaction of natural and supernatural phenomena."
+    },
+    {
+     "term": "shamanism",
+     "definition": "a practice of healing and divination that involves soul travel to connect natural and supernatural realms in nonlinear time."
+    },
+    {
+     "term": "shaman",
+     "definition": "a part-time religious figure who works to connect with deities on behalf of others."
+    },
+    {
+     "term": "sorcery",
+     "definition": "a practice involving the use of material elements to cause a change in circumstances to another person."
+    },
+    {
+     "term": "spirit",
+     "definition": "supernatural being associated with specific activities, such as an earth spirit or guardian spirit (or angel)."
+    },
+    {
+     "term": "spirituality",
+     "definition": "a loose structure of beliefs and feelings about relationships between the natural and supernatural worlds."
+    },
+    {
+     "term": "state religion",
+     "definition": "a formal religious institution with full-time administrators, a set doctrine of beliefs and regulations, and a policy of seeking growth by conversion of new practitioners."
+    },
+    {
+     "term": "witchcraft",
+     "definition": "a practice involving the use of intangible means to cause a change in circumstances to another person."
+    },
+    {
+     "term": "worldview",
+     "definition": "a specific outlook or orientation that an individual or group of individuals holds on the nature of the world."
+    },
+    {
+     "term": "hierophany",
+     "definition": "the manifestation of the sacred or divine."
+    },
+    {
+     "term": "metaphor",
+     "definition": "a symbol that is not naturally connected to what it represents."
+    },
+    {
+     "term": "metonym",
+     "definition": "a symbol in which a part stands for the whole."
+    },
+    {
+     "term": "multivocal",
+     "definition": "describes symbols that have more than one meaning."
+    },
+    {
+     "term": "place",
+     "definition": "a location that has sociocultural meaning attached to it."
+    },
+    {
+     "term": "space",
+     "definition": "an unmarked physical field; a place with no specific cultural meaning."
+    },
+    {
+     "term": "symbol",
+     "definition": "something that stands arbitrarily for something else and has no natural connection to its referent."
+    },
+    {
+     "term": "binary opposition",
+     "definition": "two opposing concepts, commonly found in institutions such as kinship and in myth."
+    },
+    {
+     "term": "earth-diver myths",
+     "definition": "creation myths in which a creator deity sends an agent, usually an animal, into deep waters to find mud that the deity will use to create dry land and humans."
+    },
+    {
+     "term": "mythemes",
+     "definition": "the stripped-down minimal and portable units that form the structure of a myth."
+    },
+    {
+     "term": "myth",
+     "definition": "a well-known story that teaches primary principles, beliefs, and values outside of chronological time."
+    },
+    {
+     "term": "primary messages",
+     "definition": "the meaning of a myth, which can be applied universally."
+    },
+    {
+     "term": "structuralism",
+     "definition": "a theory and method focused on identifying patterns in culture; also includes mythic analysis."
+    },
+    {
+     "term": "communitas",
+     "definition": "a cohort of individuals participating in a rite of passage who share a strong sense of equality and social bonding among themselves."
+    },
+    {
+     "term": "divination",
+     "definition": "a practice or test to discern knowledge about a certain event or situation."
+    },
+    {
+     "term": "exorcism",
+     "definition": "the removal of an adverse supernatural spirit from a person."
+    },
+    {
+     "term": "liminality",
+     "definition": "a state in which an individual is viewed as being in a transition from one social stage to another."
+    },
+    {
+     "term": "pilgrimage",
+     "definition": "a sacred journey to a shrine or other holy place."
+    },
+    {
+     "term": "rite of affliction",
+     "definition": "a ritual invoked to seek some sort of redress, remedy, or compensation for an individual by means of supernatural intervention."
+    },
+    {
+     "term": "rite of intensification",
+     "definition": "a ritual performed by a religious group to affirm, strengthen, and maintain bonds of solidarity."
+    },
+    {
+     "term": "rite of passage",
+     "definition": "a ritual in which an individual or group marks a social transformation."
+    },
+    {
+     "term": "rituals",
+     "definition": "performative acts by which people carry out religious beliefs, both public and private; also called rites."
+    },
+    {
+     "term": "superstition",
+     "definition": "a belief or practice that is believed to have no credible evidence for its efficacy."
+    },
+    {
+     "term": "syncretism",
+     "definition": "an integration or use of more than one religious system."
+    },
+    {
+     "term": "secular religion",
+     "definition": "a system of beliefs held by a society that elevates social ideas, qualities, or commodities to a metaphysical, semidivine status."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Anthropology of Food",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "food",
+     "definition": "a substance eaten for the purpose of nutrition and/or social status."
+    },
+    {
+     "term": "basalt",
+     "definition": "an igneous rock frequently used for early grinding tools in the Near East."
+    },
+    {
+     "term": "cultural heritage",
+     "definition": "traditions passed down through generations that serve as primary characteristics of how a group defines and identifies itself to other cultural groups."
+    },
+    {
+     "term": "foodways",
+     "definition": "the collection, production, and consumption of food; how culinary traditions shape cultural identity."
+    },
+    {
+     "term": "residue studies",
+     "definition": "chemical analyses of small amounts of material left intact on surfaces in order to identify the substance."
+    },
+    {
+     "term": "shell midden",
+     "definition": "a large collection of discarded shells, either food remains or waste piles from other activities."
+    },
+    {
+     "term": "biocultural approach",
+     "definition": "a perspective that looks at both the cultural and biological roles that food plays in human lives."
+    },
+    {
+     "term": "genetically modified plants",
+     "definition": "plants whose DNA has been altered through human intervention."
+    },
+    {
+     "term": "heirloom seeds",
+     "definition": "seeds that are not genetically modified, are open pollinated, and have been in existence for at least 50 years."
+    },
+    {
+     "term": "intercropping",
+     "definition": "planting different seeds mixed together instead of in separate rows."
+    },
+    {
+     "term": "cannibalism",
+     "definition": "the act of eating an individual of one’s own species."
+    },
+    {
+     "term": "cuisine",
+     "definition": "the cultural traditions of cooking and preparing food."
+    },
+    {
+     "term": "cultural identity",
+     "definition": "the ways in which people define and distinguish themselves culturally from other groups."
+    },
+    {
+     "term": "feasts",
+     "definition": "elaborate meals of symbolically meaningful foods shared among large groups of people."
+    },
+    {
+     "term": "food prescriptions",
+     "definition": "foods that one should eat and are considered culturally appropriate."
+    },
+    {
+     "term": "food proscriptions",
+     "definition": "foods that are prohibited and are not considered proper as food; also called food taboos."
+    },
+    {
+     "term": "locavore",
+     "definition": "a person who eats locally produced foods and knows their origins."
+    },
+    {
+     "term": "food deserts",
+     "definition": "areas that lack access to nutritious and affordable foods."
+    },
+    {
+     "term": "food oases",
+     "definition": "areas that have high access to supermarkets and fresh foods."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Anthropology of Media",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "mass media",
+     "definition": "mechanically reproduced forms of communication targeting large audiences."
+    },
+    {
+     "term": "media",
+     "definition": "tools for storing and sharing information."
+    },
+    {
+     "term": "technophilia",
+     "definition": "the love of technology; characteristic of societies and eras of increasing technological innovation and its incorporation into everyday life."
+    },
+    {
+     "term": "cosmopolitanism",
+     "definition": "worldly knowledge and sophistication, often associated with involvement in global forms of media."
+    },
+    {
+     "term": "ethnographic film",
+     "definition": "the use of film in ethnographic research, either as a method, a record, or a means of reporting on anthropological fieldwork."
+    },
+    {
+     "term": "visual anthropology",
+     "definition": "the use of visual media as a method of research or its study as a topic of research."
+    },
+    {
+     "term": "the gaze",
+     "definition": "a specific mode of looking at images shaped by the identities of viewer and viewed."
+    },
+    {
+     "term": "imperial gaze",
+     "definition": "a set of conventions for how people in imperial or colonizing societies view the people and landscapes of subjugated territories."
+    },
+    {
+     "term": "male gaze",
+     "definition": "a set of conventions for how men look at women."
+    },
+    {
+     "term": "voyeuristic",
+     "definition": "describes a gaze aimed at people who do not know they are being viewed."
+    },
+    {
+     "term": "independent media",
+     "definition": "forms of print and broadcast media that are privately owned."
+    },
+    {
+     "term": "public sphere",
+     "definition": "a domain of social life in which people represent, learn about, and discuss the important issues of the day."
+    },
+    {
+     "term": "soli",
+     "definition": "short for solidarity; a small sum of money given by news sources to journalists at the end of an assignment in Ghana."
+    },
+    {
+     "term": "state media",
+     "definition": "forms of print and broadcast media that are financially supported by the state and subject to government control."
+    },
+    {
+     "term": "community radio",
+     "definition": "radio stations that are community owned and operated, staffed by groups of professionals and volunteers."
+    },
+    {
+     "term": "Indigenous media",
+     "definition": "the use of media by Indigenous peoples for community identity, cultural representation, and activism."
+    },
+    {
+     "term": "“the medium is the message”",
+     "definition": "the notion that each genre of media has its own set of features that suggest certain uses and types of content."
+    },
+    {
+     "term": "Faustian bargain",
+     "definition": "the idea that a person can engage in evil supernatural activities in order to gain access to worldly desires such as wealth, sex, and/or knowledge."
+    },
+    {
+     "term": "media ideologies",
+     "definition": "sets of ideas about the uses and functions of a particular genre of media."
+    },
+    {
+     "term": "sakawa",
+     "definition": "magically enhanced Internet fraud, mainly targeting foreigners."
+    },
+    {
+     "term": "sociality",
+     "definition": "participation in social relations; how people construct and maintain their personal and group relationships."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Art, Music, and Sport",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "art",
+     "definition": "the application of human creative skill and imagination to produce works intended to be appreciated primarily for their beauty or emotional power, typically but not exclusively in a visual form such as a painting or sculpture."
+    },
+    {
+     "term": "body painting",
+     "definition": "application of paint to the body"
+    },
+    {
+     "term": "iconographic study",
+     "definition": "the study of visual images, symbols, or modes of representation collectively associated with a person, cult, or movement."
+    },
+    {
+     "term": "meme",
+     "definition": "an image, video, piece of text, etc., typically humorous in nature, that is copied and spread rapidly by internet users, often with slight variations."
+    },
+    {
+     "term": "scarification",
+     "definition": "the branding, burning, or etching of designs into the skin."
+    },
+    {
+     "term": "sociodemographic",
+     "definition": "of, relating to, or involving a combination of social and demographic factors."
+    },
+    {
+     "term": "tattooing",
+     "definition": "a form of body art where a mark, symbol, picture or design is placed on the skin. Tattooing has been practiced for thousands of years."
+    },
+    {
+     "term": "cultural appropriation",
+     "definition": "the adoption, usually without acknowledgment, of cultural identity markers from subcultures or minority communities into mainstream culture by people with a relatively privileged status."
+    },
+    {
+     "term": "performance",
+     "definition": "a musical, dramatic, or other form of entertainment presented before an audience."
+    },
+    {
+     "term": "rezball",
+     "definition": "short for reservation ball, a style of basketball played in Native American reservation communities."
+    },
+    {
+     "term": "graffiti",
+     "definition": "drawings, depictions, and writings on a wall typically without permission and meant for the public to see"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Medical Anthropology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "disease",
+     "definition": "a biological agent that negatively affects health."
+    },
+    {
+     "term": "health",
+     "definition": "a state of complete well-being."
+    },
+    {
+     "term": "illness",
+     "definition": "a person’s experience of ill health, as defined by their culture."
+    },
+    {
+     "term": "malady",
+     "definition": "a term encompassing disease, illness, and sickness."
+    },
+    {
+     "term": "sickness",
+     "definition": "the cause of a person’s ill health that signifies to others how to treat that person socially."
+    },
+    {
+     "term": "sick roles",
+     "definition": "the social expectation of a person suffering from a sickness."
+    },
+    {
+     "term": "biomedicine",
+     "definition": "health care systems rooted in European and North American scientific knowledge."
+    },
+    {
+     "term": "ethnomedicine",
+     "definition": "a culture’s traditional knowledge and treatments for the management of health and illness."
+    },
+    {
+     "term": "medical pluralism",
+     "definition": "the use of both ethnomedicine and biomedicine."
+    },
+    {
+     "term": "traditional ecological knowledge (TEK)",
+     "definition": "traditional knowledge of one’s environment applied to the treatment of maladies."
+    },
+    {
+     "term": "biocultural approach",
+     "definition": "the assumption that culture is informed by physical and sociocultural elements."
+    },
+    {
+     "term": "Blue Zones",
+     "definition": "communities around the world with a high concentration of people near or over the age of 100."
+    },
+    {
+     "term": "causal attributions",
+     "definition": "a psychological concept used to study regular cultural behavior and how deviation from that behavior might be explained."
+    },
+    {
+     "term": "clinical observations",
+     "definition": "an ethnographic method resulting in a straightforward, clinical study of a medical situation."
+    },
+    {
+     "term": "comorbidities",
+     "definition": "two or more health conditions that often occur together."
+    },
+    {
+     "term": "critical medical anthropology (CMA)",
+     "definition": "a theory that highlights a culture’s inequalities, including inequalities in health care."
+    },
+    {
+     "term": "critical theories of health",
+     "definition": "an applied theory aimed at pointing out issues within health care systems and changing them for the better."
+    },
+    {
+     "term": "cultural systems model",
+     "definition": "a theory that analyzes how systems within a particular culture, including health care systems, affect one’s worldview and actions."
+    },
+    {
+     "term": "health decision-making analysis",
+     "definition": "a study of the decisions that go into a person’s health choices."
+    },
+    {
+     "term": "idioms of distress",
+     "definition": "indirect ways that members of a culture show distress."
+    },
+    {
+     "term": "illness narrative interviews",
+     "definition": "an ethnographic method used to collect information about an informant’s illness experience in their own words."
+    },
+    {
+     "term": "medical ecology",
+     "definition": "a multidisciplinary theory studying the effects of environment on lifestyle and health."
+    },
+    {
+     "term": "medical statistics",
+     "definition": "statistics regarding treatments for medical illnesses that inform an anthropologist’s study, as well as medical policy and health choices."
+    },
+    {
+     "term": "participant observation",
+     "definition": "a methodology in which the anthropologist makes first-person observations while participating in a culture."
+    },
+    {
+     "term": "placebo effect",
+     "definition": "the effect in which belief in a treatment’s efficacy creates a positive health outcome."
+    },
+    {
+     "term": "political economic medical anthropology (PEMA)",
+     "definition": "a theory that highlights a culture’s inequalities, including inequality in health care."
+    },
+    {
+     "term": "social health",
+     "definition": "an acknowledgement that one’s social interactions and standing are an important aspect of overall health."
+    },
+    {
+     "term": "structural violence",
+     "definition": "violence caused by political and social systems that prevent groups from taking care of themselves in multiple ways."
+    },
+    {
+     "term": "symbolic approach",
+     "definition": "a theory focusing on how a culture’s symbols affect social and health outcomes."
+    },
+    {
+     "term": "symbolic interaction approach to health",
+     "definition": "and approach that focuses on the interaction between patient and caregiver(s)."
+    },
+    {
+     "term": "syndemics",
+     "definition": "the social intersection of comorbidities in health outcomes."
+    },
+    {
+     "term": "voodoo death",
+     "definition": "death brought on by psychosomatic belief in cultural and environmental effects."
+    },
+    {
+     "term": "anorexia nervosa",
+     "definition": "a culture-bound syndrome present in North American and European cultures, characterized by a person not eating to meet beauty standards."
+    },
+    {
+     "term": "authoritative knowledge",
+     "definition": "authority derived from perceived legitimacy, dependent on culture."
+    },
+    {
+     "term": "cultural concepts of distress (CCD)",
+     "definition": "a psychological term used to describe the way a culture experiences and expresses distress."
+    },
+    {
+     "term": "epigenetics",
+     "definition": "the changes in gene expression that take place during a person’s lifetime, often through environmental exposure."
+    },
+    {
+     "term": "evolutionary medicine",
+     "definition": "a method that uses evolutionary biology and culture to better understand human health."
+    },
+    {
+     "term": "political economy",
+     "definition": "the connection of economics and politics and how they affect wealth and inequality."
+    },
+    {
+     "term": "psychobiological dynamic of health",
+     "definition": "the measurable effect of human psychology on human biology."
+    },
+    {
+     "term": "susto",
+     "definition": "a cultural response to stress and trauma in Latinx communities."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Human-Animal Relationship",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "animal",
+     "definition": "a multicellular organism, either vertebrate or invertebrate, that can breathe, move, ingest, excrete, and sexually reproduce."
+    },
+    {
+     "term": "anthropocentrism",
+     "definition": "the belief that the human perspective is the most important one; also called human exceptionalism."
+    },
+    {
+     "term": "conspecifics",
+     "definition": "members of the same species."
+    },
+    {
+     "term": "domestication",
+     "definition": "the selective breeding of a species by humans to create animals better suited to human life."
+    },
+    {
+     "term": "multispecies ethnography",
+     "definition": "the study of the interactions between humans and other species within their shared environment."
+    },
+    {
+     "term": "nature",
+     "definition": "a domain defined by cultures as outside or on the margins of human culture."
+    },
+    {
+     "term": "polyspecific",
+     "definition": "interaction involving multiple species."
+    },
+    {
+     "term": "symbiosis",
+     "definition": "a mutually beneficial relationship between species."
+    },
+    {
+     "term": "animal empathy",
+     "definition": "a human sense of understanding and sensing the feelings of other animals."
+    },
+    {
+     "term": "nomadic pastoralism",
+     "definition": "herding that is based on the availability of environmental resources; involves unpredictable movements, as herders decide from day to day where they will go next."
+    },
+    {
+     "term": "pastoral societies",
+     "definition": "societies in which primary subsistence is based on herding groups of animals."
+    },
+    {
+     "term": "tame",
+     "definition": "a behavioral condition in which humans encourage wild animals to tolerate human proximity and interaction."
+    },
+    {
+     "term": "transhumant pastoralism",
+     "definition": "herding in a regular, patterned movement from one location to another."
+    },
+    {
+     "term": "culture hero",
+     "definition": "an idealized animal or human figure associated with supernatural feats. A culture hero is particular to their cultural group, exhibiting specific traits, actions, and discoveries that are significant to that group of people"
+    },
+    {
+     "term": "karma",
+     "definition": "a Buddhist spiritual principle of cause and effect in which an individual’s words, actions, and deeds in one life affect their conditions in the next life cycle"
+    },
+    {
+     "term": "reincarnation",
+     "definition": "rebirth into a new cycle of life, inhabiting a new body of the same or another species."
+    },
+    {
+     "term": "totem",
+     "definition": "an animal or plant believed to be spiritually connected to a group of people."
+    },
+    {
+     "term": "totemism",
+     "definition": "a belief and classification system in which a group of humans claims a spiritual kinship with a plant or animal that serves as the group’s emblem."
+    },
+    {
+     "term": "trickster",
+     "definition": "an animal spirit deity who is very lively and clever and gets into trouble through thoughtless or unconventional actions."
+    },
+    {
+     "term": "ecotourism",
+     "definition": "an international conservation movement to preserve the flora and fauna of endangered natural environments through conscientious tourism."
+    },
+    {
+     "term": "neotony",
+     "definition": "a tendency for an animal to maintain both physical and social juvenile characteristics into adulthood."
+    },
+    {
+     "term": "pets",
+     "definition": "animals, whether domesticated or tamed, with whom humans have a social bond."
+    },
+    {
+     "term": "zoonoses",
+     "definition": "plural form of zoonosis, singular; diseases transmitted from animals to humans, usually involving a wild animal host. Many zoonoses mutate and become more virulent in their human hosts (e.g., COVID-19, measles, HIV, influenza)."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Indigenous Anthropology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "assimilation",
+     "definition": "the process of changing the culture of a person or group of people to some other culture, through socialization or education."
+    },
+    {
+     "term": "blood quantum",
+     "definition": "a term first applied by the US federal government to determine which people had rights to services and land at reservations. The term has become a characteristic to define who is eligible for citizenship in a tribe, with membership open only to those who have a minimum blood quantum of Indigenous genealogical ancestry."
+    },
+    {
+     "term": "boarding schools",
+     "definition": "educational institutions established by federal authorities to efficiently educate and assimilate Indigenous children through an immersive environment."
+    },
+    {
+     "term": "Indians",
+     "definition": "a commonly used term for Native Americans first applied by Christopher Columbus, who mistakenly thought the Indigenous peoples he encountered were people of India."
+    },
+    {
+     "term": "Indigenous peoples",
+     "definition": "the original populations of a land and those who carry culture and experiences from an Indigenous culture. Indigenous peoples may also be referred to as Native peoples, tribal peoples, tribes, First Nations peoples, Aboriginal peoples, or American Indians or Native Americans."
+    },
+    {
+     "term": "Maori",
+     "definition": "the Indigenous peoples of New Zealand."
+    },
+    {
+     "term": "mestizo",
+     "definition": "Latin American term for a person of mixed heritage, normally Indigenous and Spanish or Indigenous and another White ethnicity."
+    },
+    {
+     "term": "Métis",
+     "definition": "Canadian term for a person of partial Indigenous heritage. A Métis person has different rights from a First Nations person."
+    },
+    {
+     "term": "Native studies",
+     "definition": "an educational discipline that originated from the critiques of studies of tribal communities by non-Native scholars. Native studies programs seek to center Indigenous knowledge and experience in studies of Indigenous peoples and societies."
+    },
+    {
+     "term": "oral histories",
+     "definition": "spoken, rather than written, narratives of past events."
+    },
+    {
+     "term": "oral tradition",
+     "definition": "cultural knowledge that is passed on through oral, rather than written, form."
+    },
+    {
+     "term": "reservations",
+     "definition": "lands given to Indigenous tribes as supposedly permanent places for their communities to live and practice their culture, usually through treaty or executive order."
+    },
+    {
+     "term": "termination",
+     "definition": "a US federal policy adopted in 1953 that involved voiding the treaty agreements between the federal government and Native peoples, enabling the government to repossess and sell property that had been part of reservations in a process called liquidation. Terminated tribal peoples are no longer federally recognized Native peoples and have no rights to ask for federal services or assistance. Between 1954 and the 1970s, 109 tribes underwent termination. Most were federally restored between the 1970s and the 1990s."
+    },
+    {
+     "term": "Trade and Intercourse Acts",
+     "definition": "federal laws that administer trade between states and across federal borders. The law affects the ability of Native nations to establish industries and sell products or services beyond their borders."
+    },
+    {
+     "term": "urban Indian",
+     "definition": "a Native person who lives in an urban environment; sometimes a negative title used by those living on reservations to refer to Native people who are assumed to have willingly given up their culture, land, and Native identities."
+    },
+    {
+     "term": "American Indian Movement",
+     "definition": "a social and political organization with many local chapters around the United States of activist Native people focused on confronting the federal and state governments over racist policies and actions. AIM was most active in the 1970s and 1980s."
+    },
+    {
+     "term": "animistic",
+     "definition": "of or relating to a spiritual belief that everything in the world has its own living spirit."
+    },
+    {
+     "term": "basketry",
+     "definition": "an art form of many Indigenous peoples, created from woven plant matter. Each tribe has its own traditions and styles, with some tribes using many styles."
+    },
+    {
+     "term": "Indian Claims",
+     "definition": "a series of more than 700 lawsuits brought by tribal nations in the 20th century against the US federal government to demand repayment for failures in the administration of a variety of responsibilities."
+    },
+    {
+     "term": "Indian mascots",
+     "definition": "characterizations of a Native person or group used to represent athletic teams, often portraying savage or cartoonish stereotypes. The practice is considered highly racist toward Native peoples."
+    },
+    {
+     "term": "Marshall court trilogy",
+     "definition": "three Supreme Court decisions—Johnson v. M’Intosh (1823), Cherokee Nation v. Georgia (1831), and Worcester v. Georgia (1832)—that determined that tribal nations are domestic sovereign nations within the United States and dependent on the federal government to guarantee their sovereignty."
+    },
+    {
+     "term": "noble savages",
+     "definition": "a romanticist term used to suggest that Native peoples were uncivilized and primitive, living in harmony with nature."
+    },
+    {
+     "term": "petroglyphs",
+     "definition": "images carved into stone and sometimes painted."
+    },
+    {
+     "term": "pictographs",
+     "definition": "drawings on the wall of a cave or rock shelter or on animal hide."
+    },
+    {
+     "term": "treaties",
+     "definition": "agreements between sovereign entities, in this context Native nations and the United States."
+    },
+    {
+     "term": "public anthropologists",
+     "definition": "anthropologists who work to make their research, analysis, and products available to the public through publication and presentation of their work in public, easily accessible places."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Anthropology on the Ground",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "asset",
+     "definition": "a tool or condition that can be harnessed to increase value and effect positive change."
+    },
+    {
+     "term": "biodiversity",
+     "definition": "the variety of plants and animals that exist on Earth and form a living ecosystem."
+    },
+    {
+     "term": "ethnosphere",
+     "definition": "the sum total of all of human knowledge across time."
+    },
+    {
+     "term": "values",
+     "definition": "principles and standards of behavior that are considered important."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "slug": "intermediate-algebra-2e",
+ "title": "Intermediate Algebra 2e",
+ "authors": [
+  "Lynn Marecek",
+  "Andrea Honeycutt Mathis"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/intermediate-algebra-2e/pages/1-introduction",
+ "attribution": "Intermediate Algebra 2e by Lynn Marecek, Andrea Honeycutt Mathis, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/intermediate-algebra-2e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Foundations",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "coefficient",
+     "definition": "The coefficient of a term is the constant that multiplies the variable in a term."
+    },
+    {
+     "term": "composite number",
+     "definition": "A composite number is a counting number that is not prime. It has factors other than 1 and the number itself."
+    },
+    {
+     "term": "constant",
+     "definition": "A constant is a number whose value always stays the same."
+    },
+    {
+     "term": "divisible by a number",
+     "definition": "If a number m is a multiple of n, then m is divisible by n."
+    },
+    {
+     "term": "equation",
+     "definition": "An equation is two expressions connected by an equal sign."
+    },
+    {
+     "term": "evaluate an expression",
+     "definition": "To evaluate an expression means to find the value of the expression when the variables are replaced by given numbers."
+    },
+    {
+     "term": "expression",
+     "definition": "An expression is a number, a variable, or a combination of numbers and variables using operation symbols."
+    },
+    {
+     "term": "least common multiple",
+     "definition": "The least common multiple (LCM) of two numbers is the smallest number that is a multiple of both numbers."
+    },
+    {
+     "term": "like terms",
+     "definition": "Terms that are either constants or have the same variables raised to the same powers are called like terms."
+    },
+    {
+     "term": "multiple of a number",
+     "definition": "A number is a multiple of n if it is the product of a counting number and n."
+    },
+    {
+     "term": "order of operations",
+     "definition": "The order of operations are established guidelines for simplifying an expression."
+    },
+    {
+     "term": "prime factorization",
+     "definition": "The prime factorization of a number is the product of prime numbers that equals the number."
+    },
+    {
+     "term": "prime number",
+     "definition": "A prime number is a counting number greater than 1 whose only factors are 1 and the number itself."
+    },
+    {
+     "term": "simplify an expression",
+     "definition": "To simplify an expression means to do all the math possible."
+    },
+    {
+     "term": "term",
+     "definition": "A term is a constant, or the product of a constant and one or more variables."
+    },
+    {
+     "term": "variable",
+     "definition": "A variable is a letter that represents a number whose value may change."
+    },
+    {
+     "term": "integers",
+     "definition": "The whole numbers and their opposites are called the integers."
+    },
+    {
+     "term": "opposite",
+     "definition": "The opposite of a number is the number that is the same distance from zero on the number line but on the opposite side of zero."
+    },
+    {
+     "term": "complex fraction",
+     "definition": "A fraction in which the numerator or the denominator is a fraction is called a complex fraction."
+    },
+    {
+     "term": "equivalent fractions",
+     "definition": "Equivalent fractions are fractions that have the same value."
+    },
+    {
+     "term": "least common denominator",
+     "definition": "The least common denominator (LCD) of two fractions is the least common multiple (LCM) of their denominators."
+    },
+    {
+     "term": "reciprocal",
+     "definition": "The reciprocal of a fraction is found by inverting the fraction, placing the numerator in the denominator and the denominator in the numerator."
+    },
+    {
+     "term": "irrational number",
+     "definition": "An irrational number is a number that cannot be written as the ratio of two integers. Its decimal form does not stop and does not repeat."
+    },
+    {
+     "term": "percent",
+     "definition": "A percent is a ratio whose denominator is 100."
+    },
+    {
+     "term": "principal square root",
+     "definition": "The positive square root is called the principal square root."
+    },
+    {
+     "term": "real number",
+     "definition": "A real number is a number that is either rational or irrational."
+    },
+    {
+     "term": "additive identity",
+     "definition": "The number 0 is the additive identity because adding 0 to any number does not change its value."
+    },
+    {
+     "term": "additive inverse",
+     "definition": "The opposite of a number is its additive inverse."
+    },
+    {
+     "term": "multiplicative identity",
+     "definition": "The number 1 is the multiplicative identity because multiplying 1 by any number does not change its value."
+    },
+    {
+     "term": "multiplicative inverse",
+     "definition": "The reciprocal of a number is its multiplicative inverse."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Solving Linear Equations",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "conditional equation",
+     "definition": "An equation that is true for one or more values of the variable and false for all other values of the variable is a conditional equation."
+    },
+    {
+     "term": "contradiction",
+     "definition": "An equation that is false for all values of the variable is called a contradiction. A contradiction has no solution."
+    },
+    {
+     "term": "identity",
+     "definition": "An equation that is true for any value of the variable is called an Identity. The solution of an identity is all real numbers."
+    },
+    {
+     "term": "solution of an equation",
+     "definition": "A solution of an equation is a value of a variable that makes a true statement when substituted into the equation."
+    },
+    {
+     "term": "compound inequality",
+     "definition": "A compound inequality is made up of two inequalities connected by the word “and” or the word “or.”"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Graphs and Functions",
+   "skipped": 12,
+   "cards": [
+    {
+     "term": "intercepts of a line",
+     "definition": "The points where a line crosses the x-axis and the y-axis are called the intercepts of the line."
+    },
+    {
+     "term": "parallel lines",
+     "definition": "Parallel lines are lines in the same plane that do not intersect."
+    },
+    {
+     "term": "perpendicular lines",
+     "definition": "Perpendicular lines are lines in the same plane that form a right angle."
+    },
+    {
+     "term": "domain of a relation",
+     "definition": "The domain of a relation is all the x-values in the ordered pairs of the relation."
+    },
+    {
+     "term": "function",
+     "definition": "A function is a relation that assigns to each element in its domain exactly one element in the range."
+    },
+    {
+     "term": "mapping",
+     "definition": "A mapping is sometimes used to show a relation. The arrows show the pairing of the elements of the domain with the elements of the range."
+    },
+    {
+     "term": "range of a relation",
+     "definition": "The range of a relation is all the y-values in the ordered pairs of the relation."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Systems of Linear Equations",
+   "skipped": 5,
+   "cards": [
+    {
+     "term": "coincident lines",
+     "definition": "Coincident lines have the same slope and same y-intercept."
+    },
+    {
+     "term": "consistent and inconsistent systems",
+     "definition": "Consistent system of equations is a system of equations with at least one solution; inconsistent system of equations is a system of equations with no solution."
+    },
+    {
+     "term": "system of linear equations",
+     "definition": "When two or more linear equations are grouped together, they form a system of linear equations."
+    },
+    {
+     "term": "complementary angles",
+     "definition": "Two angles are complementary if the sum of the measures of their angles is 90 degrees."
+    },
+    {
+     "term": "supplementary angles",
+     "definition": "Two angles are supplementary if the sum of the measures of their angles is 180 degrees."
+    },
+    {
+     "term": "revenue",
+     "definition": "The revenue is the selling price of each unit times x, the number of units sold; R(x) = (selling price per unit)x."
+    },
+    {
+     "term": "matrix",
+     "definition": "A matrix is a rectangular array of numbers arranged in rows and columns."
+    },
+    {
+     "term": "row-echelon form",
+     "definition": "A matrix is in row-echelon form when to the left of the vertical line, each entry on the diagonal is a 1 and all entries below the diagonal are zeros."
+    },
+    {
+     "term": "determinant",
+     "definition": "Each square matrix has a real number associated with it called its determinant."
+    },
+    {
+     "term": "square matrix",
+     "definition": "A square matrix is a matrix with the same number of rows and columns."
+    },
+    {
+     "term": "system of linear inequalities",
+     "definition": "Two or more linear inequalities grouped together form a system of linear inequalities."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Polynomials and Polynomial Functions",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "binomial",
+     "definition": "A binomial is a polynomial with exactly two terms."
+    },
+    {
+     "term": "degree of a constant",
+     "definition": "The degree of any constant is 0."
+    },
+    {
+     "term": "degree of a polynomial",
+     "definition": "The degree of a polynomial is the highest degree of all its terms."
+    },
+    {
+     "term": "degree of a term",
+     "definition": "The degree of a term is the sum of the exponents of its variables."
+    },
+    {
+     "term": "polynomial",
+     "definition": "A monomial or two or more monomials combined by addition or subtraction is a polynomial."
+    },
+    {
+     "term": "standard form of a polynomial",
+     "definition": "A polynomial is in standard form when the terms of a polynomial are written in descending order of degrees."
+    },
+    {
+     "term": "trinomial",
+     "definition": "A trinomial is a polynomial with exactly three terms."
+    },
+    {
+     "term": "polynomial function",
+     "definition": "A polynomial function is a function whose range values are defined by a polynomial."
+    },
+    {
+     "term": "Product Property",
+     "definition": "According to the Product Property, a to the m times a to the n equals a to the m plus n."
+    },
+    {
+     "term": "Power Property",
+     "definition": "According to the Power Property, a to the m to the n equals a to the m times n."
+    },
+    {
+     "term": "Product to a Power",
+     "definition": "According to the Product to a Power Property, a times b in parentheses to the m equals a to the m times b to the m."
+    },
+    {
+     "term": "Quotient Property",
+     "definition": "According to the Quotient Property, a to the m divided by a to the n equals a to the m minus n as long as a is not zero."
+    },
+    {
+     "term": "Zero Exponent Property",
+     "definition": "According to the Zero Exponent Property, a to the zero is 1 as long as a is not zero."
+    },
+    {
+     "term": "Quotient to a Power Property",
+     "definition": "According to the Quotient to a Power Property, a divided by b in parentheses to the power of m is equal to a to the m divided by b to the m as long as b is not zero."
+    },
+    {
+     "term": "Properties of Negative Exponents",
+     "definition": "According to the Properties of Negative Exponents, a to the negative n equals 1 divided by a to the n and 1 divided by a to the negative n equals a to the n."
+    },
+    {
+     "term": "Quotient to a Negative Exponent",
+     "definition": "Raising a quotient to a negative exponent occurs when a divided by b in parentheses to the power of negative n equals b divided by a in parentheses to the power of n."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Factoring",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "factoring",
+     "definition": "Splitting a product into factors is called factoring."
+    },
+    {
+     "term": "greatest common factor",
+     "definition": "The greatest common factor (GCF) of two or more expressions is the largest expression that is a factor of all the expressions."
+    },
+    {
+     "term": "degree of the polynomial equation",
+     "definition": "The degree of the polynomial equation is the degree of the polynomial."
+    },
+    {
+     "term": "polynomial equation",
+     "definition": "A polynomial equation is an equation that contains a polynomial expression."
+    },
+    {
+     "term": "quadratic equation",
+     "definition": "Polynomial equations of degree two are called quadratic equations."
+    },
+    {
+     "term": "Zero Product Property",
+     "definition": "The Zero Product Property says that if the product of two quantities is zero, then at least one of the quantities is zero."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Rational Expressions and Functions",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "simplified rational expression",
+     "definition": "A simplified rational expression has no common factors, other than 1, in its numerator and denominator."
+    },
+    {
+     "term": "complex rational expression",
+     "definition": "A complex rational expression is a rational expression in which the numerator and/or denominator contains a rational expression."
+    },
+    {
+     "term": "extraneous solution to a rational equation",
+     "definition": "An extraneous solution to a rational equation is an algebraic solution that would cause any of the expressions in the original equation to be undefined."
+    },
+    {
+     "term": "rational equation",
+     "definition": "A rational equation is an equation that contains a rational expression."
+    },
+    {
+     "term": "proportion",
+     "definition": "When two rational expressions are equal, the equation relating them is called a proportion."
+    },
+    {
+     "term": "similar figures",
+     "definition": "Two figures are similar if the measures of their corresponding angles are equal and their corresponding sides have the same ratio."
+    },
+    {
+     "term": "rational inequality",
+     "definition": "A rational inequality is an inequality that contains a rational expression."
+    },
+    {
+     "term": "zero partition number of a rational inequality",
+     "definition": "The zero partition number of a rational inequality is a number which makes the rational expression zero or undefined."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Roots and Radicals",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "square of a number",
+     "definition": "If n² = m, then m is the square of n."
+    },
+    {
+     "term": "square root of a number",
+     "definition": "If n² = m, then n is a square root of m."
+    },
+    {
+     "term": "like radicals",
+     "definition": "Like radicals are radical expressions with the same index and the same radicand."
+    },
+    {
+     "term": "rationalizing the denominator",
+     "definition": "Rationalizing the denominator is the process of converting a fraction with a radical in the denominator to an equivalent fraction whose denominator is an integer."
+    },
+    {
+     "term": "radical equation",
+     "definition": "An equation in which a variable is in the radicand of a radical expression is called a radical equation."
+    },
+    {
+     "term": "radical function",
+     "definition": "A radical function is a function that is defined by a radical expression."
+    },
+    {
+     "term": "complex conjugate pair",
+     "definition": "A complex conjugate pair is of the form a + bi, a – bi."
+    },
+    {
+     "term": "complex number",
+     "definition": "A complex number is of the form a + bi, where a and b are real numbers. We call a the real part and b the imaginary part."
+    },
+    {
+     "term": "complex number system",
+     "definition": "The complex number system is made up of both the real numbers and the imaginary numbers."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Quadratic Equations and Functions",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "quadratic inequality",
+     "definition": "A quadratic inequality is an inequality that contains a quadratic expression."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Exponential and Logarithmic Functions",
+   "skipped": 6,
+   "cards": [
+    {
+     "term": "one-to-one function",
+     "definition": "A function is one-to-one if each value in the range has exactly one element in the domain. For each ordered pair in the function, each y-value is matched with only one x-value."
+    },
+    {
+     "term": "asymptote",
+     "definition": "A line which a graph of a function approaches closely but never touches."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Conics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "circle",
+     "definition": "A circle is all points in a plane that are a fixed distance from a fixed point in the plane."
+    },
+    {
+     "term": "parabola",
+     "definition": "A parabola is all points in a plane that are the same distance from a fixed point and a fixed line."
+    },
+    {
+     "term": "ellipse",
+     "definition": "An ellipse is all points in a plane where the sum of the distances from two fixed points is constant."
+    },
+    {
+     "term": "hyperbola",
+     "definition": "A hyperbola is defined as all points in a plane where the difference of their distances from two fixed points is constant."
+    },
+    {
+     "term": "system of nonlinear equations",
+     "definition": "A system of nonlinear equations is a system where at least one of the equations is not linear."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Sequences, Series and Binomial Theorem",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "finite sequence",
+     "definition": "A sequence with a domain that is limited to a finite number of counting numbers."
+    },
+    {
+     "term": "infinite sequence",
+     "definition": "A sequence whose domain is all counting numbers and there is an infinite number of counting numbers."
+    },
+    {
+     "term": "partial sum",
+     "definition": "When we add a finite number of terms of a sequence, we call the sum a partial sum."
+    },
+    {
+     "term": "sequence",
+     "definition": "A sequence is a function whose domain is the counting numbers."
+    },
+    {
+     "term": "arithmetic sequence",
+     "definition": "An arithmetic sequence is a sequence where the difference between consecutive terms is constant."
+    },
+    {
+     "term": "annuity",
+     "definition": "An annuity is an investment that is a sequence of equal periodic deposits."
+    },
+    {
+     "term": "geometric sequence",
+     "definition": "A geometric sequence is a sequence where the ratio between consecutive terms is always the same"
+    },
+    {
+     "term": "infinite geometric series",
+     "definition": "An infinite geometric series is an infinite sum infinite geometric sequence."
+    }
+   ]
+  }
+ ]
+}

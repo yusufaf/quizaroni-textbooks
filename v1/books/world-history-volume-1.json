@@ -1,0 +1,929 @@
+{
+ "slug": "world-history-volume-1",
+ "title": "World History, Volume 1: to 1500",
+ "authors": [
+  "Ann Kordas",
+  "Ryan J. Lynch",
+  "Brooke Nelson",
+  "Julie Tatlock",
+  "Chris Bingley",
+  "Celeste Chamberland",
+  "Scott Corbett",
+  "Rick Gianni",
+  "Jennifer Lawrence",
+  "Jamie McCandless",
+  "Cristina Mehrtens",
+  "Anthony Miller",
+  "Abigail Owen",
+  "David Price",
+  "Kim Richardson",
+  "Christopher S Rose",
+  "Joseph Snyder",
+  "Christopher Thrasher",
+  "David Toye",
+  "Alexander Wathen",
+  "Grace Hunt Watkinson",
+  "Joel Webb"
+ ],
+ "subject": "history",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction",
+ "attribution": "World History, Volume 1: to 1500 by Ann Kordas, Ryan J. Lynch, Brooke Nelson, Julie Tatlock, Chris Bingley, Celeste Chamberland, Scott Corbett, Rick Gianni, Jennifer Lawrence, Jamie McCandless, Cristina Mehrtens, Anthony Miller, Abigail Owen, David Price, Kim Richardson, Christopher S Rose, Joseph Snyder, Christopher Thrasher, David Toye, Alexander Wathen, Grace Hunt Watkinson, Joel Webb, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/world-history-volume-1/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Understanding the Past",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chronological approach",
+     "definition": "an approach to history that follows a timeline from ancient to modern"
+    },
+    {
+     "term": "global citizen",
+     "definition": "a person who sees themselves as responsible to a world community rather than only a national one"
+    },
+    {
+     "term": "historiography",
+     "definition": "the study of how historians have already interpreted the past"
+    },
+    {
+     "term": "iconography",
+     "definition": "the use of images and symbols in art"
+    },
+    {
+     "term": "primary source",
+     "definition": "a document, object, or other source material from the time period under study"
+    },
+    {
+     "term": "rhetoric",
+     "definition": "the way words are used and put together in speaking or writing"
+    },
+    {
+     "term": "secondary source",
+     "definition": "a document, object, or other source material written or created after the time period under study"
+    },
+    {
+     "term": "great man theory",
+     "definition": "the view that it is enough to study the deeds and impact of important leaders to paint an accurate picture of the past"
+    },
+    {
+     "term": "historical empathy",
+     "definition": "the ability to see the past on its own terms, without judgment or the imposition of our own modern-day attitudes"
+    },
+    {
+     "term": "intellectual history",
+     "definition": "the history of ideas, which looks at the philosophies that drive people to make certain choices"
+    },
+    {
+     "term": "primary cause",
+     "definition": "the most immediate reason an event occurred"
+    },
+    {
+     "term": "progressive history",
+     "definition": "a school of thought that views history as a straight line to a specific and more democratic destination"
+    },
+    {
+     "term": "revisionism",
+     "definition": "the process of altering our interpretation of historical events by adding new elements and perspectives"
+    },
+    {
+     "term": "social constructs",
+     "definition": "ideas such as class and gender created and accepted by the people in a society that influence the way they think and behave"
+    },
+    {
+     "term": "social history",
+     "definition": "a field of history that looks at all classes and categories of people, not just elites"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Early Humans",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Acheulean tools",
+     "definition": "stone tools made by carefully chipping away flakes of the stone core to make them into teardrop-shaped implements that replaced the cruder Oldowan hand-axes"
+    },
+    {
+     "term": "Australopithecus",
+     "definition": "a very distant ancestor of modern humans who lived in eastern and southern Africa between 2.5 and 4 million years ago"
+    },
+    {
+     "term": "genus",
+     "definition": "a taxonomic rank that includes several similar and related species"
+    },
+    {
+     "term": "Homo erectus",
+     "definition": "a member of the genus Homo who emerged in East Africa around two million years ago, living entirely on the ground and walking exclusively in an upright position"
+    },
+    {
+     "term": "Homo habilis",
+     "definition": "the earliest member of the genus Homo, appearing in the archaeological record about two to three million years ago"
+    },
+    {
+     "term": "Homo sapiens",
+     "definition": "modern humans, members of the genus Homo who emerged in Africa first and later migrated to other areas"
+    },
+    {
+     "term": "hunter-gatherers",
+     "definition": "people who survive by employing the strategies of hunting animals and gathering wild plants rather than by planting crops and raising livestock"
+    },
+    {
+     "term": "Mousterian tools",
+     "definition": "stone tools and hand-axes made beginning around 250,000 years ago and consisting of flakes rather than cores"
+    },
+    {
+     "term": "Neanderthals",
+     "definition": "members of the genus Homo who evolved from Homo erectus and lived in Europe and western Asia between 30,000 and 200,000 years ago"
+    },
+    {
+     "term": "Oldowan tools",
+     "definition": "sharpened stones used until about 1.7 million years ago for a variety of cutting, scraping, and chopping purposes"
+    },
+    {
+     "term": "Paleolithic Age",
+     "definition": "the period of time beginning as early as 3.3 million years ago until nearly twelve thousand years ago, when our distant pre-human ancestors began using stone tools for a variety of purposes"
+    },
+    {
+     "term": "animism",
+     "definition": "the belief that a degree of spirituality exists not only in people but also in plants, inanimate objects, and natural phenomena"
+    },
+    {
+     "term": "Neolithic Age",
+     "definition": "the final phase of the Paleolithic Age, beginning around twelve thousand years ago when human populations began growing crops and domesticating animals"
+    },
+    {
+     "term": "Neolithic Revolution",
+     "definition": "the shift from hunting and gathering to a life based primarily on agriculture"
+    },
+    {
+     "term": "Fertile Crescent",
+     "definition": "a crescent-shaped geographical area in the Middle East where agriculture first flourished"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Early Civilizations and Urban Societies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "culture",
+     "definition": "all the ways in which members of a human society interact with one another and with their environment and pass these ways from generation to generation"
+    },
+    {
+     "term": "social stratification",
+     "definition": "the hierarchical order of society in which people sharing the same level of wealth and status make up a distinct class or strata"
+    },
+    {
+     "term": "specialization",
+     "definition": "a societal characteristic in which people perform specific tasks, such as farming (farmer) or producing tools and clothing (artisan), that contribute to the well-being of the community"
+    },
+    {
+     "term": "Bronze Age",
+     "definition": "the period from 3500 to 1110 BCE when bronze, an alloy of copper and tin, was the preferred material for manufacturing tools and weapons"
+    },
+    {
+     "term": "city-state",
+     "definition": "an independent political entity consisting of a city and surrounding territory that it controls"
+    },
+    {
+     "term": "Code of Hammurabi",
+     "definition": "a list of judicial decisions that the Babylonian king Hammurabi had inscribed on stone pillars throughout his kingdom"
+    },
+    {
+     "term": "cuneiform",
+     "definition": "a phonetic writing system based on the sounds of words and invented by the Sumerians in about 3000 BCE"
+    },
+    {
+     "term": "lugal",
+     "definition": "the Sumerians’ term for their ruler"
+    },
+    {
+     "term": "pastoralists",
+     "definition": "nomadic people who rely on herds of domesticated animals for subsistence"
+    },
+    {
+     "term": "polytheists",
+     "definition": "people who worship multiple gods, usually associated with different aspects of the natural world"
+    },
+    {
+     "term": "ziggurat",
+     "definition": "an immense stepped tower with a flat top built of mud-brick that served as a temple in Sumerian cities"
+    },
+    {
+     "term": "hieratic",
+     "definition": "a simplified form of hieroglyphics employed by Egyptian scribes for recording everyday documents such as receipts and contracts"
+    },
+    {
+     "term": "hieroglyphics",
+     "definition": "a complex writing system developed around 3000 BCE in which written symbols represented both sounds and ideas"
+    },
+    {
+     "term": "nomarchs",
+     "definition": "regional governors in ancient Egypt"
+    },
+    {
+     "term": "papyrus",
+     "definition": "a type of paper Egyptians made from a common reed plant growing along the Nile"
+    },
+    {
+     "term": "pharaoh",
+     "definition": "the title of the Egyptian ruler, translated as “big house”"
+    },
+    {
+     "term": "Harappan",
+     "definition": "a term describing the ancient Indus valley civilization, named for one of its largest cities and the first to be discovered by archaeologists"
+    },
+    {
+     "term": "monsoon",
+     "definition": "the seasonal pattern of wind and rainfall across South Asia"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Near East",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chattel slavery",
+     "definition": "a form of slavery in which one person is owned by another as a piece of property"
+    },
+    {
+     "term": "Iron Age",
+     "definition": "the period beginning around 1200 BCE when iron became the preferred material for manufacturing tools and weapons"
+    },
+    {
+     "term": "vassal state",
+     "definition": "a state or kingdom that is nominally independent in the running of its internal affairs but must submit to the demands of a dominating empire and usually provide tribute to it"
+    },
+    {
+     "term": "Ramesside kings",
+     "definition": "the line of kings that ruled New Kingdom Egypt following the reign of Ramses I"
+    },
+    {
+     "term": "satrapy",
+     "definition": "one of twenty governing districts in Persia administered by royal governors called satraps, who answered directly to the king"
+    },
+    {
+     "term": "Zoroastrianism",
+     "definition": "the religion of the ancient Persians, named for its founder Zarathustra, pronounced Zoroaster in Greek"
+    },
+    {
+     "term": "Babylonian exile",
+     "definition": "the deportation of Judeans to Babylon after the fall of Jerusalem"
+    },
+    {
+     "term": "Exodus",
+     "definition": "the mass migration of Hebrews out of Egypt under the leadership of Moses"
+    },
+    {
+     "term": "Hebrew Bible",
+     "definition": "the holy book that, according to Jewish tradition, tells the history of the Hebrew people"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Asia in Ancient Times",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Confucianism",
+     "definition": "a Chinese school of philosophical thought shaping morality, governance, education, and family life"
+    },
+    {
+     "term": "Daoism",
+     "definition": "a Chinese religion that emphasized veneration of nature, the cosmos, and mysticism"
+    },
+    {
+     "term": "Legalism",
+     "definition": "a school of philosophical thought that helped dynasties such as the Qin use uniform laws and codes to reform and strengthen rulers"
+    },
+    {
+     "term": "“Mandate of Heaven”",
+     "definition": "the favor of the gods that conferred a right to rule but could be lost by those less worthy"
+    },
+    {
+     "term": "Peking Man",
+     "definition": "a subspecies of Homo erectus identified by fossil remains found in northern China"
+    },
+    {
+     "term": "Terracotta Army",
+     "definition": "a collection of life-size clay statues of soldiers, officials, servants, and horses of the Qin emperor and buried in his tomb near Xi’an"
+    },
+    {
+     "term": "clan",
+     "definition": "a small group of several families that shared an encampment and herded or hunted together and formed the basic social unit of the seminomadic peoples of Eurasia"
+    },
+    {
+     "term": "khan",
+     "definition": "a title claimed by warrior-kings to unite various tribes into powerful confederations and empires"
+    },
+    {
+     "term": "Inner Asian Steppe",
+     "definition": "the eastern half of the Eurasian Steppe that stretches into Mongolia and runs along the northern border of China"
+    },
+    {
+     "term": "Silk Roads",
+     "definition": "a series of trade routes circulating luxury goods to and from China and parts of central Asia, India, and the Middle East"
+    },
+    {
+     "term": "Ring of Fire",
+     "definition": "the boundary line of a zone of intense seismic activity in the Pacific Ocean"
+    },
+    {
+     "term": "Three Han",
+     "definition": "the three groups (the Mahan, Jinhan, and Byeonhan) in southern Korea that were among the earliest with tribal chieftains"
+    },
+    {
+     "term": "karma",
+     "definition": "a Hindu concept emphasizing the influence of good deeds and moral behavior on a person’s status in life and rebirth after death"
+    },
+    {
+     "term": "samsara",
+     "definition": "a Hindu concept explaining the continuance of the soul after death and its transformation"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Mediterranean Peoples",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Levant",
+     "definition": "a historical geographical term referring to an area in the eastern Mediterranean consisting roughly of modern Israel, Jordan, Lebanon, Palestine, and Syria"
+    },
+    {
+     "term": "Linear A",
+     "definition": "a script developed by the Minoans but not yet deciphered by modern scholars"
+    },
+    {
+     "term": "Linear B",
+     "definition": "a Mycenaean script developed from Linear A that was used to write an early form of the Greek language"
+    },
+    {
+     "term": "polis",
+     "definition": "a city-state in Ancient Greece"
+    },
+    {
+     "term": "Hellenistic",
+     "definition": "a description of Greek history, language, and culture in the period 323–31 BCE"
+    },
+    {
+     "term": "mystery religions",
+     "definition": "religious cults that featured secret rituals (the so-called mysteries) and became popular in Hellenistic cities"
+    },
+    {
+     "term": "dictator",
+     "definition": "a Roman Republican office with absolute authority over the state for a limited time during emergencies"
+    },
+    {
+     "term": "optimates",
+     "definition": "politicians who supported the old order and the traditional leadership of elites"
+    },
+    {
+     "term": "populares",
+     "definition": "politicians who sought the political support of discontented groups in Roman society"
+    },
+    {
+     "term": "proletariat",
+     "definition": "the landless working class"
+    },
+    {
+     "term": "Struggle of the Orders",
+     "definition": "a political contest during the first centuries of the Republic in which Rome’s commoners sought equal rights with elites"
+    },
+    {
+     "term": "Twelve Tables",
+     "definition": "the first set of written laws in Rome, from about 450 BCE"
+    },
+    {
+     "term": "principate",
+     "definition": "the political system established by Augustus Caesar after 27 BCE, which relied on Rome’s traditional institutions and practices to legitimize a military dictatorship"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Experiencing the Roman Empire",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "clients",
+     "definition": "less well-off Romans who relied on a patron’s gifts for subsistence"
+    },
+    {
+     "term": "domus",
+     "definition": "the name for a typical Roman house, as well as the family unit"
+    },
+    {
+     "term": "latifundia",
+     "definition": "large agricultural estates in the countryside, worked by enslaved people to produce profit for the owner"
+    },
+    {
+     "term": "paterfamilias",
+     "definition": "the patriarch of an extended Roman family, with authority over his wife, children, and any other dependents"
+    },
+    {
+     "term": "patron",
+     "definition": "a wealthy Roman aristocrat sought by clients in need of assistance"
+    },
+    {
+     "term": "Colosseum",
+     "definition": "a large structure in Rome that was the site of gladiatorial matches and other entertainments"
+    },
+    {
+     "term": "gladiator",
+     "definition": "an enslaved professional fighter paid to battle before an audience, sometimes to the death"
+    },
+    {
+     "term": "lanista",
+     "definition": "the trainer and manager of a group of gladiators"
+    },
+    {
+     "term": "manumission",
+     "definition": "the process of releasing a person from slavery, usually in front of a magistrate or via a slaveholder’s will, or through a person’s purchasing their own freedom"
+    },
+    {
+     "term": "annona",
+     "definition": "the Roman government’s distribution of grain to the population, which was also a political tool for the emperor"
+    },
+    {
+     "term": "legion",
+     "definition": "the basic unit of the Roman army, made up of around five thousand soldiers"
+    },
+    {
+     "term": "publicani",
+     "definition": "provincial contractors who bid for the right to collect taxes and profited from the excess money they gathered"
+    },
+    {
+     "term": "imperial cult",
+     "definition": "the religious cult that venerated the Roman emperors as gods"
+    },
+    {
+     "term": "vestal virgins",
+     "definition": "the priesthood of six women who took a vow of chastity and maintained the sacred fire in Rome"
+    },
+    {
+     "term": "centuriation",
+     "definition": "the Roman practice of dividing land into a grid in preparation for development and agriculture"
+    },
+    {
+     "term": "Hellenism",
+     "definition": "a high regard for the cultural institutions of Greece including its religion, philosophy, and system of education"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "The Americas in Ancient Times",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Beringia",
+     "definition": "a section of low-lying land between modern Alaska and Russia, now underwater, that once served as a land bridge between continents"
+    },
+    {
+     "term": "Clovis culture",
+     "definition": "a culture consisting of mobile bands of hunter-gatherers who camped at resource-rich locations in modest populations across North America"
+    },
+    {
+     "term": "Norte Chico",
+     "definition": "the culture of partially settled agricultural communities in the Andes region; also known as the Caral civilization"
+    },
+    {
+     "term": "Hopewell tradition",
+     "definition": "a widely dispersed mound-building tradition that emerged in the Eastern Woodlands around 200 BCE, linked by a network of trade routes"
+    },
+    {
+     "term": "Nazca Lines",
+     "definition": "a group of geoglyphs made on the desert floor in southern Peru representing both geometric patterns and images of animals"
+    },
+    {
+     "term": "Mississippian tradition",
+     "definition": "a widely dispersed mound-building tradition that created a number of urban settlements linked by trading networks in the southeastern United States around 700"
+    },
+    {
+     "term": "Pueblo architecture",
+     "definition": "a building style of the early American Southwest that relied on stone or wooden frames covered in adobe clay"
+    },
+    {
+     "term": "Triple Alliance",
+     "definition": "an alliance formed in 1428 between the Aztecs and two neighboring city-states, Texcoco and Tlacopan"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Africa in Ancient Times",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "biome",
+     "definition": "a community of vegetation and wildlife adapted to a particular climate"
+    },
+    {
+     "term": "Sahel",
+     "definition": "an east–west belt of semiarid grassland that forms a transitional zone between the Sahara to the north and the equatorial rainforest to the south"
+    },
+    {
+     "term": "savanna",
+     "definition": "a grassy plain with scattered trees found to the north and south of the tropical African rainforest"
+    },
+    {
+     "term": "Bantu migrations",
+     "definition": "the millennia-long expansion of Bantu-speaking peoples southward from West and Central Africa, spreading a common cultural foundation that included language, farming, and ironworking"
+    },
+    {
+     "term": "cataract",
+     "definition": "a place in a river where the otherwise placid flow is upset by a waterfall, a shallow portion, or the presence of boulders"
+    },
+    {
+     "term": "deffufa",
+     "definition": "a type of monumental mud-brick structure unique to Nubian civilization and believed to have served a religious function"
+    },
+    {
+     "term": "kentake",
+     "definition": "a Kushite title that roughly translates to “queen mother” and was a powerful position in Meroitic Kush"
+    },
+    {
+     "term": "Nubia",
+     "definition": "the name Egyptians gave to the expansive area south of the first cataract and extending into sub-Saharan Africa; it included the Kingdom of Kush"
+    },
+    {
+     "term": "Berbers",
+     "definition": "the name used by Carthaginians, Greeks, and Romans to describe the native peoples of the Maghreb; today, this population generally self-identifies as Amazigh, or Imazighen"
+    },
+    {
+     "term": "Maghreb",
+     "definition": "the western half of North Africa, including most of present-day Morocco, Algeria, Tunisia, and Libya"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Empires of Faith",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ecumenical councils",
+     "definition": "meetings organized by emperors that gathered Christian bishops from around the empire to settle matters of doctrine within the Church"
+    },
+    {
+     "term": "foederati",
+     "definition": "foreign states and tribes that were given semiautonomy as Roman allies in exchange for pledging military service to the Roman Empire"
+    },
+    {
+     "term": "Late Antiquity",
+     "definition": "a transitional period between the ancient and medieval worlds that occurred from roughly 150 to 750 CE"
+    },
+    {
+     "term": "tetrarchy",
+     "definition": "the rule of four emperors, two senior and two junior, established by the emperor Diocletian to quell the Crisis of the Third Century"
+    },
+    {
+     "term": "Theodosian Code",
+     "definition": "a document initiated by the emperor Theodosius II compiling laws from around the empire that had been issued since the early fourth century"
+    },
+    {
+     "term": "Code of Justinian",
+     "definition": "a legal project carried out by Emperor Justinian to compile and edit Roman edicts issued from the second to the sixth century CE"
+    },
+    {
+     "term": "asceticism",
+     "definition": "the practice of self-denial and rejection of pleasures as a way to express religious devotion"
+    },
+    {
+     "term": "Jewish diaspora",
+     "definition": "the dispersion of the Jewish people beyond their ancestral homeland of Israel/Palestine following the Romans’ destruction of the Second Temple"
+    },
+    {
+     "term": "Bedouin",
+     "definition": "the name given to nomadic tribes of Arabia"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "The Rise of Islam and the Caliphates",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Abrahamic faiths",
+     "definition": "the religions of Judaism, Christianity, and Islam, which all trace their origins through a common ancestor, the prophet Abraham"
+    },
+    {
+     "term": "hajj",
+     "definition": "the Islamic pilgrimage to Mecca"
+    },
+    {
+     "term": "hijra",
+     "definition": "an Arabic term meaning “emigration” that describes a defining moment for early Muslims as they fled Mecca for Medina in 622 CE"
+    },
+    {
+     "term": "Quran",
+     "definition": "the holy scripture of Islam, which Muslims believe was given to humanity by God through Muhammad"
+    },
+    {
+     "term": "ummah",
+     "definition": "the community of Muslims"
+    },
+    {
+     "term": "caliph",
+     "definition": "an Islamic title designating a spiritual and secular leader"
+    },
+    {
+     "term": "caliphate",
+     "definition": "an area under the control of a Muslim ruler called a caliph"
+    },
+    {
+     "term": "hadith",
+     "definition": "the words and actions of the Islamic prophet Muhammad and his immediate successors that, along with the Quran, form the fundamental basis for Islamic law"
+    },
+    {
+     "term": "mawali",
+     "definition": "non-Arab converts to Islam in the early Islamic period who had to be adopted by an Arab tribe as part of the conversion process"
+    },
+    {
+     "term": "Rashidun",
+     "definition": "a term meaning “rightly guided” that describes the first four caliphs after Muhammad’s death: Abu Bakr, Umar, Uthman, and Ali"
+    },
+    {
+     "term": "imam",
+     "definition": "the religious leader of Shia Muslims"
+    },
+    {
+     "term": "Islamization",
+     "definition": "the religious and cultural conversion of those living under Islamic rule"
+    },
+    {
+     "term": "Shia",
+     "definition": "one of the two umbrella sects of Islam, whose members believe leadership of the Muslim community should reside in the family of Muhammad only through his son-in-law Ali"
+    },
+    {
+     "term": "Sunni",
+     "definition": "the larger of the two umbrella sects of Islam, whose adherents did not require leadership of the community to come specifically from the descendants of Muhammad through Ali"
+    },
+    {
+     "term": "ulama",
+     "definition": "a class of religious clerics and scholars who act as the primary interpreters of Islamic law"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "India, the Indian Ocean Basin, and East Asia",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "caravansary",
+     "definition": "an inn funded by the state or wealthy individuals where travelers could spend the night and store their goods securely"
+    },
+    {
+     "term": "Chan Buddhism",
+     "definition": "a form of Mahayana Buddhism that emphasizes meditation; it is widely practiced in Japan where it is known as Zen Buddhism"
+    },
+    {
+     "term": "dharma",
+     "definition": "the Hindu concept of the right way of living as defined by cosmic law"
+    },
+    {
+     "term": "moksha",
+     "definition": "the release from samsara and the karmic cycle together with the attainment of a complete understanding of the world"
+    },
+    {
+     "term": "Pure Land Buddhism",
+     "definition": "a branch of Mahayana Buddhism holding that all believers can be reborn into a place of salvation, the Pure Land"
+    },
+    {
+     "term": "cabotage",
+     "definition": "a system wherein groups or individuals are granted the right to trade in another’s territory"
+    },
+    {
+     "term": "shogun",
+     "definition": "a Japanese military commander-in-chief"
+    },
+    {
+     "term": "samurai",
+     "definition": "a member of the elite warrior class of Japan, governed by a strict code of behavior"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "The Post-Roman West and the Crusading Movement",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "feudalism",
+     "definition": "a collection of practices that bound lesser lords to greater lords through land and privileges given in return for personal and military support"
+    },
+    {
+     "term": "manorialism",
+     "definition": "a medieval economic system of agricultural production directed by a lord and carried out by serfs or other varieties of unfree laborers"
+    },
+    {
+     "term": "papacy",
+     "definition": "the set of administrative structures associated with the government of the Catholic Church primarily—but not exclusively—linked with the city of Rome"
+    },
+    {
+     "term": "serfs",
+     "definition": "unfree peasants who owed labor to a feudal lord and lived under the lord’s authority"
+    },
+    {
+     "term": "dynatoi",
+     "definition": "members of the Byzantine elite who often compromised imperial authority"
+    },
+    {
+     "term": "mamluks",
+     "definition": "educated, formerly enslaved men who served as soldiers and administrators in Islamic societies beginning in the ninth century"
+    },
+    {
+     "term": "Sufism",
+     "definition": "the mystical expression of Islamic faith"
+    },
+    {
+     "term": "sultan",
+     "definition": "a ruler who claims authority over the Islamic community but not necessarily the title of caliph"
+    },
+    {
+     "term": "chivalry",
+     "definition": "a code of ideal conduct meant to validate the practices of noble warriors by Christianizing knightly violence and behavior"
+    },
+    {
+     "term": "Cluniac reform",
+     "definition": "a movement that aimed to limit the influence of aristocrats in church matters"
+    },
+    {
+     "term": "Great Schism of 1054",
+     "definition": "the conflict that solidified the separation of the eastern and western Christian churches"
+    },
+    {
+     "term": "jihad",
+     "definition": "a religiously infused conflict waged on behalf of Islam, or any struggle a Muslim undertakes in the name of Allah"
+    },
+    {
+     "term": "Outremer",
+     "definition": "the French name for the four Crusader States created after the First Crusade, the County of Edessa, the Principality of Antioch, the County of Tripoli, and the Kingdom of Jerusalem"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Pax Mongolica: The Steppe Empire of the Mongols",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "mandarins",
+     "definition": "top officials in the Imperial Chinese bureaucracy, selected by a series of exams on Confucian texts"
+    },
+    {
+     "term": "People of the Felt Walls",
+     "definition": "Temujin’s name for his ethnically and linguistically diverse followers"
+    },
+    {
+     "term": "Golden Horde",
+     "definition": "the Mongol group that ruled over portions of central Asia, the former lands of the Rus, and northwest Asia"
+    },
+    {
+     "term": "kurultai",
+     "definition": "a proto-democratic gathering of a Mongol leader’s followers, called to reach agreement on major political decisions"
+    },
+    {
+     "term": "yam",
+     "definition": "horse relay stations established by Chinggis Khan for long-distance communication on military campaigns; they were later expanded into rest areas and supply depots"
+    },
+    {
+     "term": "yassa",
+     "definition": "Chinggis Khan’s law code, designed to eliminate the sources of conflict in steppe society and bring harmony to his people"
+    },
+    {
+     "term": "sharia",
+     "definition": "Islamic religious law"
+    },
+    {
+     "term": "Constitutions of Melfi",
+     "definition": "the oldest surviving written constitution in the world, which increased the power of the monarch of the Kingdom of the Two Sicilies by replacing vassals and church officials with royal bureaucrats"
+    },
+    {
+     "term": "Inquisition",
+     "definition": "a centuries-long effort by the church to impose religious homogeneity on Western Europe through torture and execution, if necessary"
+    },
+    {
+     "term": "Magna Carta",
+     "definition": "an English document that reiterated existing rights of vassals, confirmed the papal position that the church is above the state, and spelled out some basic rights of commoners"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "States and Societies in Sub-Saharan Africa",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Donatist controversy",
+     "definition": "the Christian schism in North Africa springing from the belief that church leaders who had renounced their faith to avoid persecution held no authority to perform sacraments"
+    },
+    {
+     "term": "drystone",
+     "definition": "a construction method that uses interlocking stones rather than mortar"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Climate Change and Plague in the Fourteenth Century",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Golden Bull",
+     "definition": "a document issued by the Holy Roman emperor Charles IV in 1356 that recognized the role of seven princes in electing Holy Roman emperors"
+    },
+    {
+     "term": "Great Western Schism",
+     "definition": "the period from 1378 to 1417 during which three men simultaneously served as pope of the Roman Catholic Church in western Europe"
+    },
+    {
+     "term": "historical climatology",
+     "definition": "the study of historical temperature and climate changes and their effects on human society"
+    },
+    {
+     "term": "Little Ice Age",
+     "definition": "a period in the early fourteenth century during which global mean temperatures dropped an average of 0.6°C, resulting in droughts and decreased agricultural productivity"
+    },
+    {
+     "term": "Medieval Warm Period",
+     "definition": "a time of more temperate climate across the globe from the tenth through the thirteenth century"
+    },
+    {
+     "term": "Black Death",
+     "definition": "a pandemic of the plague caused by the bacterium Yersinia pestis with far-reaching economic, political, social, and cultural effects that transformed Asia, Europe, and North Africa in the fourteenth century"
+    },
+    {
+     "term": "flagellants",
+     "definition": "penitents who ritually flogged themselves in response to the Black Death as a means of appeasing God and mitigating the spread of the disease"
+    },
+    {
+     "term": "globalization",
+     "definition": "the interconnectedness of societies and economies throughout the world as a result of trade, technology, and the adoption and sharing of various aspects of culture"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "The Ottomans, the Mamluks, and the Ming",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "harem",
+     "definition": "the private household of the Ottoman sultan"
+    },
+    {
+     "term": "humanism",
+     "definition": "a movement born in fourteenth-century Italy that focused on the study of human beings, human nature, and human achievements rather than the study of God"
+    },
+    {
+     "term": "Renaissance",
+     "definition": "a period of intellectual and artistic rebirth inspired by the cultural achievements of ancient Greece and Rome"
+    },
+    {
+     "term": "timar",
+     "definition": "a right granted to subjects of the Ottoman sultan to collect taxes in a given area"
+    },
+    {
+     "term": "devshirme",
+     "definition": "the system of acquiring Christian boys from the Balkans to be enslaved, converted to Islam, and trained to serve the Ottoman sultan"
+    },
+    {
+     "term": "Forbidden City",
+     "definition": "a walled complex of palaces, temples, and gardens built by the Ming dynasty emperors in the center of Beijing"
+    },
+    {
+     "term": "Janissaries",
+     "definition": "the elite enslaved infantry corps of the Ottoman army"
+    },
+    {
+     "term": "Mamluk Sultanate",
+     "definition": "a state in Egypt and the Levant administered and defended by educated, formerly enslaved men called mamluks"
+    },
+    {
+     "term": "Red Turbans",
+     "definition": "a secret peasant society that rose up against Mongol rule during the Yuan dynasty"
+    },
+    {
+     "term": "arquebus",
+     "definition": "an early gun that was large and difficult to maneuver"
+    }
+   ]
+  }
+ ]
+}

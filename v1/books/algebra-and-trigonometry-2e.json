@@ -1,0 +1,1150 @@
+{
+ "slug": "algebra-and-trigonometry-2e",
+ "title": "Algebra and Trigonometry 2e",
+ "authors": [
+  "Jay Abramson",
+  "Valeree Falduto",
+  "Rachael Gross",
+  "David Lippman",
+  "Melonie Rasmussen",
+  "Rick Norwood",
+  "Nicholas Belloit",
+  "Harold Whipple",
+  "Jean-Marie Magnier",
+  "Christina Fernandez"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-introduction-to-prerequisites",
+ "attribution": "Algebra and Trigonometry 2e by Jay Abramson, Valeree Falduto, Rachael Gross, David Lippman, Melonie Rasmussen, Rick Norwood, Nicholas Belloit, Harold Whipple, Jean-Marie Magnier, Christina Fernandez, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-introduction-to-prerequisites",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Prerequisites",
+   "skipped": 19,
+   "cards": [
+    {
+     "term": "algebraic expression",
+     "definition": "constants and variables combined using addition, subtraction, multiplication, and division"
+    },
+    {
+     "term": "base",
+     "definition": "in exponential notation, the expression that is being multiplied"
+    },
+    {
+     "term": "constant",
+     "definition": "a quantity that does not change value"
+    },
+    {
+     "term": "equation",
+     "definition": "a mathematical statement indicating that two expressions are equal"
+    },
+    {
+     "term": "exponent",
+     "definition": "in exponential notation, the raised number or variable that indicates how many times the base is being multiplied"
+    },
+    {
+     "term": "exponential notation",
+     "definition": "a shorthand method of writing products of the same factor"
+    },
+    {
+     "term": "formula",
+     "definition": "an equation expressing a relationship between constant and variable quantities"
+    },
+    {
+     "term": "irrational numbers",
+     "definition": "the set of all numbers that are not rational; they cannot be written as either a terminating or repeating decimal; they cannot be expressed as a fraction of two integers"
+    },
+    {
+     "term": "order of operations",
+     "definition": "a set of rules governing how mathematical expressions are to be evaluated, assigning priorities to operations"
+    },
+    {
+     "term": "real number line",
+     "definition": "a horizontal line used to represent the real numbers. An arbitrary fixed point is chosen to represent 0; positive numbers lie to the right of 0 and negative numbers to the left."
+    },
+    {
+     "term": "real numbers",
+     "definition": "the sets of rational numbers and irrational numbers taken together"
+    },
+    {
+     "term": "variable",
+     "definition": "a quantity that may change value"
+    },
+    {
+     "term": "index",
+     "definition": "the number above the radical sign indicating the nth root"
+    },
+    {
+     "term": "radical",
+     "definition": "the symbol used to indicate a root"
+    },
+    {
+     "term": "radical expression",
+     "definition": "an expression containing a radical symbol"
+    },
+    {
+     "term": "radicand",
+     "definition": "the number under the radical symbol"
+    },
+    {
+     "term": "binomial",
+     "definition": "a polynomial containing two terms"
+    },
+    {
+     "term": "degree",
+     "definition": "the highest power of the variable that occurs in a polynomial"
+    },
+    {
+     "term": "difference of squares",
+     "definition": "the binomial that results when a binomial is multiplied by a binomial with the same terms, but the opposite sign"
+    },
+    {
+     "term": "leading coefficient",
+     "definition": "the coefficient of the leading term"
+    },
+    {
+     "term": "leading term",
+     "definition": "the term containing the highest degree"
+    },
+    {
+     "term": "monomial",
+     "definition": "a polynomial containing one term"
+    },
+    {
+     "term": "perfect square trinomial",
+     "definition": "the trinomial that results when a binomial is squared"
+    },
+    {
+     "term": "polynomial",
+     "definition": "a sum of terms each consisting of a variable raised to a nonnegative integer power"
+    },
+    {
+     "term": "trinomial",
+     "definition": "a polynomial containing three terms"
+    },
+    {
+     "term": "greatest common factor",
+     "definition": "the largest polynomial that divides evenly into each polynomial"
+    },
+    {
+     "term": "least common denominator",
+     "definition": "the smallest multiple that two denominators have in common"
+    },
+    {
+     "term": "rational expression",
+     "definition": "the quotient of two polynomial expressions"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Equations and Inequalities",
+   "skipped": 8,
+   "cards": [
+    {
+     "term": "Cartesian coordinate system",
+     "definition": "a grid system designed with perpendicular axes invented by René Descartes"
+    },
+    {
+     "term": "distance formula",
+     "definition": "a formula that can be used to find the length of a line segment if the endpoints are known"
+    },
+    {
+     "term": "equation in two variables",
+     "definition": "a mathematical statement, typically written in x and y, in which two expressions are equal"
+    },
+    {
+     "term": "graph in two variables",
+     "definition": "the graph of an equation in two variables, which is always shown in two variables in the two-dimensional plane"
+    },
+    {
+     "term": "intercepts",
+     "definition": "the points at which the graph of an equation crosses the x-axis and the y-axis"
+    },
+    {
+     "term": "midpoint formula",
+     "definition": "a formula to find the point that divides a line segment into two parts of equal length"
+    },
+    {
+     "term": "quadrant",
+     "definition": "one quarter of the coordinate plane, created when the axes divide the plane into four sections"
+    },
+    {
+     "term": "x-axis",
+     "definition": "the common name of the horizontal axis on a coordinate plane; a number line increasing from left to right"
+    },
+    {
+     "term": "x-coordinate",
+     "definition": "the first coordinate of an ordered pair, representing the horizontal displacement and direction from the origin"
+    },
+    {
+     "term": "x-intercept",
+     "definition": "the point where a graph intersects the x-axis; an ordered pair with a y-coordinate of zero"
+    },
+    {
+     "term": "y-axis",
+     "definition": "the common name of the vertical axis on a coordinate plane; a number line increasing from bottom to top"
+    },
+    {
+     "term": "y-coordinate",
+     "definition": "the second coordinate of an ordered pair, representing the vertical displacement and direction from the origin"
+    },
+    {
+     "term": "y-intercept",
+     "definition": "a point where a graph intercepts the y-axis; an ordered pair with an x-coordinate of zero"
+    },
+    {
+     "term": "conditional equation",
+     "definition": "an equation that is true for some values of the variable"
+    },
+    {
+     "term": "identity equation",
+     "definition": "an equation that is true for all values of the variable"
+    },
+    {
+     "term": "inconsistent equation",
+     "definition": "an equation producing a false result"
+    },
+    {
+     "term": "linear equation",
+     "definition": "an algebraic equation in which each term is either a constant or the product of a constant and the first power of a variable"
+    },
+    {
+     "term": "solution set",
+     "definition": "the set of all solutions to an equation"
+    },
+    {
+     "term": "slope",
+     "definition": "the change in y-values over the change in x-values"
+    },
+    {
+     "term": "rational equation",
+     "definition": "an equation consisting of a fraction of polynomials"
+    },
+    {
+     "term": "complex conjugate",
+     "definition": "a complex number containing the same terms as another complex number, but with the opposite operator. Multiplying a complex number by its conjugate yields a real number."
+    },
+    {
+     "term": "complex plane",
+     "definition": "the coordinate plane in which the horizontal axis represents the real component of a complex number, and the vertical axis represents the imaginary component, labeled i."
+    },
+    {
+     "term": "completing the square",
+     "definition": "a process for solving quadratic equations in which terms are added to or subtracted from both sides of the equation in order to make one side a perfect square"
+    },
+    {
+     "term": "discriminant",
+     "definition": "the expression under the radical in the quadratic formula that indicates the nature of the solutions, real or complex, rational or irrational, single or double roots."
+    },
+    {
+     "term": "Pythagorean Theorem",
+     "definition": "a theorem that states the relationship among the lengths of the sides of a right triangle, used to solve right triangle problems"
+    },
+    {
+     "term": "quadratic equation",
+     "definition": "an equation containing a second-degree polynomial; can be solved using multiple methods"
+    },
+    {
+     "term": "quadratic formula",
+     "definition": "a formula that will solve all quadratic equations"
+    },
+    {
+     "term": "zero-product property",
+     "definition": "the property that formally states that multiplication by zero is zero, so that each factor of a quadratic equation can be set equal to zero to solve equations"
+    },
+    {
+     "term": "absolute value equation",
+     "definition": "an equation in which the variable appears in absolute value bars, typically with two solutions, one accounting for the positive expression and one for the negative expression"
+    },
+    {
+     "term": "equations in quadratic form",
+     "definition": "equations with a power other than 2 but with a middle term with an exponent that is one-half the exponent of the leading term"
+    },
+    {
+     "term": "extraneous solutions",
+     "definition": "any solutions obtained that are not valid in the original equation"
+    },
+    {
+     "term": "polynomial equation",
+     "definition": "an equation containing a string of terms including numerical coefficients and variables raised to whole-number exponents"
+    },
+    {
+     "term": "radical equation",
+     "definition": "an equation containing at least one radical term where the variable is part of the radicand"
+    },
+    {
+     "term": "compound inequality",
+     "definition": "a problem or a statement that includes two inequalities"
+    },
+    {
+     "term": "interval",
+     "definition": "an interval describes a set of numbers within which a solution falls"
+    },
+    {
+     "term": "interval notation",
+     "definition": "a mathematical statement that describes a solution set and uses parentheses or brackets to indicate where an interval begins and ends"
+    },
+    {
+     "term": "linear inequality",
+     "definition": "similar to a linear equation except that the solutions will include sets of numbers"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Functions",
+   "skipped": 12,
+   "cards": [
+    {
+     "term": "dependent variable",
+     "definition": "an output variable"
+    },
+    {
+     "term": "domain",
+     "definition": "the set of all possible input values for a relation"
+    },
+    {
+     "term": "function",
+     "definition": "a relation in which each input value yields a unique output value"
+    },
+    {
+     "term": "horizontal line test",
+     "definition": "a method of testing whether a function is one-to-one by determining whether any horizontal line intersects the graph more than once"
+    },
+    {
+     "term": "independent variable",
+     "definition": "an input variable"
+    },
+    {
+     "term": "input",
+     "definition": "each object or value in a domain that relates to another object or value by a relationship known as a function"
+    },
+    {
+     "term": "one-to-one function",
+     "definition": "a function for which each value of the output is associated with a unique input value"
+    },
+    {
+     "term": "output",
+     "definition": "each object or value in the range that is produced when an input value is entered into a function"
+    },
+    {
+     "term": "range",
+     "definition": "the set of output values that result from the input values in a relation"
+    },
+    {
+     "term": "relation",
+     "definition": "a set of ordered pairs"
+    },
+    {
+     "term": "vertical line test",
+     "definition": "a method of testing whether a graph represents a function by determining whether a vertical line intersects the graph no more than once"
+    },
+    {
+     "term": "interval notation",
+     "definition": "a method of describing a set that includes all numbers between a lower limit and an upper limit; the lower and upper values are listed between brackets or parentheses, a square bracket indicating inclusion in the set, and a parenthesis indicating exclusion"
+    },
+    {
+     "term": "piecewise function",
+     "definition": "a function in which more than one formula is used to define the output"
+    },
+    {
+     "term": "absolute maximum",
+     "definition": "the greatest value of a function over an interval"
+    },
+    {
+     "term": "absolute minimum",
+     "definition": "the lowest value of a function over an interval"
+    },
+    {
+     "term": "average rate of change",
+     "definition": "the difference in the output values of a function found for two values of the input divided by the difference between the inputs"
+    },
+    {
+     "term": "local extrema",
+     "definition": "collectively, all of a function's local maxima and minima"
+    },
+    {
+     "term": "local maximum",
+     "definition": "a value of the input where a function changes from increasing to decreasing as the input value increases."
+    },
+    {
+     "term": "local minimum",
+     "definition": "a value of the input where a function changes from decreasing to increasing as the input value increases."
+    },
+    {
+     "term": "rate of change",
+     "definition": "the change of an output quantity relative to the change of the input quantity"
+    },
+    {
+     "term": "composite function",
+     "definition": "the new function formed by function composition, when the output of one function is used as the input of another"
+    },
+    {
+     "term": "horizontal shift",
+     "definition": "a transformation that shifts a function’s graph left or right by adding a positive or negative constant to the input"
+    },
+    {
+     "term": "vertical shift",
+     "definition": "a transformation that shifts a function’s graph up or down by adding a positive or negative constant to the output"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Linear Functions",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "linear function",
+     "definition": "a function with a constant rate of change that is a polynomial of degree 1, and whose graph is a straight line"
+    },
+    {
+     "term": "parallel lines",
+     "definition": "two or more lines with the same slope"
+    },
+    {
+     "term": "perpendicular lines",
+     "definition": "two lines that intersect at right angles and have slopes that are negative reciprocals of each other"
+    },
+    {
+     "term": "slope",
+     "definition": "the ratio of the change in output values to the change in input values; a measure of the steepness of a line"
+    },
+    {
+     "term": "extrapolation",
+     "definition": "predicting a value outside the domain and range of the data"
+    },
+    {
+     "term": "interpolation",
+     "definition": "predicting a value inside the domain and range of the data"
+    },
+    {
+     "term": "least squares regression",
+     "definition": "a statistical technique for fitting a line to data in a way that minimizes the differences between the line and data values"
+    },
+    {
+     "term": "model breakdown",
+     "definition": "when a model no longer applies after a certain point"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Polynomial and Rational Functions",
+   "skipped": 21,
+   "cards": [
+    {
+     "term": "vertex",
+     "definition": "the point at which a parabola changes direction, corresponding to the minimum or maximum value of the quadratic function"
+    },
+    {
+     "term": "vertex form of a quadratic function",
+     "definition": "another name for the standard form of a quadratic function"
+    },
+    {
+     "term": "coefficient",
+     "definition": "a nonzero real number multiplied by a variable raised to an exponent"
+    },
+    {
+     "term": "continuous function",
+     "definition": "a function whose graph can be drawn without lifting the pen from the paper because there are no breaks in the graph"
+    },
+    {
+     "term": "degree",
+     "definition": "the highest power of the variable that occurs in a polynomial"
+    },
+    {
+     "term": "end behavior",
+     "definition": "the behavior of the graph of a function as the input decreases without bound and increases without bound"
+    },
+    {
+     "term": "leading coefficient",
+     "definition": "the coefficient of the leading term"
+    },
+    {
+     "term": "leading term",
+     "definition": "the term containing the highest power of the variable"
+    },
+    {
+     "term": "polynomial function",
+     "definition": "a function that consists of either zero or the sum of a finite number of non-zero terms, each of which is a product of a number, called the coefficient of the term, and a variable raised to a non-negative integer power."
+    },
+    {
+     "term": "smooth curve",
+     "definition": "a graph with no sharp corners"
+    },
+    {
+     "term": "turning point",
+     "definition": "the location at which the graph of a function changes direction"
+    },
+    {
+     "term": "Fundamental Theorem of Algebra",
+     "definition": "a polynomial function with degree greater than 0 has at least one complex zero"
+    },
+    {
+     "term": "arrow notation",
+     "definition": "a way to represent symbolically the local and end behavior of a function by using arrows to indicate that an input or output approaches a value"
+    },
+    {
+     "term": "rational function",
+     "definition": "a function that can be written as the ratio of two polynomials"
+    },
+    {
+     "term": "removable discontinuity",
+     "definition": "a single point at which a function is undefined that, if filled in, would make the function continuous; it appears as a hole on the graph of a function"
+    },
+    {
+     "term": "invertible function",
+     "definition": "any function that has an inverse function"
+    },
+    {
+     "term": "direct variation",
+     "definition": "the relationship between two variables that are a constant multiple of each other; as one quantity increases, so does the other"
+    },
+    {
+     "term": "inverse variation",
+     "definition": "the relationship between two variables in which the product of the variables is a constant"
+    },
+    {
+     "term": "inversely proportional",
+     "definition": "a relationship where one quantity is a constant divided by the other quantity; as one quantity increases, the other decreases"
+    },
+    {
+     "term": "joint variation",
+     "definition": "a relationship where a variable varies directly or inversely with multiple variables"
+    },
+    {
+     "term": "varies directly",
+     "definition": "a relationship where one quantity is a constant multiplied by the other quantity"
+    },
+    {
+     "term": "varies inversely",
+     "definition": "a relationship where one quantity is a constant divided by the other quantity"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Exponential and Logarithmic Functions",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "annual percentage rate (APR)",
+     "definition": "the yearly interest rate earned by an investment account, also called nominal rate"
+    },
+    {
+     "term": "compound interest",
+     "definition": "interest earned on the total balance, not just the principal"
+    },
+    {
+     "term": "exponential growth",
+     "definition": "a model that grows by a rate proportional to the amount present"
+    },
+    {
+     "term": "nominal rate",
+     "definition": "the yearly interest rate earned by an investment account, also called annual percentage rate"
+    },
+    {
+     "term": "change-of-base formula",
+     "definition": "a formula for converting a logarithm with any base to a quotient of logarithms with any other base."
+    },
+    {
+     "term": "power rule for logarithms",
+     "definition": "a rule of logarithms that states that the log of a power is equal to the product of the exponent and the log of its base"
+    },
+    {
+     "term": "product rule for logarithms",
+     "definition": "a rule of logarithms that states that the log of a product is equal to a sum of logarithms"
+    },
+    {
+     "term": "quotient rule for logarithms",
+     "definition": "a rule of logarithms that states that the log of a quotient is equal to a difference of logarithms"
+    },
+    {
+     "term": "extraneous solution",
+     "definition": "a solution introduced while solving an equation that does not satisfy the conditions of the original equation"
+    },
+    {
+     "term": "carrying capacity",
+     "definition": "in a logistic model, the limiting value of the output"
+    },
+    {
+     "term": "doubling time",
+     "definition": "the time it takes for a quantity to double"
+    },
+    {
+     "term": "half-life",
+     "definition": "the length of time it takes for a substance to exponentially decay to half of its original quantity"
+    },
+    {
+     "term": "Newton’s Law of Cooling",
+     "definition": "the scientific formula for temperature as a function of time as an object’s temperature is equalized with the ambient temperature"
+    },
+    {
+     "term": "order of magnitude",
+     "definition": "the power of ten, when a number is expressed in scientific notation, with one non-zero digit to the left of the decimal"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "The Unit Circle: Sine and Cosine Functions",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "angle",
+     "definition": "the union of two rays having a common endpoint"
+    },
+    {
+     "term": "angular speed",
+     "definition": "the angle through which a rotating object travels in a unit of time"
+    },
+    {
+     "term": "arc length",
+     "definition": "the length of the curve formed by an arc"
+    },
+    {
+     "term": "coterminal angles",
+     "definition": "description of positive and negative angles in standard position sharing the same terminal side"
+    },
+    {
+     "term": "degree",
+     "definition": "a unit of measure describing the size of an angle as one-360th of a full revolution of a circle"
+    },
+    {
+     "term": "initial side",
+     "definition": "the side of an angle from which rotation begins"
+    },
+    {
+     "term": "linear speed",
+     "definition": "the distance along a straight path a rotating object travels in a unit of time; determined by the arc length"
+    },
+    {
+     "term": "measure of an angle",
+     "definition": "the amount of rotation from the initial side to the terminal side"
+    },
+    {
+     "term": "negative angle",
+     "definition": "description of an angle measured clockwise from the positive x-axis"
+    },
+    {
+     "term": "positive angle",
+     "definition": "description of an angle measured counterclockwise from the positive x-axis"
+    },
+    {
+     "term": "quadrantal angle",
+     "definition": "an angle whose terminal side lies on an axis"
+    },
+    {
+     "term": "radian measure",
+     "definition": "the ratio of the arc length formed by an angle divided by the radius of the circle"
+    },
+    {
+     "term": "radian",
+     "definition": "the measure of a central angle of a circle that intercepts an arc equal in length to the radius of that circle"
+    },
+    {
+     "term": "ray",
+     "definition": "one point on a line and all points extending in one direction from that point; one side of an angle"
+    },
+    {
+     "term": "reference angle",
+     "definition": "the measure of the acute angle formed by the terminal side of the angle and the horizontal axis"
+    },
+    {
+     "term": "standard position",
+     "definition": "the position of an angle having the vertex at the origin and the initial side along the positive x-axis"
+    },
+    {
+     "term": "terminal side",
+     "definition": "the side of an angle at which rotation ends"
+    },
+    {
+     "term": "vertex",
+     "definition": "the common endpoint of two rays that form an angle"
+    },
+    {
+     "term": "adjacent side",
+     "definition": "in a right triangle, the side between a given angle and the right angle"
+    },
+    {
+     "term": "angle of depression",
+     "definition": "the angle between the horizontal and the line from the object to the observer’s eye, assuming the object is positioned lower than the observer"
+    },
+    {
+     "term": "angle of elevation",
+     "definition": "the angle between the horizontal and the line from the object to the observer’s eye, assuming the object is positioned higher than the observer"
+    },
+    {
+     "term": "opposite side",
+     "definition": "in a right triangle, the side most distant from a given angle"
+    },
+    {
+     "term": "hypotenuse",
+     "definition": "the side of a right triangle opposite the right angle"
+    },
+    {
+     "term": "cosine function",
+     "definition": "the x-value of the point on a unit circle corresponding to a given angle"
+    },
+    {
+     "term": "Pythagorean Identity",
+     "definition": "a corollary of the Pythagorean Theorem stating that the square of the cosine of a given angle plus the square of the sine of that angle equals 1"
+    },
+    {
+     "term": "sine function",
+     "definition": "the y-value of the point on a unit circle corresponding to a given angle"
+    },
+    {
+     "term": "identities",
+     "definition": "statements that are true for all values of the input on which they are defined"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Trigonometric Identities and Equations",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "Pythagorean identities",
+     "definition": "set of equations involving trigonometric functions based on the right triangle properties"
+    },
+    {
+     "term": "quotient identities",
+     "definition": "pair of identities based on the fact that tangent is the ratio of sine and cosine, and cotangent is the ratio of cosine and sine"
+    },
+    {
+     "term": "reciprocal identities",
+     "definition": "set of equations involving the reciprocals of basic trigonometric definitions"
+    },
+    {
+     "term": "double-angle formulas",
+     "definition": "identities derived from the sum formulas for sine, cosine, and tangent in which the angles are equal"
+    },
+    {
+     "term": "half-angle formulas",
+     "definition": "identities derived from the reduction formulas and used to determine half-angle values of trigonometric functions"
+    },
+    {
+     "term": "reduction formulas",
+     "definition": "identities derived from the double-angle formulas and used to reduce the power of a trigonometric function"
+    },
+    {
+     "term": "product-to-sum formula",
+     "definition": "a trigonometric identity that allows the writing of a product of trigonometric functions as a sum or difference of trigonometric functions"
+    },
+    {
+     "term": "sum-to-product formula",
+     "definition": "a trigonometric identity that allows, by using substitution, the writing of a sum of trigonometric functions as a product of trigonometric functions"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Further Applications of Trigonometry",
+   "skipped": 15,
+   "cards": [
+    {
+     "term": "altitude",
+     "definition": "a perpendicular line from one vertex of a triangle to the opposite side, or in the case of an obtuse triangle, to the line containing the opposite side, forming two right triangles"
+    },
+    {
+     "term": "ambiguous case",
+     "definition": "a scenario in which more than one triangle is a valid solution for a given oblique SSA triangle"
+    },
+    {
+     "term": "Law of Sines",
+     "definition": "states that the ratio of the measurement of one angle of a triangle to the length of its opposite side is equal to the remaining two ratios of angle measure to opposite side; any pair of proportions may be used to solve for a missing angle or side"
+    },
+    {
+     "term": "oblique triangle",
+     "definition": "any triangle that is not a right triangle"
+    },
+    {
+     "term": "Law of Cosines",
+     "definition": "states that the square of any side of a triangle is equal to the sum of the squares of the other two sides minus twice the product of the other two sides and the cosine of the included angle"
+    },
+    {
+     "term": "Generalized Pythagorean Theorem",
+     "definition": "an extension of the Law of Cosines; relates the sides of an oblique triangle and is used for SAS and SSS triangles"
+    },
+    {
+     "term": "polar axis",
+     "definition": "on the polar grid, the equivalent of the positive x-axis on the rectangular grid"
+    },
+    {
+     "term": "pole",
+     "definition": "the origin of the polar grid"
+    },
+    {
+     "term": "polar equation",
+     "definition": "an equation describing a curve on the polar grid."
+    },
+    {
+     "term": "argument",
+     "definition": "the angle associated with a complex number; the angle between the line from the origin to the point and the positive real axis"
+    },
+    {
+     "term": "dot product",
+     "definition": "given two vectors, the sum of the product of the horizontal components and the product of the vertical components"
+    },
+    {
+     "term": "initial point",
+     "definition": "the origin of a vector"
+    },
+    {
+     "term": "magnitude",
+     "definition": "the length of a vector; may represent a quantity such as speed, and is calculated using the Pythagorean Theorem"
+    },
+    {
+     "term": "resultant",
+     "definition": "a vector that results from addition or subtraction of two vectors, or from scalar multiplication"
+    },
+    {
+     "term": "scalar",
+     "definition": "a quantity associated with magnitude but not direction; a constant"
+    },
+    {
+     "term": "scalar multiplication",
+     "definition": "the product of a constant and each component of a vector"
+    },
+    {
+     "term": "terminal point",
+     "definition": "the end point of a vector, usually represented by an arrow indicating its direction"
+    },
+    {
+     "term": "vector",
+     "definition": "a quantity associated with both magnitude and direction, represented as a directed line segment with a starting point (initial point) and an end point (terminal point)"
+    },
+    {
+     "term": "vector addition",
+     "definition": "the sum of two vectors, found by adding corresponding components"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Systems of Equations and Inequalities",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "addition method",
+     "definition": "an algebraic technique used to solve systems of linear equations in which the equations are added in a way that eliminates one variable, allowing the resulting equation to be solved for the remaining variable; substitution is then used to solve for the first variable"
+    },
+    {
+     "term": "break-even point",
+     "definition": "the point at which a cost function intersects a revenue function; where profit is zero"
+    },
+    {
+     "term": "consistent system",
+     "definition": "a system for which there is a single solution to all equations in the system and it is an independent system, or if there are an infinite number of solutions and it is a dependent system"
+    },
+    {
+     "term": "cost function",
+     "definition": "the function used to calculate the costs of doing business; it usually has two parts, fixed costs and variable costs"
+    },
+    {
+     "term": "dependent system",
+     "definition": "a system of linear equations in which the two equations represent the same line; there are an infinite number of solutions to a dependent system"
+    },
+    {
+     "term": "inconsistent system",
+     "definition": "a system of linear equations with no common solution because they represent parallel lines, which have no point or line in common"
+    },
+    {
+     "term": "substitution method",
+     "definition": "an algebraic technique used to solve systems of linear equations in which one of the two equations is solved for one variable and then substituted into the second equation to solve for the second variable"
+    },
+    {
+     "term": "system of linear equations",
+     "definition": "a set of two or more equations in two or more variables that must be considered simultaneously."
+    },
+    {
+     "term": "solution set",
+     "definition": "the set of all ordered pairs or triples that satisfy all equations in a system of equations"
+    },
+    {
+     "term": "feasible region",
+     "definition": "the solution to a system of nonlinear inequalities that is the region of the graph where the shaded regions of each inequality intersect"
+    },
+    {
+     "term": "nonlinear inequality",
+     "definition": "an inequality containing a nonlinear expression"
+    },
+    {
+     "term": "system of nonlinear equations",
+     "definition": "a system of equations containing at least one equation that is of degree larger than one"
+    },
+    {
+     "term": "system of nonlinear inequalities",
+     "definition": "a system of two or more inequalities in two or more variables containing at least one inequality that is not linear"
+    },
+    {
+     "term": "partial fractions",
+     "definition": "the individual fractions that make up the sum or difference of a rational expression before combining them into a simplified rational expression"
+    },
+    {
+     "term": "partial fraction decomposition",
+     "definition": "the process of returning a simplified rational expression to its original form, a sum or difference of simpler rational expressions"
+    },
+    {
+     "term": "column",
+     "definition": "a set of numbers aligned vertically in a matrix"
+    },
+    {
+     "term": "entry",
+     "definition": "an element, coefficient, or constant in a matrix"
+    },
+    {
+     "term": "matrix",
+     "definition": "a rectangular array of numbers"
+    },
+    {
+     "term": "row",
+     "definition": "a set of numbers aligned horizontally in a matrix"
+    },
+    {
+     "term": "scalar multiple",
+     "definition": "an entry of a matrix that has been multiplied by a scalar"
+    },
+    {
+     "term": "augmented matrix",
+     "definition": "a coefficient matrix adjoined with the constant column separated by a vertical line within the matrix brackets"
+    },
+    {
+     "term": "coefficient matrix",
+     "definition": "a matrix that contains only the coefficients from a system of equations"
+    },
+    {
+     "term": "Gaussian elimination",
+     "definition": "using elementary row operations to obtain a matrix in row-echelon form"
+    },
+    {
+     "term": "main diagonal",
+     "definition": "entries from the upper left corner diagonally to the lower right corner of a square matrix"
+    },
+    {
+     "term": "row-echelon form",
+     "definition": "after performing row operations, the matrix form that contains ones down the main diagonal and zeros at every space below the diagonal"
+    },
+    {
+     "term": "row operations",
+     "definition": "adding one row to another row, multiplying a row by a constant, interchanging rows, and so on, with the goal of achieving row-echelon form"
+    },
+    {
+     "term": "identity matrix",
+     "definition": "a square matrix containing ones down the main diagonal and zeros everywhere else; it acts as a 1 in matrix algebra"
+    },
+    {
+     "term": "multiplicative inverse of a matrix",
+     "definition": "a matrix that, when multiplied by the original, equals the identity matrix"
+    },
+    {
+     "term": "Cramer’s Rule",
+     "definition": "a method for solving systems of equations that have the same number of equations as variables using determinants"
+    },
+    {
+     "term": "determinant",
+     "definition": "a number calculated using the entries of a square matrix that determines such information as whether there is a solution to a system of equations"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Analytic Geometry",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "center of an ellipse",
+     "definition": "the midpoint of both the major and minor axes"
+    },
+    {
+     "term": "conic section",
+     "definition": "any shape resulting from the intersection of a right circular cone with a plane"
+    },
+    {
+     "term": "foci",
+     "definition": "plural of focus"
+    },
+    {
+     "term": "major axis",
+     "definition": "the longer of the two axes of an ellipse"
+    },
+    {
+     "term": "minor axis",
+     "definition": "the shorter of the two axes of an ellipse"
+    },
+    {
+     "term": "center of a hyperbola",
+     "definition": "the midpoint of both the transverse and conjugate axes of a hyperbola"
+    },
+    {
+     "term": "conjugate axis",
+     "definition": "the axis of a hyperbola that is perpendicular to the transverse axis and has the co-vertices as its endpoints"
+    },
+    {
+     "term": "transverse axis",
+     "definition": "the axis of a hyperbola that includes the foci and has the vertices as its endpoints"
+    },
+    {
+     "term": "directrix",
+     "definition": "a line perpendicular to the axis of symmetry of a parabola; a line such that the ratio of the distance between the points on the conic and the focus to the distance to the directrix is constant"
+    },
+    {
+     "term": "focus (of a parabola)",
+     "definition": "a fixed point in the interior of a parabola that lies on the axis of symmetry"
+    },
+    {
+     "term": "latus rectum",
+     "definition": "the line segment that passes through the focus of a parabola parallel to the directrix, with endpoints on the parabola"
+    },
+    {
+     "term": "degenerate conic sections",
+     "definition": "any of the possible shapes formed when a plane intersects a double cone through the apex. Types of degenerate conic sections include a point, a line, and intersecting lines."
+    },
+    {
+     "term": "nondegenerate conic section",
+     "definition": "a shape formed by the intersection of a plane with a double right cone such that the plane does not pass through the apex; nondegenerate conics include circles, ellipses, hyperbolas, and parabolas"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Sequences, Probability, and Counting Theory",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "explicit formula",
+     "definition": "a formula that defines each term of a sequence in terms of its position in the sequence"
+    },
+    {
+     "term": "infinite sequence",
+     "definition": "a function whose domain is the set of positive integers"
+    },
+    {
+     "term": "nth term of a sequence",
+     "definition": "a formula for the general term of a sequence"
+    },
+    {
+     "term": "recursive formula",
+     "definition": "a formula that defines each term of a sequence using previous term(s)"
+    },
+    {
+     "term": "sequence",
+     "definition": "a function whose domain is a subset of the positive integers"
+    },
+    {
+     "term": "term",
+     "definition": "a number in a sequence"
+    },
+    {
+     "term": "arithmetic sequence",
+     "definition": "a sequence in which the difference between any two consecutive terms is a constant"
+    },
+    {
+     "term": "common difference",
+     "definition": "the difference between any two consecutive terms in an arithmetic sequence"
+    },
+    {
+     "term": "common ratio",
+     "definition": "the ratio between any two consecutive terms in a geometric sequence"
+    },
+    {
+     "term": "geometric sequence",
+     "definition": "a sequence in which the ratio of a term to a previous term is a constant"
+    },
+    {
+     "term": "annuity",
+     "definition": "an investment in which the purchaser makes a sequence of periodic, equal payments"
+    },
+    {
+     "term": "arithmetic series",
+     "definition": "the sum of the terms in an arithmetic sequence"
+    },
+    {
+     "term": "diverge",
+     "definition": "a series is said to diverge if the sum is not a real number"
+    },
+    {
+     "term": "geometric series",
+     "definition": "the sum of the terms in a geometric sequence"
+    },
+    {
+     "term": "index of summation",
+     "definition": "in summation notation, the variable used in the explicit formula for the terms of a series and written below the sigma with the lower limit of summation"
+    },
+    {
+     "term": "infinite series",
+     "definition": "the sum of the terms in an infinite sequence"
+    },
+    {
+     "term": "lower limit of summation",
+     "definition": "the number used in the explicit formula to find the first term in a series"
+    },
+    {
+     "term": "series",
+     "definition": "the sum of the terms in a sequence"
+    },
+    {
+     "term": "summation notation",
+     "definition": "a notation for series using the Greek letter sigma; it includes an explicit formula and specifies the first and last terms in the series"
+    },
+    {
+     "term": "upper limit of summation",
+     "definition": "the number used in the explicit formula to find the last term in a series"
+    },
+    {
+     "term": "combination",
+     "definition": "a selection of objects in which order does not matter"
+    },
+    {
+     "term": "permutation",
+     "definition": "a selection of objects in which order matters"
+    },
+    {
+     "term": "Binomial Theorem",
+     "definition": "a formula that can be used to expand any binomial"
+    },
+    {
+     "term": "event",
+     "definition": "any subset of a sample space"
+    },
+    {
+     "term": "experiment",
+     "definition": "an activity with an observable result"
+    },
+    {
+     "term": "mutually exclusive events",
+     "definition": "events that have no outcomes in common"
+    },
+    {
+     "term": "outcomes",
+     "definition": "the possible results of an experiment"
+    },
+    {
+     "term": "probability",
+     "definition": "a number from 0 to 1 indicating the likelihood of an event"
+    },
+    {
+     "term": "probability model",
+     "definition": "a mathematical description of an experiment listing all possible outcomes and their associated probabilities"
+    },
+    {
+     "term": "sample space",
+     "definition": "the set of all possible outcomes of an experiment"
+    },
+    {
+     "term": "union of two events",
+     "definition": "the event that occurs if either or both events occur"
+    }
+   ]
+  }
+ ]
+}

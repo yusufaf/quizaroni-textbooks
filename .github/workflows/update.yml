@@ -1,0 +1,54 @@
+name: Update books
+
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      accept_changes:
+        description: Accept missing books, lost cards and changed licenses
+        type: boolean
+        default: false
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      - run: bun install --frozen-lockfile
+      # Pull requests opened with this token don't start the CI workflow.
+      - run: bun run typecheck
+      - run: bun test
+      - name: Build
+        env:
+          ACCEPT_CHANGES: ${{ inputs.accept_changes && '1' || '' }}
+        run: bun run build
+      - name: Open a pull request
+        run: |
+          git add v1
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c update-books
+          git commit -m "Update books"
+          # Only this workflow writes to the branch, so it can be replaced.
+          git push --force origin update-books
+          if [ "$(gh pr list --head update-books --state open --json number --jq length)" = 0 ]; then
+            gh pr create --head update-books --title "Update books" \
+              --body "Rebuilt from the current OpenStax books. Check the changed files before merging: merging publishes them."
+          fi

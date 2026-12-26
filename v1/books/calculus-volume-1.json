@@ -1,0 +1,376 @@
+{
+ "slug": "calculus-volume-1",
+ "title": "Calculus Volume 1",
+ "authors": [
+  "Gilbert Strang",
+  "Joseph Lakey",
+  "Elaine A. Terry",
+  "Alfred K. Mulzet",
+  "Sheri J. Boyd",
+  "Joyati Debnath",
+  "Michelle Merriweather",
+  "David Smith",
+  "Nicoleta Virginia Bila",
+  "Valeree Falduto",
+  "Kirsten R. Messer",
+  "William Radulovich",
+  "Erica M. Rutter",
+  "David Torain",
+  "Edwin “Jed” Herman",
+  "Catherine Abbott",
+  "Julie Levandosky",
+  "David McCune"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/calculus-volume-1/pages/1-introduction",
+ "attribution": "Calculus Volume 1 by Gilbert Strang, Joseph Lakey, Elaine A. Terry, Alfred K. Mulzet, Sheri J. Boyd, Joyati Debnath, Michelle Merriweather, David Smith, Nicoleta Virginia Bila, Valeree Falduto, Kirsten R. Messer, William Radulovich, Erica M. Rutter, David Torain, Edwin “Jed” Herman, Catherine Abbott, Julie Levandosky, David McCune, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-1/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Functions and Graphs",
+   "skipped": 33,
+   "cards": [
+    {
+     "term": "dependent variable",
+     "definition": "the output variable for a function"
+    },
+    {
+     "term": "domain",
+     "definition": "the set of inputs for a function"
+    },
+    {
+     "term": "function",
+     "definition": "a set of inputs, a set of outputs, and a rule for mapping each input to exactly one output"
+    },
+    {
+     "term": "independent variable",
+     "definition": "the input variable for a function"
+    },
+    {
+     "term": "range",
+     "definition": "the set of outputs for a function"
+    },
+    {
+     "term": "table of values",
+     "definition": "a table containing a list of inputs and their corresponding outputs"
+    },
+    {
+     "term": "vertical line test",
+     "definition": "given the graph of a function, every vertical line intersects the graph, at most, once"
+    },
+    {
+     "term": "degree",
+     "definition": "for a polynomial function, the value of the largest exponent of any term"
+    },
+    {
+     "term": "mathematical model",
+     "definition": "A method of simulating real-life situations with mathematical equations"
+    },
+    {
+     "term": "piecewise-defined function",
+     "definition": "a function that is defined differently on different parts of its domain"
+    },
+    {
+     "term": "point-slope equation",
+     "definition": "equation of a linear function indicating its slope and a point on the graph of the function"
+    },
+    {
+     "term": "slope",
+     "definition": "the change in y for each unit change in x"
+    },
+    {
+     "term": "slope-intercept form",
+     "definition": "equation of a linear function indicating its slope and y-intercept"
+    },
+    {
+     "term": "transcendental function",
+     "definition": "a function that cannot be expressed by a combination of basic arithmetic operations"
+    },
+    {
+     "term": "transformation of a function",
+     "definition": "a shift, scaling, or reflection of a function"
+    },
+    {
+     "term": "trigonometric functions",
+     "definition": "functions of an angle defined as ratios of the lengths of the sides of a right triangle"
+    },
+    {
+     "term": "inverse trigonometric functions",
+     "definition": "the inverses of the trigonometric functions are defined on restricted domains where they are one-to-one functions"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Limits",
+   "skipped": 26,
+   "cards": [
+    {
+     "term": "differential calculus",
+     "definition": "the field of calculus concerned with the study of derivatives and their applications"
+    },
+    {
+     "term": "integral calculus",
+     "definition": "the study of integrals and their applications"
+    },
+    {
+     "term": "multivariable calculus",
+     "definition": "the study of the calculus of functions of two or more variables"
+    },
+    {
+     "term": "infinite limit",
+     "definition": "A function has an infinite limit at a point a if it either increases or decreases without bound as it approaches a"
+    },
+    {
+     "term": "one-sided limit",
+     "definition": "A one-sided limit of a function is a limit taken from either the left or the right"
+    },
+    {
+     "term": "discontinuity at a point",
+     "definition": "A function is discontinuous at a point or has a discontinuity at a point if it is not continuous at the point"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Derivatives",
+   "skipped": 16,
+   "cards": [
+    {
+     "term": "derivative",
+     "definition": "the slope of the tangent line to a function at a point, calculated by taking the limit of the difference quotient, is the derivative"
+    },
+    {
+     "term": "differentiation",
+     "definition": "the process of taking a derivative"
+    },
+    {
+     "term": "derivative function",
+     "definition": "gives the derivative of a function at each point in the domain of the original function for which the derivative is defined"
+    },
+    {
+     "term": "higher-order derivative",
+     "definition": "a derivative of a derivative, from the second derivative to the nth derivative, is called a higher-order derivative"
+    },
+    {
+     "term": "acceleration",
+     "definition": "is the rate of change of the velocity, that is, the derivative of velocity"
+    },
+    {
+     "term": "marginal cost",
+     "definition": "is the derivative of the cost function, or the approximate cost of producing one more item"
+    },
+    {
+     "term": "marginal revenue",
+     "definition": "is the derivative of the revenue function, or the approximate revenue obtained by selling one more item"
+    },
+    {
+     "term": "marginal profit",
+     "definition": "is the derivative of the profit function, or the approximate profit obtained by producing and selling one more item"
+    },
+    {
+     "term": "population growth rate",
+     "definition": "is the derivative of the population with respect to time"
+    },
+    {
+     "term": "chain rule",
+     "definition": "the chain rule defines the derivative of a composite function as the derivative of the outer function evaluated at the inner function times the derivative of the inner function"
+    },
+    {
+     "term": "logarithmic differentiation",
+     "definition": "is a technique that allows us to differentiate a function by first taking the natural logarithm of both sides of an equation, applying properties of logarithms to simplify the equation, and differentiating implicitly"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Applications of Derivatives",
+   "skipped": 35,
+   "cards": [
+    {
+     "term": "related rates",
+     "definition": "are rates of change associated with two or more related quantities that are changing over time"
+    },
+    {
+     "term": "percentage error",
+     "definition": "the relative error expressed as a percentage"
+    },
+    {
+     "term": "concavity",
+     "definition": "the upward or downward curve of the graph of a function"
+    },
+    {
+     "term": "infinite limit at infinity",
+     "definition": "a function that becomes arbitrarily large as x becomes large"
+    },
+    {
+     "term": "optimization problems",
+     "definition": "problems that are solved by finding the maximum or minimum value of a function"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Integration",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "left-endpoint approximation",
+     "definition": "an approximation of the area under a curve computed by using the left endpoint of each subinterval to calculate the height of the vertical sides of each rectangle"
+    },
+    {
+     "term": "partition",
+     "definition": "a set of points that divides an interval into subintervals"
+    },
+    {
+     "term": "regular partition",
+     "definition": "a partition in which the subintervals all have the same width"
+    },
+    {
+     "term": "right-endpoint approximation",
+     "definition": "the right-endpoint approximation is an approximation of the area of the rectangles under a curve using the right endpoint of each subinterval to construct the vertical sides of each rectangle"
+    },
+    {
+     "term": "sigma notation",
+     "definition": "(also, summation notation) the Greek letter sigma (Σ) indicates addition of the values; the values of the index above and below the sigma indicate where to begin the summation and where to end it"
+    },
+    {
+     "term": "average value of a function",
+     "definition": "(or fₐᵥₑ) the average value of a function on an interval can be found by calculating the definite integral of the function and dividing that value by the length of the interval"
+    },
+    {
+     "term": "definite integral",
+     "definition": "a primary operation of calculus; the area between the curve and the x-axis over a given interval is a definite integral"
+    },
+    {
+     "term": "integrable function",
+     "definition": "a function is integrable if the limit defining the integral exists; in other words, if the limit of the Riemann sums as n goes to infinity exists"
+    },
+    {
+     "term": "integrand",
+     "definition": "the function to the right of the integration symbol; the integrand includes the function being integrated"
+    },
+    {
+     "term": "limits of integration",
+     "definition": "these values appear near the top and bottom of the integral sign and define the interval over which the function should be integrated"
+    },
+    {
+     "term": "net signed area",
+     "definition": "the area between a function and the x-axis such that the area below the x-axis is subtracted from the area above the x-axis; the result is the same as the definite integral of the function"
+    },
+    {
+     "term": "total area",
+     "definition": "total area between a function and the x-axis is calculated by adding the area above the x-axis and the area below the x-axis; the result is the same as the definite integral of the absolute value of the function"
+    },
+    {
+     "term": "variable of integration",
+     "definition": "indicates which variable you are integrating with respect to; if it is x, then the function in the integrand is followed by dx"
+    },
+    {
+     "term": "fundamental theorem of calculus",
+     "definition": "the theorem, central to the entire development of calculus, that establishes the relationship between differentiation and integration"
+    },
+    {
+     "term": "fundamental theorem of calculus, part 1",
+     "definition": "uses a definite integral to define an antiderivative of a function"
+    },
+    {
+     "term": "fundamental theorem of calculus, part 2",
+     "definition": "(also, evaluation theorem) we can evaluate a definite integral by evaluating the antiderivative of the integrand at the endpoints of the interval and subtracting"
+    },
+    {
+     "term": "net change theorem",
+     "definition": "if we know the rate of change of a quantity, the net change theorem says the future quantity is equal to the initial quantity plus the integral of the rate of change of the quantity"
+    },
+    {
+     "term": "change of variables",
+     "definition": "the substitution of a variable, such as u, for an expression in the integrand"
+    },
+    {
+     "term": "integration by substitution",
+     "definition": "a technique for integration that allows integration of functions that are the result of a chain-rule derivative"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Applications of Integration",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "cross-section",
+     "definition": "the intersection of a plane and a solid object"
+    },
+    {
+     "term": "disk method",
+     "definition": "a special case of the slicing method used with solids of revolution when the slices are disks"
+    },
+    {
+     "term": "slicing method",
+     "definition": "a method of calculating the volume of a solid that involves cutting the solid into pieces, estimating the volume of each piece, then adding these estimates to arrive at an estimate of the total volume; as the number of slices goes to infinity, this estimate becomes an integral that gives the exact value of the volume"
+    },
+    {
+     "term": "solid of revolution",
+     "definition": "a solid generated by revolving a region in a plane around a line in that plane"
+    },
+    {
+     "term": "washer method",
+     "definition": "a special case of the slicing method used with solids of revolution when the slices are washers"
+    },
+    {
+     "term": "method of cylindrical shells",
+     "definition": "a method of calculating the volume of a solid of revolution by dividing the solid into nested cylindrical shells; this method is different from the methods of disks or washers in that we integrate with respect to the opposite variable"
+    },
+    {
+     "term": "arc length",
+     "definition": "the arc length of a curve can be thought of as the distance a person would travel along the path of the curve"
+    },
+    {
+     "term": "frustum",
+     "definition": "a portion of a cone; a frustum is constructed by cutting the cone with a plane parallel to the base"
+    },
+    {
+     "term": "surface area",
+     "definition": "the surface area of a solid is the total area of the outer layer of the object; for objects such as cubes or bricks, the surface area of the object is the sum of the areas of all of its faces"
+    },
+    {
+     "term": "density function",
+     "definition": "a density function describes how mass is distributed throughout an object; it can be a linear density, expressed in terms of mass per unit length; an area density, expressed in terms of mass per unit area; or a volume density, expressed in terms of mass per unit volume; weight-density is also used to describe weight (rather than mass) per unit volume"
+    },
+    {
+     "term": "hydrostatic pressure",
+     "definition": "the pressure exerted by water on a submerged object"
+    },
+    {
+     "term": "work",
+     "definition": "the amount of energy it takes to move an object; in physics, when a force is constant, work is expressed as the product of force and distance"
+    },
+    {
+     "term": "center of mass",
+     "definition": "the point at which the total mass of the system could be concentrated without changing the moment"
+    },
+    {
+     "term": "centroid",
+     "definition": "the centroid of a region is the geometric center of the region; laminas are often represented by regions in the plane; if the lamina has a constant density, the center of mass of the lamina depends only on the shape of the corresponding planar region; in this case, the center of mass of the lamina corresponds to the centroid of the representative region"
+    },
+    {
+     "term": "lamina",
+     "definition": "a thin sheet of material; laminas are thin enough that, for mathematical purposes, they can be treated as if they are two-dimensional"
+    },
+    {
+     "term": "symmetry principle",
+     "definition": "the symmetry principle states that if a region R is symmetric about a line l, then the centroid of R lies on l"
+    },
+    {
+     "term": "theorem of Pappus for volume",
+     "definition": "this theorem states that the volume of a solid of revolution formed by revolving a region around an external axis is equal to the area of the region multiplied by the distance traveled by the centroid of the region"
+    }
+   ]
+  }
+ ]
+}

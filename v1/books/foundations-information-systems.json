@@ -1,0 +1,2079 @@
+{
+ "slug": "foundations-information-systems",
+ "title": "Foundations of Information Systems",
+ "authors": [
+  "Dr. Mahesh S. Raisinghani",
+  "Amal Alhosban",
+  "Dax Bradley",
+  "Wade Chumney",
+  "Nicole Dhanraj",
+  "Sherita Freeman",
+  "James Gibbs",
+  "Sean Petty",
+  "Ayushi Tandon",
+  "Karen Srba",
+  "Michael MacLeod"
+ ],
+ "subject": "computer-science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/foundations-information-systems/pages/1-introduction",
+ "attribution": "Foundations of Information Systems by Dr. Mahesh S. Raisinghani, Amal Alhosban, Dax Bradley, Wade Chumney, Nicole Dhanraj, Sherita Freeman, James Gibbs, Sean Petty, Ayushi Tandon, Karen Srba, Michael MacLeod, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/foundations-information-systems/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Fundamentals of Information Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "application control",
+     "definition": "control that is built into a system and includes features such as firewalls, encryption, and access control"
+    },
+    {
+     "term": "application software",
+     "definition": "program that enables computers to perform specific tasks"
+    },
+    {
+     "term": "control",
+     "definition": "policy or procedure that ensures an information system functions effectively, efficiently, and securely"
+    },
+    {
+     "term": "data",
+     "definition": "raw facts and figures that are processed and turned into meaningful information"
+    },
+    {
+     "term": "data capture",
+     "definition": "process of gathering data from various sources, such as customers and financial records, and inputting this data into an information system"
+    },
+    {
+     "term": "data dissemination",
+     "definition": "process of distributing and sharing information, such as reports, videos, photographs, and other information system outputs"
+    },
+    {
+     "term": "data processing",
+     "definition": "using calculations, manipulations, and analysis to transform data into useful information"
+    },
+    {
+     "term": "data storage",
+     "definition": "process of maintaining the data and information of a system in a location that is secure, reliable, and accessible to authorized users"
+    },
+    {
+     "term": "decision support system (DSS)",
+     "definition": "system that assists in decision-making by providing interactive tools and access to data analysis"
+    },
+    {
+     "term": "digital media",
+     "definition": "content developed, stored, and distributed via mobile devices—such as news stories, blogs, videos, and online games—as well as the hardware—flash drives, DVDs, and digital computers—used to store and share this media"
+    },
+    {
+     "term": "enterprise resource planning (ERP) system",
+     "definition": "type of information system used by everyone in an organization to integrate various business processes and functions across an organization such as human resource management and inventory control"
+    },
+    {
+     "term": "environment",
+     "definition": "factors such as physical location and network capabilities that affect an information system and help determine how it operates"
+    },
+    {
+     "term": "executive information system (EIS)",
+     "definition": "(also, strategic information system, or SIS) system that supports the strategic information needs of top executives"
+    },
+    {
+     "term": "feedback",
+     "definition": "information that users provide to managers about an information system’s functionality"
+    },
+    {
+     "term": "field of information systems (IS)",
+     "definition": "dynamic industry, evolving and depending on technological advancements, that intersects with business, computer science, and management, playing a critical role in enhancing organizational efficiency, productivity, and competitiveness"
+    },
+    {
+     "term": "general control",
+     "definition": "process that outlines how an information system is to be used and includes requirements such as routine password updates"
+    },
+    {
+     "term": "hardware",
+     "definition": "physical devices such as computers, servers, networks, and storage devices that are used to collect, process, and store data"
+    },
+    {
+     "term": "information",
+     "definition": "raw data that have been processed and manipulated to give context and meaning"
+    },
+    {
+     "term": "information system",
+     "definition": "set of interconnected components that integrate the collection, processing, storage, and distribution of data, information, and digital products"
+    },
+    {
+     "term": "input",
+     "definition": "data that are collected and entered into the system by users or automatically when transactions occur"
+    },
+    {
+     "term": "management information system (MIS)",
+     "definition": "system that provides middle managers with reports and summaries to support decision-making"
+    },
+    {
+     "term": "operating system (OS)",
+     "definition": "functions as a computer’s manager by operating a computer’s memory and other hardware resources such as disk storage; provides the interface that users need to work with a computer and manages a computer’s application software programs"
+    },
+    {
+     "term": "output",
+     "definition": "data or information that a system generates and provides to users"
+    },
+    {
+     "term": "procedure",
+     "definition": "set of instructions and rules that governs the use of the hardware, software, and data components in information systems"
+    },
+    {
+     "term": "processing",
+     "definition": "performance of tasks in order to make data useful in a system"
+    },
+    {
+     "term": "qualitative data",
+     "definition": "nonnumerical information"
+    },
+    {
+     "term": "quantitative data",
+     "definition": "numerical information"
+    },
+    {
+     "term": "social media",
+     "definition": "any type of electronic communication tool that enables users to establish online communities where they share content, including personal messages, ideas, photographs, and videos"
+    },
+    {
+     "term": "software",
+     "definition": "programs and applications that run on computer hardware, enabling users to perform specific tasks"
+    },
+    {
+     "term": "transaction processing system (TPS)",
+     "definition": "system that handles day-to-day transactions such as order processing and payroll"
+    },
+    {
+     "term": "Agile methodology",
+     "definition": "framework used to guide project management, primarily by dividing projects into phases, or sprints"
+    },
+    {
+     "term": "American Society for Industrial Security (ASIS)",
+     "definition": "global organization that provides training and certification to help professionals in IS and other technological industries provide security for people, property, and information"
+    },
+    {
+     "term": "Control Objectives for Information and Related Technologies (COBIT)",
+     "definition": "framework that develops and maintains an information system using five processes: Evaluate, Direct, and Monitor (EDM); Align, Plan, and Organize (APO); Build, Acquire, and Implement (BAI); Deliver, Service, and Support (DSS); and Monitor, Evaluate, and Assess (MEA)"
+    },
+    {
+     "term": "Federal Information Security Modernization Act (FISMA)",
+     "definition": "sets guidelines and standards for security that organizations are required to meet to minimize the possibility that data will be stolen, lost, or misused"
+    },
+    {
+     "term": "framework",
+     "definition": "structured set of guidelines and best practices that is used to guide the process of developing, implementing, managing, or maintaining a business process, policy, system, or procedure"
+    },
+    {
+     "term": "industry standard",
+     "definition": "policy, procedure, or requirement widely used and supported in an industry to promote efficiency and quality in goods and services"
+    },
+    {
+     "term": "Information Technology Infrastructure Library (ITIL)",
+     "definition": "comprehensive framework of documentation that discusses best practices for managing information technology"
+    },
+    {
+     "term": "IS2020",
+     "definition": "competency model that provides guidance and standards that undergraduate IS programs should meet to ensure students are prepared for careers in IS"
+    },
+    {
+     "term": "ISO/IEC 27001",
+     "definition": "worldwide standard established by the International Organization for Standardization that defines the requirements information systems must satisfy to provide adequate security for any system"
+    },
+    {
+     "term": "McKinsey 7-S Framework",
+     "definition": "focuses on how an organization can be efficient and effective with interaction and coordination of its staff, structure, strategy, skills, systems, style, and shared values"
+    },
+    {
+     "term": "Skills Framework for the Information Age (SFIA)",
+     "definition": "provides a comprehensive skills and competency framework in a common language for the IT industry"
+    },
+    {
+     "term": "The Open Group Architecture Framework (TOGAF)",
+     "definition": "standard that promotes best practices for information systems and other technology"
+    },
+    {
+     "term": "Waterfall",
+     "definition": "structured, linear framework used to guide project management"
+    },
+    {
+     "term": "Zachman Framework",
+     "definition": "provides a structure for developing and organizing the artifacts of enterprise architecture, including data and documents"
+    },
+    {
+     "term": "business analysis",
+     "definition": "understanding what a business needs to avoid or solve a problem or to take advantage of an opportunity"
+    },
+    {
+     "term": "competency",
+     "definition": "ability to apply specific skills, experience, and personal skills to do a job in an effective and efficient manner"
+    },
+    {
+     "term": "competency model",
+     "definition": "framework that identifies the competencies required for employees to effectively perform their job"
+    },
+    {
+     "term": "enterprise system",
+     "definition": "software package an organization uses to automate and coordinate operations, solve the organization’s problems, and monitor organizational performance"
+    },
+    {
+     "term": "information technology",
+     "definition": "field that reviews how computers and other technology can be used to process, store, retrieve, and share information"
+    },
+    {
+     "term": "global innovation",
+     "definition": "processes used to collaborate across international borders in designing and developing new goods and services for the global marketplace"
+    },
+    {
+     "term": "globalization",
+     "definition": "process of businesses and other organizations interacting on a global scale"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Data Management and Information Systems Business Strategies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analytic data",
+     "definition": "type of structured datathat include aggregated and summarized data from various sources and enables in-depth analysis, reporting, and decision support"
+    },
+    {
+     "term": "big data",
+     "definition": "large datasets that are complex in volume, variety, veracity, and volume and that require specialized processing techniques to extract valuable insights and make informed decisions"
+    },
+    {
+     "term": "data definition",
+     "definition": "instruction for how to organize information"
+    },
+    {
+     "term": "data governance",
+     "definition": "policies, procedures, and standards that determine how an organization manages the availability, usability, integrity, and security of an organization’s data throughout the data life cycle"
+    },
+    {
+     "term": "data integrity",
+     "definition": "accuracy and consistency of data throughout their entire life cycle"
+    },
+    {
+     "term": "decision-making framework",
+     "definition": "breaks down decisions into two types: programmed decisions with clear procedures or nonprogrammed decisions requiring more judgment"
+    },
+    {
+     "term": "information quality",
+     "definition": "accuracy, completeness, consistency, and timeliness of data"
+    },
+    {
+     "term": "master data",
+     "definition": "type of structured data that represent core entities such as customers, products, or employees"
+    },
+    {
+     "term": "operational data",
+     "definition": "type of structured data that include transactional data generated by day-to-day business operations"
+    },
+    {
+     "term": "reference data",
+     "definition": "type of structured data that include codes, classifications, or standards used across the organization"
+    },
+    {
+     "term": "Robert Anthony framework",
+     "definition": "divides a problem, and by extension the data needed to resolve this problem, into three domains: operational control, management control, and strategic planning"
+    },
+    {
+     "term": "strategic planning",
+     "definition": "process of defining an organization's mission, vision, goals, and objectives, and developing strategies to achieve them, often with the support of information systems, typically done by senior level managers"
+    },
+    {
+     "term": "variety",
+     "definition": "key dimension of big datathat encompasses the diverse array of data types and formats"
+    },
+    {
+     "term": "velocity",
+     "definition": "key dimension of big data that describes the rapid pace at which data are generated and collected, thereby necessitating real-time processing"
+    },
+    {
+     "term": "veracity",
+     "definition": "key dimension of big data that refers to the reliability, accuracy, and trustworthiness of the data, considering factors like data quality and consistency"
+    },
+    {
+     "term": "volume",
+     "definition": "key dimension of big data that refers to the vast amount of data generated and stored"
+    },
+    {
+     "term": "functional area information system (FAIS)",
+     "definition": "information system designed to support specific business functions within an organization"
+    },
+    {
+     "term": "advertising model",
+     "definition": "digital business model that generates revenue through targeted ads purchased by other businesses"
+    },
+    {
+     "term": "affiliate model",
+     "definition": "digital business model in which one company earns commissions by promoting and selling other companies’ products or services through websites or social media channels"
+    },
+    {
+     "term": "crowdfunding model",
+     "definition": "digital business model that raises funds for a product, project, or idea through an online platform, leveraging the collective support of the public"
+    },
+    {
+     "term": "digital product model",
+     "definition": "digital business model offering downloadable digital assets that may include actual products, such as e-books, or may be used to provide information such as assembly instructions or details about a product’s components"
+    },
+    {
+     "term": "e-commerce model",
+     "definition": "digital business model that involves buying and selling goods or services online through websites or apps, and offers convenient shopping experience for various customer segments"
+    },
+    {
+     "term": "freemium model",
+     "definition": "digital business model offering a free basic service, with the option to upgrade to a premium version for enhanced features or benefits"
+    },
+    {
+     "term": "marketplace model",
+     "definition": "digital business model that brings buyers and sellers together on a single platform, with the enterprise acting as an intermediary that facilitates transactions between parties"
+    },
+    {
+     "term": "sharing economy model",
+     "definition": "digital business model in which individuals share resources or services through a peer-to-peer network, enabling efficient utilization of underused assets"
+    },
+    {
+     "term": "subscription model",
+     "definition": "digital business model offering continuous value through recurring subscriptions that provide customers with ongoing premium content or services"
+    },
+    {
+     "term": "business process",
+     "definition": "continuous series of interconnected activities aimed at producing a valuable product or service for an organization, its business partners, and its customers"
+    },
+    {
+     "term": "business process improvement (BPI)",
+     "definition": "evaluation of existing business processes to identify areas for improvement"
+    },
+    {
+     "term": "business process management (BPM)",
+     "definition": "ongoing review and analysis of processes across an organization to identify opportunities for improvements or reengineering that will optimize core business processes"
+    },
+    {
+     "term": "business process reengineering (BPR)",
+     "definition": "radical rebuilding of core business processes to achieve optimization"
+    },
+    {
+     "term": "competitive advantage",
+     "definition": "conditions and circumstances that enable a company to compete more effectively than its rivals in a given market"
+    },
+    {
+     "term": "design thinking",
+     "definition": "approach to problem solving that uses creativity and empathy to understand user needs in order to create user-centric products and services"
+    },
+    {
+     "term": "digital innovation",
+     "definition": "perspective of management information systems that examines how the combination of physical and digital products leads to the creation of entirely new offerings"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Database Management Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "access control",
+     "definition": "security-driven restriction of access to ensure that only authenticated users are able to interact with specific resources"
+    },
+    {
+     "term": "ACID (atomicity, consistency, isolation, and durability)",
+     "definition": "characteristics that ensure transactions are fully completed or not executed (atomicity), the database remains accurate and follows its rules (consistency), transactions do not interfere with each other (isolation), and a transaction stays saved even if the system crashes (durability)"
+    },
+    {
+     "term": "bitmap index",
+     "definition": "type of index that uses 0s and 1s to show where a value is in a database"
+    },
+    {
+     "term": "B-tree index",
+     "definition": "most common type of index; maintains a balanced tree structure, providing efficient insertion, deletion, and lookup operations"
+    },
+    {
+     "term": "check constraint",
+     "definition": "rule that specifies the value that can be entered into a column"
+    },
+    {
+     "term": "conceptual design",
+     "definition": "creation of a simple model of data for database design, focusing on what is needed and how it is connected"
+    },
+    {
+     "term": "data consistency",
+     "definition": "data remain consistent and accurate across the database"
+    },
+    {
+     "term": "data independence",
+     "definition": "data can be restructured without affecting the programs that use it"
+    },
+    {
+     "term": "data lake",
+     "definition": "type of database that stores large amounts of raw data in their original format until the data are needed"
+    },
+    {
+     "term": "data redundancy",
+     "definition": "duplication of data"
+    },
+    {
+     "term": "data retrieval",
+     "definition": "process of obtaining specific information from a database or storage system"
+    },
+    {
+     "term": "data warehouse",
+     "definition": "type of database that integrates data from various sources and stores them in a combined manner"
+    },
+    {
+     "term": "database access tool",
+     "definition": "provides graphical user interfaces (GUIs) to facilitate database interaction without writing extensive code"
+    },
+    {
+     "term": "database management system (DBMS)",
+     "definition": "software system that manages, stores, and process data, ensuring it is organized, accessible, and secure"
+    },
+    {
+     "term": "database schema",
+     "definition": "structure of tables, including columns and data types"
+    },
+    {
+     "term": "denormalization",
+     "definition": "addition of redundant data for the purpose of making things run faster and meeting specific requirements"
+    },
+    {
+     "term": "foreign key",
+     "definition": "column or set of columns in one table that establishes a relationship with the primary key in another table"
+    },
+    {
+     "term": "functional dependency",
+     "definition": "how one piece of data relates to another within a table"
+    },
+    {
+     "term": "hash index",
+     "definition": "type of index that uses a hash function to map data to a fixed-size table"
+    },
+    {
+     "term": "indexing",
+     "definition": "technique used to improve the speed of data retrieval operations in a database"
+    },
+    {
+     "term": "logical design",
+     "definition": "detailed database model that defines tables, columns, primary keys, and foreign keys"
+    },
+    {
+     "term": "normalization",
+     "definition": "technique in the design process where data are organized and stored only once, to eliminate the duplication of data"
+    },
+    {
+     "term": "NoSQL database (Not Only SQL)",
+     "definition": "database that does not use the traditional table structure of SQL databases"
+    },
+    {
+     "term": "NoSQL database management system",
+     "definition": "type of database that provides a mechanism for storing and retrieving data that is not based on the traditional relational database model"
+    },
+    {
+     "term": "object-oriented database management system (OODBMS)",
+     "definition": "database management system that stores data in the form of objects, similar to the way data are represented in object-oriented programming"
+    },
+    {
+     "term": "orphaned record",
+     "definition": "record that references another record that no longer exists"
+    },
+    {
+     "term": "physical design",
+     "definition": "creation of a physical structure from a logical design via actual implementation in the database"
+    },
+    {
+     "term": "primary key",
+     "definition": "unique identifier for each data entry in a database table"
+    },
+    {
+     "term": "referential constraint",
+     "definition": "maintains relationship between tables, making sure that a foreign key in one table matches a primary key in another table"
+    },
+    {
+     "term": "relational database",
+     "definition": "stores data in tables with rows and columns, making it ideal for structured data"
+    },
+    {
+     "term": "relational database management system (RDBMS)",
+     "definition": "database management system that stores and organizes data in a structured way using tables"
+    },
+    {
+     "term": "requirements analysis",
+     "definition": "studying how a business operates to determine what data should be stored and how the data should be used"
+    },
+    {
+     "term": "semistructured data",
+     "definition": "data that have some organization but do not fit neatly into tables"
+    },
+    {
+     "term": "structured data",
+     "definition": "data that are highly organized and easily searchable"
+    },
+    {
+     "term": "Structured Query Language (SQL)",
+     "definition": "standard language used to query and manage data in relational databases"
+    },
+    {
+     "term": "unstructured data",
+     "definition": "data that lack predefined structure and require advanced techniques for analysis"
+    },
+    {
+     "term": "back end",
+     "definition": "part of a software application that handles data, logic, and operations, supporting what users interact with on the front end"
+    },
+    {
+     "term": "data life cycle",
+     "definition": "stages that data undergo from creation to deletion, ensuring data remain accurate, accessible, and valuable throughout their life cycle"
+    },
+    {
+     "term": "front end",
+     "definition": "part of a software application that users interact with, including the design and user interface"
+    },
+    {
+     "term": "integration test",
+     "definition": "test to check the interaction between modules"
+    },
+    {
+     "term": "system test",
+     "definition": "test to evaluate the overall functionality"
+    },
+    {
+     "term": "unit test",
+     "definition": "test to verify individual functions"
+    },
+    {
+     "term": "user acceptance testing",
+     "definition": "test to ensure the system meets the needs of end users"
+    },
+    {
+     "term": "data cleanliness",
+     "definition": "accuracy and consistency of data and the lack of duplicated or missing information"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Systems Analysis, Design, and Development",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Agile",
+     "definition": "approach of iterative and incremental delivery of quality products and value to stakeholders using team collaboration, flexibility, and continuous planning"
+    },
+    {
+     "term": "Agile software development",
+     "definition": "adaptive approach to software development that considers uncertainty in rapidly changing environments and allows Agile teams to respond to those changes to deliver smaller, consumable work packages quickly"
+    },
+    {
+     "term": "data design",
+     "definition": "aspect of systems design wherein data and the actionable components resulting from the systems analysis process are translated from their raw formats and combined into understandable formats"
+    },
+    {
+     "term": "data flow diagram (DFD)",
+     "definition": "graphical representation of the information flow of a process or system"
+    },
+    {
+     "term": "interface design",
+     "definition": "design of the visual layout and functional elements of a product or system that involves using an understanding of people and processes to drive the final design outcomes"
+    },
+    {
+     "term": "process design",
+     "definition": "activity generally used by businesses to further understand its processes and how to improve them"
+    },
+    {
+     "term": "retrospective meeting",
+     "definition": "meeting in the Agile software development process at which sprints are discussed in detail and areas of improvement to apply to future sprints are identified"
+    },
+    {
+     "term": "software development life cycle (SDLC)",
+     "definition": "framework that defines the stages of software development, from inception to retirement"
+    },
+    {
+     "term": "sprint",
+     "definition": "time-based period, generally between one and six weeks, that represents a delivery cycle during which the specified work is completed and reviewed"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "individual or group who has a vested interest or concern of a business decision; may be internal or external to an organization and may include the community, government entities, employees, customers, investors, suppliers, or trade unions/associations"
+    },
+    {
+     "term": "stand-up",
+     "definition": "ten- to thirty-minute daily meeting to discuss the development process and any changes that are needed during sprints"
+    },
+    {
+     "term": "system documentation",
+     "definition": "reference information used to describe the system and its parts and used to understand the functioning of the system"
+    },
+    {
+     "term": "systems analysis",
+     "definition": "identifies the opportunities discovered by examining business problems and identifying possible solutions the business may undertake"
+    },
+    {
+     "term": "systems analyst",
+     "definition": "professional whose primary functions are to utilize systems analysis and design techniques to support information systems and solve challenges that arise when using information systems"
+    },
+    {
+     "term": "systems design",
+     "definition": "organizational approach to improving on an existing system or to developing a newer one"
+    },
+    {
+     "term": "UML diagram",
+     "definition": "broad category of tools that are commonly used in systems analysis and design"
+    },
+    {
+     "term": "As-Is/To-Be process map",
+     "definition": "visualization that details the “current state” and “future state,” respectively, of a specific process or function within an information system; the As-Is process map details how things currently work, while the To-Be process map describes what should be done to reach the desired future state"
+    },
+    {
+     "term": "business problem",
+     "definition": "any obstacle to business operations that causes variance in the expected outcome"
+    },
+    {
+     "term": "context diagram",
+     "definition": "high-level diagram that visualizes a system or parts of a system and the environmental actors with which it interacts using diagrammatic arrows to display the flow of data"
+    },
+    {
+     "term": "design diagram",
+     "definition": "simplistic drawing, or elaborate depiction, that helps design teams as it is simple to understand, universally accepted, and easy to compare"
+    },
+    {
+     "term": "flowchart",
+     "definition": "visualization that displays sequential relationships between data, systems, programs, or processes and is often used by technical and nontechnical persons to document, plan, and communicate ideas in a simple-to-understand visual format"
+    },
+    {
+     "term": "functional requirement",
+     "definition": "feature or function of an application that is needed for the affected business areas to accomplish its tasks"
+    },
+    {
+     "term": "mind map",
+     "definition": "free-form depiction of ideas with branches displaying the flow of information and thoughts; generally used for brainstorming activities"
+    },
+    {
+     "term": "nonfunctional requirement",
+     "definition": "attribute of the system that enhances its functionality or operation and is often viewed as an item that describes the general properties of the system or how the system should behave and work"
+    },
+    {
+     "term": "requirements traceability matrix (RTM)",
+     "definition": "spreadsheet or similar document used to record each user requirement along with supplemental information (such as type, description, objective, justification, priority, department, and status) that assists with the review, testing, and confirmation of requirements"
+    },
+    {
+     "term": "use case diagram",
+     "definition": "visual representation of system features that displays how specific users interact with the specific functions of a system"
+    },
+    {
+     "term": "user requirements",
+     "definition": "aspects of a solution that are specified by stakeholders and needed to support the specific needs and expectations of a business process or product"
+    },
+    {
+     "term": "client/server architecture",
+     "definition": "tiered architecture in which a central computer (server) operates the network and allocates resources to the equipment connected to the network"
+    },
+    {
+     "term": "computer-aided design (CAD)",
+     "definition": "design approach in which computers are used to assist in the design process, including in the creation, development, modification, or optimization of design systems"
+    },
+    {
+     "term": "data cycle",
+     "definition": "different stages that data pass through while they exist in an organization’s system, from initial generation onward"
+    },
+    {
+     "term": "data dictionary",
+     "definition": "database that houses the details of system data, their properties, entity relationships, and any reference documentation"
+    },
+    {
+     "term": "enterprise",
+     "definition": "another term for a business, organization, or company"
+    },
+    {
+     "term": "enterprise network architecture",
+     "definition": "includes pertinent business functions and provides and illustrates the technical architecture, including the dependencies and connectivity of various applications"
+    },
+    {
+     "term": "entity relationship diagram (ERD)",
+     "definition": "visual representation of the data flow and its relationship among people, objects, events, places, or concepts"
+    },
+    {
+     "term": "network",
+     "definition": "system of interconnected computers and other devices that allow for the exchange of data and information (such as files) and the sharing of resources (such as printers)"
+    },
+    {
+     "term": "network architecture",
+     "definition": "top-level view of the system that defines the equipment in the network and the interaction between the equipment"
+    },
+    {
+     "term": "network design",
+     "definition": "focuses on the specific implementation and configuration of a network to meet the requirements of a particular organization or application"
+    },
+    {
+     "term": "network protocol",
+     "definition": "set of rules and guidelines that determines how data are exchanged between network devices"
+    },
+    {
+     "term": "peer-to-peer (P2P) architecture",
+     "definition": "architecture in which computers on the network are all given the same opportunity to use resources on the network"
+    },
+    {
+     "term": "prototype",
+     "definition": "design approach wherein systems designers and users create a small-scale representation or working model of the solution"
+    },
+    {
+     "term": "system design process",
+     "definition": "methodology that determines and defines the architecture, interfaces, and data for a system to ensure that it satisfies the specified requirements"
+    },
+    {
+     "term": "systems design task list",
+     "definition": "road map through each step of the design process, allowing teams to have an organized workflow and make informed decisions at each step"
+    },
+    {
+     "term": "accessibility",
+     "definition": "practice of making products, services, and environments usable by as many people as possible, especially by ensuring that digital resources are available to individuals with disabilities"
+    },
+    {
+     "term": "focus group",
+     "definition": "group of individuals assembled to discuss their opinions on a product or service"
+    },
+    {
+     "term": "iterative",
+     "definition": "process that is applied repeatedly"
+    },
+    {
+     "term": "responsive design",
+     "definition": "approach that allows design themes and associated content to adjust to match and reconfigure itself for mobile use"
+    },
+    {
+     "term": "usability",
+     "definition": "quality-related attribute that assesses an interface’s ease of use"
+    },
+    {
+     "term": "user-centered design (UCD)",
+     "definition": "iterative, and stepwise, approach to development that considers the user’s needs, behaviors, and preferences"
+    },
+    {
+     "term": "user experience (UE or UX)",
+     "definition": "design approach that encompasses the user’s experience with the company, its services, and its products"
+    },
+    {
+     "term": "user interface (UI)",
+     "definition": "point of user interaction with the product that incorporates the elements, functions, and responsiveness of the design that the user may encounter"
+    },
+    {
+     "term": "web content accessibility guidelines (WCAG)",
+     "definition": "guidelines for web and digital design that integrate accessibility into the product and user experience"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Information Systems Security Risk Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advanced encryption standard (AES)",
+     "definition": "symmetric encryption algorithm used globally to secure data, known for its speed and security"
+    },
+    {
+     "term": "artificial intelligence (AI)",
+     "definition": "branch of computer science focused on creating intelligent machines capable of performing tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and language translation"
+    },
+    {
+     "term": "asymmetric encryption",
+     "definition": "(also, public-key cryptography) type of encryption that uses a public and private key"
+    },
+    {
+     "term": "authentication",
+     "definition": "process of verifying the identity of a user or device, often through credentials such as passwords or digital certificates"
+    },
+    {
+     "term": "classless inter-domain routing (CIDR)",
+     "definition": "method for allocating IP addresses and routing IP packets more efficiently than traditional classful IP addressing"
+    },
+    {
+     "term": "confidentiality, integrity, availability (CIA) triad",
+     "definition": "foundational model in cybersecurity that ensures information is protected, accurate and trustworthy, and readily available to authorized users"
+    },
+    {
+     "term": "cryptographic key",
+     "definition": "string of data used by encryption algorithms to transform data into a secure format and its subsequent decryption"
+    },
+    {
+     "term": "cybersecurity",
+     "definition": "practice of protecting systems, networks, devices, and data from online threats"
+    },
+    {
+     "term": "digital signature",
+     "definition": "electronic signature that uses cryptographic techniques to provide authentication and ensure the integrity of the signed digital document or message"
+    },
+    {
+     "term": "Domain Name System (DNS)",
+     "definition": "system that translates human-readable domain names to IP addresses, allowing users to access websites using familiar names"
+    },
+    {
+     "term": "dynamic IP address",
+     "definition": "address that is assigned each time a device connects to the internet; changes periodically, although not necessarily every time the device connects"
+    },
+    {
+     "term": "encryption",
+     "definition": "process of transforming legible data into a coded format, making it unreadable to unauthorized entities"
+    },
+    {
+     "term": "environmental threat",
+     "definition": "uncontrollable external factor such as a natural disaster or hardware failure that can damage data centers and disrupt business operations"
+    },
+    {
+     "term": "external threat",
+     "definition": "threat that originates from outside an organization, typically posed by cybercriminals or state-sponsored attackers who aim to exploit vulnerabilities for financial or strategic gain"
+    },
+    {
+     "term": "firewall",
+     "definition": "network security system that uses security rules to monitor and control incoming and outgoing traffic"
+    },
+    {
+     "term": "hashing",
+     "definition": "process of converting data into a fixed-size string of characters, typically used for security purposes to ensure data integrity"
+    },
+    {
+     "term": "information privacy",
+     "definition": "right and measure of control individuals have over the collection, storage, management, and dissemination of their personal information"
+    },
+    {
+     "term": "information security",
+     "definition": "practice of protecting information by mitigating information risks and vulnerabilities, which encompasses data privacy, data confidentiality, data integrity, and data availability; employs methods such as encryption, firewalls, and secure network design"
+    },
+    {
+     "term": "intellectual property (IP)",
+     "definition": "creations of the mind that are protected by law from unauthorized use or replication"
+    },
+    {
+     "term": "internal threat",
+     "definition": "one that originates from within an organization, such as disgruntled employees or poor security training for employees resulting in social engineering attacks"
+    },
+    {
+     "term": "internet protocol (IP) address",
+     "definition": "unique identifier that allows a computer to be addressed in order to communicate on the internet"
+    },
+    {
+     "term": "Internet Protocol Security (IPsec)",
+     "definition": "suite of protocols that provides end-to-end encryption and secure data exchange"
+    },
+    {
+     "term": "malware",
+     "definition": "malicious software designed to damage, exploit, infect systems, or otherwise compromise data, devices, users, or networks, using viruses, worms, and spyware that is installed into the basic input-output system (BIOS) of a computer"
+    },
+    {
+     "term": "media access control (MAC) address",
+     "definition": "unique identifier that allows a computer to be addressed in order to communicate within a local area network"
+    },
+    {
+     "term": "multi factor authentication (MFA)",
+     "definition": "security measure that requires users to verify their identity using multiple forms of credentials, such as a password, a security token, or biometric data, to access a system"
+    },
+    {
+     "term": "phishing",
+     "definition": "type of social engineering attack that appears as a trustworthy entity in digital communication but steals user data, such as login credentials and financial information"
+    },
+    {
+     "term": "ransomware",
+     "definition": "type of malicious software that encrypts users’ files such as photos, documents, or other sensitive information and demands a ransom for their release"
+    },
+    {
+     "term": "rootkit",
+     "definition": "software that enables attackers to have access to a system masquerading as operating system processes"
+    },
+    {
+     "term": "router",
+     "definition": "device that forwards data packets to the appropriate parts of a computer network"
+    },
+    {
+     "term": "RSA encryption",
+     "definition": "asymmetric cryptographic algorithm used for secure data transmission; particularly useful in public-key cryptography"
+    },
+    {
+     "term": "Secure Sockets Layer (SSL)",
+     "definition": "communication protocol that establishes a secure connection between devices or applications on a network by encrypting data sent between a browser and a website or between two servers"
+    },
+    {
+     "term": "server",
+     "definition": "powerful computer or computer program that provides data to other computers (clients) over a network"
+    },
+    {
+     "term": "social engineering",
+     "definition": "manipulation of employees into revealing sensitive information, often leading to unauthorized system access"
+    },
+    {
+     "term": "static IP address",
+     "definition": "permanent address assigned by an administrator that remains the same over time and is essential for services such as hosting servers, email servers, and network devices, or when remote access is required"
+    },
+    {
+     "term": "subnet",
+     "definition": "logically visible subdivision of an IP network, increasing its efficiency and security"
+    },
+    {
+     "term": "subnet mask",
+     "definition": "address used in routing and network organization that divides the IP address into network and host addresses"
+    },
+    {
+     "term": "switch",
+     "definition": "device that connects and segments various components within a local network"
+    },
+    {
+     "term": "symmetric encryption",
+     "definition": "type of encryption in which one key both encrypts and decrypts the data"
+    },
+    {
+     "term": "Transport Layer Security (TLS)",
+     "definition": "updated version of SSL that uses an encrypted tunnel to protect data sent between a browser, a website, and the website’s server"
+    },
+    {
+     "term": "virtual private network (VPN)",
+     "definition": "service that creates a secure, encrypted connection over a less secure network, typically the internet, ensuring private data remains protected"
+    },
+    {
+     "term": "brute-force attack",
+     "definition": "attack method where an attacker systematically checks all password or encryption key possibilities until the correct one is found"
+    },
+    {
+     "term": "buffer overflow",
+     "definition": "condition where an application writes more data to a buffer than it can hold"
+    },
+    {
+     "term": "data packet",
+     "definition": "small unit of data transmitted over a network"
+    },
+    {
+     "term": "dictionary attack",
+     "definition": "attack method where an attacker uses a precompiled list of likely passwords"
+    },
+    {
+     "term": "distributed denial-of-service (DDoS)",
+     "definition": "attack that uses multiple computers or servers to overwhelm a network resulting in loss of usability"
+    },
+    {
+     "term": "ethical hacking",
+     "definition": "process of attempting to break into an organization’s computer systems, network, or applications with permission to identify vulnerabilities"
+    },
+    {
+     "term": "fileless malware",
+     "definition": "type of malware that exploits in-memory processes to conduct its nefarious activities"
+    },
+    {
+     "term": "HTTP Secure (HTTPS)",
+     "definition": "protocol that adds a secure, encrypted layer to HTTP via SSL/TLS protocols"
+    },
+    {
+     "term": "Hypertext Transfer Protocol (HTTP)",
+     "definition": "protocol that is proficient at transmitting hypertext over the internet"
+    },
+    {
+     "term": "information security risk management (ISRM)",
+     "definition": "field that involves identifying, assessing, and mitigating risks to the confidentiality, integrity, and availability of information and information systems"
+    },
+    {
+     "term": "intrusion detection and prevention system (IDPS)",
+     "definition": "tool that monitors networks for malicious activity or policy violations"
+    },
+    {
+     "term": "keylogger",
+     "definition": "tool or technology often used maliciously to capture keystrokes on a computer to obtain sensitive information such as passwords"
+    },
+    {
+     "term": "log file",
+     "definition": "file generated by security applications that contains event information that aids in determining the status and health of a network"
+    },
+    {
+     "term": "network security",
+     "definition": "process of guarding network infrastructure and IT systems from unauthorized access, misuse, malfunction, or improper disclosure to unintended parties"
+    },
+    {
+     "term": "packet sniffer",
+     "definition": "(also, network analyzer or protocol analyzer) tool that captures and analyzes network traffic"
+    },
+    {
+     "term": "pretexting",
+     "definition": "social engineering attack that involves creating a fabricated scenario to obtain private data"
+    },
+    {
+     "term": "protocol analyzer",
+     "definition": "tool that examines network communication protocols to understand how data are exchanged between devices and applications on a network"
+    },
+    {
+     "term": "protocol",
+     "definition": "fundamental rule or procedure that governs communication between devices in a network"
+    },
+    {
+     "term": "risk appetite",
+     "definition": "level of risk an organization is willing to accept in pursuit of its ambitions or goals"
+    },
+    {
+     "term": "risk tolerance",
+     "definition": "number of unfavorable outcomes an organization is willing to accept while pursuing goals and other objectives"
+    },
+    {
+     "term": "role-based access control (RBAC)",
+     "definition": "method of access control that bases data access on a person’s role in the organization, giving each employee the minimum level of access they need to perform their job functions"
+    },
+    {
+     "term": "security information and event management (SIEM)",
+     "definition": "security solution that collects, analyzes, and correlates security data from different sources to detect and respond to security threats in real time"
+    },
+    {
+     "term": "Trojan",
+     "definition": "program that conceals itself as a safe program but often carries many other different types of malicious payloads"
+    },
+    {
+     "term": "virus",
+     "definition": "malware that attaches itself to clean files and propagate to other files and programs"
+    },
+    {
+     "term": "worm",
+     "definition": "stand-alone software program that spreads without requiring a host program"
+    },
+    {
+     "term": "continuous monitoring",
+     "definition": "ongoing process of assessing the security posture and compliance of an IT infrastructure by automatically collecting, analyzing, and reporting data on various security controls"
+    },
+    {
+     "term": "Control Objectives for Information and Related Technologies (COBIT5) framework",
+     "definition": "comprehensive framework developed by ISACA for IT governance and management that helps organizations meet business challenges in the areas of regulatory compliance, risk management, and aligning IT strategy with organizational goals"
+    },
+    {
+     "term": "incident response",
+     "definition": "predetermined set of procedures and steps taken to identify, investigate, and respond to potential security incidents"
+    },
+    {
+     "term": "information security management system (ISMS)",
+     "definition": "framework that helps organizations manage their information security by defining policies, procedures, and controls"
+    },
+    {
+     "term": "Information Systems Audit and Control Association (ISACA)",
+     "definition": "international association that provides IT professionals with knowledge, credentials, education, and community in IT governance, control, risk, security, audit, and assurance"
+    },
+    {
+     "term": "IT governance",
+     "definition": "process of managing and controlling an organization’s IT capabilities to improve IT management, ensure compliance, and increase the value of IT investments"
+    },
+    {
+     "term": "risk management plan (RMP)",
+     "definition": "strategic document that outlines how risk is assessed, monitored, and mitigated within an organization"
+    },
+    {
+     "term": "strengths, weaknesses, opportunities, and threats (SWOT) analysis",
+     "definition": "commonly used method that helps in understanding both internal and external factors that could pose risks"
+    },
+    {
+     "term": "Certified Ethical Hacker (CEH)",
+     "definition": "certification that signifies proficiency in ethical hacking techniques and tools, and the ability to assess the security of computer systems by looking for vulnerabilities in a lawful and legitimate manner"
+    },
+    {
+     "term": "Certified Information Security Manager (CISM)",
+     "definition": "certification that focuses on management and governance of information security"
+    },
+    {
+     "term": "Certified Information Systems Security Professional (CISSP)",
+     "definition": "advanced certification that focuses on the knowledge and skills required to design, implement, and manage a comprehensive information security program"
+    },
+    {
+     "term": "Security+",
+     "definition": "entry-level certification that covers foundational skills and knowledge in network security, compliance, operational security, threats and vulnerabilities, data and host security, access control, and identity management"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Enterprise Security, Data Privacy, and Risk Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accountability",
+     "definition": "principle that people and entities must take responsibility for the decisions they make and be able to explain them"
+    },
+    {
+     "term": "bad actor",
+     "definition": "person or entity who hacks or cracks into a computer or system with malicious intent"
+    },
+    {
+     "term": "California Consumer Privacy Act (CCPA)",
+     "definition": "law that increases privacy rights and consumer protection for residents of California"
+    },
+    {
+     "term": "compliance",
+     "definition": "adherence to laws, regulations, and policies governing an industry or operation"
+    },
+    {
+     "term": "consent",
+     "definition": "in the context of data protection, explicit permission given by an individual for the collection, processing, and use of their personal information"
+    },
+    {
+     "term": "cyber espionage",
+     "definition": "use of online methods to obtain secret or confidential information without the permission of the holder of the information, typically for strategic, military, or political advantage"
+    },
+    {
+     "term": "data breach",
+     "definition": "unauthorized access to confidential data, often leading to the exposure of sensitive information"
+    },
+    {
+     "term": "data privacy",
+     "definition": "rights and practices around the proper collection, storage, and use of personal information"
+    },
+    {
+     "term": "data security",
+     "definition": "protection of data from unauthorized access, corruption, or theft"
+    },
+    {
+     "term": "General Data Protection Regulation (GDPR)",
+     "definition": "comprehensive data protection law in the European Union that sets guidelines for the collection and processing of personal information of individuals within the EU"
+    },
+    {
+     "term": "identity theft",
+     "definition": "act of stealing someone’s information and assuming their identity"
+    },
+    {
+     "term": "physical security",
+     "definition": "measures and systems used to protect people, property, and physical assets from external threats such as theft, vandalism, and natural disasters"
+    },
+    {
+     "term": "Privacy by Design",
+     "definition": "privacy by design concept and approach in system engineering and data handling practices that integrates privacy and data protection measures from the very beginning of the design process, rather than as an afterthought"
+    },
+    {
+     "term": "privacy engineering",
+     "definition": "incorporating privacy principles directly into the design and development of IT systems, networks, and business practices"
+    },
+    {
+     "term": "third-party access",
+     "definition": "ability for external entities or applications, not part of the primary institution, to access certain data or functionalities"
+    },
+    {
+     "term": "digital divide",
+     "definition": "gap between individuals, communities, or countries that have access to modern information and communication technologies and those that do not"
+    },
+    {
+     "term": "error handling",
+     "definition": "process in software and systems design where potential errors are systematically managed and addressed to prevent system failures and security breaches, and to provide meaningful feedback to users"
+    },
+    {
+     "term": "IEEE 2413",
+     "definition": "architectural framework for IoT developed by the Institute of Electrical and Electronics Engineers (IEEE) to standardize and promote cross-domain interaction"
+    },
+    {
+     "term": "input validation",
+     "definition": "process of checking inputs received from users or from other systems for their data type, length, format, and range"
+    },
+    {
+     "term": "Internet of Things (IoT)",
+     "definition": "network that connects everyday physical objects to the internet, enabling them to collect and share data with other devices or systems"
+    },
+    {
+     "term": "least privilege principle",
+     "definition": "cybersecurity practice where users are granted the minimum levels of access, or permissions, needed to perform their job functions, reducing the risk of unauthorized access to sensitive information"
+    },
+    {
+     "term": "regulatory framework",
+     "definition": "structure of rules and guidelines, often legislated, within which an industry or business must operate"
+    },
+    {
+     "term": "secure device onboarding",
+     "definition": "process that involves adding devices to a network in a secure manner to prevent unauthorized access and protect the integrity of the network"
+    },
+    {
+     "term": "social responsibility",
+     "definition": "in a business context, the obligation of companies to act in ways that benefit society and the environment beyond what is legally required"
+    },
+    {
+     "term": "transparency",
+     "definition": "openness, communication, and accountability, wherein actions and decisions are clear and understandable to stakeholders"
+    },
+    {
+     "term": "audit",
+     "definition": "process of evaluating the adequacy, effectiveness, and adherence to prescribed procedures, protocols, or standards"
+    },
+    {
+     "term": "certification body",
+     "definition": "organization accredited to assess and certify the conformity of companies and organizations to specific standards, ensuring they meet the established criteria in their industry or sector"
+    },
+    {
+     "term": "data center",
+     "definition": "facility used to house computer systems and related components, such as telecommunications and storage systems"
+    },
+    {
+     "term": "ISO/IEC 27701",
+     "definition": "extension to the ISO/IEC 27001 and ISO/IEC 27002 standards that provides guidelines for establishing, implementing, and maintaining a privacy information management system"
+    },
+    {
+     "term": "privacy information management system (PIMS)",
+     "definition": "framework or set of policies and procedures used by an organization to manage personal data and ensure compliance with privacy laws and regulations"
+    },
+    {
+     "term": "remote auditing",
+     "definition": "modern auditing method that uses digital tools and technologies for assessing systems, processes, and policies when in-person visits are not feasible"
+    },
+    {
+     "term": "action plan",
+     "definition": "detailed outline of steps to be taken to achieve a particular goal, often aimed at mitigating risk or improving performance"
+    },
+    {
+     "term": "data mapping tool",
+     "definition": "software application or platform that enables data professionals to automate the process of mapping data fields, attributes, or elements from source systems to target systems or destinations"
+    },
+    {
+     "term": "data minimization",
+     "definition": "principle that organizations should only collect, process, and store the minimum amount of personal data necessary for its purpose"
+    },
+    {
+     "term": "data protection impact assessment (DPIA)",
+     "definition": "process to help identify and minimize the data protection risks of a project"
+    },
+    {
+     "term": "gap analysis",
+     "definition": "method for comparing current policies, protocols, or performance metrics against desired goals or industry standards to identify areas for improvement"
+    },
+    {
+     "term": "policy",
+     "definition": "defined guidelines and procedures established by an organization to regulate actions and ensure compliance with legal and ethical standards"
+    },
+    {
+     "term": "risk assessment",
+     "definition": "process of identifying potential risks that could negatively impact an organization’s assets and business operations and evaluating the potential negative outcomes and the likelihood of them occurring"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Cloud Computing and Managing the Cloud Infrastructure",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business continuity",
+     "definition": "plan that an organization puts in place to maintain its operational status in an emergency scenario"
+    },
+    {
+     "term": "cloud computing",
+     "definition": "(also, the cloud) information technology resources that are available through the internet on an on-demand or pay-as-you-go basis without the users needing to manage it"
+    },
+    {
+     "term": "cloud consumer",
+     "definition": "entity that uses and maintains access to computing resources of a cloud provider"
+    },
+    {
+     "term": "cloud provider",
+     "definition": "company that provides on-demand services such as data storage, applications, and infrastructure in a platform accessible through the internet"
+    },
+    {
+     "term": "cybersecurity specialist",
+     "definition": "person who identifies and develops security strategies, verifies needed security improvements, and implements security strategies for an organization"
+    },
+    {
+     "term": "disaster recovery",
+     "definition": "process an organization follows to reestablish operational status after an incident causes a system failure"
+    },
+    {
+     "term": "elastic storage",
+     "definition": "ability for a cloud storage resource to expand or collapse based on demand"
+    },
+    {
+     "term": "end user",
+     "definition": "entity that makes use of the technology provided by an organization"
+    },
+    {
+     "term": "hot site storage",
+     "definition": "cloud service in which mission-critical data are stored in one location where the organization can have immediate access to the data"
+    },
+    {
+     "term": "infrastructure",
+     "definition": "facility and system used to support an organization’s operations"
+    },
+    {
+     "term": "network-attached storage (NAS)",
+     "definition": "cloud service–provided storage system that is flexible and attaches to an organization’s network infrastructure"
+    },
+    {
+     "term": "network engineer",
+     "definition": "person with the skill to design, implement, and manage a network in support of an organization’s mission"
+    },
+    {
+     "term": "on-premise environment",
+     "definition": "physical hardware, such as servers, network equipment, workstations, and network infrastructure"
+    },
+    {
+     "term": "scalability",
+     "definition": "ability of a resource to be scaled up or down with minimal effort"
+    },
+    {
+     "term": "software-defined network (SDN)",
+     "definition": "network that uses software for traffic management in programmable controllers and interfaces"
+    },
+    {
+     "term": "system administrator",
+     "definition": "person who manages and maintains the information technology and information systems resources for an organization"
+    },
+    {
+     "term": "virtualization",
+     "definition": "service in which a physical computer environment creates a simulated computer environment"
+    },
+    {
+     "term": "bare metal server",
+     "definition": "physical server that is deployed for a single business that provides the business full access to the server resources"
+    },
+    {
+     "term": "capital expenditure",
+     "definition": "cost for the acquisition of assets"
+    },
+    {
+     "term": "Communication as a Service (CaaS)",
+     "definition": "service that allows for the cloud-based delivery of services such as Voice over Internet Protocol, videoconferencing, and internet-based telecommunication services"
+    },
+    {
+     "term": "community cloud",
+     "definition": "infrastructure shared by multiple organizations with a common interest"
+    },
+    {
+     "term": "Database as a Service (DBaaS)",
+     "definition": "service that gives cloud consumers the ability to manage and maintain relational and nonrelational databases"
+    },
+    {
+     "term": "delivery model",
+     "definition": "resources offered by a cloud provider"
+    },
+    {
+     "term": "deployment model",
+     "definition": "location, method, and entity responsible for controlling the infrastructure"
+    },
+    {
+     "term": "hybrid cloud",
+     "definition": "combination of public and private models that can be combined with on-premise infrastructure"
+    },
+    {
+     "term": "Infrastructure as a Service (IaaS)",
+     "definition": "cloud services deployment model that involves delivery of infrastructure resources, such as networking and storage"
+    },
+    {
+     "term": "market share",
+     "definition": "sales a company has in its industry, usually calculated as a percentage"
+    },
+    {
+     "term": "ongoing cost",
+     "definition": "expense for day-to-day operations"
+    },
+    {
+     "term": "Platform as a Service (PaaS)",
+     "definition": "cloud services deployment model that involves management of the software and hardware resources for the purpose of development"
+    },
+    {
+     "term": "private cloud",
+     "definition": "infrastructure dedicated to a single organization"
+    },
+    {
+     "term": "public cloud",
+     "definition": "infrastructure that provides services in an on-demand environment"
+    },
+    {
+     "term": "request for proposal",
+     "definition": "documentation of the details of a project, including the information technology resources that might be needed, in order to support the bidding process to get a fair price"
+    },
+    {
+     "term": "request for quote",
+     "definition": "process for determining the pricing of information technology resources based on the organization’s understanding of what is needed"
+    },
+    {
+     "term": "return on investment (ROI)",
+     "definition": "metric that determines the value of an investment"
+    },
+    {
+     "term": "service-level agreement (SLA)",
+     "definition": "document that outlines levels of service that a cloud provider assures the cloud consumer they will receive"
+    },
+    {
+     "term": "Software as a Service (SaaS)",
+     "definition": "cloud services deployment model that involves delivery of applications in the cloud"
+    },
+    {
+     "term": "Testing as a Service (TaaS)",
+     "definition": "service that cloud providers have built to outsource testing of software, application, and other components that would normally be performed in the organization"
+    },
+    {
+     "term": "total cost of ownership",
+     "definition": "investment in a product for the lifetime of the product"
+    },
+    {
+     "term": "up-front cost",
+     "definition": "expense for services before delivery"
+    },
+    {
+     "term": "data migration tool",
+     "definition": "software-based tool that is designed to move data from one data repository to another"
+    },
+    {
+     "term": "Firewall as a Service (FWaaS)",
+     "definition": "cybersecurity service that a cloud provider offers to protect the perimeter of a company’s network"
+    },
+    {
+     "term": "migration strategy",
+     "definition": "plan an organization will follow to move to the cloud"
+    },
+    {
+     "term": "NIST Cloud Computing Reference Architecture",
+     "definition": "federal standard that can provide direction for an organization in the selection process, industry definitions, and components of a cloud architecture"
+    },
+    {
+     "term": "Security as a Service (SECaaS)",
+     "definition": "cybersecurity service that a cloud provider offers to protect cloud consumers"
+    },
+    {
+     "term": "storage-area network (SAN)",
+     "definition": "network that provides high-speed connectivity to a storage environment"
+    },
+    {
+     "term": "commercial off-the-shelf",
+     "definition": "commercially produced software or hardware that is available for sale and ready to install and use without customization"
+    },
+    {
+     "term": "customer relationship management (CRM)",
+     "definition": "application that organizations use to manage customer interactions and lead management, and perform analytics"
+    },
+    {
+     "term": "home-grown application",
+     "definition": "software that is developed for an organization in-house, based on the development requirements of the organization"
+    },
+    {
+     "term": "mission-critical platform",
+     "definition": "an application or program that will cause a financial burden if there is a loss of service"
+    },
+    {
+     "term": "supply chain management (SCM)",
+     "definition": "optimization of an organization's production and distribution of goods and services"
+    },
+    {
+     "term": "open-source software",
+     "definition": "free software that is available for use and modification without licensing"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Data Analytics and Modeling",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "application programming interface (API)",
+     "definition": "means by which software applications communicate and interact with each other for the purpose of exchanging data and functionality"
+    },
+    {
+     "term": "data analysis",
+     "definition": "systematic process using statistical and logical techniques to review, sort, and condense data for the purpose of gaining insight on areas of interest"
+    },
+    {
+     "term": "data analytics",
+     "definition": "process of examining datasets to draw conclusions and insights, typically using statistical and computational methods to inform decision-making or solve problems"
+    },
+    {
+     "term": "data marketplace",
+     "definition": "online platform or ecosystem where data providers and consumers can buy, sell, or exchange datasets and related services"
+    },
+    {
+     "term": "data mining",
+     "definition": "process of analyzing large datasets to discover patterns, trends, and insights using statistical and computational techniques"
+    },
+    {
+     "term": "outlier",
+     "definition": "observation that deviates significantly from the rest of the dataset, potentially indicating anomalies, errors, or unique patterns that require special attention during analysis"
+    },
+    {
+     "term": "sensor data collection",
+     "definition": "gathering data from sensors designed to detect and respond to physical or environmental conditions, such as temperature, pressure, or motion"
+    },
+    {
+     "term": "web scraping",
+     "definition": "automated extraction of data from websites, typically using software to simulate human browsing behavior and retrieve information from web pages"
+    },
+    {
+     "term": "benchmarking",
+     "definition": "comparison of an organization's performance against industry standards and competing businesses"
+    },
+    {
+     "term": "business intelligence (BI)",
+     "definition": "process of collecting, analyzing, and interpreting data to inform business decision-making and improve organizational performance"
+    },
+    {
+     "term": "business intelligence reporting",
+     "definition": "process of creating, designing, and delivering reports and visualizations that communicate insights derived from BI analysis to support decision-making within an organization"
+    },
+    {
+     "term": "cost-benefit analysis",
+     "definition": "systematic approach to assessing the costs and benefits of a proposed project, investment, or decision to determine its feasibility and potential return on investment"
+    },
+    {
+     "term": "decision tree",
+     "definition": "decision-making tool that uses a tree structure diagram in which branches represent choices and their outcomes"
+    },
+    {
+     "term": "descriptive analytics",
+     "definition": "analyzing historical data to understand past performance, trends, and patterns within an organization or specific business processes"
+    },
+    {
+     "term": "diagnostic analytics",
+     "definition": "examining patterns in data to identify correlations and causes of certain events or outcomes"
+    },
+    {
+     "term": "key performance indicator",
+     "definition": "measurable value that demonstrates how effectively a company is achieving its key business objectives and goals"
+    },
+    {
+     "term": "linear regression",
+     "definition": "method that presents the relationship between variables as a linear equation on a graph"
+    },
+    {
+     "term": "predictive analytics",
+     "definition": "use of statistical algorithms and machine learning techniques to analyze historical data and forecast future outcomes or trends"
+    },
+    {
+     "term": "prescriptive analytics",
+     "definition": "using data analysis and modeling techniques to recommend specific actions or strategies to optimize business processes and outcomes"
+    },
+    {
+     "term": "recency, frequency, and monetary (RFM)",
+     "definition": "task of customer segmentation or grouping based on their purchasing habits"
+    },
+    {
+     "term": "training",
+     "definition": "process that uses labeled or historical data to teach machine learning algorithms or models to recognize patterns, relationships, and trends, enabling them to make predictions or classifications on new data"
+    },
+    {
+     "term": "visualization",
+     "definition": "graphical representation of data and information to facilitate understanding, analysis, and communication of insights and trends"
+    },
+    {
+     "term": "clustering",
+     "definition": "unsupervised learning technique used to group similar data points together based on their intrinsic characteristics or attributes"
+    },
+    {
+     "term": "operational decision",
+     "definition": "decision focused on day-to-day activities that involves optimizing processes, allocating resources, and managing immediate operational challenges"
+    },
+    {
+     "term": "regression",
+     "definition": "statistical analysis method used to quantify the relationship between variables and to make predictions"
+    },
+    {
+     "term": "strategic decision",
+     "definition": "long-term decision made by an organization to define their overall direction, goals, and competitive positioning in the market"
+    },
+    {
+     "term": "tactical decision",
+     "definition": "medium-term decision made by an organization to achieve specific objectives or goals within a defined time frame"
+    },
+    {
+     "term": "A/B testing",
+     "definition": "(also, split testing) method used to compare two versions (A and B) of a webpage, email, or advertisement to determine which one performs better in terms of user engagement or conversion rate"
+    },
+    {
+     "term": "bounce rate",
+     "definition": "percentage of visitors who navigate away from a website after viewing only one page, indicating a lack of engagement or interaction with additional content"
+    },
+    {
+     "term": "call to action",
+     "definition": "prompt or directive placed within a website, advertisement, or marketing material that encourages users to take a specific action, such as making a purchase, signing up for a newsletter, or requesting more information"
+    },
+    {
+     "term": "conversion rate",
+     "definition": "percentage of website visitors who complete a desired action, such as making a purchase, filling out a form, or signing up for a newsletter, out of the total number of visitors"
+    },
+    {
+     "term": "extract-transform-load (ETL)",
+     "definition": "process used to extract data from multiple sources, transform the data into a usable format, and load the data into a data warehouse for data analytics"
+    },
+    {
+     "term": "log file analysis",
+     "definition": "analysis examining server log files to gather data on website traffic, user behavior, and server performance, providing insights into website usage patterns and potential issues"
+    },
+    {
+     "term": "metric",
+     "definition": "quantifiable measure used to track and evaluate the performance, progress, or success of a particular aspect of a business, campaign, or activity"
+    },
+    {
+     "term": "page tagging",
+     "definition": "embedding a snippet of JavaScript code, known as a tracking tag or pixel, on each webpage to track user interactions, behaviors, and events"
+    },
+    {
+     "term": "search engine optimization (SEO)",
+     "definition": "process of optimizing website content and structure to increase visibility and ranking on search engine results pages"
+    },
+    {
+     "term": "web analytics",
+     "definition": "collection, measurement, analysis, and reporting of website data to understand and optimize user behavior, engagement, and overall performance"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Information Systems Project Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptive development approach",
+     "definition": "development approach that provides a framework that enables project team members to repeat the processes of cycle planning and task initiation as needed"
+    },
+    {
+     "term": "Agile project management",
+     "definition": "type of project management that involves taking an iterative and incremental approach to delivering projects"
+    },
+    {
+     "term": "extreme programming (XP)",
+     "definition": "Agile methodology that emphasizes the use of software engineering practices to improve quality and responsiveness"
+    },
+    {
+     "term": "incremental development approach",
+     "definition": "development approach that enables a project to be divided into parts, or increments, that work together and build on each other"
+    },
+    {
+     "term": "Kanban",
+     "definition": "Agile framework that helps managers visualize and optimize the flow of work through a visual representation of the tasks and how they flow through the project"
+    },
+    {
+     "term": "portfolio management",
+     "definition": "centralized management of a set of projects grouped together to identify, prioritize, authorize, and control the related work"
+    },
+    {
+     "term": "predictive development approach",
+     "definition": "development approach useful for projects that have specific requirements with well-defined goals and objectives"
+    },
+    {
+     "term": "PRINCE2 (Projects in Controlled Environments)",
+     "definition": "project management methodology and certification process that is widely recognized around the world"
+    },
+    {
+     "term": "program management",
+     "definition": "coordinated organization, direction, and implementation of a group of related projects to achieve outcomes and realize benefits that are strategically important to the business"
+    },
+    {
+     "term": "project",
+     "definition": "temporary initiative or endeavor to create a product, service, or result that has a beginning and end date"
+    },
+    {
+     "term": "project development",
+     "definition": "process of planning a project and ensuring that it has the resources necessary to successfully achieve its goals and objectives"
+    },
+    {
+     "term": "project life cycle (PLC)",
+     "definition": "development, monitoring, and control of a project"
+    },
+    {
+     "term": "project management",
+     "definition": "use of specific knowledge, skills, tools, and techniques to provide guidance through each stage of a project"
+    },
+    {
+     "term": "Project Management Body of Knowledge (PMBOK)",
+     "definition": "guide for handling projects using a systematic methodology and proven processes for initiating, planning, executing, managing, monitoring, and closing a project"
+    },
+    {
+     "term": "Project Management Institute (PMI)",
+     "definition": "accrediting body for the project management process that certifies project managers, program managers, and portfolio managers"
+    },
+    {
+     "term": "project management office (PMO)",
+     "definition": "department within an organization that provides the standards and guidelines to project managers for projects and governs how projects are initiated, planned, organized, implemented, managed, and closed"
+    },
+    {
+     "term": "project manager (PM)",
+     "definition": "person who applies knowledge of project management and uses various tools and techniques to initiate, plan, execute, monitor, control, and close projects"
+    },
+    {
+     "term": "scrum",
+     "definition": "Agile framework that focuses on delivering value through small, cross-functional teams working in sprints, and the product backlog contains a prioritized list of user stories or features"
+    },
+    {
+     "term": "scrum master",
+     "definition": "leader of the scrum meeting"
+    },
+    {
+     "term": "stakeholder analysis",
+     "definition": "review and evaluation of each stakeholder, their background, expertise, and impact on the project"
+    },
+    {
+     "term": "change management process",
+     "definition": "proper procedure for stakeholders to change or modify the scope of the project"
+    },
+    {
+     "term": "contingency plan",
+     "definition": "outlines the actions you would take if a risky event occurred"
+    },
+    {
+     "term": "escalation policy",
+     "definition": "determines when the project manager should report budget issues, such as being under or over budget"
+    },
+    {
+     "term": "project charter",
+     "definition": "formal document that authorizes project initiation"
+    },
+    {
+     "term": "project closure",
+     "definition": "stage at which the project comes to a formal conclusion, ensuring that all project objectives are met and deliverables are handed over"
+    },
+    {
+     "term": "project execution",
+     "definition": "stage that involves implementing the project plan, managing resources, and monitoring progress"
+    },
+    {
+     "term": "project initiation",
+     "definition": "stage at which a project is created and involves defining its purpose, objectives, and stakeholders"
+    },
+    {
+     "term": "resource planning",
+     "definition": "task of determining what resources are needed and when they will be needed for the project"
+    },
+    {
+     "term": "risk",
+     "definition": "event or condition that has a negative effect should it occur during a project"
+    },
+    {
+     "term": "risk management",
+     "definition": "process that encompasses risk identification, qualitative and quantitative analysis, risk response planning, and risk monitoring and control"
+    },
+    {
+     "term": "risk register",
+     "definition": "document in which the results of risk analysis and risk response planning are recorded"
+    },
+    {
+     "term": "scope",
+     "definition": "deliverables, objectives, and requirements of the project"
+    },
+    {
+     "term": "scope creep",
+     "definition": "scope of the project grows beyond what was agreed to in the planning stage of the project as requirements are changed or modified"
+    },
+    {
+     "term": "statement of work",
+     "definition": "document detailing the requirements, deliverables, schedule, and responsibilities of the stakeholders of a project to establish a clear understanding of what the project entails"
+    },
+    {
+     "term": "work breakdown structure (WBS)",
+     "definition": "process that helps the project manager understand how the deliverables will be scheduled and any dependencies there might be in completing other deliverables, essentially breaking down a project into smaller, more manageable work packages and tasks"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Emerging Technologies and Frontiers of Information Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "augmented reality (AR)",
+     "definition": "technology that overlays digital information onto a user's environment in real time"
+    },
+    {
+     "term": "blockchain",
+     "definition": "shared, immutable ledger that facilitates the process of recording transactions and tracking assets"
+    },
+    {
+     "term": "cryptography",
+     "definition": "process of hiding or coding information so that only the intended recipient can read it"
+    },
+    {
+     "term": "emerging technology",
+     "definition": "software or hardware that enhances the user experience by obtaining or using information and data in new and exciting ways; can be used to describe new technologies or the continuing development of existing technologies"
+    },
+    {
+     "term": "enterprise modeling and integration (EMI)",
+     "definition": "process that uses computer-based tools to model the business structure and facilitate the connection of its technology, work, and information flow across an organization"
+    },
+    {
+     "term": "generative AI",
+     "definition": "type of artificial intelligence that creates new content or ideas in the form of text, images, videos, music, audio, and other forms of data"
+    },
+    {
+     "term": "information economics",
+     "definition": "branch of microeconomics that analyzes how economic decisions and consumer behaviors are influenced by knowledge and power"
+    },
+    {
+     "term": "quantum computing",
+     "definition": "use of quantum mechanics principles to perform complex calculations exponentially faster than traditional computers"
+    },
+    {
+     "term": "robotics",
+     "definition": "branch of engineering and computer science that involves the conception, design, building, and operation of robots, creating intelligent machines that can assist humans with a variety of tasks"
+    },
+    {
+     "term": "virtual reality (VR)",
+     "definition": "computer-generated environments that simulate reality and allow users to interact with three-dimensional environments"
+    },
+    {
+     "term": "convergence",
+     "definition": "joining of two or more different entities; in the context of computing and technology, into a single device or system"
+    },
+    {
+     "term": "information systems frontiers",
+     "definition": "latest developments in the field of information systems, exploring new research areas, innovative applications, and emerging technologies that have the potential to significantly impact the field"
+    },
+    {
+     "term": "machine learning",
+     "definition": "use of algorithms and models that enable machines to learn from or make decisions about data without specific programming"
+    },
+    {
+     "term": "mobile computing",
+     "definition": "strategies, technologies, products, and services that enable users to access information without restricting the user to a single geographic location"
+    },
+    {
+     "term": "natural language processing",
+     "definition": "teaching machines to understand and generate human language; involves tasks such as speech recognition, text analysis, and language translation to build this understanding"
+    },
+    {
+     "term": "business process outsourcing (BPO)",
+     "definition": "service industry that supports outsourcing business service operations to third-party vendors"
+    },
+    {
+     "term": "self checkout (SCO)",
+     "definition": "machines enabled with artificial intelligence technology, product images, barcodes, and other mechanisms for customers to complete purchases"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Global Information Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "data interoperability",
+     "definition": "ability of diverse data systems or formats to exchange, integrate, and interpret data accurately and efficiently"
+    },
+    {
+     "term": "geographic context",
+     "definition": "impact of location on operations"
+    },
+    {
+     "term": "global information system",
+     "definition": "intricate network of hardware, software, data, and telecommunications infrastructure that enables information collection, storage, management, processing, analysis, and dissemination worldwide"
+    },
+    {
+     "term": "global information system infrastructure",
+     "definition": "foundational framework of hardware, software, data storage, network, and cloud-based services that supports global information system operations within an organization"
+    },
+    {
+     "term": "interoperability standard",
+     "definition": "guideline, protocol, or specification that enables different systems, technologies, or platforms to communicate, exchange data, or work together seamlessly"
+    },
+    {
+     "term": "needs assessment",
+     "definition": "gathering and analyzing data to identify and evaluate the current state, areas for improvement, and interventions needed to get to a more improved state"
+    },
+    {
+     "term": "predictive analysis",
+     "definition": "use of data, specifically statistical algorithms, to help organizations identify patterns and make predictions that will enhance the operational results"
+    },
+    {
+     "term": "resource utilization",
+     "definition": "efficient and effective allocation and management of resources such as time, money, materials, or personnel to achieve desired objectives or outcomes"
+    },
+    {
+     "term": "spatial analysis",
+     "definition": "process of examining patterns, trends, and relationships within geographic data to gain insights and make informed decisions about spatial phenomena"
+    },
+    {
+     "term": "e-business model",
+     "definition": "strategies and structures that businesses use to operate and generate revenue online"
+    },
+    {
+     "term": "global e-business",
+     "definition": "use of electronic communication and digital technologies to conduct business on a worldwide scale"
+    },
+    {
+     "term": "global enterprise strategy",
+     "definition": "comprehensive plan outlining how an organization will achieve its goals and objectives in a global marketplace"
+    },
+    {
+     "term": "global logistics",
+     "definition": "planning and managing the international transportation of goods to their destination"
+    },
+    {
+     "term": "global logistics information system (GLIS)",
+     "definition": "system designed to manage and track the flow of goods across international borders, encompassing all aspects of a global supply chain"
+    },
+    {
+     "term": "global supply chain management (GSCM)",
+     "definition": "planning, coordinating, and optimizing the flow of goods, information, and finances across international borders to meet customer demands"
+    },
+    {
+     "term": "cross-functional enterprise",
+     "definition": "organization that breaks down departmental silos and fosters collaboration between different functions (such as marketing, finance, and IT) to achieve common goals"
+    },
+    {
+     "term": "culture",
+     "definition": "beliefs, behaviors, values, norms, symbols, and practices shared by a group or organization"
+    },
+    {
+     "term": "global information system team",
+     "definition": "group of professionals responsible for designing, implementing, managing, and securing the complex systems that enable the flow of information across international borders"
+    },
+    {
+     "term": "organizational culture",
+     "definition": "shared values, beliefs, and norms that influence how people interact, work together, and make decisions within an organization"
+    },
+    {
+     "term": "personal culture",
+     "definition": "a person’s experiences, beliefs, and personality traits that affect how an individual perceives and interacts with their environment"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Ethics, Sustainability, and Social Issues in Information Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "inherent recognition of the ethical relationship between a corporation and the larger social and environmental system that it inhabits"
+    },
+    {
+     "term": "dark patterns",
+     "definition": "deceptive interfaces that nudge users toward harmful actions, such as buying overpriced products"
+    },
+    {
+     "term": "deontology",
+     "definition": "normative ethical theory that focuses on the inherent rightness or wrongness of actions themselves, as opposed to the consequences of those actions; follows the premise of the Golden Rule"
+    },
+    {
+     "term": "DIKW pyramid",
+     "definition": "hierarchy used in information management and knowledge creation that represents an approach focused on the distinction between disparate elements; the base of the hierarchy is data, moving up through information and knowledge to its top point of wisdom"
+    },
+    {
+     "term": "ethical consumption",
+     "definition": "being aware of the impact of consumption and making choices that prioritize longevity, repairability, and efficiency"
+    },
+    {
+     "term": "ethics",
+     "definition": "values and principles that guide life decisions and experiences"
+    },
+    {
+     "term": "Green IS",
+     "definition": "information systems practices designed to minimize ecological impacts through energy efficiency, renewable resourcing, and responsible waste disposal"
+    },
+    {
+     "term": "Lean IS",
+     "definition": "information systems practices focused on eliminating redundancies and waste to optimize system efficiency and productivity"
+    },
+    {
+     "term": "sustainability",
+     "definition": "long-term viability of systems, considering their environmental, economic, and social impacts"
+    },
+    {
+     "term": "sustainable consumption and production (SCP)",
+     "definition": "using and producing goods and services in a way that has the least negative impact on the environment"
+    },
+    {
+     "term": "Sustainable Development Goals (SDGs)",
+     "definition": "set of seventeen interconnected objectives established by the United Nations in 2015 to address global challenges and ensure a more sustainable future for humanity"
+    },
+    {
+     "term": "Sustainable IS",
+     "definition": "holistic approach that considers the long-term impacts and viability of information systems, focusing on environmental, economic, and social implications"
+    },
+    {
+     "term": "sustainable supply chain management (SSCM)",
+     "definition": "approach that seeks to infuse sustainability principles into the supply chain process"
+    },
+    {
+     "term": "systems thinking",
+     "definition": "perspective emphasizing the interconnectedness of components within a whole, suggesting that the overall behavior of a system results from these interactions"
+    },
+    {
+     "term": "utilitarianism",
+     "definition": "normative ethical theory holding that the morally correct course of action is the one that maximizes utility and happiness for the greatest number of people"
+    },
+    {
+     "term": "virtue ethics",
+     "definition": "normative ethical approach emphasizing the embodiment of virtues and ideals as the path toward an ethical, flourishing life"
+    },
+    {
+     "term": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+     "definition": "trade agreement setting intellectual property rights standards for member nations"
+    },
+    {
+     "term": "copyright law",
+     "definition": "legal protection granted to authors of original creative works, giving them exclusive rights to reproduce, distribute, publicly display/perform, and make derivative works for a limited time"
+    },
+    {
+     "term": "fair use",
+     "definition": "legal doctrine that permits limited use of copyrighted material without the copyright owner’s permission for purposes such as education or news reporting"
+    },
+    {
+     "term": "intellectual property law",
+     "definition": "area of law concerned with ideas, including technological concepts; it covers trademarks, trade secrets, patents, and copyrights"
+    },
+    {
+     "term": "open-source",
+     "definition": "in computing, the source code of a program open to everyone rather than being restricted via copyright"
+    },
+    {
+     "term": "patent law",
+     "definition": "legal protection granted for a limited time to inventors of new, useful, and nonobvious products or processes, giving them rights to prevent others from making, using, or selling the invention"
+    },
+    {
+     "term": "trade dress",
+     "definition": "unique visual appearance of a product or its packaging"
+    },
+    {
+     "term": "trade secret law",
+     "definition": "business information that derives value from being kept confidential, is subject to reasonable efforts to maintain secrecy, and gives a competitive advantage"
+    },
+    {
+     "term": "trademark law",
+     "definition": "word, phrase, symbol, design, or combination thereof that identifies the source of a good or service and distinguishes it from others"
+    },
+    {
+     "term": "World Intellectual Property Organization (WIPO)",
+     "definition": "UN agency that promotes IP protection and cooperation between nations to foster innovation and creativity"
+    },
+    {
+     "term": "adversarial debiasing",
+     "definition": "process to ensure AI is not biased by training examples"
+    },
+    {
+     "term": "explainability",
+     "definition": "ability to explain the rationale behind algorithmic predictions or automated decisions in intelligible ways to human users"
+    },
+    {
+     "term": "human control",
+     "definition": "maintaining meaningful human oversight and authority over AI systems rather than allowing fully autonomous operation; this is especially critical for high-stakes functions"
+    },
+    {
+     "term": "human-in-the-loop system",
+     "definition": "system that involves human contributions and feedback when interacting with AI"
+    },
+    {
+     "term": "minority oversampling",
+     "definition": "ensures balanced classes and sample sizes for AI training"
+    },
+    {
+     "term": "multistakeholder collaboration",
+     "definition": "process of varied stakeholders working together to achieve common goals"
+    },
+    {
+     "term": "values alignment",
+     "definition": "using a shared set of values and goals approved by stakeholders to guide policies and procedures, such as AI development"
+    },
+    {
+     "term": "data collaboration",
+     "definition": "process of pooling data from multiple sources"
+    },
+    {
+     "term": "de-identification",
+     "definition": "technique for removing or obscuring personal identifiers in data to protect privacy while maintaining analytic utility"
+    },
+    {
+     "term": "interoperability",
+     "definition": "ability of computer systems and software to exchange and make use of information through standardized formats and communication protocols"
+    },
+    {
+     "term": "patient agency",
+     "definition": "individual’s right to access their health records, direct how their data are used, and be informed of data-sharing practices under clear consent protocols"
+    },
+    {
+     "term": "patient privacy",
+     "definition": "freedom from unauthorized access to and use of one’s personal health information; a right protected through data security and governance policies"
+    }
+   ]
+  }
+ ]
+}

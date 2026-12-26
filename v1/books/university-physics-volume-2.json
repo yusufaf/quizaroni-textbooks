@@ -1,0 +1,1201 @@
+{
+ "slug": "university-physics-volume-2",
+ "title": "University Physics Volume 2",
+ "authors": [
+  "Gerald Friedman",
+  "Stephen D. Druger",
+  "Alice Kolakowska",
+  "Samuel J. Ling",
+  "David Anderson",
+  "Daniel Bowman",
+  "William Moebs",
+  "Lev Gasparov",
+  "Jeff Sanny",
+  "Lee LaRue",
+  "Mark Lattery",
+  "Richard Ludlow",
+  "Patrick Motl",
+  "Dedra Demaree",
+  "Edw. S. Ginsberg",
+  "David Smith",
+  "Joseph Trout",
+  "Kevin Wheelock",
+  "Tao Pang",
+  "Kenneth Podolak",
+  "Takashi Sato"
+ ],
+ "subject": "science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+ "attribution": "University Physics Volume 2 by Gerald Friedman, Stephen D. Druger, Alice Kolakowska, Samuel J. Ling, David Anderson, Daniel Bowman, William Moebs, Lev Gasparov, Jeff Sanny, Lee LaRue, Mark Lattery, Richard Ludlow, Patrick Motl, Dedra Demaree, Edw. S. Ginsberg, David Smith, Joseph Trout, Kevin Wheelock, Tao Pang, Kenneth Podolak, Takashi Sato, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Temperature and Heat",
+   "skipped": 11,
+   "cards": [
+    {
+     "term": "heat transfer",
+     "definition": "movement of energy from one place or material to another as a result of a difference in temperature"
+    },
+    {
+     "term": "temperature",
+     "definition": "functionally defined as a quantity measured by a thermometer, which, at least for most of the systems discussed in this chapter, reflects the mechanical energy of particles in the system"
+    },
+    {
+     "term": "thermal equilibrium",
+     "definition": "condition in which heat no longer flows between two objects that are in contact; the two objects have the same temperature"
+    },
+    {
+     "term": "zeroth law of thermodynamics",
+     "definition": "law that states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object"
+    },
+    {
+     "term": "absolute temperature scale",
+     "definition": "scale, such as Kelvin, with a zero point that is absolute zero"
+    },
+    {
+     "term": "absolute zero",
+     "definition": "temperature at which the average kinetic energy of molecules is zero"
+    },
+    {
+     "term": "Kelvin scale (K)",
+     "definition": "temperature scale in which 0 K is the lowest possible temperature, representing absolute zero"
+    },
+    {
+     "term": "triple point",
+     "definition": "pressure and temperature at which a substance exists in equilibrium as a solid, liquid, and gas"
+    },
+    {
+     "term": "thermal expansion",
+     "definition": "change in size or volume of an object with change in temperature"
+    },
+    {
+     "term": "thermal stress",
+     "definition": "stress caused by thermal expansion or contraction"
+    },
+    {
+     "term": "calorimeter",
+     "definition": "container that prevents heat transfer in or out"
+    },
+    {
+     "term": "calorimetry",
+     "definition": "study of heat transfer inside a container impervious to heat"
+    },
+    {
+     "term": "heat",
+     "definition": "energy transferred solely due to a temperature difference"
+    },
+    {
+     "term": "mechanical equivalent of heat",
+     "definition": "work needed to produce the same effects as heat transfer"
+    },
+    {
+     "term": "critical point",
+     "definition": "for a given substance, the combination of temperature and pressure above which the liquid and gas phases are indistinguishable"
+    },
+    {
+     "term": "critical pressure",
+     "definition": "pressure at the critical point"
+    },
+    {
+     "term": "critical temperature",
+     "definition": "temperature at the critical point"
+    },
+    {
+     "term": "heat of fusion",
+     "definition": "energy per unit mass required to change a substance from the solid phase to the liquid phase, or released when the substance changes from liquid to solid"
+    },
+    {
+     "term": "heat of sublimation",
+     "definition": "energy per unit mass required to change a substance from the solid phase to the vapor phase"
+    },
+    {
+     "term": "heat of vaporization",
+     "definition": "energy per unit mass required to change a substance from the liquid phase to the vapor phase"
+    },
+    {
+     "term": "latent heat coefficient",
+     "definition": "general term for the heats of fusion, vaporization, and sublimation"
+    },
+    {
+     "term": "phase diagram",
+     "definition": "graph of pressure vs. temperature of a particular substance, showing at which pressures and temperatures the phases of the substance occur"
+    },
+    {
+     "term": "sublimation",
+     "definition": "phase change from solid to gas"
+    },
+    {
+     "term": "vapor",
+     "definition": "gas at a temperature below the critical temperature"
+    },
+    {
+     "term": "vapor pressure",
+     "definition": "pressure at which a gas coexists with its solid or liquid phase"
+    },
+    {
+     "term": "conduction",
+     "definition": "heat transfer through stationary matter by physical contact"
+    },
+    {
+     "term": "convection",
+     "definition": "heat transfer by the macroscopic movement of fluid"
+    },
+    {
+     "term": "emissivity",
+     "definition": "measure of how well an object radiates"
+    },
+    {
+     "term": "greenhouse effect",
+     "definition": "warming of the earth that is due to gases such as carbon dioxide and methane that absorb infrared radiation from Earth’s surface and reradiate it in all directions, thus sending some of it back toward Earth"
+    },
+    {
+     "term": "radiation",
+     "definition": "energy transferred by electromagnetic waves directly as a result of a temperature difference"
+    },
+    {
+     "term": "rate of conductive heat transfer",
+     "definition": "rate of heat transfer from one material to another"
+    },
+    {
+     "term": "thermal conductivity",
+     "definition": "property of a material describing its ability to conduct heat"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "The Kinetic Theory of Gases",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "ideal gas",
+     "definition": "gas at the limit of low density and high temperature"
+    },
+    {
+     "term": "ideal gas law",
+     "definition": "physical law that relates the pressure and volume of a gas, far from liquefaction, to the number of gas molecules or number of moles of gas and the temperature of the gas"
+    },
+    {
+     "term": "mole",
+     "definition": "quantity of a substance whose mass (in grams) is equal to its molecular mass"
+    },
+    {
+     "term": "pV diagram",
+     "definition": "graph of pressure vs. volume"
+    },
+    {
+     "term": "supercritical",
+     "definition": "condition of a fluid being at such a high temperature and pressure that the liquid phase cannot exist"
+    },
+    {
+     "term": "van der Waals equation of state",
+     "definition": "equation, typically approximate, which relates the pressure and volume of a gas to the number of gas molecules or number of moles of gas and the temperature of the gas"
+    },
+    {
+     "term": "Dalton’s law of partial pressures",
+     "definition": "physical law that states that the total pressure of a gas is the sum of partial pressures of the component gases"
+    },
+    {
+     "term": "internal energy",
+     "definition": "sum of the mechanical energies of all of the molecules in it"
+    },
+    {
+     "term": "kinetic theory of gases",
+     "definition": "theory that derives the macroscopic properties of gases from the motion of the molecules they consist of"
+    },
+    {
+     "term": "mean free path",
+     "definition": "average distance between collisions of a particle"
+    },
+    {
+     "term": "mean free time",
+     "definition": "average time between collisions of a particle"
+    },
+    {
+     "term": "partial pressure",
+     "definition": "pressure a gas would create if it occupied the total volume of space available"
+    },
+    {
+     "term": "root-mean-square (rms) speed",
+     "definition": "square root of the average of the square (of a quantity)"
+    },
+    {
+     "term": "vapor pressure",
+     "definition": "partial pressure of a vapor at which it is in equilibrium with the liquid (or solid, in the case of sublimation) phase of the same substance"
+    },
+    {
+     "term": "degree of freedom",
+     "definition": "independent kind of motion possessing energy, such as the kinetic energy of motion in one of the three orthogonal spatial directions"
+    },
+    {
+     "term": "equipartition theorem",
+     "definition": "theorem that the energy of a classical thermodynamic system is shared equally among its degrees of freedom"
+    },
+    {
+     "term": "Maxwell-Boltzmann distribution",
+     "definition": "function that can be integrated to give the probability of finding ideal gas molecules with speeds in the range between the limits of integration"
+    },
+    {
+     "term": "most probable speed",
+     "definition": "speed near which the speeds of most molecules are found, the peak of the speed distribution function"
+    },
+    {
+     "term": "peak speed",
+     "definition": "same as “most probable speed”"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The First Law of Thermodynamics",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "boundary",
+     "definition": "imagined walls that separate the system and its surroundings"
+    },
+    {
+     "term": "closed system",
+     "definition": "system that is mechanically and thermally isolated from its environment"
+    },
+    {
+     "term": "environment",
+     "definition": "outside of the system being studied"
+    },
+    {
+     "term": "equation of state",
+     "definition": "describes properties of matter under given physical conditions"
+    },
+    {
+     "term": "equilibrium",
+     "definition": "thermal balance established between two objects or parts within a system"
+    },
+    {
+     "term": "extensive variable",
+     "definition": "variable that is proportional to the amount of matter in the system"
+    },
+    {
+     "term": "intensive variable",
+     "definition": "variable that is independent of the amount of matter in the system"
+    },
+    {
+     "term": "open system",
+     "definition": "system that can exchange energy and/or matter with its surroundings"
+    },
+    {
+     "term": "surroundings",
+     "definition": "environment that interacts with an open system"
+    },
+    {
+     "term": "thermodynamic system",
+     "definition": "object and focus of thermodynamic study"
+    },
+    {
+     "term": "internal energy",
+     "definition": "average of the total mechanical energy of all the molecules or entities in the system"
+    },
+    {
+     "term": "quasi-static process",
+     "definition": "evolution of a system that goes so slowly that the system involved is always in thermodynamic equilibrium"
+    },
+    {
+     "term": "adiabatic process",
+     "definition": "process during which no heat is transferred to or from the system"
+    },
+    {
+     "term": "cyclic process",
+     "definition": "process in which the state of the system at the end is same as the state at the beginning"
+    },
+    {
+     "term": "isobaric process",
+     "definition": "process during which the system’s pressure does not change"
+    },
+    {
+     "term": "isochoric process",
+     "definition": "process during which the system’s volume does not change"
+    },
+    {
+     "term": "isothermal process",
+     "definition": "process during which the system’s temperature remains constant"
+    },
+    {
+     "term": "reversible process",
+     "definition": "process that can be reverted to restore both the system and its environment back to their original states together"
+    },
+    {
+     "term": "thermodynamic process",
+     "definition": "manner in which a state of a system can change from initial state to final state"
+    },
+    {
+     "term": "molar heat capacity at constant pressure",
+     "definition": "quantifies the ratio of the amount of heat added removed to the temperature while measuring at constant pressure"
+    },
+    {
+     "term": "molar heat capacity at constant volume",
+     "definition": "quantifies the ratio of the amount of heat added removed to the temperature while measuring at constant volume"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Second Law of Thermodynamics",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "Clausius statement of the second law of thermodynamics",
+     "definition": "heat never flows spontaneously from a colder object to a hotter object"
+    },
+    {
+     "term": "irreversibility",
+     "definition": "phenomenon associated with a natural process"
+    },
+    {
+     "term": "irreversible process",
+     "definition": "process in which neither the system nor its environment can be restored to their original states at the same time"
+    },
+    {
+     "term": "reversible process",
+     "definition": "process in which both the system and the external environment theoretically can be returned to their original states"
+    },
+    {
+     "term": "cold reservoir",
+     "definition": "sink of heat used by a heat engine"
+    },
+    {
+     "term": "efficiency (e)",
+     "definition": "output work from the engine over the input heat to the engine from the hot reservoir"
+    },
+    {
+     "term": "heat engine",
+     "definition": "device that converts heat into work"
+    },
+    {
+     "term": "hot reservoir",
+     "definition": "source of heat used by a heat engine"
+    },
+    {
+     "term": "coefficient of performance",
+     "definition": "measure of effectiveness of a refrigerator or heat pump"
+    },
+    {
+     "term": "heat pump",
+     "definition": "device that delivers heat to a hot reservoir"
+    },
+    {
+     "term": "refrigerator",
+     "definition": "device that removes heat from a cold reservoir"
+    },
+    {
+     "term": "Kelvin statement of the second law of thermodynamics",
+     "definition": "it is impossible to convert the heat from a single source into work without any other effect"
+    },
+    {
+     "term": "perfect refrigerator (heat pump)",
+     "definition": "refrigerator (heat pump) that can remove (dump) heat without any input of work"
+    },
+    {
+     "term": "Carnot cycle",
+     "definition": "cycle that consists of two isotherms at the temperatures of two reservoirs and two adiabatic processes connecting the isotherms"
+    },
+    {
+     "term": "Carnot engine",
+     "definition": "Carnot heat engine, refrigerator, or heat pump that operates on a Carnot cycle"
+    },
+    {
+     "term": "Carnot principle",
+     "definition": "principle governing the efficiency or performance of a heat device operating on a Carnot cycle: any reversible heat device working between two reservoirs must have the same efficiency or performance coefficient, greater than that of an irreversible heat device operating between the same two reservoirs"
+    },
+    {
+     "term": "entropy",
+     "definition": "state function of the system that changes when heat is transferred between the system and the environment"
+    },
+    {
+     "term": "entropy statement of the second law of thermodynamics",
+     "definition": "entropy of a closed system or the entire universe never decreases"
+    },
+    {
+     "term": "disorder",
+     "definition": "measure of order in a system; the greater the disorder is, the higher the entropy"
+    },
+    {
+     "term": "isentropic",
+     "definition": "reversible adiabatic process where the process is frictionless and no heat is transferred"
+    },
+    {
+     "term": "third law of thermodynamics",
+     "definition": "absolute zero temperature cannot be reached through any finite number of cooling steps"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Electric Charges and Fields",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "coulomb",
+     "definition": "SI unit of electric charge"
+    },
+    {
+     "term": "electric charge",
+     "definition": "physical property of an object that causes it to be attracted toward or repelled from another charged object; each charged object generates and is influenced by a force called an electric force"
+    },
+    {
+     "term": "electric force",
+     "definition": "noncontact force observed between electrically charged objects"
+    },
+    {
+     "term": "electron",
+     "definition": "particle surrounding the nucleus of an atom and carrying the smallest unit of negative charge"
+    },
+    {
+     "term": "electrostatic attraction",
+     "definition": "phenomenon of two objects with opposite charges attracting each other"
+    },
+    {
+     "term": "electrostatic repulsion",
+     "definition": "phenomenon of two objects with like charges repelling each other"
+    },
+    {
+     "term": "ion",
+     "definition": "atom or molecule with more or fewer electrons than protons"
+    },
+    {
+     "term": "law of conservation of charge",
+     "definition": "net electric charge of a closed system is constant"
+    },
+    {
+     "term": "neutron",
+     "definition": "neutral particle in the nucleus of an atom, with (nearly) the same mass as a proton"
+    },
+    {
+     "term": "proton",
+     "definition": "particle in the nucleus of an atom and carrying a positive charge equal in magnitude to the amount of negative charge carried by an electron"
+    },
+    {
+     "term": "static electricity",
+     "definition": "buildup of electric charge on the surface of an object; the arrangement of the charge remains constant (“static”)"
+    },
+    {
+     "term": "charging by induction",
+     "definition": "process by which an electrically charged object brought near a neutral object creates a charge separation in that object"
+    },
+    {
+     "term": "conduction electron",
+     "definition": "electron that is free to move away from its atomic orbit"
+    },
+    {
+     "term": "conductor",
+     "definition": "material that allows electrons to move separately from their atomic orbits; object with properties that allow charges to move about freely within it"
+    },
+    {
+     "term": "dipole",
+     "definition": "two equal and opposite charges that are fixed close to each other"
+    },
+    {
+     "term": "insulator",
+     "definition": "material that holds electrons securely within their atomic orbits"
+    },
+    {
+     "term": "polarization",
+     "definition": "slight shifting of positive and negative charges to opposite sides of an object"
+    },
+    {
+     "term": "Coulomb force",
+     "definition": "another term for the electrostatic force"
+    },
+    {
+     "term": "Coulomb’s law",
+     "definition": "mathematical equation calculating the electrostatic force vector between two charged particles"
+    },
+    {
+     "term": "electrostatic force",
+     "definition": "amount and direction of attraction or repulsion between two charged bodies; the assumption is that the source charges have no acceleration"
+    },
+    {
+     "term": "electrostatics",
+     "definition": "study of charged objects which are not in motion"
+    },
+    {
+     "term": "permittivity of vacuum",
+     "definition": "also called the permittivity of free space, and constant describing the strength of the electric force in a vacuum"
+    },
+    {
+     "term": "principle of superposition",
+     "definition": "useful fact that we can simply add up all of the forces due to charges acting on an object"
+    },
+    {
+     "term": "electric field",
+     "definition": "physical phenomenon created by a charge; it “transmits” a force between two charges"
+    },
+    {
+     "term": "superposition",
+     "definition": "concept that states that the net electric field of multiple source charges is the vector sum of the field of each source charge calculated individually"
+    },
+    {
+     "term": "continuous charge distribution",
+     "definition": "total source charge composed of so large a number of elementary charges that it must be treated as continuous, rather than discrete"
+    },
+    {
+     "term": "infinite plane",
+     "definition": "flat sheet in which the dimensions making up the area are much, much greater than its thickness, and also much, much greater than the distance at which the field is to be calculated; its field is constant"
+    },
+    {
+     "term": "infinite straight wire",
+     "definition": "straight wire whose length is much, much greater than either of its other dimensions, and also much, much greater than the distance at which the field is to be calculated"
+    },
+    {
+     "term": "linear charge density",
+     "definition": "amount of charge in an element of a charge distribution that is essentially one-dimensional (the width and height are much, much smaller than its length); its units are C/m"
+    },
+    {
+     "term": "field line",
+     "definition": "smooth, usually curved line that indicates the direction of the electric field"
+    },
+    {
+     "term": "field line density",
+     "definition": "number of field lines per square meter passing through an imaginary area; its purpose is to indicate the field strength at different points in space"
+    },
+    {
+     "term": "dipole moment",
+     "definition": "property of a dipole; it characterizes the combination of distance between the opposite charges, and the magnitude of the charges"
+    },
+    {
+     "term": "induced dipole",
+     "definition": "typically an atom, or a spherically symmetric molecule; a dipole created due to opposite forces displacing the positive and negative charges"
+    },
+    {
+     "term": "permanent dipole",
+     "definition": "typically a molecule; a dipole created by the arrangement of the charged particles from which the dipole is created"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Gauss's Law",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "area vector",
+     "definition": "vector with magnitude equal to the area of a surface and direction perpendicular to the surface"
+    },
+    {
+     "term": "electric flux",
+     "definition": "dot product of the electric field and the area through which it is passing"
+    },
+    {
+     "term": "flux",
+     "definition": "quantity of something passing through a given area"
+    },
+    {
+     "term": "Gaussian surface",
+     "definition": "any enclosed (usually imaginary) surface"
+    },
+    {
+     "term": "cylindrical symmetry",
+     "definition": "system only varies with distance from the axis, not direction"
+    },
+    {
+     "term": "planar symmetry",
+     "definition": "system only varies with distance from a plane"
+    },
+    {
+     "term": "spherical symmetry",
+     "definition": "system only varies with the distance from the origin, not in direction"
+    },
+    {
+     "term": "free electrons",
+     "definition": "also called conduction electrons, these are the electrons in a conductor that are not bound to any particular atom, and hence are free to move around"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Electric Potential",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "electric potential energy",
+     "definition": "potential energy stored in a system of charged objects due to the charges"
+    },
+    {
+     "term": "electric potential",
+     "definition": "potential energy per unit charge"
+    },
+    {
+     "term": "electric potential difference",
+     "definition": "the change in potential energy of a charge q moved between two points, divided by the charge."
+    },
+    {
+     "term": "electron-volt",
+     "definition": "energy given to a fundamental charge accelerated through a potential difference of one volt"
+    },
+    {
+     "term": "voltage",
+     "definition": "change in potential energy of a charge moved from one point to another, divided by the charge; units of potential difference are joules per coulomb, known as volt"
+    },
+    {
+     "term": "electric dipole",
+     "definition": "system of two equal but opposite charges a fixed distance apart"
+    },
+    {
+     "term": "equipotential line",
+     "definition": "two-dimensional representation of an equipotential surface"
+    },
+    {
+     "term": "equipotential surface",
+     "definition": "surface (usually in three dimensions) on which all points are at the same potential"
+    },
+    {
+     "term": "grounding",
+     "definition": "process of attaching a conductor to the earth to ensure that there is no potential difference between it and Earth"
+    },
+    {
+     "term": "electrostatic precipitators",
+     "definition": "filters that apply charges to particles in the air, then attract those charges to a filter, removing them from the airstream"
+    },
+    {
+     "term": "ink jet printer",
+     "definition": "small ink droplets sprayed with an electric charge are controlled by electrostatic plates to create images on paper"
+    },
+    {
+     "term": "photoconductor",
+     "definition": "substance that is an insulator until it is exposed to light, when it becomes a conductor"
+    },
+    {
+     "term": "Van de Graaff generator",
+     "definition": "machine that produces a large amount of excess charge, used for experiments with high voltage"
+    },
+    {
+     "term": "xerography",
+     "definition": "dry copying process based on electrostatics"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Capacitance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "capacitance",
+     "definition": "amount of charge stored per unit volt"
+    },
+    {
+     "term": "capacitor",
+     "definition": "device that stores electrical charge and electrical energy"
+    },
+    {
+     "term": "dielectric",
+     "definition": "insulating material used to fill the space between two plates"
+    },
+    {
+     "term": "parallel-plate capacitor",
+     "definition": "system of two identical parallel conducting plates separated by a distance"
+    },
+    {
+     "term": "parallel combination",
+     "definition": "components in a circuit arranged with one side of each component connected to one side of the circuit and the other sides of the components connected to the other side of the circuit"
+    },
+    {
+     "term": "series combination",
+     "definition": "components in a circuit arranged in a row one after the other in a circuit"
+    },
+    {
+     "term": "energy density",
+     "definition": "energy stored in a capacitor divided by the volume between the plates"
+    },
+    {
+     "term": "dielectric constant",
+     "definition": "factor by which capacitance increases when a dielectric is inserted between the plates of a capacitor"
+    },
+    {
+     "term": "dielectric breakdown",
+     "definition": "phenomenon that occurs when an insulator becomes a conductor in a strong electrical field"
+    },
+    {
+     "term": "dielectric strength",
+     "definition": "critical electrical field strength above which molecules in insulator begin to break down and the insulator starts to conduct"
+    },
+    {
+     "term": "induced electric-dipole moment",
+     "definition": "dipole moment that a nonpolar molecule may acquire when it is placed in an electrical field"
+    },
+    {
+     "term": "induced electrical field",
+     "definition": "electrical field in the dielectric due to the presence of induced charges"
+    },
+    {
+     "term": "induced surface charges",
+     "definition": "charges that occur on a dielectric surface due to its polarization"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Current and Resistance",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "circuit",
+     "definition": "complete path that an electrical current travels along"
+    },
+    {
+     "term": "conventional current",
+     "definition": "current that flows through a circuit from the positive terminal of a battery through the circuit to the negative terminal of the battery"
+    },
+    {
+     "term": "schematic",
+     "definition": "graphical representation of a circuit using standardized symbols for components and solid lines for the wire connecting the components"
+    },
+    {
+     "term": "current density",
+     "definition": "flow of charge through a cross-sectional area divided by the area"
+    },
+    {
+     "term": "drift velocity",
+     "definition": "velocity of a charge as it moves nearly randomly through a conductor, experiencing multiple collisions, averaged over a length of a conductor, whose magnitude is the length of conductor traveled divided by the time it takes for the charges to travel the length"
+    },
+    {
+     "term": "electrical conductivity",
+     "definition": "measure of a material’s ability to conduct or transmit electricity"
+    },
+    {
+     "term": "diode",
+     "definition": "nonohmic circuit device that allows current flow in only one direction"
+    },
+    {
+     "term": "ohmic",
+     "definition": "type of a material for which Ohm’s law is valid, that is, the voltage drop across the device is equal to the current times the resistance"
+    },
+    {
+     "term": "nonohmic",
+     "definition": "type of a material for which Ohm’s law is not valid"
+    },
+    {
+     "term": "electrical power",
+     "definition": "time rate of change of energy in an electric circuit"
+    },
+    {
+     "term": "critical temperature",
+     "definition": "temperature at which a material reaches superconductivity"
+    },
+    {
+     "term": "Josephson junction",
+     "definition": "junction of two pieces of superconducting material separated by a thin layer of insulating material, which can carry a supercurrent"
+    },
+    {
+     "term": "Meissner effect",
+     "definition": "phenomenon that occurs in a superconducting material where all magnetic fields are expelled"
+    },
+    {
+     "term": "SQUID",
+     "definition": "(Superconducting Quantum Interference Device) device that is a very sensitive magnetometer, used to measure extremely subtle magnetic fields"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Direct-Current Circuits",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "electromotive force (emf)",
+     "definition": "energy produced per unit charge, drawn from a source that produces an electrical current"
+    },
+    {
+     "term": "internal resistance",
+     "definition": "amount of resistance to the flow of current within the voltage source"
+    },
+    {
+     "term": "potential difference",
+     "definition": "difference in electric potential between two points in an electric circuit, measured in volts"
+    },
+    {
+     "term": "potential drop",
+     "definition": "loss of electric potential energy as a current travels across a resistor, wire, or other component"
+    },
+    {
+     "term": "terminal voltage",
+     "definition": "potential difference measured across the terminals of a source when there is no load attached"
+    },
+    {
+     "term": "equivalent resistance",
+     "definition": "resistance of a combination of resistors; it can be thought of as the resistance of a single resistor that can replace a combination of resistors in a series and/or parallel circuit"
+    },
+    {
+     "term": "junction rule",
+     "definition": "sum of all currents entering a junction must equal the sum of all currents leaving the junction"
+    },
+    {
+     "term": "Kirchhoff’s rules",
+     "definition": "set of two rules governing current and changes in potential in an electric circuit"
+    },
+    {
+     "term": "loop rule",
+     "definition": "algebraic sum of changes in potential around any closed circuit path (loop) must be zero"
+    },
+    {
+     "term": "ammeter",
+     "definition": "instrument that measures current"
+    },
+    {
+     "term": "voltmeter",
+     "definition": "instrument that measures voltage"
+    },
+    {
+     "term": "RC circuit",
+     "definition": "circuit that contains both a resistor and a capacitor"
+    },
+    {
+     "term": "shock hazard",
+     "definition": "hazard in which an electric current passes through a person"
+    },
+    {
+     "term": "thermal hazard",
+     "definition": "hazard in which an excessive electric current causes undesired thermal effects"
+    },
+    {
+     "term": "three-wire system",
+     "definition": "wiring system used at present for safety reasons, with live, neutral, and ground wires"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Magnetic Forces and Fields",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "north magnetic pole",
+     "definition": "currently where a compass points to north, near the geographic North Pole; this is the effective south pole of a bar magnet but has flipped between the effective north and south poles of a bar magnet multiple times over the age of Earth"
+    },
+    {
+     "term": "south magnetic pole",
+     "definition": "currently where a compass points to the south, near the geographic South Pole; this is the effective north pole of a bar magnet but has flipped just like the north magnetic pole"
+    },
+    {
+     "term": "magnetic field lines",
+     "definition": "continuous curves that show the direction of a magnetic field; these lines point in the same direction as a compass points, toward the magnetic south pole of a bar magnet"
+    },
+    {
+     "term": "magnetic force",
+     "definition": "force applied to a charged particle moving through a magnetic field"
+    },
+    {
+     "term": "right-hand rule-1",
+     "definition": "using your right hand to determine the direction of either the magnetic force, velocity of a charged particle, or magnetic field"
+    },
+    {
+     "term": "tesla",
+     "definition": "SI unit for magnetic field: 1 T = 1 N/A-m"
+    },
+    {
+     "term": "cosmic rays",
+     "definition": "comprised of particles that originate mainly from outside the solar system and reach Earth"
+    },
+    {
+     "term": "helical motion",
+     "definition": "superposition of circular motion with a straight-line motion that is followed by a charged particle moving in a region of magnetic field at an angle to the field"
+    },
+    {
+     "term": "magnetic dipole",
+     "definition": "closed-current loop"
+    },
+    {
+     "term": "motor (dc)",
+     "definition": "loop of wire in a magnetic field; when current is passed through the loops, the magnetic field exerts torque on the loops, which rotates a shaft; electrical energy is converted into mechanical work in the process"
+    },
+    {
+     "term": "Hall effect",
+     "definition": "creation of voltage across a current-carrying conductor by a magnetic field"
+    },
+    {
+     "term": "velocity selector",
+     "definition": "apparatus where the crossed electric and magnetic fields produce equal and opposite forces on a charged particle moving with a specific velocity; this particle moves through the velocity selector not affected by either field while particles moving with different velocities are deflected by the apparatus"
+    },
+    {
+     "term": "cyclotron",
+     "definition": "device used to accelerate charged particles to large kinetic energies"
+    },
+    {
+     "term": "dees",
+     "definition": "large metal containers used in cyclotrons that serve contain a stream of charged particles as their speed is increased"
+    },
+    {
+     "term": "mass spectrometer",
+     "definition": "device that separates ions according to their charge-to-mass ratios"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Sources of Magnetic Fields",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "Biot-Savart law",
+     "definition": "an equation giving the magnetic field at a point produced by a current-carrying wire"
+    },
+    {
+     "term": "Ampère’s law",
+     "definition": "physical law that states that the line integral of the magnetic field around an electric current is proportional to the current"
+    },
+    {
+     "term": "solenoid",
+     "definition": "thin wire wound into a coil that produces a magnetic field when an electric current is passed through it"
+    },
+    {
+     "term": "toroid",
+     "definition": "donut-shaped coil closely wound around that is one continuous wire"
+    },
+    {
+     "term": "diamagnetic materials",
+     "definition": "their magnetic dipoles align oppositely to an applied magnetic field; when the field is removed, the material is unmagnetized"
+    },
+    {
+     "term": "ferromagnetic materials",
+     "definition": "contain groups of dipoles, called domains, that align with the applied magnetic field; when this field is removed, the material is still magnetized"
+    },
+    {
+     "term": "hysteresis",
+     "definition": "property of ferromagnets that is seen when a material’s magnetic field is examined versus the applied magnetic field; a loop is created resulting from sweeping the applied field forward and reverse"
+    },
+    {
+     "term": "magnetic susceptibility",
+     "definition": "ratio of the magnetic field in the material over the applied field at that time; positive susceptibilities are either paramagnetic or ferromagnetic (aligned with the field) and negative susceptibilities are diamagnetic (aligned oppositely with the field)"
+    },
+    {
+     "term": "magnetic domains",
+     "definition": "groups of magnetic dipoles that are all aligned in the same direction and are coupled together quantum mechanically"
+    },
+    {
+     "term": "paramagnetic materials",
+     "definition": "their magnetic dipoles align partially in the same direction as the applied magnetic field; when this field is removed, the material is unmagnetized"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Electromagnetic Induction",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Faraday’s law",
+     "definition": "induced emf is created in a closed loop due to a change in magnetic flux through the loop"
+    },
+    {
+     "term": "induced emf",
+     "definition": "short-lived voltage generated by a conductor or coil moving in a magnetic field"
+    },
+    {
+     "term": "magnetic flux",
+     "definition": "measurement of the amount of magnetic field lines through a given area"
+    },
+    {
+     "term": "Lenz’s law",
+     "definition": "direction of an induced emf opposes the change in magnetic flux that produced it; this is the negative sign in Faraday’s law"
+    },
+    {
+     "term": "motionally induced emf",
+     "definition": "voltage produced by the movement of a conducting wire in a magnetic field"
+    },
+    {
+     "term": "induced electric field",
+     "definition": "created based on the changing magnetic flux with time"
+    },
+    {
+     "term": "magnetic damping",
+     "definition": "drag produced by eddy currents"
+    },
+    {
+     "term": "eddy current",
+     "definition": "current loop in a conductor caused by motional emf"
+    },
+    {
+     "term": "back emf",
+     "definition": "emf generated by a running motor, because it consists of a coil turning in a magnetic field; it opposes the voltage powering the motor"
+    },
+    {
+     "term": "peak emf",
+     "definition": "maximum emf produced by a generator"
+    },
+    {
+     "term": "electric generator",
+     "definition": "device for converting mechanical work into electric energy; it induces an emf by rotating a coil in a magnetic field"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Inductance",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "inductance",
+     "definition": "property of a device that tells how effectively it induces an emf in another device"
+    },
+    {
+     "term": "mutual inductance",
+     "definition": "geometric quantity that expresses how effective two devices are at inducing emfs in one another"
+    },
+    {
+     "term": "inductor",
+     "definition": "part of an electrical circuit to provide self-inductance, which is symbolized by a coil of wire"
+    },
+    {
+     "term": "self-inductance",
+     "definition": "effect of the device inducing emf in itself"
+    },
+    {
+     "term": "magnetic energy density",
+     "definition": "energy stored per volume in a magnetic field"
+    },
+    {
+     "term": "LC circuit",
+     "definition": "circuit composed of an ac source, inductor, and capacitor"
+    },
+    {
+     "term": "RLC circuit",
+     "definition": "circuit with an ac source, resistor, inductor, and capacitor all in series."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Alternating-Current Circuits",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ac current",
+     "definition": "current that fluctuates sinusoidally with time at a fixed frequency"
+    },
+    {
+     "term": "ac voltage",
+     "definition": "voltage that fluctuates sinusoidally with time at a fixed frequency"
+    },
+    {
+     "term": "alternating current (ac)",
+     "definition": "flow of electric charge that periodically reverses direction"
+    },
+    {
+     "term": "direct current (dc)",
+     "definition": "flow of electric charge in only one direction"
+    },
+    {
+     "term": "capacitive reactance",
+     "definition": "opposition of a capacitor to a change in current"
+    },
+    {
+     "term": "inductive reactance",
+     "definition": "opposition of an inductor to a change in current"
+    },
+    {
+     "term": "rms current",
+     "definition": "root mean square of the current"
+    },
+    {
+     "term": "rms voltage",
+     "definition": "root mean square of the voltage"
+    },
+    {
+     "term": "impedance",
+     "definition": "ac analog to resistance in a dc circuit, which measures the combined effect of resistance, capacitive reactance, and inductive reactance"
+    },
+    {
+     "term": "phase angle",
+     "definition": "amount by which the voltage and current are out of phase with each other in a circuit"
+    },
+    {
+     "term": "average power",
+     "definition": "time average of the instantaneous power over one cycle"
+    },
+    {
+     "term": "power factor",
+     "definition": "amount by which the power delivered in the circuit is less than the theoretical maximum of the circuit due to voltage and current being out of phase"
+    },
+    {
+     "term": "bandwidth",
+     "definition": "range of angular frequencies over which the average power is greater than one-half the maximum value of the average power"
+    },
+    {
+     "term": "quality factor",
+     "definition": "dimensionless quantity that describes the sharpness of the peak of the bandwidth; a high quality factor is a sharp or narrow resonance peak"
+    },
+    {
+     "term": "resonant frequency",
+     "definition": "frequency at which the amplitude of the current is a maximum and the circuit would oscillate if not driven by a voltage source"
+    },
+    {
+     "term": "step-down transformer",
+     "definition": "transformer that decreases voltage and increases current"
+    },
+    {
+     "term": "step-up transformer",
+     "definition": "transformer that increases voltage and decreases current"
+    },
+    {
+     "term": "transformer",
+     "definition": "device that transforms voltages from one value to another using induction"
+    },
+    {
+     "term": "transformer equation",
+     "definition": "equation showing that the ratio of the secondary to primary voltages in a transformer equals the ratio of the number of turns in their windings"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Electromagnetic Waves",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "displacement current",
+     "definition": "extra term in Maxwell’s equations that is analogous to a real current but accounts for a changing electric field producing a magnetic field, even when the real current is present"
+    },
+    {
+     "term": "Maxwell’s equations",
+     "definition": "set of four equations that comprise a complete, overarching theory of electromagnetism"
+    },
+    {
+     "term": "Poynting vector",
+     "definition": "vector equal to the cross product of the electric-and magnetic fields, that describes the flow of electromagnetic energy through a surface"
+    },
+    {
+     "term": "radiation pressure",
+     "definition": "force divided by area applied by an electromagnetic wave on a surface"
+    },
+    {
+     "term": "microwaves",
+     "definition": "electromagnetic waves with wavelengths in the range from 1 mm to 1 m; they can be produced by currents in macroscopic circuits and devices"
+    },
+    {
+     "term": "radar",
+     "definition": "common application of microwaves; radar can determine the distance to objects as diverse as clouds and aircraft, as well as determine the speed of a car or the intensity of a rainstorm"
+    },
+    {
+     "term": "radio waves",
+     "definition": "electromagnetic waves with wavelengths in the range from 1 mm to 100 km; they are produced by currents in wires and circuits and by astronomical phenomena"
+    },
+    {
+     "term": "thermal agitation",
+     "definition": "thermal motion of atoms and molecules in any object at a temperature above absolute zero, which causes them to emit and absorb radiation"
+    },
+    {
+     "term": "ultraviolet radiation",
+     "definition": "electromagnetic radiation in the range extending upward in frequency from violet light and overlapping with the lowest X-ray frequencies, with wavelengths from 400 nm down to about 10 nm"
+    },
+    {
+     "term": "visible light",
+     "definition": "narrow segment of the electromagnetic spectrum to which the normal human eye responds, from about 400 to 750 nm"
+    }
+   ]
+  }
+ ]
+}

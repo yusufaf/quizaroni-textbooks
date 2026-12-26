@@ -1,0 +1,1403 @@
+{
+ "slug": "principles-managerial-accounting",
+ "title": "Principles of Accounting, Volume 2: Managerial Accounting",
+ "authors": [
+  "Mitchell Franklin",
+  "Patty Graybeal",
+  "Dixon Cooper",
+  "LuAnn Bean",
+  "Ian Burt",
+  "Shana Carr",
+  "David T. Collins",
+  "Shawna Coram",
+  "Kenneth Creech",
+  "Alan Czyzewski",
+  "Michael Gauci",
+  "Cindy Greenman",
+  "Michael Haselkorn",
+  "Christine Irujo",
+  "Cynthia Johnson",
+  "Cynthia Khanlarian",
+  "Terri Lukshaitis",
+  "Debra Luna",
+  "Bill Nantz",
+  "Tatyana Pashnyak",
+  "Brian Pusateri",
+  "Ellen Rackas",
+  "Marianne Rexer",
+  "Roslyn Roberts",
+  "Rebecca Rosner",
+  "Jeffrey J. Sabolish",
+  "Jason E. Swartzlander",
+  "Diane Tanner",
+  "Mark M. Ulrich",
+  "Janis Weber",
+  "Linda Williams",
+  "Darryl Woolley"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
+ "attribution": "Principles of Accounting, Volume 2: Managerial Accounting by Mitchell Franklin, Patty Graybeal, Dixon Cooper, LuAnn Bean, Ian Burt, Shana Carr, David T. Collins, Shawna Coram, Kenneth Creech, Alan Czyzewski, Michael Gauci, Cindy Greenman, Michael Haselkorn, Christine Irujo, Cynthia Johnson, Cynthia Khanlarian, Terri Lukshaitis, Debra Luna, Bill Nantz, Tatyana Pashnyak, Brian Pusateri, Ellen Rackas, Marianne Rexer, Roslyn Roberts, Rebecca Rosner, Jeffrey J. Sabolish, Jason E. Swartzlander, Diane Tanner, Mark M. Ulrich, Janis Weber, Linda Williams, Darryl Woolley, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Accounting as a Tool for Managers",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "controlling",
+     "definition": "monitoring of the planning objectives that were put into place"
+    },
+    {
+     "term": "evaluating",
+     "definition": "comparing actual results against the planned results"
+    },
+    {
+     "term": "goal",
+     "definition": "what a company expects to accomplish over time"
+    },
+    {
+     "term": "managerial accounting",
+     "definition": "process that allows decision makers to set and evaluate business goals by determining what information they need to make a particular decision and how to analyze and communicate this information"
+    },
+    {
+     "term": "mission statement",
+     "definition": "short statement of a company’s purpose and focus"
+    },
+    {
+     "term": "objective",
+     "definition": "target that needs to be met in order to meet company goals"
+    },
+    {
+     "term": "planning",
+     "definition": "process of setting goals and objectives"
+    },
+    {
+     "term": "strategic planning",
+     "definition": "setting priorities and determining how to allocate corporate resources to help an organization accomplish short-term and long-term goals"
+    },
+    {
+     "term": "external user",
+     "definition": "someone who relies on the financial statements and annual reports to access information about a company in order to make more informed decisions (e.g., creditor, tax authority and regulator, investor, customer, competitor, and others)"
+    },
+    {
+     "term": "Financial Accounting Standards Board (FASB)",
+     "definition": "independent, nonprofit organization that sets financial accounting and reporting standards for both public and private sector businesses in the United States that use Generally Accepted Accounting Principles (GAAP)"
+    },
+    {
+     "term": "generally accepted accounting principles (GAAP)",
+     "definition": "common set of rules, standards, and procedures that publicly traded companies must follow when composing their financial statements"
+    },
+    {
+     "term": "internal user",
+     "definition": "someone inside the company or organization who is responsible for managing the company’s business interests and executing decisions (e.g., all levels of management, owner, and other employees)"
+    },
+    {
+     "term": "monetary accounting information",
+     "definition": "relating to money or currency"
+    },
+    {
+     "term": "nonmonetary accounting information",
+     "definition": "not relating to money or currency, such as the quantity of materials, number of employees, number of hours worked, and so forth"
+    },
+    {
+     "term": "board of directors",
+     "definition": "group of individuals elected by the shareholders of a company with the role of placing management, supervising management, and making key decisions on major issues of the company"
+    },
+    {
+     "term": "budget analyst",
+     "definition": "someone who arranges and manages the master budget and compares master budget projections to actual results"
+    },
+    {
+     "term": "cash-management accountant",
+     "definition": "someone with responsibilities that include transferring monies between accounts, monitoring deposits and payments, reconciling cash balances, creating and tracking cash forecasts, and performing all other cash-related financial processes"
+    },
+    {
+     "term": "Chartered Financial Analyst (CFA)",
+     "definition": "certification for a career in the finance and investment domains; requirements include a bachelor’s degree or four years’ experience and passing all three sections of the exam"
+    },
+    {
+     "term": "Certified Fraud Examiner (CFE)",
+     "definition": "signifies proven proficiency in fraud prevention, detection, and deterrence; requirements include bachelor’s degree, two years of work-related experience, moral character references, and passing of four separate exams"
+    },
+    {
+     "term": "Certified Government Auditing Professional (CGAP)",
+     "definition": "designation exclusively for auditors employed throughout the public sector (federal, state, local); requirements are the same as for the CIA, but with a different exam"
+    },
+    {
+     "term": "Certified Internal Auditor (CIA)",
+     "definition": "credential offered by the Institute of Internal Auditors (IIA) and one of the only certifications accepted worldwide; requirements include a bachelor’s degree, two years of work experience in a related field, and passing the three sections of the examination"
+    },
+    {
+     "term": "Certified Management Accountant (CMA)",
+     "definition": "certification for a specialist in corporate accounting management, including financial analytics, budgeting, and strategic assessment; requires a bachelor’s degree, two years of work experience, and successfully passing both parts of the exam"
+    },
+    {
+     "term": "Certified Public Accountant (CPA)",
+     "definition": "top tier in accounting certifications; in the United States, each state has different educational and experience requirements, and certification requires passing the four-part CPA administered by the American Institute of Certified Public Accountants (AICPA)"
+    },
+    {
+     "term": "chief executive officer (CEO)",
+     "definition": "executive within a company with the highest ranking title who has the overall responsibility for the management of a company; reports to the board of directors"
+    },
+    {
+     "term": "chief financial officer (CFO)",
+     "definition": "corporation officer who reports to the CEO and oversees all of the accounting and finance concerns of a company"
+    },
+    {
+     "term": "collaboration",
+     "definition": "working in cross-functional teams and earning the trust and respect of colleagues in order to complete a task"
+    },
+    {
+     "term": "commercial awareness",
+     "definition": "knowing how a business is run and how it is influenced by the external environment, and knowing and understanding the overall industry within which the business is operating"
+    },
+    {
+     "term": "controller",
+     "definition": "financial officer of a corporation reporting to the CFO who is responsible for an organization’s accounting records, financial statements, tax returns, and internal reporting"
+    },
+    {
+     "term": "cost accountant",
+     "definition": "employee who amasses large sums of data, checking for accuracy and then formulating the cost of raw materials, work in process, finished goods, labor, overhead, and other associated manufacturing costs"
+    },
+    {
+     "term": "effective communication",
+     "definition": "conveying information in both written and oral forms in a way that the intended audience can understand"
+    },
+    {
+     "term": "Enrolled Agent (EA)",
+     "definition": "credential focusing on a career in taxation; created by the IRS to signify significant knowledge of the US tax code and the ability to apply the concepts of that code"
+    },
+    {
+     "term": "financial analyst",
+     "definition": "someone who assists in preparing budgets and tracking actual costs, and performs other tasks that support other management personnel in organizing forecasts and projections"
+    },
+    {
+     "term": "government agency",
+     "definition": "found at all levels of government: federal, state, county, city, and so on; includes military, law enforcement, airports, and school systems"
+    },
+    {
+     "term": "internal auditor",
+     "definition": "employee of an organization whose job is to provide an independent and objective evaluation of the company's accounting and operational activities"
+    },
+    {
+     "term": "nonprofit (not-for-profit) organization",
+     "definition": "tax-exempt organization that serves its community in a variety of areas"
+    },
+    {
+     "term": "treasurer",
+     "definition": "financial officer of a corporation reporting to the CFO who is in control of the finance side of the business (cash position, corporation funds)"
+    },
+    {
+     "term": "bribery",
+     "definition": "when an organization or representative of an organization gives money or other financial benefits to another individual, business, or official in order to gain favor or to manipulate a business decision"
+    },
+    {
+     "term": "Foreign Corrupt Practices Act (FCPA)",
+     "definition": "law that specifically prohibits payments to foreign government officials to aid in attaining or retaining business and requires a company to have good internal controls so a slush fund to pay bribes cannot be created and maintained"
+    },
+    {
+     "term": "Institute of Management Accountants (IMA)",
+     "definition": "professional organization for management accountants that provides research, education, a means of knowledge sharing, and practice development to its members"
+    },
+    {
+     "term": "Sarbanes-Oxley Act (SOX)",
+     "definition": "federal law that regulates business practices; intended to protect investors by enhancing the accuracy and reliability of corporate financial statements and disclosures through governance guidelines including sanctions for criminal conduct"
+    },
+    {
+     "term": "whistleblower",
+     "definition": "someone who provides evidence of fraud"
+    },
+    {
+     "term": "automation",
+     "definition": "method of using systems such as computers or robots to operate different processes, and machinery to improve efficiencies and lower direct labor costs"
+    },
+    {
+     "term": "balanced scorecard",
+     "definition": "tool used to evaluate performance using qualitative and nonqualitative measures"
+    },
+    {
+     "term": "continuous improvement",
+     "definition": "ongoing effort to improve processes, products, services, and practices"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "actions that firms take to assume responsibility for their impact on the environment and social well-being"
+    },
+    {
+     "term": "enterprise resource planning (ERP)",
+     "definition": "system that helps a company streamline its operations and helps management respond quickly to change"
+    },
+    {
+     "term": "globalization",
+     "definition": "development of business through international influence, or extending social and cultural aspects around the world"
+    },
+    {
+     "term": "intangible good",
+     "definition": "good with financial value but no physical presence; examples include copyrights, patents, goodwill, and trademarks"
+    },
+    {
+     "term": "just-in-time (JIT) manufacturing",
+     "definition": "inventory system that companies use to increase efficiency and decrease waste by receiving goods only as they are needed within the production process, thereby reducing warehousing costs"
+    },
+    {
+     "term": "kaizen",
+     "definition": "another process that is often linked to Six Sigma and is designed for continuous improvement by eliminating waste and increasing efficiencies; a Japanese word meaning change for the better"
+    },
+    {
+     "term": "lean business model",
+     "definition": "one in which a company strives to eliminate waste in its products, services, and processes, while still fulfilling the company’s mission"
+    },
+    {
+     "term": "Lean Six Sigma (LSS)",
+     "definition": "quality control program that depends on a combined effort of many team members to enhance performance by analytically removing waste and diminishing variations between products"
+    },
+    {
+     "term": "outsourcing",
+     "definition": "act of using another company to provide goods or services that your company requires"
+    },
+    {
+     "term": "radio-frequency identification (RFID)",
+     "definition": "technology that uses electromagnetic fields to routinely identify and trace inventory tags that have been attached to objects"
+    },
+    {
+     "term": "sustainability",
+     "definition": "meeting the needs of the present generation without compromising the ability of future generations to meet their own needs by being aware of current economic, social, and environmental impacts"
+    },
+    {
+     "term": "tangible good",
+     "definition": "physical good that customers can handle and see"
+    },
+    {
+     "term": "theory of constraints (TOC)",
+     "definition": "process of recognizing and removing bottlenecks within the value chain that may be limiting an organization’s profitability"
+    },
+    {
+     "term": "total quality management (TQM)",
+     "definition": "process in which management and employees look to reveal waste and errors, streamline the supply chain, improve customer relations, and confirm that employees are informed and properly trained"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Building Blocks of Managerial Accounting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "direct materials",
+     "definition": "materials used in the manufacturing process that can be traced directly to the product"
+    },
+    {
+     "term": "direct labor",
+     "definition": "labor directly related to the manufacturing of the product or the production of a service"
+    },
+    {
+     "term": "intangible good",
+     "definition": "good with financial value but no physical presence; examples include copyrights, patents, goodwill, and trademarks"
+    },
+    {
+     "term": "manufacturing organization",
+     "definition": "business that uses parts, components, or raw materials to produce finished goods"
+    },
+    {
+     "term": "manufacturing overhead",
+     "definition": "costs incurred in the production process that are not economically feasible to measure as direct material or direct labor costs; examples include indirect material, indirect labor, utilities, and depreciation"
+    },
+    {
+     "term": "merchandising firm",
+     "definition": "business that purchases finished products and resells them to consumers"
+    },
+    {
+     "term": "service organization",
+     "definition": "business that earns revenue primarily by providing an intangible product"
+    },
+    {
+     "term": "tangible good",
+     "definition": "physical good that customers can handle and see"
+    },
+    {
+     "term": "average fixed cost (AFC)",
+     "definition": "total fixed costs divided by the total number of units produced, which results in a per-unit cost"
+    },
+    {
+     "term": "average variable cost (AVC)",
+     "definition": "total variable costs divided by the total number of units produced, which results in a per-unit cost"
+    },
+    {
+     "term": "conversion costs",
+     "definition": "total of labor and overhead for a product; the costs that “convert” the direct material into the finished product"
+    },
+    {
+     "term": "cost driver",
+     "definition": "activity that is the reason for the increase or decrease of another cost; examples include labor hours incurred, labor costs paid, amounts of materials used in production, units produced, or any other activity that has a cause-and-effect relationship with incurred costs"
+    },
+    {
+     "term": "fixed cost",
+     "definition": "unavoidable operating expense that does not change in total, regardless of the level of activity"
+    },
+    {
+     "term": "indirect labor",
+     "definition": "labor not directly involved in the active conversion of materials into finished products or the provision of services"
+    },
+    {
+     "term": "indirect materials",
+     "definition": "materials used in production but not efficiently traceable to a specific unit of production"
+    },
+    {
+     "term": "mixed costs",
+     "definition": "expenses that have a fixed component and a variable component"
+    },
+    {
+     "term": "period costs",
+     "definition": "typically related to a particular time period instead of attached to the production of an asset; treated as an expense in the period incurred (examples include many sales and administrative expenses)"
+    },
+    {
+     "term": "prime costs",
+     "definition": "direct material expenses and direct labor costs"
+    },
+    {
+     "term": "product costs",
+     "definition": "all expenses required to manufacture the product: direct materials, direct labor, and manufacturing overhead"
+    },
+    {
+     "term": "relevant range",
+     "definition": "quantitative range of units that can be produced based on the company’s current productive assets; for example, if a company has sufficient fixed assets to produce up to 10,000 units of product, the relevant range would be between 0 and 10,000 units"
+    },
+    {
+     "term": "stepped cost",
+     "definition": "one that changes with the level of activity but will remain constant within a relevant range"
+    },
+    {
+     "term": "total cost",
+     "definition": "sum of all fixed and all variable costs"
+    },
+    {
+     "term": "total fixed costs",
+     "definition": "sum of all fixed costs"
+    },
+    {
+     "term": "total variable costs",
+     "definition": "sum of all variable costs"
+    },
+    {
+     "term": "variable cost",
+     "definition": "one that varies in direct proportion to the level of activity within the business"
+    },
+    {
+     "term": "high-low method",
+     "definition": "technique for separating the fixed and variable cost components of mixed costs"
+    },
+    {
+     "term": "scatter graph",
+     "definition": "plot of pairs of numerical data that represents actual costs incurred for various levels of activity, with one variable on each axis, used to determine whether there is a relationship between them"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Cost-Volume-Profit Analysis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contribution margin ratio",
+     "definition": "percentage of a unit’s selling price that exceeds total unit variable costs"
+    },
+    {
+     "term": "contribution margin",
+     "definition": "amount by which a product’s selling price exceeds its total variable cost per unit"
+    },
+    {
+     "term": "relevant range",
+     "definition": "quantitative range of units that can be produced based on the company’s current productive assets; for example, if a company has sufficient fixed assets to produce up to 10,000 units of product, the relevant range would be between 0 and 10,000 units"
+    },
+    {
+     "term": "total contribution margin",
+     "definition": "amount by which total sales exceed total variable costs"
+    },
+    {
+     "term": "break-even point",
+     "definition": "dollar amount (total sales dollars) or production level (total units produced) at which the company has recovered all variable and fixed costs; it can also be expressed as that point where Total Cost (TC) = Total Revenue (TR)"
+    },
+    {
+     "term": "sensitivity analysis",
+     "definition": "what will happen if sales price, units sold, variable cost per unit, or fixed costs change"
+    },
+    {
+     "term": "target pricing",
+     "definition": "process in which a company uses market analysis and production information to determine the maximum price customers are willing to pay for a good or service in addition to the markup percentage"
+    },
+    {
+     "term": "composite unit",
+     "definition": "selection of discrete products associated together in relation or proportion to their sales mix"
+    },
+    {
+     "term": "multi-product environment",
+     "definition": "business environment in which a company sells different products, manufactures different products, or offers different types of services"
+    },
+    {
+     "term": "sales mix",
+     "definition": "relative proportions of the products that a company sells"
+    },
+    {
+     "term": "margin of safety",
+     "definition": "difference between current sales and break-even sales"
+    },
+    {
+     "term": "multiplier effect",
+     "definition": "when the change in an input by a certain percentage has a greater effect (a higher percentage effect) on the output"
+    },
+    {
+     "term": "operating leverage",
+     "definition": "measurement of how sensitive net operating income is to a percentage change in sales dollars"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Job Order Costing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conversion costs",
+     "definition": "total of labor and overhead for a product; the costs that “convert” the direct material into the finished product"
+    },
+    {
+     "term": "expense recognition principle",
+     "definition": "(also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated"
+    },
+    {
+     "term": "job cost sheet",
+     "definition": "document created for each job that includes all material, labor, and overhead costs for that job"
+    },
+    {
+     "term": "job order costing",
+     "definition": "information system that traces the individual costs directly to the final product and not to production departments"
+    },
+    {
+     "term": "manufacturing costs",
+     "definition": "total of all costs expended in the manufacturing process; generally consists of direct material, direct labor, and manufacturing overhead"
+    },
+    {
+     "term": "period costs",
+     "definition": "typically related to a particular time period instead of attached to the production of an asset; treated as an expense in the period incurred (examples include many sales and administrative expenses)"
+    },
+    {
+     "term": "prime costs",
+     "definition": "direct material expenses and direct labor costs"
+    },
+    {
+     "term": "cost driver",
+     "definition": "activity that is the reason for the increase or decrease of another cost; examples include labor hours incurred, labor costs paid, amounts of materials used in production, units produced, machine hours, or any other activity that has a cause-and-effect relationship with incurred costs"
+    },
+    {
+     "term": "direct labor",
+     "definition": "labor directly related to the manufacturing of the product or the production of a service"
+    },
+    {
+     "term": "direct materials",
+     "definition": "materials used in the manufacturing process that can be traced directly to the product"
+    },
+    {
+     "term": "indirect labor",
+     "definition": "labor not directly involved in the active conversion of materials into finished products or the provision of services"
+    },
+    {
+     "term": "indirect materials",
+     "definition": "materials used in production but not efficiently traceable to a specific unit of production"
+    },
+    {
+     "term": "loss leader",
+     "definition": "product sold at a price that is often less than the cost of producing it in order to entice customers to buy accessories that are necessary for its use"
+    },
+    {
+     "term": "manufacturing overhead",
+     "definition": "costs incurred in the production process that are not economically feasible to measure as direct material or direct labor costs; examples include indirect material, indirect labor, utilities, and depreciation"
+    },
+    {
+     "term": "materials requisition form",
+     "definition": "form showing which specific raw materials and costs are transferred from raw materials inventory to work in process inventory"
+    },
+    {
+     "term": "time ticket",
+     "definition": "document used to record the particular job worked on by each employee"
+    },
+    {
+     "term": "cost of goods manufactured",
+     "definition": "manufacturing costs incurred less the ending work in process inventory"
+    },
+    {
+     "term": "cost of goods sold",
+     "definition": "expense account that houses all costs associated with getting a product ready for sale"
+    },
+    {
+     "term": "estimated activity base",
+     "definition": "total amount of the activity for the year"
+    },
+    {
+     "term": "overapplied overhead",
+     "definition": "situation when the overhead applied to the individual jobs is greater than the actual overhead; when overhead is overapplied, the manufacturing overhead has a credit balance"
+    },
+    {
+     "term": "underapplied overhead",
+     "definition": "situation when the overhead applied to the individual jobs is less than the actual overhead; when overhead is underapplied, the manufacturing overhead has a debit balance"
+    },
+    {
+     "term": "operating overhead",
+     "definition": "overhead account used for service industries"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Process Costing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conversion cost",
+     "definition": "total of labor and overhead for a product; the costs that “convert” the direct material into the finished product"
+    },
+    {
+     "term": "equivalent units",
+     "definition": "number of units that would have been produced if the units were produced sequentially and in their entirety in a particular time period"
+    },
+    {
+     "term": "expense recognition principle",
+     "definition": "(also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated"
+    },
+    {
+     "term": "manufacturing costs",
+     "definition": "(also, product costs) total of all costs expended in the manufacturing process; generally consists of direct material, direct labor, and manufacturing overhead"
+    },
+    {
+     "term": "period costs",
+     "definition": "typically related to a particular time period instead of attached to the production of an asset; treated as an expense in the period incurred (examples include many sales and administrative expenses)"
+    },
+    {
+     "term": "prime costs",
+     "definition": "direct material expenses and direct labor costs"
+    },
+    {
+     "term": "process costing",
+     "definition": "costing system used when a standardized process is used to manufacture identical products and the direct material, direct labor, and manufacturing overhead cannot be traced to a specific unit"
+    },
+    {
+     "term": "product costs",
+     "definition": "all expenses required to manufacture the product: direct materials, direct labor, and manufacturing overhead"
+    },
+    {
+     "term": "selling and administrative (S&A) expenses",
+     "definition": "period costs not directly assigned to the items produced or services provided; include costs of departments not directly associated with manufacturing but necessary to operate the business"
+    },
+    {
+     "term": "production cost report",
+     "definition": "shows the costs used in the preparation of a product, including the cost per unit for materials and conversion costs and the amount of work in process and finished goods inventory"
+    },
+    {
+     "term": "spoilage",
+     "definition": "any units that are not fit for sale due to breakage or other imperfections"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Activity-Based, Variable, and Absorption Costing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "activity base",
+     "definition": "activity that has been considered to be a primary driver of overhead costs and for which, traditionally, direct labor hours or machine hours were used"
+    },
+    {
+     "term": "direct labor",
+     "definition": "labor directly related to the manufacturing of the product or the production of a service"
+    },
+    {
+     "term": "direct materials",
+     "definition": "materials used in the manufacturing process that can be traced directly to the product"
+    },
+    {
+     "term": "indirect labor",
+     "definition": "labor not directly involved in the active conversion of materials into finished products or the provision of services"
+    },
+    {
+     "term": "indirect materials",
+     "definition": "materials used in production but not efficiently traceable to a specific unit of production"
+    },
+    {
+     "term": "manufacturing overhead costs",
+     "definition": "all manufacturing costs excluding direct material and direct labor"
+    },
+    {
+     "term": "traditional allocation",
+     "definition": "allocation of factory overhead to products based on the volume of production resources consumed"
+    },
+    {
+     "term": "cost driver",
+     "definition": "activity that is the reason for the increase or decrease of another cost; examples include labor hours incurred, labor costs paid, amounts of materials used in production, units produced, or any other activity that has a cause-and-effect relationship with incurred costs"
+    },
+    {
+     "term": "activity-based costing",
+     "definition": "process of assigning overhead to products based on the cost driver for each activity cost pool"
+    },
+    {
+     "term": "batch-level cost",
+     "definition": "one that is incurred when a group (or batch) of items is produced"
+    },
+    {
+     "term": "cost pool",
+     "definition": "accumulation of costs that are incurred during the production of the activities included in the activity cost pool"
+    },
+    {
+     "term": "factory-level cost",
+     "definition": "one that is incurred when production occurs, such as production supervisor salary"
+    },
+    {
+     "term": "product-level cost",
+     "definition": "one that occurs as support of the product, such as engineering"
+    },
+    {
+     "term": "unit-level cost",
+     "definition": "one that is incurred for each unit produced"
+    },
+    {
+     "term": "absorption costing",
+     "definition": "(also, full costing) system of accounting where all costs are treated as product costs regardless of whether they are variable or fixed"
+    },
+    {
+     "term": "common fixed costs",
+     "definition": "expenses that are shared among all divisions or production units and include such costs as the CEO salary and corporate headquarter costs"
+    },
+    {
+     "term": "expense recognition principle",
+     "definition": "(also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated"
+    },
+    {
+     "term": "variable costing",
+     "definition": "(also, direct costing or marginal costing) system of accounting where only variable costs are treated as product costs"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Budgeting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "budget",
+     "definition": "quantitative plan estimating when and how much cash or other resources will be received and how the cash or other resources will be used"
+    },
+    {
+     "term": "financial budget",
+     "definition": "category of budgeting that details estimates for cash inflows and outflows through planned operations and changes capital investments of assets, liabilities, and equities"
+    },
+    {
+     "term": "master budget",
+     "definition": "overall budget that includes the operating and financial budgets"
+    },
+    {
+     "term": "operating budget",
+     "definition": "category of budgeting that helps managers plan and manage production, order materials, schedule direct labor, and monitor overhead expenses"
+    },
+    {
+     "term": "rolling budget",
+     "definition": "budget that is continuously updated by adding an additional budget period at the end of the current budget period"
+    },
+    {
+     "term": "zero-based budgeting",
+     "definition": "budget that begins with zero dollars and then includes in the budget only revenue and expenses that can be supported or justified"
+    },
+    {
+     "term": "budgeted income statement",
+     "definition": "statement similar to a traditional income statement except it contains budgeted data"
+    },
+    {
+     "term": "direct labor budget",
+     "definition": "budget based on the production budget used to ensure the proper amount of staff is available for production and that there is money available to pay for the labor"
+    },
+    {
+     "term": "direct materials budget",
+     "definition": "budget combining the production budget with the direct material per unit to ensure the proper quantity of direct materials is available when needed for production"
+    },
+    {
+     "term": "manufacturing overhead budget",
+     "definition": "budget including the remainder of the production costs not covered by the direct materials and direct labor budgets"
+    },
+    {
+     "term": "production budget",
+     "definition": "budget showing the number of units that need to be produced for each period based on sales estimates and required inventory levels"
+    },
+    {
+     "term": "sales budget",
+     "definition": "budget showing the expected sales in units and the sales price for the budget period"
+    },
+    {
+     "term": "selling and administrative expense budget",
+     "definition": "budget showing the variable and fixed expenses estimated to be incurred in all areas other than production"
+    },
+    {
+     "term": "budgeted balance sheet",
+     "definition": "estimated assets, liabilities, and equities that the company would have at the end of the year if their performance were to meet its expectations"
+    },
+    {
+     "term": "capital asset budget",
+     "definition": "budget showing the organization’s plans to invest in long-term assets"
+    },
+    {
+     "term": "cash budget",
+     "definition": "combined budget of all cash inflows and outflows of the organization"
+    },
+    {
+     "term": "cash collections schedule",
+     "definition": "schedule showing when cash will be received from customers"
+    },
+    {
+     "term": "cash payments schedule",
+     "definition": "schedule showing when cash will be used to pay for direct material purchases"
+    },
+    {
+     "term": "flexible budget",
+     "definition": "budget based on different levels of activity"
+    },
+    {
+     "term": "static budget",
+     "definition": "budget prepared for a single level of activity for a given period"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Standard Costs and Variances",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "attainable standard",
+     "definition": "level that may be reached with reasonable effort"
+    },
+    {
+     "term": "favorable variance",
+     "definition": "difference involving spending less, or using less, than the standard amount"
+    },
+    {
+     "term": "ideal standard",
+     "definition": "level that could be achieved if everything ran perfectly"
+    },
+    {
+     "term": "standard",
+     "definition": "expectation for a component used in production"
+    },
+    {
+     "term": "standard cost",
+     "definition": "cost expectation for price paid and amount (quantities) used"
+    },
+    {
+     "term": "unfavorable variance",
+     "definition": "difference involving spending more or using more than the standard amount"
+    },
+    {
+     "term": "variance",
+     "definition": "difference between standard and actual performance"
+    },
+    {
+     "term": "direct materials price variance",
+     "definition": "difference between the actual price paid per unit for materials and what should have been paid per the standards"
+    },
+    {
+     "term": "direct materials quantity variance",
+     "definition": "difference between the actual quantity of materials used and the standard materials that were expected to be used to make the actual units produced"
+    },
+    {
+     "term": "direct materials variance",
+     "definition": "difference between the actual price or amount used and the standard amount"
+    },
+    {
+     "term": "total direct materials cost variance",
+     "definition": "difference between actual materials cost and standard materials cost"
+    },
+    {
+     "term": "direct labor rate variance",
+     "definition": "difference between the actual rate paid and the standard rate that should have been paid based on the actual hours worked"
+    },
+    {
+     "term": "direct labor time variance",
+     "definition": "difference between the actual hours worked and the standard hours that should have been worked for the actual units produced"
+    },
+    {
+     "term": "direct labor variance",
+     "definition": "measures how efficiently the company uses labor as well as how effective it is at pricing labor"
+    },
+    {
+     "term": "total direct labor variance",
+     "definition": "actual labor costs compared to standard labor costs"
+    },
+    {
+     "term": "fixed factory overhead variance",
+     "definition": "difference between the actual fixed overhead and applied fixed overhead"
+    },
+    {
+     "term": "flexible budget",
+     "definition": "measurement and prediction of estimated revenues and costs at varying levels of production"
+    },
+    {
+     "term": "total variable overhead cost variance",
+     "definition": "total cost variance found by combining variable overhead rate variance and variable overhead efficiency variance"
+    },
+    {
+     "term": "variable overhead efficiency variance",
+     "definition": "difference between the actual hours worked and the standard hours expected for the units produced"
+    },
+    {
+     "term": "variable overhead rate variance",
+     "definition": "difference between the actual variable manufacturing overhead and the variable overhead that was expected given the number of hours worked"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Responsibility Accounting and Decentralization",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "centralization",
+     "definition": "business structure in which one individual makes the important decisions and provides the primary strategic direction for the company"
+    },
+    {
+     "term": "decentralization",
+     "definition": "business structure in which the decision-making is made at various levels of the organization"
+    },
+    {
+     "term": "lower-level management",
+     "definition": "level of management that provides basic supervision and oversight for the operations of the organization"
+    },
+    {
+     "term": "management control system",
+     "definition": "structure within an organization that allows managers to establish, implement, and monitor progress toward the strategic goals of the organization"
+    },
+    {
+     "term": "mid-level management",
+     "definition": "level of management that receives direction from upper management and supervises and provides direction to lower-level management"
+    },
+    {
+     "term": "upper management",
+     "definition": "level of management that consists of the board of directors and chief executives charged with providing strategic guidance for the organization"
+    },
+    {
+     "term": "segment",
+     "definition": "portion of the business that management believes has sufficient similarities in product lines, geographic locations, or customers to warrant reporting that portion of the company as a distinct part of the entire company"
+    },
+    {
+     "term": "organizational chart",
+     "definition": "graphical representations illustrating the authority for decision-making and oversight throughout an organization"
+    },
+    {
+     "term": "cost center",
+     "definition": "organizational segment in which a manager is held responsible only for costs"
+    },
+    {
+     "term": "discretionary cost center",
+     "definition": "organizational segment in which a manager is held responsible only for controllable costs when there is not a well-defined relationship between the center’s costs and its services or products"
+    },
+    {
+     "term": "investment center",
+     "definition": "organizational segment in which a manager is accountable for profits (revenues minus expenses) and the invested capital used by the segment"
+    },
+    {
+     "term": "profit center",
+     "definition": "organizational segment in which a manager is responsible for and evaluated on both revenues and costs"
+    },
+    {
+     "term": "residual income (RI)",
+     "definition": "amount of income a given division (or project) is expected to earn in excess of a firm’s minimum return goal"
+    },
+    {
+     "term": "responsibility accounting",
+     "definition": "method of encouraging goal congruence by setting and communicating the financial performance measures by which managers will be evaluated"
+    },
+    {
+     "term": "responsibility centers",
+     "definition": "segments in which supervisors or managers have responsibility for the performance of the center and the authority to make decisions that affect the center"
+    },
+    {
+     "term": "return on investment (ROI)",
+     "definition": "measure of the percentage of income generated by profits that were invested in capital assets"
+    },
+    {
+     "term": "revenue center",
+     "definition": "part of an organization in which management is evaluated based on the ability to generate revenues; the manager's primary control is only revenues"
+    },
+    {
+     "term": "allocated costs",
+     "definition": "costs that are generated by non–revenue generating portions of the business, such as corporate headquarters, that are assigned based on some formula to the revenue generating portions of the business"
+    },
+    {
+     "term": "controllable costs",
+     "definition": "those that a company or manager can influence"
+    },
+    {
+     "term": "cost approach",
+     "definition": "transfer pricing structure in which the transfer price may be based on total variable cost, full cost, or a cost-plus scenario, calculated by adding a markup to either variable cost or full cost"
+    },
+    {
+     "term": "goal congruence",
+     "definition": "integration of multiple goals, either within an organization or across multiple components or entities; congruence is achieved by aligning goals to achieve an anticipated mission"
+    },
+    {
+     "term": "market price approach",
+     "definition": "transfer pricing structure in which the transfer price is based on the price the seller would use for an outside customer"
+    },
+    {
+     "term": "negotiated price approach",
+     "definition": "transfer pricing structure in which the transfer price is based on negotiations between the buying segment and the selling segment"
+    },
+    {
+     "term": "transfer pricing",
+     "definition": "pricing structure used when one segment of a business “sells” goods to another segment of the same business"
+    },
+    {
+     "term": "uncontrollable costs",
+     "definition": "those that an organization or manager has little or no ability to influence"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Short-Term Decision Making",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "avoidable cost",
+     "definition": "cost that can be eliminated (in whole or in part) by choosing one alternative over another"
+    },
+    {
+     "term": "differential analysis",
+     "definition": "type of analysis that considers only the differences between variables that are important to the analysis"
+    },
+    {
+     "term": "differential cost",
+     "definition": "difference between costs for alternatives"
+    },
+    {
+     "term": "differential revenue",
+     "definition": "difference between revenues for alternatives"
+    },
+    {
+     "term": "irrelevant cost",
+     "definition": "cost that has no effect on the decision being made because it is the same under either alternative"
+    },
+    {
+     "term": "irrelevant revenue",
+     "definition": "revenue that has no effect on the decision being made"
+    },
+    {
+     "term": "opportunity costs",
+     "definition": "costs associated with not choosing the other alternative"
+    },
+    {
+     "term": "qualitative factor",
+     "definition": "component of a decision-making process that cannot be measured numerically"
+    },
+    {
+     "term": "quantitative factor",
+     "definition": "component of a decision-making process that can be measured numerically"
+    },
+    {
+     "term": "relevant cost",
+     "definition": "cost that influences the decision being made"
+    },
+    {
+     "term": "relevant revenue",
+     "definition": "revenue that influences the decision being made"
+    },
+    {
+     "term": "short-term decision analysis",
+     "definition": "determining the appropriate elements of information necessary for making a decision that will impact the company in the short term, usually 12 months or fewer, and using that information in a proper analysis in order to reach an informed decision among alternatives"
+    },
+    {
+     "term": "sunk cost",
+     "definition": "cost that cannot be avoided because it has already occurred"
+    },
+    {
+     "term": "unavoidable cost",
+     "definition": "cost that does not go away in the short-run by choosing one alternative over another"
+    },
+    {
+     "term": "normal capacity",
+     "definition": "company’s maximum production level, without adding additional production resources, or within the company’s relevant range"
+    },
+    {
+     "term": "relevant range",
+     "definition": "quantitative range of units that can be produced based on the company’s current productive assets; for example, if a company has sufficient fixed assets to produce up to 10,000 units of product, the relevant range would be between 0 and 10,000 units"
+    },
+    {
+     "term": "special order",
+     "definition": "one-time order that does not typically affect current sales"
+    },
+    {
+     "term": "outsourcing",
+     "definition": "act of using another company to provide goods or services that your company requires"
+    },
+    {
+     "term": "allocated costs",
+     "definition": "costs that are generated by non–revenue generating portions of the business, such as corporate headquarters, that are assigned based on some formula to the revenue generating portions of the business"
+    },
+    {
+     "term": "segment",
+     "definition": "portion of the business that management believes has sufficient similarities in product lines, geographic locations, or customers to warrant reporting that portion of the company as a distinct part of the entire company"
+    },
+    {
+     "term": "joint costs",
+     "definition": "costs that have been shared by products up to the split-off point"
+    },
+    {
+     "term": "split-off point",
+     "definition": "point at which some products are removed from production and sold while others receive additional processing"
+    },
+    {
+     "term": "bottleneck",
+     "definition": "point at which a constraint slows production"
+    },
+    {
+     "term": "constraint",
+     "definition": "scarce resource that limits output or productive capacity of an organization"
+    },
+    {
+     "term": "unit contribution margin",
+     "definition": "selling price per unit minus variable cost per unit"
+    },
+    {
+     "term": "unit contribution margin per production restraint",
+     "definition": "unit contribution margin divided by the production restrain"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Capital Budgeting Decisions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alternatives",
+     "definition": "options available for investment"
+    },
+    {
+     "term": "capital investment",
+     "definition": "company’s contribution of funds toward long-term assets for further growth; also called capital budgeting"
+    },
+    {
+     "term": "operating expenses",
+     "definition": "daily operational costs not associated with the direct selling of products or services"
+    },
+    {
+     "term": "preference decision",
+     "definition": "process of comparing potential projects that meet screening decision criteria, and will rank order of importance, feasibility, and desirability to differentiate among alternatives"
+    },
+    {
+     "term": "screening decision",
+     "definition": "process of removing alternatives from the decision-making process that would be less desirable to pursue given their inability to meet basic standards"
+    },
+    {
+     "term": "accounting rate of return (ARR)",
+     "definition": "return on investment considering changes to net income"
+    },
+    {
+     "term": "cash flow",
+     "definition": "cash receipts and cash disbursements as a result of business activity"
+    },
+    {
+     "term": "cash inflow",
+     "definition": "money received or cost savings from a capital investment"
+    },
+    {
+     "term": "cash outflow",
+     "definition": "money paid or increased cost expenditures from capital investment"
+    },
+    {
+     "term": "hurdle rate",
+     "definition": "minimum required rate of return on an investment to consider an alternative for further evaluation"
+    },
+    {
+     "term": "non-time value methods",
+     "definition": "analysis that does not consider the comparison value of a dollar today to a dollar in the future"
+    },
+    {
+     "term": "payback method (PM)",
+     "definition": "calculation of the length of time it takes a company to recoup their initial investment"
+    },
+    {
+     "term": "annuity",
+     "definition": "series of equal payments made over time"
+    },
+    {
+     "term": "annuities due",
+     "definition": "equal installments paid at the beginning of each payment period within the series"
+    },
+    {
+     "term": "compounding",
+     "definition": "earning interest on previous interest earned, along with the interest earned on the original investment"
+    },
+    {
+     "term": "discounting",
+     "definition": "process that determines the present value of a single payment or stream of payments to be received"
+    },
+    {
+     "term": "future value (FV)",
+     "definition": "value of an investment after a certain period of time"
+    },
+    {
+     "term": "lump sum",
+     "definition": "one-time payment or repayment of funds at a particular point in time"
+    },
+    {
+     "term": "ordinary annuities",
+     "definition": "equal installments paid at the end of each payment period within the series"
+    },
+    {
+     "term": "present value (PV)",
+     "definition": "future value of an investment expressed in today’s value"
+    },
+    {
+     "term": "time value of money",
+     "definition": "assertion that the value of a dollar today is worth more than the value of a dollar in the future"
+    },
+    {
+     "term": "discounted cash flow model",
+     "definition": "assigns a value to a business opportunity using time-value measurement tools"
+    },
+    {
+     "term": "internal rate of return method (IRR)",
+     "definition": "calculation to determine profitability or growth potential of an investment, expressed as a percentage, at the point where NPV equals zero"
+    },
+    {
+     "term": "net present value method (NPV)",
+     "definition": "discounts future cash flows to their present value at the expected rate of return, and compares that to the initial investment"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Balanced Scorecard and Other Performance Measures",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "controllable factor",
+     "definition": "component of the organization for which the manager is responsible and that the manager can control"
+    },
+    {
+     "term": "cost center",
+     "definition": "part of an organization in which management is evaluated based on the ability to contain costs; the manager primarily has control only over costs"
+    },
+    {
+     "term": "goal congruence",
+     "definition": "integration of multiple goals, either within an organization or across multiple components or entities; congruence is achieved by aligning goals to achieve an anticipated mission"
+    },
+    {
+     "term": "investment center",
+     "definition": "organizational segment in which a manager is accountable for profits (revenues minus expenses) and the invested capital used by the segment"
+    },
+    {
+     "term": "metric",
+     "definition": "means to measure something such as a goal or target"
+    },
+    {
+     "term": "performance measurement system",
+     "definition": "evaluates management in a way that will link the goals of the corporation with those of the manager"
+    },
+    {
+     "term": "performance measure",
+     "definition": "metric used to evaluate a specific attribute of a manager’s role"
+    },
+    {
+     "term": "profit center",
+     "definition": "organizational segment in which a manager is responsible for and evaluated on both revenues and costs"
+    },
+    {
+     "term": "responsibility accounting",
+     "definition": "method of encouraging goal congruence by setting and communicating the financial performance measures by which managers will be evaluated"
+    },
+    {
+     "term": "revenue center",
+     "definition": "part of an organization in which management is evaluated based on the ability to generate revenues; the manager's primary control is only revenues"
+    },
+    {
+     "term": "strategic plan",
+     "definition": "broad vision of how a company will be in the future"
+    },
+    {
+     "term": "uncontrollable factor",
+     "definition": "decision or outcome over which a manager does not have control"
+    },
+    {
+     "term": "after-tax income",
+     "definition": "income reduced by tax expenses"
+    },
+    {
+     "term": "asset turnover",
+     "definition": "measure of how efficiently a company is using its capital assets to generate revenues"
+    },
+    {
+     "term": "capital asset",
+     "definition": "tangible or intangible asset that has a life longer than one year"
+    },
+    {
+     "term": "economic value added (EVA)",
+     "definition": "measure of shareholder wealth that is being created by a project, segment, or division"
+    },
+    {
+     "term": "fixed asset",
+     "definition": "tangible long-term asset"
+    },
+    {
+     "term": "invested capital",
+     "definition": "fixed assets, productive assets, or operating assets"
+    },
+    {
+     "term": "minimum required rate of return",
+     "definition": "minimum return, usually in a percentage form, that a project or investment must produce in order for the company to be willing to undertake it"
+    },
+    {
+     "term": "operating asset",
+     "definition": "product asset plus intangible asset and current asset"
+    },
+    {
+     "term": "operating income",
+     "definition": "income before considering interest and taxes"
+    },
+    {
+     "term": "productive asset",
+     "definition": "fixed asset plus inventory"
+    },
+    {
+     "term": "residual income (RI)",
+     "definition": "amount of income a given division (or project) is expected to earn in excess of a firm’s minimum return goal"
+    },
+    {
+     "term": "return on investment (ROI)",
+     "definition": "measure of the percentage of income generated by profits that were invested in capital assets"
+    },
+    {
+     "term": "sales margin",
+     "definition": "measure of how much profit is generated by each sales dollar"
+    },
+    {
+     "term": "weighted average cost of capital",
+     "definition": "cost that the company expects to pay on average to finance assets and growth using either debt or equity"
+    },
+    {
+     "term": "balanced scorecard",
+     "definition": "tool used to evaluate performance using qualitative and nonqualitative measures"
+    },
+    {
+     "term": "qualitative factor",
+     "definition": "component of a decision-making process that cannot be measured numerically"
+    },
+    {
+     "term": "quantitative factor",
+     "definition": "component of a decision-making process that can be measured numerically"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "someone affected by decisions made by a company; may include an investor, creditor, employee, manager, regulator, customer, supplier, and layperson"
+    },
+    {
+     "term": "stockholder",
+     "definition": "owner of stock, or shares, in a business"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Sustainability Reporting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business sustainability",
+     "definition": "actions taken to sustain the business so that it survives and thrives well into the future"
+    },
+    {
+     "term": "Brundtland Commission Report",
+     "definition": "report issued after the 1987 World Commission on Environment and Development that laid the groundwork for the concept of sustainable development"
+    },
+    {
+     "term": "carbon footprint",
+     "definition": "measure of the amount of CO₂ generated by an individual, group or organization"
+    },
+    {
+     "term": "carbon output",
+     "definition": "measure of carbon dioxide emissions into the atmosphere"
+    },
+    {
+     "term": "climate change",
+     "definition": "change in climate patterns due to the increased levels of carbon dioxide in the atmosphere which is attributed mainly to the usage of fossil fuels"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "actions that firms take to assume responsibility for their impact on the environment and social well-being"
+    },
+    {
+     "term": "environmental sustainability",
+     "definition": "situation in which rates of resource use can be continued indefinitely without permanently depleting those resources"
+    },
+    {
+     "term": "equity issues",
+     "definition": "related to the fairness of pay and job promotions, regardless of gender, sexual orientation, race or religion"
+    },
+    {
+     "term": "full-cost accounting",
+     "definition": "accounting that recognizes all costs related to the provision of a product or service; this includes all economic, environmental and social costs"
+    },
+    {
+     "term": "life-cycle accounting",
+     "definition": "similar to full-cost accounting, this assesses all costs related to the production of a product from the extraction of raw materials used to the final disposal of the product at the end of its life"
+    },
+    {
+     "term": "non-renewable resources",
+     "definition": "resources that, once used, are depleted, and not able to be used again"
+    },
+    {
+     "term": "Paris Climate Agreement",
+     "definition": "2015 agreement between 196 nations to strive to limit the increase of global temperatures to 1.5 degrees Celsius"
+    },
+    {
+     "term": "renewable energy",
+     "definition": "energy that is not depleted once used, for example, tidal energy, wind energy or solar power"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "person or group with an interest or concern in some aspect of the organization"
+    },
+    {
+     "term": "sustainability",
+     "definition": "meeting the needs of the present generation without compromising the ability of future generations to meet their own needs by being aware of current economic, social, and environmental impacts"
+    },
+    {
+     "term": "sustainable development",
+     "definition": "development that meets the needs of the present without compromising the ability of future generations to meet their own needs"
+    },
+    {
+     "term": "sustainability report",
+     "definition": "report that presents the economic, environmental or social impacts that a corporation or organization was responsible for"
+    },
+    {
+     "term": "triple bottom line (TBL)",
+     "definition": "expansion of traditional reporting that is focused on economic performance, to include social and environmental performance"
+    },
+    {
+     "term": "P/E ratio",
+     "definition": "company’s stock price divided by the company’s earnings per share and indicates the amount investors are willing to pay for one dollar of earnings"
+    },
+    {
+     "term": "social contract",
+     "definition": "expectation that companies will hold to an unwritten contract with society as a whole"
+    },
+    {
+     "term": "materiality",
+     "definition": "how significant an event or issue is to warrant its inclusion or discussion"
+    }
+   ]
+  }
+ ]
+}

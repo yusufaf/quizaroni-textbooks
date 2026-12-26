@@ -1,0 +1,523 @@
+{
+ "slug": "calculus-volume-3",
+ "title": "Calculus Volume 3",
+ "authors": [
+  "Gilbert Strang",
+  "Nicoleta Virginia Bila",
+  "Sheri J. Boyd",
+  "David Smith",
+  "Elaine A. Terry",
+  "David Torain",
+  "Edwin “Jed” Herman",
+  "Kirsten R. Messer",
+  "Alfred K. Mulzet",
+  "William Radulovich",
+  "Erica M. Rutter",
+  "David McCune",
+  "Michelle Merriweather",
+  "Joseph Lakey",
+  "Julie Levandosky",
+  "Valeree Falduto",
+  "Catherine Abbott",
+  "Joyati Debnath"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/calculus-volume-3/pages/1-introduction",
+ "attribution": "Calculus Volume 3 by Gilbert Strang, Nicoleta Virginia Bila, Sheri J. Boyd, David Smith, Elaine A. Terry, David Torain, Edwin “Jed” Herman, Kirsten R. Messer, Alfred K. Mulzet, William Radulovich, Erica M. Rutter, David McCune, Michelle Merriweather, Joseph Lakey, Julie Levandosky, Valeree Falduto, Catherine Abbott, Joyati Debnath, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-3/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Parametric Equations and Polar Coordinates",
+   "skipped": 11,
+   "cards": [
+    {
+     "term": "cycloid",
+     "definition": "the curve traced by a point on the rim of a circular wheel as the wheel rolls along a straight line without slippage"
+    },
+    {
+     "term": "cusp",
+     "definition": "a pointed end or part where two curves meet"
+    },
+    {
+     "term": "orientation",
+     "definition": "the direction that a point moves on a graph as the parameter increases"
+    },
+    {
+     "term": "parameter",
+     "definition": "an independent variable that both x and y depend on in a parametric curve; usually represented by the variable t"
+    },
+    {
+     "term": "polar equation",
+     "definition": "an equation or function relating the radial coordinate to the angular coordinate in the polar coordinate system"
+    },
+    {
+     "term": "pole",
+     "definition": "the central point of the polar coordinate system, equivalent to the origin of a Cartesian system"
+    },
+    {
+     "term": "space-filling curve",
+     "definition": "a curve that completely occupies a two-dimensional subset of the real plane"
+    },
+    {
+     "term": "conic section",
+     "definition": "a conic section is any curve formed by the intersection of a plane with a cone of two nappes"
+    },
+    {
+     "term": "directrix",
+     "definition": "a directrix (plural: directrices) is a line used to construct and define a conic section; a parabola has one directrix; ellipses and hyperbolas have two"
+    },
+    {
+     "term": "focus",
+     "definition": "a focus (plural: foci) is a point used to construct and define a conic section; a parabola has one focus; an ellipse and a hyperbola have two"
+    },
+    {
+     "term": "eccentricity",
+     "definition": "the eccentricity is defined as the distance from any point on the conic section to its focus divided by the perpendicular distance from that point to the nearest directrix"
+    },
+    {
+     "term": "focal parameter",
+     "definition": "the focal parameter is the distance from a focus of a conic section to the nearest directrix"
+    },
+    {
+     "term": "general form",
+     "definition": "an equation of a conic section written as a general second-degree equation"
+    },
+    {
+     "term": "major axis",
+     "definition": "the major axis of a conic section passes through the vertex in the case of a parabola or through the two vertices in the case of an ellipse or hyperbola; it is also an axis of symmetry of the conic; also called the transverse axis"
+    },
+    {
+     "term": "minor axis",
+     "definition": "the minor axis is perpendicular to the major axis and intersects the major axis at the center of the conic, or at the vertex in the case of the parabola; also called the conjugate axis"
+    },
+    {
+     "term": "nappe",
+     "definition": "a nappe is one half of a double cone"
+    },
+    {
+     "term": "standard form",
+     "definition": "an equation of a conic section showing its properties, such as location of the vertex or lengths of major and minor axes"
+    },
+    {
+     "term": "vertex",
+     "definition": "a vertex is an extreme point on a conic section; a parabola has one vertex at its turning point. An ellipse has two vertices, one at each end of the major axis; a hyperbola has two vertices, one at the turning point of each branch"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Vectors in Space",
+   "skipped": 24,
+   "cards": [
+    {
+     "term": "component",
+     "definition": "a scalar that describes either the vertical or horizontal direction of a vector"
+    },
+    {
+     "term": "equivalent vectors",
+     "definition": "vectors that have the same magnitude and the same direction"
+    },
+    {
+     "term": "initial point",
+     "definition": "the starting point of a vector"
+    },
+    {
+     "term": "magnitude",
+     "definition": "the length of a vector"
+    },
+    {
+     "term": "normalization",
+     "definition": "using scalar multiplication to find a unit vector with a given direction"
+    },
+    {
+     "term": "parallelogram method",
+     "definition": "a method for finding the sum of two vectors; position the vectors so they share the same initial point; the vectors then form two adjacent sides of a parallelogram; the sum of the vectors is the diagonal of that parallelogram"
+    },
+    {
+     "term": "scalar",
+     "definition": "a real number"
+    },
+    {
+     "term": "scalar multiplication",
+     "definition": "a vector operation that defines the product of a scalar and a vector"
+    },
+    {
+     "term": "terminal point",
+     "definition": "the endpoint of a vector"
+    },
+    {
+     "term": "triangle inequality",
+     "definition": "the length of any side of a triangle is less than the sum of the lengths of the other two sides"
+    },
+    {
+     "term": "triangle method",
+     "definition": "a method for finding the sum of two vectors; position the vectors so the terminal point of one vector is the initial point of the other; these vectors then form two sides of a triangle; the sum of the vectors is the vector that forms the third side; the initial point of the sum is the initial point of the first vector; the terminal point of the sum is the terminal point of the second vector"
+    },
+    {
+     "term": "vector",
+     "definition": "a mathematical object that has both magnitude and direction"
+    },
+    {
+     "term": "vector addition",
+     "definition": "a vector operation that defines the sum of two vectors"
+    },
+    {
+     "term": "coordinate plane",
+     "definition": "a plane containing two of the three coordinate axes in the three-dimensional coordinate system, named by the axes it contains: the xy-plane, xz-plane, or the yz-plane"
+    },
+    {
+     "term": "right-hand rule",
+     "definition": "a common way to define the orientation of the three-dimensional coordinate system; when the right hand is curved around the z-axis in such a way that the fingers curl from the positive x-axis to the positive y-axis, the thumb points in the direction of the positive z-axis"
+    },
+    {
+     "term": "octants",
+     "definition": "the eight regions of space created by the coordinate planes"
+    },
+    {
+     "term": "sphere",
+     "definition": "the set of all points equidistant from a given point known as the center"
+    },
+    {
+     "term": "direction angles",
+     "definition": "the angles formed by a nonzero vector and the coordinate axes"
+    },
+    {
+     "term": "direction cosines",
+     "definition": "the cosines of the angles formed by a nonzero vector and the coordinate axes"
+    },
+    {
+     "term": "scalar projection",
+     "definition": "the magnitude of the vector projection of a vector"
+    },
+    {
+     "term": "orthogonal vectors",
+     "definition": "vectors that form a right angle when placed in standard position"
+    },
+    {
+     "term": "vector projection",
+     "definition": "the component of a vector that follows a given direction"
+    },
+    {
+     "term": "work done by a force",
+     "definition": "work is generally thought of as the amount of energy it takes to move an object; if we represent an applied force by a vector F and the displacement of an object by a vector s, then the work done by the force is the dot product of F and s."
+    },
+    {
+     "term": "determinant",
+     "definition": "a real number associated with a square matrix"
+    },
+    {
+     "term": "parallelepiped",
+     "definition": "a three-dimensional prism with six faces that are parallelograms"
+    },
+    {
+     "term": "torque",
+     "definition": "the effect of a force that causes an object to rotate"
+    },
+    {
+     "term": "vector product",
+     "definition": "the cross product of two vectors"
+    },
+    {
+     "term": "direction vector",
+     "definition": "a vector parallel to a line that is used to describe the direction, or orientation, of the line in space"
+    },
+    {
+     "term": "normal vector",
+     "definition": "a vector perpendicular to a plane"
+    },
+    {
+     "term": "skew lines",
+     "definition": "two lines that are not parallel but do not intersect"
+    },
+    {
+     "term": "cylinder",
+     "definition": "a set of lines parallel to a given line passing through a given curve"
+    },
+    {
+     "term": "quadric surfaces",
+     "definition": "surfaces in three dimensions having the property that the traces of the surface are conic sections (ellipses, hyperbolas, and parabolas)"
+    },
+    {
+     "term": "rulings",
+     "definition": "parallel lines that make up a cylindrical surface"
+    },
+    {
+     "term": "trace",
+     "definition": "the intersection of a three-dimensional surface with a coordinate plane"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Vector-Valued Functions",
+   "skipped": 12,
+   "cards": [
+    {
+     "term": "helix",
+     "definition": "a three-dimensional curve in the shape of a spiral"
+    },
+    {
+     "term": "reparameterization",
+     "definition": "an alternative parameterization of a given vector-valued function"
+    },
+    {
+     "term": "vector parameterization",
+     "definition": "any representation of a plane or space curve using a vector-valued function"
+    },
+    {
+     "term": "definite integral of a vector-valued function",
+     "definition": "the vector obtained by calculating the definite integral of each of the component functions of a given vector-valued function, then using the results as the components of the resulting function"
+    },
+    {
+     "term": "indefinite integral of a vector-valued function",
+     "definition": "a vector-valued function with a derivative that is equal to a given vector-valued function"
+    },
+    {
+     "term": "principal unit tangent vector",
+     "definition": "a unit vector tangent to a curve C"
+    },
+    {
+     "term": "arc-length parameterization",
+     "definition": "a reparameterization of a vector-valued function in which the parameter is equal to the arc length"
+    },
+    {
+     "term": "binormal vector",
+     "definition": "a unit vector orthogonal to the unit tangent vector and the unit normal vector"
+    },
+    {
+     "term": "curvature",
+     "definition": "the derivative of the unit tangent vector with respect to the arc-length parameter"
+    },
+    {
+     "term": "Frenet frame of reference",
+     "definition": "(TNB frame) a frame of reference in three-dimensional space formed by the unit tangent vector, the unit normal vector, and the binormal vector"
+    },
+    {
+     "term": "normal plane",
+     "definition": "a plane that is perpendicular to a curve at any point on the curve"
+    },
+    {
+     "term": "osculating circle",
+     "definition": "a circle that is tangent to a curve C at a point P and that shares the same curvature"
+    },
+    {
+     "term": "osculating plane",
+     "definition": "the plane determined by the unit tangent and the unit normal vector"
+    },
+    {
+     "term": "radius of curvature",
+     "definition": "the reciprocal of the curvature"
+    },
+    {
+     "term": "acceleration vector",
+     "definition": "the second derivative of the position vector"
+    },
+    {
+     "term": "Kepler’s laws of planetary motion",
+     "definition": "three laws governing the motion of planets, asteroids, and comets in orbit around the Sun"
+    },
+    {
+     "term": "projectile motion",
+     "definition": "motion of an object with an initial velocity but no force acting on it other than gravity"
+    },
+    {
+     "term": "velocity vector",
+     "definition": "the derivative of the position vector"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Differentiation of Functions of Several Variables",
+   "skipped": 25,
+   "cards": [
+    {
+     "term": "higher-order partial derivatives",
+     "definition": "second-order or higher partial derivatives, regardless of whether they are mixed partial derivatives"
+    },
+    {
+     "term": "mixed partial derivatives",
+     "definition": "second-order or higher partial derivatives, in which at least two of the differentiations are with respect to different variables"
+    },
+    {
+     "term": "partial derivative",
+     "definition": "a derivative of a function of more than one independent variable in which all the variables but one are held constant"
+    },
+    {
+     "term": "partial differential equation",
+     "definition": "an equation that involves an unknown function of more than one independent variable and one or more of its partial derivatives"
+    },
+    {
+     "term": "generalized chain rule",
+     "definition": "the chain rule extended to functions of more than one independent variable, in which each independent variable may depend on one or more other variables"
+    },
+    {
+     "term": "tree diagram",
+     "definition": "illustrates and derives formulas for the generalized chain rule, in which each independent variable is accounted for"
+    },
+    {
+     "term": "directional derivative",
+     "definition": "the derivative of a function in the direction of a given unit vector"
+    },
+    {
+     "term": "constraint",
+     "definition": "an inequality or equation involving one or more variables that is used in an optimization problem; the constraint enforces a limit on the possible solutions for the problem"
+    },
+    {
+     "term": "method of Lagrange multipliers",
+     "definition": "a method of solving an optimization problem subject to one or more constraints"
+    },
+    {
+     "term": "objective function",
+     "definition": "the function that is to be maximized or minimized in an optimization problem"
+    },
+    {
+     "term": "optimization problem",
+     "definition": "calculation of a maximum or minimum value of a function of several variables, often using Lagrange multipliers"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Multiple Integration",
+   "skipped": 14,
+   "cards": [
+    {
+     "term": "improper double integral",
+     "definition": "a double integral over an unbounded region or of an unbounded function"
+    },
+    {
+     "term": "radius of gyration",
+     "definition": "the distance between the rotational axis of the object and the point where the entire mass of the object can be concentrated and have the same moment of inertia"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Vector Calculus",
+   "skipped": 20,
+   "cards": [
+    {
+     "term": "radial field",
+     "definition": "a vector field in which all vectors either point directly toward or directly away from the origin; the magnitude of any vector depends only on its distance from the origin"
+    },
+    {
+     "term": "unit vector field",
+     "definition": "a vector field in which the magnitude of every vector is 1"
+    },
+    {
+     "term": "line integral",
+     "definition": "the integral of a function along a curve in a plane or in space"
+    },
+    {
+     "term": "orientation of a curve",
+     "definition": "the orientation of a curve C is a specified direction of C"
+    },
+    {
+     "term": "piecewise smooth curve",
+     "definition": "an oriented curve that is not smooth, but can be written as the union of finitely many smooth curves"
+    },
+    {
+     "term": "closed curve",
+     "definition": "a curve that begins and ends at the same point"
+    },
+    {
+     "term": "connected region",
+     "definition": "a region in which any two points can be connected by a path with a trace contained entirely inside the region"
+    },
+    {
+     "term": "simple curve",
+     "definition": "a curve that does not cross itself"
+    },
+    {
+     "term": "simply connected region",
+     "definition": "a region that is connected and has the property that any closed curve that lies entirely inside the region encompasses points that are entirely inside the region"
+    },
+    {
+     "term": "Green’s theorem",
+     "definition": "relates the integral over a connected region to an integral over the boundary of the region"
+    },
+    {
+     "term": "flux integral",
+     "definition": "another name for a surface integral of a vector field; the preferred term in physics and engineering"
+    },
+    {
+     "term": "grid curves",
+     "definition": "curves on a surface that are parallel to grid lines in a coordinate plane"
+    },
+    {
+     "term": "heat flow",
+     "definition": "a vector field proportional to the negative temperature gradient in an object"
+    },
+    {
+     "term": "mass flux",
+     "definition": "the rate of mass flow of a fluid per unit area, measured in mass per unit time per unit area"
+    },
+    {
+     "term": "orientation of a surface",
+     "definition": "if a surface has an “inner” side and an “outer” side, then an orientation is a choice of the inner or the outer side; the surface could also have “upward” and “downward” orientations"
+    },
+    {
+     "term": "surface integral",
+     "definition": "an integral of a function over a surface"
+    },
+    {
+     "term": "surface integral of a scalar-valued function",
+     "definition": "a surface integral in which the integrand is a scalar function"
+    },
+    {
+     "term": "surface integral of a vector field",
+     "definition": "a surface integral in which the integrand is a vector field"
+    },
+    {
+     "term": "Stokes’ theorem",
+     "definition": "relates the flux integral over a surface S to a line integral around the boundary C of the surface S"
+    },
+    {
+     "term": "surface independent",
+     "definition": "flux integrals of curl vector fields are surface independent if their evaluation does not depend on the surface but only on the boundary of the surface"
+    },
+    {
+     "term": "divergence theorem",
+     "definition": "a theorem used to transform a difficult flux integral into an easier triple integral and vice versa"
+    },
+    {
+     "term": "inverse-square law",
+     "definition": "the electrostatic force at a given point is inversely proportional to the square of the distance from the source of the charge"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Second-Order Differential Equations",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "boundary conditions",
+     "definition": "the conditions that give the state of a system at different times, such as the position of a spring-mass system at two different times"
+    },
+    {
+     "term": "boundary-value problem",
+     "definition": "a differential equation with associated boundary conditions"
+    },
+    {
+     "term": "method of undetermined coefficients",
+     "definition": "a method that involves making a guess about the form of the particular solution, then solving for the coefficients in the guess"
+    },
+    {
+     "term": "RLC series circuit",
+     "definition": "a complete electrical path consisting of a resistor, an inductor, and a capacitor; a second-order, constant-coefficient differential equation can be used to model the charge on the capacitor in an RLC series circuit"
+    },
+    {
+     "term": "steady-state solution",
+     "definition": "a solution to a nonhomogeneous differential equation related to the forcing function; in the long term, the solution approaches the steady-state solution"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1777 @@
+{
+ "slug": "entrepreneurship",
+ "title": "Entrepreneurship",
+ "authors": [
+  "Michael Laverty",
+  "Chris Littel",
+  "Chandra D. Arthur",
+  "Martin S. Bressler",
+  "Stephen M. Byars",
+  "Bryan Coleman",
+  "Mehran C. Ferdowsian",
+  "Geoffrey Graybeal",
+  "Wm. David Hawkins",
+  "Jennifer Herrera",
+  "Lyzona Marshall",
+  "Angela Mitchell",
+  "William Nantz",
+  "Denisse Olivas",
+  "Karli Peterson",
+  "Mark A. Poepsel",
+  "Kevin Raiford",
+  "Jeffrey J. Sabolish",
+  "Sally Sledge",
+  "Kurt Stanberry"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/entrepreneurship/pages/1-introduction",
+ "attribution": "Entrepreneurship by Michael Laverty, Chris Littel, Chandra D. Arthur, Martin S. Bressler, Stephen M. Byars, Bryan Coleman, Mehran C. Ferdowsian, Geoffrey Graybeal, Wm. David Hawkins, Jennifer Herrera, Lyzona Marshall, Angela Mitchell, William Nantz, Denisse Olivas, Karli Peterson, Mark A. Poepsel, Kevin Raiford, Jeffrey J. Sabolish, Sally Sledge, Kurt Stanberry, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/entrepreneurship/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Entrepreneurial Perspective",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "due diligence",
+     "definition": "conducting the necessary research and investigation to make informed decisions that minimize risk"
+    },
+    {
+     "term": "entrepreneur",
+     "definition": "someone who identifies an idea that no one else has acted on or identified; small business ownership and franchising are also entrepreneurial options"
+    },
+    {
+     "term": "entrepreneurial venture",
+     "definition": "any business, organization, project, or operation of interest that includes a level of risk in acting on an opportunity that has not previously been established"
+    },
+    {
+     "term": "lifestyle venture",
+     "definition": "business whose founders’ primary focus is the lifestyle they will attain through becoming entrepreneurs, rather than a primary interest in financial rewards"
+    },
+    {
+     "term": "harvest",
+     "definition": "point at which the venture is sold, at which time the investors receive a return on their investment"
+    },
+    {
+     "term": "opportunity-identifying perspective",
+     "definition": "method for identifying a problem and determining how it could be translated into an opportunity to create a new venture"
+    },
+    {
+     "term": "serial entrepreneur",
+     "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+    },
+    {
+     "term": "social entrepreneur",
+     "definition": "entrepreneur who has an interest in solving a social, environmental, or economic problem"
+    },
+    {
+     "term": "career entrepreneur",
+     "definition": "someone who takes on the daily management as the owner of the venture, accepting, and perhaps enjoying, the daily risks and rewards of managing and building the venture"
+    },
+    {
+     "term": "divergent thinking",
+     "definition": "process of generating as many ideas as possible, even when those ideas do not seem logical; the list of ideas can be conflicting, diverse, and disparate"
+    },
+    {
+     "term": "entrepreneurial vision",
+     "definition": "idea of what an entrepreneur wants a venture to become, what it will look like, what the driving forces are, and what values and culture should surround it"
+    },
+    {
+     "term": "mission statement",
+     "definition": "statement of an organization’s reason for being that defines its primary long-term goal, explains what the venture will do, what value it will provide to the end customer, and how it will accomplish that action"
+    },
+    {
+     "term": "quantifiable manner",
+     "definition": "method to determine if a goal has been met or not"
+    },
+    {
+     "term": "SMART goals",
+     "definition": "well-structured and defined goals that are specific, measurable, achievable, relevant, and timely"
+    },
+    {
+     "term": "value proposition",
+     "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+    },
+    {
+     "term": "vision statement",
+     "definition": "picture of what the venture will become in the future or what the venture will grow into"
+    },
+    {
+     "term": "disruptive technology",
+     "definition": "technology that once introduced, displaces established patterns, processes, and systems previously accepted as normal or accepted methods"
+    },
+    {
+     "term": "entrepreneurial mindset",
+     "definition": "awareness and focus on identifying an opportunity through solving a problem, and a willingness to move forward to advance that idea"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "The Entrepreneurial Journey and Pathways",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "benchmarking",
+     "definition": "comparing one’s own company’s performance with an industry average, a leader within the industry, or a market segment"
+    },
+    {
+     "term": "bootstrapping",
+     "definition": "funding strategy that seeks to optimize use of personal funds and other creative strategies (such as bartering) to minimize cash outflows"
+    },
+    {
+     "term": "breakeven point",
+     "definition": "level of operations that results in exactly enough revenue to cover costs"
+    },
+    {
+     "term": "cash management",
+     "definition": "management of cash inflows and outflows to support cash needs of the venture"
+    },
+    {
+     "term": "entrepreneurial journey",
+     "definition": "your exploration to discover if entrepreneurship is right for you"
+    },
+    {
+     "term": "entrepreneurial venture",
+     "definition": "any business, organization, project, or operation of interest that includes a level of risk in acting on an opportunity that has not previously been established"
+    },
+    {
+     "term": "independent contractor",
+     "definition": "(also, freelancer) people or businesses that provide work similar to an employee without being part of the payroll for the contracting business, and who pay their own taxes and pay for their own benefits"
+    },
+    {
+     "term": "milestone",
+     "definition": "significant decision point or significant accomplishment"
+    },
+    {
+     "term": "target market",
+     "definition": "specific group of consumers for which a company seeks to provide a good or service"
+    },
+    {
+     "term": "venture",
+     "definition": "startup company or organization that conducts business or is created to satisfy a need"
+    },
+    {
+     "term": "business model",
+     "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+    },
+    {
+     "term": "capitalism",
+     "definition": "system in which individuals, people, and companies have the freedom to make decisions and own property as well as benefit from their own efforts, with government playing a secondary role in oversight"
+    },
+    {
+     "term": "cash flow",
+     "definition": "money collected by the business through revenue and funding versus money disbursed by the business through expenses"
+    },
+    {
+     "term": "corporate entrepreneurship",
+     "definition": "development of new ideas, opportunities, or ventures through formal research and development processes that focused on the corporation’s strategy and goals"
+    },
+    {
+     "term": "creative destruction",
+     "definition": "theory developed by Joseph Schumpeter stating that entrepreneurial innovation is the disruptive force that creates and sustains economic growth, though in the process, it destroys established companies and disrupts employment"
+    },
+    {
+     "term": "due diligence",
+     "definition": "conducting the necessary research and investigation to make informed decisions that minimize risk"
+    },
+    {
+     "term": "e-commerce",
+     "definition": "electronic transactions, particularly over the Internet, for the exchange of goods and services"
+    },
+    {
+     "term": "entrepreneurial process",
+     "definition": "set of decisions or actions that can be outlined and followed as a guide to developing or adjusting a venture"
+    },
+    {
+     "term": "entrepreneurial spirit",
+     "definition": "describes a quality of those individuals who are productive self-starters focused on making changes happen"
+    },
+    {
+     "term": "innovation",
+     "definition": "new idea, process, or product, or a change to an existing product or process"
+    },
+    {
+     "term": "intrapreneur",
+     "definition": "employee who acts as an entrepreneur within an organization, rather than going solo"
+    },
+    {
+     "term": "patent",
+     "definition": "legal grant of protection for an inventor over the rights, usage, and commercialization of an invention for a set time period"
+    },
+    {
+     "term": "serial entrepreneur",
+     "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+    },
+    {
+     "term": "vertical integration",
+     "definition": "strategy of gaining control over suppliers of raw materials and distributors of finished products to expand or control the relevant supply chain"
+    },
+    {
+     "term": "franchising",
+     "definition": "form of licensing that allows the business (franchisor) to share its business model to expand through various distributors (franchisees) for a fee"
+    },
+    {
+     "term": "situational opportunity",
+     "definition": "one that becomes available, depending on factors such as where you work, your family obligations, your idea or invention, your unique creative expression, or a recent career search or job change"
+    },
+    {
+     "term": "soft launch",
+     "definition": "(also, soft open) launching a venture for a limited time frame or audience to gain experience, insights, and feedback about the target market or consumer"
+    },
+    {
+     "term": "action plan",
+     "definition": "organized, step-by-step outline or guide that pulls together the ideas, thoughts, and key steps necessary to help set the stage for entrepreneurial success"
+    },
+    {
+     "term": "framework",
+     "definition": "structure or outlined process that can be used to accomplish entrepreneurial goals through problem solving, idea generation and validation, and brainstorming"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The Ethical and Social Responsibilities of Entrepreneurs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antitrust laws",
+     "definition": "prevent companies from abusing position or power in the market through exclusion or limitation of competitor access to the market"
+    },
+    {
+     "term": "business ethics",
+     "definition": "conduct by which companies and their agents abide by the law and respect the rights of their stakeholders, particularly their customers, clients, employees, and the surrounding community and environment"
+    },
+    {
+     "term": "conflict of interest",
+     "definition": "when an individual or organization has interests in multiple areas that come into conflict with each other"
+    },
+    {
+     "term": "copyright",
+     "definition": "grants the creator of a work the exclusive right to reproduce the work, typically for a specified period of time"
+    },
+    {
+     "term": "design patent",
+     "definition": "protects product design"
+    },
+    {
+     "term": "disclosure",
+     "definition": "sharing the needed facts and details about a subject in a transparent and truthful way"
+    },
+    {
+     "term": "ethics",
+     "definition": "standards of behavior to which we hold ourselves in our personal and professional lives"
+    },
+    {
+     "term": "fairness",
+     "definition": "impartial, unbiased compliance with rules and standards of what is right, just, and equitable"
+    },
+    {
+     "term": "integrity",
+     "definition": "adherence to a code of moral values implying trustworthiness and incorruptibility because there is unity between what we say and what we do"
+    },
+    {
+     "term": "intellectual property",
+     "definition": "legally protected result of creative work to turn a unique idea into a product or service"
+    },
+    {
+     "term": "trademark",
+     "definition": "registration that provides the owner the ability to use a name, symbol, jingle, or character in conjunction with a specific product or service, and prevents others from using those same symbols to sell their products"
+    },
+    {
+     "term": "trade secret",
+     "definition": "proprietary information, processes, or other internal knowledge that contribute to an organization’s competitive edge in a market"
+    },
+    {
+     "term": "truthfulness",
+     "definition": "underlying facts, reality, and evidence on a matter"
+    },
+    {
+     "term": "utility patent",
+     "definition": "protects product ideas"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "practice in which a business views itself within a broader context, as a member of society with certain implicit social obligations and responsibility for its own effects on environmental and social well-being"
+    },
+    {
+     "term": "environmental entrepreneurship",
+     "definition": "entrepreneurial ventures focused on identifying an environmental problem and creating a product or process to solve that problem"
+    },
+    {
+     "term": "social entrepreneurship",
+     "definition": "entrepreneurial ventures focused on identifying a societal problem and creating a product or process to solve that problem"
+    },
+    {
+     "term": "sustainability",
+     "definition": "practice of preserving resources and operating in a way that is ecologically responsible in the long term"
+    },
+    {
+     "term": "anchoring strategies",
+     "definition": "in the ethical context, the process of making ethics a foundation (anchor) of your business so that decision makers act keeping in mind key ethical considerations"
+    },
+    {
+     "term": "diversity",
+     "definition": "inclusion of many types of employees, regardless of differences (race, religion, gender, disability, LGTBQ, socioeconomic, cultural)"
+    },
+    {
+     "term": "prejudice",
+     "definition": "way of thinking about or treating employees in a manner that favors or hinders one person or group over another, usually in a way considered to be unfair"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Creativity, Innovation, and Invention",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "empathy",
+     "definition": "human ability to feel what other humans are feeling, which in the context of creativity, innovation, and invention is essential to beginning a process of human-centric design"
+    },
+    {
+     "term": "open innovation",
+     "definition": "searching for and finding solutions outside of the organizational structure"
+    },
+    {
+     "term": "brainstorming",
+     "definition": "generation of ideas in an environment free of judgment or dissension with the goal of creating solutions"
+    },
+    {
+     "term": "creativity",
+     "definition": "development of original ideas"
+    },
+    {
+     "term": "design thinking",
+     "definition": "method to focus the design and development decisions of a product on the needs of the customer, typically involving an empathy-driven process to define complex problems and create solutions that address those problems"
+    },
+    {
+     "term": "diffusion chasm",
+     "definition": "most critical point of adoption, which often occurs at the end of the early adoption phase, before the early majority steps in and truly confirms (or not) the diffusion of an invention"
+    },
+    {
+     "term": "disruptive innovation",
+     "definition": "process that significantly impacts the market by making a product or service more affordable and/or accessible often by smaller companies in an industry"
+    },
+    {
+     "term": "ideation",
+     "definition": "purposeful process of opening up one’s mind to new trains of thought that branch out in many directions from a stated purpose or problem"
+    },
+    {
+     "term": "incremental innovation",
+     "definition": "innovation that modifies an existing product or service"
+    },
+    {
+     "term": "innovation",
+     "definition": "new idea, process, or product, or a change to an existing product or process"
+    },
+    {
+     "term": "invention",
+     "definition": "truly novel product, service, or process that, though based on ideas and products that have come before, represents a leap, a creation truly novel and different"
+    },
+    {
+     "term": "iterative development",
+     "definition": "process in which inventors and innovators continuously engage with potential customers in order to develop their products and their consumer bases at the same time"
+    },
+    {
+     "term": "lateral thinking",
+     "definition": "free and open thinking in which established patterns of logical thought are purposefully ignored or even challenged"
+    },
+    {
+     "term": "linear thinking",
+     "definition": "logical, step-by-step process"
+    },
+    {
+     "term": "pain point",
+     "definition": "problem that people have with a product or service that might be addressed by creating a modified version that solves the problem"
+    },
+    {
+     "term": "pioneering innovation",
+     "definition": "one based on a new technology, a new advancement in the field, and/or an advancement in a related field that leads to the development of a new product"
+    },
+    {
+     "term": "scientific method",
+     "definition": "most often associated with the natural sciences, outlines the process to discover an answer to a question or a problem"
+    },
+    {
+     "term": "minimum viable product (MVP)",
+     "definition": "early version or prototype of a product that may not be polished or complete but that functions well enough that you can begin to market it or test it with potential users"
+    },
+    {
+     "term": "user interface",
+     "definition": "what the user sees and interacts with"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Identifying Entrepreneurial Opportunity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "creative destruction",
+     "definition": "theory developed by Joseph Schumpeter stating that entrepreneurial innovation is the disruptive force that creates and sustains economic growth, though in the process, it destroys established companies and disrupts employment"
+    },
+    {
+     "term": "demand",
+     "definition": "need or desire for the outputs, the product or services"
+    },
+    {
+     "term": "entrepreneurial opportunity",
+     "definition": "point at which identifiable consumer demand meets the feasibility of satisfying the requested product or service and meets the following conditions: significant market demand, significant market structure and size, significant margins, and resources to support the venture’s success"
+    },
+    {
+     "term": "supply",
+     "definition": "amount of a product or service produced"
+    },
+    {
+     "term": "demographics",
+     "definition": "statistical factors of a population or group, such as information about age, gender, income, race, or ethnicity"
+    },
+    {
+     "term": "gig economy",
+     "definition": "market system in which independent contractors fill a variety of positions"
+    },
+    {
+     "term": "opportunity screening",
+     "definition": "process used to evaluate innovative product ideas, strategies, and marketing trends, focusing on financial resources, skills of the entrepreneurial team, and competition"
+    },
+    {
+     "term": "primary research",
+     "definition": "research that involves gathering new data"
+    },
+    {
+     "term": "secondary research",
+     "definition": "research that uses existing data"
+    },
+    {
+     "term": "shared economy",
+     "definition": "economy in which some assets are not in use, which may present an entrepreneurial opportunity"
+    },
+    {
+     "term": "business model",
+     "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+    },
+    {
+     "term": "competitive advantage",
+     "definition": "describes your venture’s unique benefits that poise it for growth"
+    },
+    {
+     "term": "customers",
+     "definition": "people the business will be serving, including potential customers from one or more market segments"
+    },
+    {
+     "term": "financial viability",
+     "definition": "long-term financial sustainability of an organization to fulfill its mission"
+    },
+    {
+     "term": "infrastructure",
+     "definition": "all resources the entrepreneur will need in order to launch and sustain a business venture"
+    },
+    {
+     "term": "offering",
+     "definition": "actual product or service, its value proposition, and how you will reach and communicate with your target customers"
+    },
+    {
+     "term": "SWOT analysis",
+     "definition": "strategic analytical tool used to help a potential venture or existing company identify its strengths, weaknesses, opportunities, and threats related to business competition"
+    },
+    {
+     "term": "unique selling proposition",
+     "definition": "marketer’s rationale as to why a product or service is different/better than the competitor’s products"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Problem Solving and Need Recognition Techniques",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptive model",
+     "definition": "method of entrepreneurial problem solving that seeks solutions in ways that are tested and known to be effective"
+    },
+    {
+     "term": "communication skills",
+     "definition": "skills entrepreneurs use to pool resources for the purposes of investigating solutions leading to innovative problem solving and competitive advantage"
+    },
+    {
+     "term": "critical thinking",
+     "definition": "complex analysis of a problem or issue with the goal of solving the problem or making a decision"
+    },
+    {
+     "term": "data analysis",
+     "definition": "process of analyzing data and modeling the data into a structure that leads to innovative conclusions"
+    },
+    {
+     "term": "decisiveness",
+     "definition": "ability to make a quick, effective decision, not letting too much time go by in the process"
+    },
+    {
+     "term": "entrepreneurial problem solving",
+     "definition": "process of using innovation and creative solutions to close the opportunity gap by resolving complex societal, business, or technological problems"
+    },
+    {
+     "term": "hackathon",
+     "definition": "event, usually hosted by a tech company or organization, which brings together programmers and workers with other degrees of specialization within the company, community, or organization to collaborate on a project over a short period of time"
+    },
+    {
+     "term": "innovative model",
+     "definition": "method of entrepreneurial problem solving that uses techniques unknown to the market and that bring competitive advantage to an organization"
+    },
+    {
+     "term": "petitioner problem solvers",
+     "definition": "problem solvers who see a problem and ask others for solution ideas"
+    },
+    {
+     "term": "resourcefulness",
+     "definition": "ability to discover clever solutions to obstacles"
+    },
+    {
+     "term": "self-regulating problem solvers",
+     "definition": "problem solvers who are autonomous and work on their own, without external influence; they have the ability to see a problem, immediately visualize a possible solution to the problem, and seek to devise a solution"
+    },
+    {
+     "term": "theorist problem solvers",
+     "definition": "problem solvers who see a problem and begin to consider a path toward solving the problem using a theory"
+    },
+    {
+     "term": "brainstorming",
+     "definition": "generation of ideas in an environment free of judgment or dissension with the goal of creating solutions"
+    },
+    {
+     "term": "clarify",
+     "definition": "first step of the creative process, which involves recognizing the existence of a gap between the current state and a desired state"
+    },
+    {
+     "term": "creativity",
+     "definition": "development of original ideas"
+    },
+    {
+     "term": "crowdsourcing",
+     "definition": "teams of amateurs and non-experts working together to form a solution to a problem"
+    },
+    {
+     "term": "develop",
+     "definition": "stage in which the entrepreneur takes the list of ideas generated and tests each solution for feasibility"
+    },
+    {
+     "term": "evaluate",
+     "definition": "stage in which the final solution is assessed"
+    },
+    {
+     "term": "ideate",
+     "definition": "stage of the creative problem-solving process leading to the detailing and formation of idea generation by the entrepreneur"
+    },
+    {
+     "term": "implement",
+     "definition": "means to enact the plan and test for success"
+    },
+    {
+     "term": "need awareness",
+     "definition": "occurs when the entrepreneur notes a gap between societal or customer needs and actual circumstances"
+    },
+    {
+     "term": "storyboarding",
+     "definition": "process of presenting an idea in a step-by-step graphic format"
+    },
+    {
+     "term": "team creativity",
+     "definition": "process of a team creating an unexpected solution for an issue or challenge"
+    },
+    {
+     "term": "design thinking",
+     "definition": "method to focus the design and development decisions of a product on the needs of the customer, typically involving an empathy-driven process to define complex problems and create solutions that address those problems"
+    },
+    {
+     "term": "human-centered design",
+     "definition": "focuses on people during design and development"
+    },
+    {
+     "term": "assessment",
+     "definition": "lean problem-solving process phase in which the entrepreneur experiments and analyzes the potential process and its capabilities"
+    },
+    {
+     "term": "evaluation",
+     "definition": "lean problem-solving process phase in which behaviors are analyzed to assess success"
+    },
+    {
+     "term": "external environment",
+     "definition": "outside the enterprise and encompasses customers, industry trends, and competition"
+    },
+    {
+     "term": "internal environment",
+     "definition": "comprises the factors inside the enterprise, such as employees, and internal practices and processes"
+    },
+    {
+     "term": "lean process",
+     "definition": "systematic process for the maximizing of continuous improvement and the minimization of surplus or unused material in the production of a process"
+    },
+    {
+     "term": "observation",
+     "definition": "lean problem-solving process phase in which the entrepreneur studies the challenge and notes all facets of the challenge requiring solution"
+    },
+    {
+     "term": "whiteboarding",
+     "definition": "type of graphing that permits the entrepreneur to plot each step in a process to build comprehension and detailing of the process"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Telling Your Entrepreneurial Story and Pitching the Idea",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ideation",
+     "definition": "purposeful process of opening up one’s mind to new trains of thought that branch out in many directions from a stated purpose or problem"
+    },
+    {
+     "term": "mission statement",
+     "definition": "statement of an organization’s reason for being that defines its primary long-term goal, explains what the venture will do, what value it will provide to the end customer, and how it will accomplish that action"
+    },
+    {
+     "term": "pitch",
+     "definition": "formal presentation in which you ask for something and that is delivered (usually) to potential investors in a startup"
+    },
+    {
+     "term": "problem-solution narrative",
+     "definition": "brief story of a sentence or two that states a problem affecting many people and offering a solution that is innovative, unique, insightful, or all of these"
+    },
+    {
+     "term": "value proposition",
+     "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+    },
+    {
+     "term": "corporate narrative",
+     "definition": "story about how a successful company grew from something small into something broad and powerful, serving thousands or even millions of people; it may have marketing purposes, and it may serve as an inspirational story for leaders and employees"
+    },
+    {
+     "term": "fear of missing out (FOMO)",
+     "definition": "need to keep up with peers and the personas they represent in social settings, particularly on social media"
+    },
+    {
+     "term": "ask",
+     "definition": "specific amount of money or type of assistance requested in a pitch"
+    },
+    {
+     "term": "elevator pitch",
+     "definition": "abbreviated pitch, a memorized talk that can get you into the door to put your full pitch deck on display"
+    },
+    {
+     "term": "pitch deck",
+     "definition": "slide presentation that you create that gives a quick overview of your product and what you’re asking for"
+    },
+    {
+     "term": "noncompete agreement",
+     "definition": "formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends"
+    },
+    {
+     "term": "nondisclosure agreement (NDA)",
+     "definition": "contract that carries harsh financial penalties should one party to the agreement disclose what they know of the proprietary information"
+    },
+    {
+     "term": "user interface (UI)",
+     "definition": "what a customer sees when they use your product; having a variant of a UI is not necessarily grounds for establishing a patent, but having unique design in the broader sense may help you to secure patent protection"
+    },
+    {
+     "term": "work-for-hire agreement",
+     "definition": "agreement between an individual employee and a company states that ownership of innovations belongs to the company, even if an individual makes substantial contributions to the product"
+    },
+    {
+     "term": "entrepreneurial contest",
+     "definition": "any entrepreneurial competition other than a pitch competition; contests may entail submitting business models, long-form prospectuses, or forms tailored to contest specifications"
+    },
+    {
+     "term": "iceberg principle",
+     "definition": "writing principle useful for preparing contest documents and pitch decks; following this principle, each word or sentence in the submission or presentation should be backed up with a wealth of supporting information and details that go unspoken in the pitch or proposal, but which you have at the ready should an investor take interest in the details and your knowledge of them"
+    },
+    {
+     "term": "pitch competition",
+     "definition": "competition that may have cash prizes or mentorship opportunities for winners; you are expected to present your business idea in the form of a presentation, usually with a pitch deck"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Entrepreneurial Marketing and Sales",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advertising",
+     "definition": "mass communication that allows companies to reach a broad audience through TV, radio, newspaper, Internet, magazines, and outdoor ads"
+    },
+    {
+     "term": "bundling",
+     "definition": "bundle of products that is discounted to encourage customers to buy in bulk"
+    },
+    {
+     "term": "entrepreneurial marketing",
+     "definition": "set of unconventional practices that can help start-ups and younger firms survive in competitive markets"
+    },
+    {
+     "term": "cost-led pricing",
+     "definition": "easiest way to price a product by taking the cost of making the product and marking it up to create profit"
+    },
+    {
+     "term": "customer-led pricing",
+     "definition": "pricing led by what the customer is willing to pay"
+    },
+    {
+     "term": "direct mail",
+     "definition": "connecting to consumers via email or through printed mailed pieces"
+    },
+    {
+     "term": "introductory offers",
+     "definition": "using lower initial prices to attract new customers and build a customer base before prices return to their standard amount"
+    },
+    {
+     "term": "loss leader pricing",
+     "definition": "using a below-standard price to attract customers in the hope that they will purchase other, more profitable goods and services"
+    },
+    {
+     "term": "marketing",
+     "definition": "umbrella term given to those activities that companies use to identify consumers and convert them into buyers"
+    },
+    {
+     "term": "marketing mix",
+     "definition": "basic set of possible strategies and approaches that marketers use to reach their target market"
+    },
+    {
+     "term": "odd numbers strategy",
+     "definition": "psychological pricing strategy that uses odd numbers in the prices to make a product’s price point more attractive to consumers"
+    },
+    {
+     "term": "penetration pricing",
+     "definition": "pricing below that of a competitor’s price"
+    },
+    {
+     "term": "people",
+     "definition": "company’s human resources"
+    },
+    {
+     "term": "personal selling",
+     "definition": "using face-to-face interactions to communicate and influence a customer to make a purchase"
+    },
+    {
+     "term": "physical environment",
+     "definition": "where a service takes place or a product is manufactured"
+    },
+    {
+     "term": "place",
+     "definition": "channels or locations—physical or digital—where products can be found by customers"
+    },
+    {
+     "term": "premium pricing",
+     "definition": "charging a price above a competitor’s price"
+    },
+    {
+     "term": "price",
+     "definition": "value that must be exchanged in order for a customer to receive a product or service"
+    },
+    {
+     "term": "process",
+     "definition": "chain of procedures and/or activities required to provide the product to the customer"
+    },
+    {
+     "term": "product",
+     "definition": "good or a service that creates value by fulfilling a customer need or desire"
+    },
+    {
+     "term": "profit margin",
+     "definition": "amount by which revenue exceeds costs, typically described as a percent"
+    },
+    {
+     "term": "promotion",
+     "definition": "process of communicating value to customers in a way that encourages them to buy"
+    },
+    {
+     "term": "public relations",
+     "definition": "marketing that focuses on connecting with constituents by developing goodwill"
+    },
+    {
+     "term": "sales promotion",
+     "definition": "incentives such as coupons and discounts that help attract customers and help them take action"
+    },
+    {
+     "term": "skimming",
+     "definition": "high-pricing strategy that leverages the newness of a product in order to “skim” the most profits off the top at the beginning of a sale"
+    },
+    {
+     "term": "social media",
+     "definition": "online communication tool for entrepreneurs to connect with consumers, especially younger demographics"
+    },
+    {
+     "term": "target market",
+     "definition": "specific group of consumers for which a company seeks to provide a good or service"
+    },
+    {
+     "term": "causal research",
+     "definition": "identification of cause-and effect-relationships between two or more variables"
+    },
+    {
+     "term": "conjoint analysis",
+     "definition": "survey tool in which respondents must rank, choose, or a rate a number of “conjoint,” or linked, features or benefits"
+    },
+    {
+     "term": "ethnographic research",
+     "definition": "use of personal observation of the subject by being immersed in the subject’s environment"
+    },
+    {
+     "term": "focus group",
+     "definition": "gathering of people, typically six to twelve participants, who come together to discuss a topic presented by a moderator, who usually poses questions and collects qualitative data that can be used to answer questions or define research further"
+    },
+    {
+     "term": "market analysis",
+     "definition": "analysis of the overall interest in the product or service within the industry by its target market"
+    },
+    {
+     "term": "market opportunity",
+     "definition": "unmet need within a target demographic"
+    },
+    {
+     "term": "market research",
+     "definition": "collection and analysis of data related to a business’s target market"
+    },
+    {
+     "term": "positioning",
+     "definition": "(or value proposition) statement of how you want the customer to perceive your company, good, or service"
+    },
+    {
+     "term": "primary research",
+     "definition": "research that involves gathering new data"
+    },
+    {
+     "term": "qualitative research",
+     "definition": "use of open-ended techniques such as observation, focus groups, and interviews to gain an understanding of customers’ basic reasons, opinions, and motivations"
+    },
+    {
+     "term": "quantitative research",
+     "definition": "generation of numerical data through techniques such as surveys and questionnaires"
+    },
+    {
+     "term": "sample",
+     "definition": "group of people participating in market research"
+    },
+    {
+     "term": "secondary research",
+     "definition": "research that uses existing data"
+    },
+    {
+     "term": "segmenting",
+     "definition": "separating the total population by homogeneous groups of people that have similar tastes, backgrounds, lifestyles, demographics, and culture"
+    },
+    {
+     "term": "serviceable available market (SAM)",
+     "definition": "portion of the market that a business can serve based on its products, services, and location"
+    },
+    {
+     "term": "targeting",
+     "definition": "selecting a customer group based on their ability and willingness to buy"
+    },
+    {
+     "term": "total available market (TAM)",
+     "definition": "total perceived demand for a product or service within the marketplace"
+    },
+    {
+     "term": "validation",
+     "definition": "act of verifying that a product can be successful with a target audience"
+    },
+    {
+     "term": "digital marketing",
+     "definition": "online marketing"
+    },
+    {
+     "term": "expeditionary marketing",
+     "definition": "marketing designed to move established companies and their products into new markets and territories"
+    },
+    {
+     "term": "guerrilla marketing",
+     "definition": "creative approaches to marketing that seek to gain maximum exposure through unconventional means"
+    },
+    {
+     "term": "real-time marketing",
+     "definition": "seeks to turn immediately available sales data into actionable and timely strategies that target the shifting landscape of consumer tastes and trends"
+    },
+    {
+     "term": "relationship marketing",
+     "definition": "creates customer loyalty through personal interaction and strives for long-term engagement"
+    },
+    {
+     "term": "viral marketing",
+     "definition": "marketing that uses engaging content in the hopes that viewers will share it on their personal and social media networks"
+    },
+    {
+     "term": "word-of-mouth (WOM) marketing",
+     "definition": "promotion in which a satisfied customer tells others about their positive experience with a good or service"
+    },
+    {
+     "term": "brand",
+     "definition": "image a company promotes and the connotations it fosters of itself and its products"
+    },
+    {
+     "term": "brand advocate",
+     "definition": "someone who is a fan of your products and passes on the word to others"
+    },
+    {
+     "term": "brand strategy",
+     "definition": "image a company conveys to its customers"
+    },
+    {
+     "term": "jingle",
+     "definition": "short song or sound that brands a product or company and helps to promote it"
+    },
+    {
+     "term": "tagline",
+     "definition": "short and catchy positioning statement that quickly communicate some core aspect of the brand to the consumer"
+    },
+    {
+     "term": "executive summary",
+     "definition": "initial section of a business plan document that summarizes the key elements of the entire plan"
+    },
+    {
+     "term": "marketing plan",
+     "definition": "formal business document that used as blueprint for how a company will achieve its marketing and business goals"
+    },
+    {
+     "term": "marketing strategy",
+     "definition": "company’s game plan for how it will reach consumers and convert them into paying customers"
+    },
+    {
+     "term": "situation analysis",
+     "definition": "examination of the internal and external circumstances relevant to a particular business"
+    },
+    {
+     "term": "close",
+     "definition": "step in the sales process in which the salesperson asks for and gets the sale"
+    },
+    {
+     "term": "sales strategy",
+     "definition": "plan that the entrepreneur uses to identify and engage a consumer, from prospecting to securing the sale and beyond"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Entrepreneurial Finance and Accounting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angel investor",
+     "definition": "wealthy, private individual seeking investment options with a greater potential return than is generally available with traditional publicly traded stocks"
+    },
+    {
+     "term": "collateral",
+     "definition": "something of value pledged to secure a loan"
+    },
+    {
+     "term": "debt financing",
+     "definition": "borrowing funds that must be repaid, usually with interest"
+    },
+    {
+     "term": "early stage",
+     "definition": "company lifecycle stage in which the product or service has begun development"
+    },
+    {
+     "term": "equity financing",
+     "definition": "funds provided in exchange for a share of ownership in a business"
+    },
+    {
+     "term": "financing",
+     "definition": "raising money to fund the startup and operation of a business"
+    },
+    {
+     "term": "fixed assets",
+     "definition": "major purchases with a long life, such as buildings, land, and so on"
+    },
+    {
+     "term": "funds",
+     "definition": "financial resources for acquiring assets"
+    },
+    {
+     "term": "initial public offering (IPO)",
+     "definition": "process by which a company lists its ownership shares on a public stock exchange"
+    },
+    {
+     "term": "mature stage",
+     "definition": "company lifecycle stage in which the business has reached commercial viability"
+    },
+    {
+     "term": "seed stage",
+     "definition": "company lifecycle stage in which the business is largely still an idea"
+    },
+    {
+     "term": "valuation",
+     "definition": "estimate of a company’s worth"
+    },
+    {
+     "term": "venture capitalist",
+     "definition": "individual or investment firm that specializes in funding startup companies"
+    },
+    {
+     "term": "working capital",
+     "definition": "funds available for day-to-day operations"
+    },
+    {
+     "term": "bartering",
+     "definition": "exchanging goods or services for other goods or services instead of for cash"
+    },
+    {
+     "term": "bootstrapping",
+     "definition": "funding strategy that seeks to optimize use of personal funds and other creative strategies (such as bartering) to minimize cash outflows"
+    },
+    {
+     "term": "charitable organization",
+     "definition": "nonprofit company founded for altruistic purposes"
+    },
+    {
+     "term": "credit",
+     "definition": "lending of funds in exchange for a promise to repay"
+    },
+    {
+     "term": "crowdfunding",
+     "definition": "financing with investments of small amounts of money from a large number of people"
+    },
+    {
+     "term": "donation",
+     "definition": "financial gift intended to support an organization’s general operations"
+    },
+    {
+     "term": "financial viability",
+     "definition": "long-term financial sustainability of an organization to fulfill its mission"
+    },
+    {
+     "term": "grant",
+     "definition": "financial gift intended to fund a specific goal or project"
+    },
+    {
+     "term": "moonlighting",
+     "definition": "earning income from a source outside of one’s primary employ"
+    },
+    {
+     "term": "program services",
+     "definition": "basic offerings that a nonprofit provides to generate a portion of its revenue to sustain operations"
+    },
+    {
+     "term": "sustainable strategy",
+     "definition": "strategy that can maintain an organization’s financial stability"
+    },
+    {
+     "term": "tax-exempt status",
+     "definition": "treatment under U.S. tax law that removes the burden of taxes from nonprofit organizations"
+    },
+    {
+     "term": "accounting",
+     "definition": "system of recording and classifying a company’s financial transactions and summarizing and communicating those transactions in the form of financial statements"
+    },
+    {
+     "term": "accounting equation",
+     "definition": "assets = liabilities + equity"
+    },
+    {
+     "term": "assets",
+     "definition": "items a business owns and derives future use from"
+    },
+    {
+     "term": "equity",
+     "definition": "owner’s interest in the assets of the business"
+    },
+    {
+     "term": "liability",
+     "definition": "company’s debt to another party"
+    },
+    {
+     "term": "accounts payable",
+     "definition": "account that includes vendors that the company owes money to"
+    },
+    {
+     "term": "accounts receivable",
+     "definition": "account that includes customers that owe the business money"
+    },
+    {
+     "term": "balance sheet",
+     "definition": "financial statement that summarizes a company’s financial condition according to the accounting equation"
+    },
+    {
+     "term": "breakeven point",
+     "definition": "level of operations that results in exactly enough revenue to cover costs"
+    },
+    {
+     "term": "burn rate",
+     "definition": "rate at which cash outflow exceeds cash inflow"
+    },
+    {
+     "term": "contribution margin",
+     "definition": "gross profit from a single item sold"
+    },
+    {
+     "term": "cost of goods sold",
+     "definition": "cost required to produce the product or service"
+    },
+    {
+     "term": "expenses",
+     "definition": "costs incurred in the normal course of business operations"
+    },
+    {
+     "term": "financial statement",
+     "definition": "output of an accounting system that is used to make financial decisions"
+    },
+    {
+     "term": "financing activities",
+     "definition": "section of the statement of cash flows that shows where new infusions of cash are coming from"
+    },
+    {
+     "term": "fixed costs",
+     "definition": "costs that do not change, regardless of the amount of sales"
+    },
+    {
+     "term": "gross profit",
+     "definition": "selling price of a product or service minus its direct costs"
+    },
+    {
+     "term": "income (profit-and-loss) statement",
+     "definition": "financial statement that describes how much a company earned while the business was operating and what costs were incurred to generate those revenues"
+    },
+    {
+     "term": "investing activities",
+     "definition": "section of the statement of cash flows that shows major purchases of equipment or facilities"
+    },
+    {
+     "term": "net income",
+     "definition": "revenue minus expenses"
+    },
+    {
+     "term": "operating activities",
+     "definition": "section of the statement of cash flows that shows day-to-day activities of the business, such as purchasing supplies, paying rent, and receiving cash from customers"
+    },
+    {
+     "term": "profit margin",
+     "definition": "amount by which revenue exceeds costs, typically described as a percent"
+    },
+    {
+     "term": "projection",
+     "definition": "forecast of the future operations of a business"
+    },
+    {
+     "term": "revenue",
+     "definition": "amount a business earns through product sales or providing a service"
+    },
+    {
+     "term": "run rate",
+     "definition": "cost of running a business over a specified period of time"
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "financial statement that explains the sources and uses of the company’s cash"
+    },
+    {
+     "term": "variable costs",
+     "definition": "costs that fluctuate with the level of revenue"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Launch for Growth to Success",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "build-measure-learn loop",
+     "definition": "step-by-step approach on how to maneuver a startup, how to change course if necessary, how to persevere, and how to accelerate the expansion of a business"
+    },
+    {
+     "term": "early adopters",
+     "definition": "people who like to try new things and can be found at the onset of the adoption process for a product"
+    },
+    {
+     "term": "innovation accounting",
+     "definition": "assesses whether the changes made to the product are creating the desired results"
+    },
+    {
+     "term": "iterations",
+     "definition": "small changes to the current version of a product to make it better fit consumer needs"
+    },
+    {
+     "term": "lean startup",
+     "definition": "methodology entrepreneurs use this method to help them innovate by continuously testing their products and getting feedback from customers in real time"
+    },
+    {
+     "term": "lean pitch",
+     "definition": "verbal delivery of an idea or business plan as a request to a group of investors by an entrepreneur"
+    },
+    {
+     "term": "minimum viable product (MVP)",
+     "definition": "early version or prototype of a product that may not be polished or complete but that functions well enough that you can begin to market it or test it with potential users"
+    },
+    {
+     "term": "pivoting",
+     "definition": "crucial change done to test a hypothesis regarding the basic product, its growth potential, and business model; if something is not working, then a change or a “pivot” needs to take place"
+    },
+    {
+     "term": "business failure",
+     "definition": "ending a business due to the lack of goal attainment, which can include low levels of revenue and profit, or not meeting investors’ expectations"
+    },
+    {
+     "term": "Global Entrepreneurship Monitor (GEM)",
+     "definition": "organization that researches entrepreneurship around the world"
+    },
+    {
+     "term": "lean plan",
+     "definition": "brief business plan shown to potential investors and employees that is a fast and effective way to set, manage, and evaluate goals and strategies in a business"
+    },
+    {
+     "term": "born global",
+     "definition": "venture seeking to be a global company from its inception"
+    },
+    {
+     "term": "business lifecycle",
+     "definition": "stages companies go through: birth, growth (or expansion to new markets and products), maturity, decline, death or rebirth"
+    },
+    {
+     "term": "franchising",
+     "definition": "form of licensing that allows the business (franchisor) to share its business model to expand through various distributors (franchisees) for a fee"
+    },
+    {
+     "term": "joint venture",
+     "definition": "temporary partnership in which two different enterprises combine for the purpose of mutual benefits such as sharing of expenses and to work toward shared goals and the associated potential revenue"
+    },
+    {
+     "term": "licensing",
+     "definition": "contract in which one enterprise gives permission to another entity to manufacture and sell its products for a royalty"
+    },
+    {
+     "term": "mergers and acquisitions",
+     "definition": "when two companies combine, or one buys the majority stake of the other"
+    },
+    {
+     "term": "strategic alliance",
+     "definition": "arrangement created by two entities to work on a project by sharing some of their strengths and resources, but not actually creating a new entity as in the case of a joint venture"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Business Model and Plan",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business model innovation",
+     "definition": "occurs when an existing business fundamentally changes their business model"
+    },
+    {
+     "term": "disruptive innovation",
+     "definition": "process that significantly impacts the market by making a product or service more affordable and/or accessible often by smaller companies in an industry"
+    },
+    {
+     "term": "innovation",
+     "definition": "new idea, process, or product, or a change to an existing product or process"
+    },
+    {
+     "term": "value proposition",
+     "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+    },
+    {
+     "term": "business model",
+     "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+    },
+    {
+     "term": "business model canvas",
+     "definition": "developed by Osterwalder and Pigneur, used to develop a business model for a venture, including nine blocks that are mapped out to address customer segments, customer relationships, channels, revenue streams, value propositions, key partners, key activities, key resources, and cost structure"
+    },
+    {
+     "term": "customer empathy map",
+     "definition": "portrayal of a target customer, the most promising candidate from a business’ customer segments, which explores the understanding of that person’s condition from their perspective to understand their problems and needs"
+    },
+    {
+     "term": "lean model canvas",
+     "definition": "developed by Ash Maurya as a derivation of the original business model canvas; this canvas differs by addressing unfair advantages, problems, solutions, and key metrics rather than customer relationships, key partners, key activities, and key resources"
+    },
+    {
+     "term": "social business model canvas",
+     "definition": "modification of the business model canvas, designed for social entrepreneurship venues; new areas address impact measures around social impacts and its measurement, surplus, beneficiary segments and social and customer value propositions"
+    },
+    {
+     "term": "value proposition canvas",
+     "definition": "one of the nine blocks on the business model canvas, this additional tool developed by Osterwalder and Pigneur is designed to illustrate a deeper dive into customer understanding and value creation of a business"
+    },
+    {
+     "term": "balance sheet",
+     "definition": "financial statement that summarizes a company’s financial condition according to the accounting equation"
+    },
+    {
+     "term": "breakeven point",
+     "definition": "level of operations that results in exactly enough revenue to cover costs"
+    },
+    {
+     "term": "feasibility analysis",
+     "definition": "feasibility analysis is the process of determining if a business idea is viable; it includes testing the viability of your product or service, evaluating your management team, assessing the market for your concept, and estimating financial viability"
+    },
+    {
+     "term": "financial analysis",
+     "definition": "forecasts revenue and expenses; projects a financial narrative; and estimates project costs, valuations, and cash flow projections"
+    },
+    {
+     "term": "fixed costs",
+     "definition": "costs that do not change, regardless of the amount of sales"
+    },
+    {
+     "term": "go-or-no-go decision",
+     "definition": "determination to proceed with or abandon a plan or project"
+    },
+    {
+     "term": "market analysis",
+     "definition": "analysis of the overall interest in the product or service within the industry by its target market"
+    },
+    {
+     "term": "projected cash flow",
+     "definition": "outline of preliminary expenses, operating expenses, and reserves"
+    },
+    {
+     "term": "serviceable available market (SAM)",
+     "definition": "portion of the market that a business can serve based on its products, services, and location"
+    },
+    {
+     "term": "total available market (TAM)",
+     "definition": "total perceived demand for a product or service within the marketplace"
+    },
+    {
+     "term": "variable costs",
+     "definition": "costs that fluctuate with the level of revenue"
+    },
+    {
+     "term": "business plan",
+     "definition": "formal document that typically describes the business and industry, market strategies, sales potential, and competitive analysis, as well as the company’s long-term goals and objectives"
+    },
+    {
+     "term": "executive summary",
+     "definition": "initial section of a business plan document that summarizes the key elements of the entire plan"
+    },
+    {
+     "term": "SWOT analysis",
+     "definition": "strategic analytical tool used to help a potential venture or existing company identify its strengths, weaknesses, opportunities, and threats related to business competition"
+    },
+    {
+     "term": "competitive matrix",
+     "definition": "shows how and why a startup has a clear if not measurable competitive advantage for relevant features/benefits by weight according to customers, such as price and quality in relation to competitors"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Building Networks and Foundations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business accelerator",
+     "definition": "organization formed by an alliance of business professionals who assist entrepreneurs in their startup or early stage businesses in exchange for an equity investment in the entrepreneur’s company"
+    },
+    {
+     "term": "business incubator",
+     "definition": "organization formed by a consortium of established professionals or organizations assisting startup or early stage businesses that provides office space, financial support, technical support, or advisors whose specialized skills in management and marketing complement the technical talents of the entrepreneur"
+    },
+    {
+     "term": "closed group",
+     "definition": "formal, structured group of individuals who have a strict process or specific criteria that applicants must meet before being accepted as members"
+    },
+    {
+     "term": "hybrid group",
+     "definition": "group of individuals who have a loose and flexible set of criteria for membership and function within a very broad set of guidelines; certain criteria may be required of regular members, but guests are frequently accepted with no long-term commitment expected"
+    },
+    {
+     "term": "networking",
+     "definition": "process of establishing and maintaining bilateral relationship with other people to exchange information, ideas, products or services, and money"
+    },
+    {
+     "term": "open group",
+     "definition": "informal, loosely organized group of individuals who have no formal process for joining or leaving the group, and who focus on a specific activity or social cause"
+    },
+    {
+     "term": "trade association",
+     "definition": "group of companies or employees of companies in a specific industry, business structure, or social cause"
+    },
+    {
+     "term": "capital improvements",
+     "definition": "major repairs or improvements that add to the life of an asset by improving its longevity, increasing its value or productivity, or extending its usefulness"
+    },
+    {
+     "term": "cash flow",
+     "definition": "money collected by the business through revenue and funding versus money disbursed by the business through expenses"
+    },
+    {
+     "term": "creditworthiness",
+     "definition": "lender’s assessment of how reliable a company is in repaying a debt"
+    },
+    {
+     "term": "debt service",
+     "definition": "repayment of a loan, including principal and interest"
+    },
+    {
+     "term": "flat organization",
+     "definition": "organizational structure where owners, executives, or key decision makers interact directly with staff at all levels, with very few if any mid-level managers"
+    },
+    {
+     "term": "inventory management",
+     "definition": "business operations that include managing the quantity of inventory units in stock, scheduling and cataloguing replacement inventory, organizing shelf location for unit storage, paying for inventory received, and processing, fulfilling, packaging, and shipping customer orders"
+    },
+    {
+     "term": "North American Industry Classification System (NAICS)",
+     "definition": "standard used by US federal agencies to collect, analyze, and report statistical information about businesses"
+    },
+    {
+     "term": "pro forma",
+     "definition": "financial statement that shows how much and where monies will be collected and spent in the early stages of business creation"
+    },
+    {
+     "term": "absolute capacity",
+     "definition": "highest volume of units that a machine can produce within a specified time period"
+    },
+    {
+     "term": "baselining",
+     "definition": "internal comparison of actual outcomes with expected outcomes"
+    },
+    {
+     "term": "benchmarking",
+     "definition": "comparing one’s own company’s performance with an industry average, a leader within the industry, or a market segment"
+    },
+    {
+     "term": "capital expense",
+     "definition": "major purchase of a functional asset that is expected to last longer than three years or that still has financial value after being fully depreciated"
+    },
+    {
+     "term": "down time",
+     "definition": "time when production is not occurring due to repair, restocking inventory, or unscheduled work"
+    },
+    {
+     "term": "ergonomics",
+     "definition": "study of how work is performed"
+    },
+    {
+     "term": "line of credit (LOC)",
+     "definition": "agreement between a bank and a depositor in which the bank makes available a maximum amount of money the depositor can borrow at any time during the term of the loan; the borrower pays a fee during the term, whether or not there is an outstanding balance, and also pays interest when there is a balance on the loan"
+    },
+    {
+     "term": "liquidity",
+     "definition": "measure of a company’s ability to cover its immediate and short-term (i.e., due within one year) debts and obligations"
+    },
+    {
+     "term": "nepotism",
+     "definition": "hiring family and close friends because of personal relationships rather than for their skill sets"
+    },
+    {
+     "term": "operational capacity",
+     "definition": "number of units that can reasonably be expected to be produced within a specified time period"
+    },
+    {
+     "term": "operational expenses",
+     "definition": "expenses associated with daily, ongoing activities of the business, such as inventory, office supplies, wages, insurance, and utilities"
+    },
+    {
+     "term": "operational reserve",
+     "definition": "difference in unit capacity between absolute capacity and operational capacity"
+    },
+    {
+     "term": "outsourcing",
+     "definition": "hiring an outside company or third party to perform a specific task, job, or process, or to manufacture goods"
+    },
+    {
+     "term": "production time",
+     "definition": "amount of time that a machine is actually producing products that are to be sold; also called up time"
+    },
+    {
+     "term": "self-performing",
+     "definition": "when employees do most of the work in a business"
+    },
+    {
+     "term": "total cost of ownership",
+     "definition": "comprehensive cost of owning large capital items, including initial direct costs, operating direct costs, and indirect costs"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Business Structure Options: Legal, Tax, and Risk Issues",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business purpose",
+     "definition": "reason the entrepreneur forms the company and determines who benefits from it, whether it is the entrepreneur, customers, or some other entity"
+    },
+    {
+     "term": "business structure",
+     "definition": "legal organization of a business; also called entity selection"
+    },
+    {
+     "term": "for-profit business",
+     "definition": "business structure designed to create profits that are distributed to the owners"
+    },
+    {
+     "term": "not-for-profit organization (NFPO)",
+     "definition": "business structure that is usually dedicated to furthering a particular social cause or for advocacy related to a common shared interest by using its surplus revenues to achieve its ultimate objective"
+    },
+    {
+     "term": "B corporation",
+     "definition": "business that meets a very high standard of social and environmental performance, public transparency, and accountability to balance profit with social purpose"
+    },
+    {
+     "term": "capital",
+     "definition": "money raised for operating a business"
+    },
+    {
+     "term": "C corporation",
+     "definition": "corporation taxed the corporate level, and then again on the owners’ personal income tax returns if corporate income is distributed to the shareholders as dividends"
+    },
+    {
+     "term": "corporation",
+     "definition": "complex business structure created by filing the appropriate documents with the state of incorporation"
+    },
+    {
+     "term": "privately held corporation",
+     "definition": "company that does not allow members of the investing public to own stock; instead, it is owned by the founder’s family or friends, or a private group of investors"
+    },
+    {
+     "term": "public corporation",
+     "definition": "quasi-governmental entity, a corporation owned or sponsored by the government"
+    },
+    {
+     "term": "publicly held corporation",
+     "definition": "entity in which members of the investing public own the stock"
+    },
+    {
+     "term": "S corporation",
+     "definition": "“pass-through” entity, also known as a small corporation, where shareholders report and claim the business’s profits as their own and pay personal income taxes on it"
+    },
+    {
+     "term": "general partnership",
+     "definition": "business created when two or more individuals or entities agree to work together to operate a business for profit"
+    },
+    {
+     "term": "joint venture",
+     "definition": "temporary partnership in which two different enterprises combine for the purpose of mutual benefits such as sharing of expenses and to work toward shared goals and the associated potential revenue"
+    },
+    {
+     "term": "limited liability partnership (LLP)",
+     "definition": "business arrangement for professional partnerships, such as law firms or accounting firms, in which partners are licensed professionals, with limited liability for financial obligations related to contracts or torts, but full liability for their own personal malpractice"
+    },
+    {
+     "term": "limited partnership (LP)",
+     "definition": "business arrangement that has at least one general partner and one or more limited partners"
+    },
+    {
+     "term": "partnership",
+     "definition": "business entity formed by two or more individuals, or partners, each of whom contributes something such as capital, equipment, or skills"
+    },
+    {
+     "term": "limited liability company (LLC)",
+     "definition": "hybrid of a corporation and a partnership that limits the owner’s liability"
+    },
+    {
+     "term": "sole proprietorship",
+     "definition": "business entity that is owned and managed by one individual that has very little formal structure and no mandatory filing/registration with the state"
+    },
+    {
+     "term": "equity crowdfunding",
+     "definition": "raising of capital through the online sale of securities to the general public"
+    },
+    {
+     "term": "economic nexus",
+     "definition": "virtual connection with a state based on sales volume or number of transactions"
+    },
+    {
+     "term": "enterprise risk management",
+     "definition": "integrated cross-disciplinary approach to monitoring risk"
+    },
+    {
+     "term": "financial risk",
+     "definition": "starting a new business with insufficient funds to sustain operations over an extended period of time"
+    },
+    {
+     "term": "insurance",
+     "definition": "spreading risk over a large number of people (policyholders)"
+    },
+    {
+     "term": "legal risk",
+     "definition": "risk stemming primarily from a breach of contract, a regulatory violation, and/or the commission of a tort"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Fundamentals of Resource Planning",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "copyright",
+     "definition": "grants the creator of a work the exclusive right to reproduce the work, typically for a specified period of time"
+    },
+    {
+     "term": "decision tree",
+     "definition": "flowchart diagram used to explore the outcomes of different decisions"
+    },
+    {
+     "term": "funding sources",
+     "definition": "monetary resources used by the entrepreneur in the operation of the initial startup and early business"
+    },
+    {
+     "term": "intangible resources",
+     "definition": "assets that cannot be seen, touched, or felt, such as intellectual property, patents, designs, and processes"
+    },
+    {
+     "term": "line of credit",
+     "definition": "lending of funds in exchange for a promise to repay"
+    },
+    {
+     "term": "service mark",
+     "definition": "word, phrase, symbol, or graphic that identifies the origin or source of a service"
+    },
+    {
+     "term": "tangible resources",
+     "definition": "assets that have a physical form as they can be seen, touched, and felt"
+    },
+    {
+     "term": "trademark",
+     "definition": "registration that provides the owner the ability to use a name, symbol, jingle, or character in conjunction with a specific product or service, and prevents others from using those same symbols to sell their products"
+    },
+    {
+     "term": "economic factors",
+     "definition": "inflation, interest, employment, and currency exchange, rates, (among many other factors) that impact the business owner’s pricing of goods or services, the demand for such services, and the cost of production"
+    },
+    {
+     "term": "PEST",
+     "definition": "framework that can be used to distinguish political, economic, sociocultural, and technological factors influencing access to needed resources"
+    },
+    {
+     "term": "political factors",
+     "definition": "stem from changes in politics, such as the policies of a new presidential administration or congressional legislation, as well as of state and local offices"
+    },
+    {
+     "term": "pre-launch costs",
+     "definition": "cost of all the resources needed to open the business to the public"
+    },
+    {
+     "term": "quota",
+     "definition": "specific number of units allowed into a country; sometimes quotas are limited to one source, such as one country, and sometimes the limit is placed on aggregate quantity regardless of source(s)"
+    },
+    {
+     "term": "sociocultural factors",
+     "definition": "changes in how society is moving and the direction of that movement as it relates to a customer base and potential new markets"
+    },
+    {
+     "term": "tariffs",
+     "definition": "taxes or duties that are added to imported goods from another nation"
+    },
+    {
+     "term": "technological factors",
+     "definition": "technological equipment and tools the enterprise needs to be sure it operates efficiently"
+    },
+    {
+     "term": "advisory board",
+     "definition": "group of advisors that helps an organization make strategic decisions about the business, and brings certain knowledge and experience that can bring a new perspective on issues without having the actual authority to vote or govern"
+    },
+    {
+     "term": "human resources",
+     "definition": "people hired by the entrepreneur to perform various duties in the business, provide customer service, or produce the goods"
+    },
+    {
+     "term": "independent contractors",
+     "definition": "(also, freelancer) people or businesses that provide work similar to an employee without being part of the payroll for the contracting business, and who pay their own taxes and pay for their own benefits"
+    },
+    {
+     "term": "outsourcing",
+     "definition": "hiring an outside company or third party to perform a specific task, job, or process, or to manufacture goods"
+    },
+    {
+     "term": "resource dependence theory (RDT) model",
+     "definition": "creating networks with business partners through mergers, vertical integration, joint ventures, or engaging in joint political activities to slow dependency among member groups"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Next Steps",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "buyback clause",
+     "definition": "legal agreement regarding an exit by a founding team member prior to the harvesting of the venture"
+    },
+    {
+     "term": "code of conduct",
+     "definition": "formal statement that provides guidance on how ethical conduct is demonstrated"
+    },
+    {
+     "term": "company culture",
+     "definition": "shared beliefs, values and assumptions held by people regarding how to behave or conduct themselves within the context of fitting into an organization"
+    },
+    {
+     "term": "founders’ agreement",
+     "definition": "written document that addresses contractual topics such as division of equity, compensation, contributions to the venture, and commitments to the venture with timelines included"
+    },
+    {
+     "term": "Gannt chart",
+     "definition": "bar chart used to organize and plan sequential steps in a process"
+    },
+    {
+     "term": "lifestyle business",
+     "definition": "business that provides incomes similar to other forms of employment"
+    },
+    {
+     "term": "noncompete agreement",
+     "definition": "formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends"
+    },
+    {
+     "term": "nondisclosure agreement",
+     "definition": "formal agreement that the person signing the document will not sharing proprietary information with outside sources"
+    },
+    {
+     "term": "burn rate",
+     "definition": "rate at which cash outflow exceeds cash inflow"
+    },
+    {
+     "term": "escalation of commitment",
+     "definition": "tendency to continue with a predetermined action based on the past efforts and contributions to the project rather than an analysis of the current realities that disclose a new solution or approach is necessary"
+    },
+    {
+     "term": "fail-safe point",
+     "definition": "identified point that triggers the entrepreneur to consider what actions are needed to bring the venture back to a healthy position and whether this action is reasonable and feasible"
+    },
+    {
+     "term": "hindsight bias",
+     "definition": "belief that, in retrospect, the outcome was predictable when the outcome wasn’t predictable due to various uncontrollable factors"
+    },
+    {
+     "term": "hubris",
+     "definition": "overinflated belief in oneself"
+    },
+    {
+     "term": "planning fallacy",
+     "definition": "creation of a plan that is too optimistic and not aligned with conservative assumptions"
+    },
+    {
+     "term": "status quo bias",
+     "definition": "pattern of relying on previous actions and results as the accepted pattern and outcome with a bias against change or new information or new results"
+    },
+    {
+     "term": "Delphi method",
+     "definition": "group decision-making process that includes a diverse group of people who are located at different locations and willing to respond to a series of questionnaires to assist in providing ideas, information or solutions to a defined question or problem"
+    },
+    {
+     "term": "Nominal Group technique",
+     "definition": "group decision-making process that requests multiple rounds of responses and discussions of response"
+    },
+    {
+     "term": "serial entrepreneur",
+     "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+    },
+    {
+     "term": "social capital",
+     "definition": "goodwill that is created through helping someone else"
+    }
+   ]
+  }
+ ]
+}
