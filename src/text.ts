@@ -1,4 +1,5 @@
 import { isDocument, isTag, isText, type AnyNode, type Element } from 'domhandler';
+import { latexMath } from './latex.ts';
 import { plainMath } from './math.ts';
 
 /** The card can't be shown as plain text without changing what it says. */
@@ -59,15 +60,18 @@ const apart = ({ prev, next }: Element, text: string): string => {
 const apartBefore = (before: string) =>
     /[\p{L}\d]$/u.test(before) ? ' ' : '';
 
-const render = (node: AnyNode): string => {
+type ShowMath = (math: Element) => string;
+
+const render = (node: AnyNode, showMath: ShowMath): string => {
     if (isText(node)) return node.data;
-    if (isDocument(node)) return node.children.map(render).join('');
+    if (isDocument(node)) return node.children.map((child) => render(child, showMath)).join('');
     if (!isTag(node)) return '';
-    const inner = () => node.children.map(render).join('');
+    const inner = () =>
+        node.children.map((child) => render(child, showMath)).join('');
     if ('data-math' in node.attribs) throw new NotPlainText('math');
     switch (localName(node)) {
         case 'math':
-            return apart(node, plainMath(node));
+            return apart(node, showMath(node));
         case 'media':
         case 'image':
         case 'img':
@@ -93,7 +97,7 @@ const render = (node: AnyNode): string => {
         case 'ul':
         case 'ol':
             return ` ${node.children
-                .map((child) => render(child).trim())
+                .map((child) => render(child, showMath).trim())
                 .filter(Boolean)
                 .join('; ')} `;
         case 'para':
@@ -108,9 +112,23 @@ const render = (node: AnyNode): string => {
 };
 
 /** One line of text. Throws NotPlainText when the content needs more. */
-export const plainText = (node: AnyNode): string =>
-    render(node)
+export const plainText = (
+    node: AnyNode,
+    showMath: ShowMath = plainMath
+): string =>
+    render(node, showMath)
         .normalize('NFC')
         .replace(/\uE000\s*/g, '')
         .replace(/\s+/g, ' ')
         .trim();
+
+/** Like plainText, but with LaTeX for the formulas that need more. */
+export const mathText = (node: AnyNode): string =>
+    plainText(node, (math) => {
+        try {
+            return plainMath(math);
+        } catch (error) {
+            if (!(error instanceof NotPlainText)) throw error;
+            return latexMath(math);
+        }
+    });

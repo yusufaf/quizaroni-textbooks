@@ -1,0 +1,1932 @@
+{
+ "slug": "principles-financial-accounting",
+ "title": "Principles of Accounting, Volume 1: Financial Accounting",
+ "authors": [
+  "Mitchell Franklin",
+  "Patty Graybeal",
+  "Dixon Cooper",
+  "LuAnn Bean",
+  "Ian Burt",
+  "Shana Carr",
+  "David T. Collins",
+  "Shawna Coram",
+  "Kenneth Creech",
+  "Alan Czyzewski",
+  "Michael Gauci",
+  "Cindy Greenman",
+  "Michael Haselkorn",
+  "Christine Irujo",
+  "Cynthia Johnson",
+  "Cynthia Khanlarian",
+  "Terri Lukshaitis",
+  "Debra Luna",
+  "Bill Nantz",
+  "Tatyana Pashnyak",
+  "Brian Pusateri",
+  "Ellen Rackas",
+  "Marianne Rexer",
+  "Roslyn Roberts",
+  "Rebecca Rosner",
+  "Jeffrey J. Sabolish",
+  "Jason E. Swartzlander",
+  "Diane Tanner",
+  "Mark M. Ulrich",
+  "Janis Weber",
+  "Linda Williams",
+  "Darryl Woolley"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters",
+ "attribution": "Principles of Accounting, Volume 1: Financial Accounting by Mitchell Franklin, Patty Graybeal, Dixon Cooper, LuAnn Bean, Ian Burt, Shana Carr, David T. Collins, Shawna Coram, Kenneth Creech, Alan Czyzewski, Michael Gauci, Cindy Greenman, Michael Haselkorn, Christine Irujo, Cynthia Johnson, Cynthia Khanlarian, Terri Lukshaitis, Debra Luna, Bill Nantz, Tatyana Pashnyak, Brian Pusateri, Ellen Rackas, Marianne Rexer, Roslyn Roberts, Rebecca Rosner, Jeffrey J. Sabolish, Jason E. Swartzlander, Diane Tanner, Mark M. Ulrich, Janis Weber, Linda Williams, Darryl Woolley, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Role of Accounting in Society",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting",
+     "definition": "process of organizing, analyzing, and communicating financial information that is used for decision-making"
+    },
+    {
+     "term": "financial accounting",
+     "definition": "measures the financial performance of an organization using standard conventions to prepare financial reports"
+    },
+    {
+     "term": "managerial accounting",
+     "definition": "process that allows decision makers to set and evaluate business goals by determining what information they need to make a particular decision and how to analyze and communicate this information"
+    },
+    {
+     "term": "Financial Accounting Standards Board (FASB)",
+     "definition": "independent, nonprofit organization that sets financial accounting and reporting standards for both public and private sector businesses in the United States that use Generally Accepted Accounting Principles (GAAP)"
+    },
+    {
+     "term": "generally accepted accounting principles (GAAP)",
+     "definition": "common set of rules, standards, and procedures that publicly traded companies must follow when composing their financial statements"
+    },
+    {
+     "term": "transaction",
+     "definition": "business activity or event that has an effect on financial information presented on financial statements"
+    },
+    {
+     "term": "for-profit business",
+     "definition": "has the primary purpose of earning a profit by selling goods and services"
+    },
+    {
+     "term": "Governmental Accounting Standards Board (GASB)",
+     "definition": "source of generally accepted accounting principles (GAAP) used by state and local governments in the United States; is a private nongovernmental organization"
+    },
+    {
+     "term": "governmental entity",
+     "definition": "provides services to the general public (taxpayers)"
+    },
+    {
+     "term": "manufacturing business",
+     "definition": "for-profit business that is designed to make a specific product or products"
+    },
+    {
+     "term": "nonprofit (not-for-profit) organization",
+     "definition": "tax-exempt organization that serves its community in a variety of areas"
+    },
+    {
+     "term": "retail business",
+     "definition": "for-profit business that purchases products (called inventory) and resells the products without altering them"
+    },
+    {
+     "term": "service business",
+     "definition": "business that does not sell tangible products to customers but rather sells intangible benefits (services) to customers; can be either a for-profit or a not-for-profit organization"
+    },
+    {
+     "term": "creditor",
+     "definition": "business that grants extended, but short-term, payment terms to other businesses"
+    },
+    {
+     "term": "lender",
+     "definition": "bank or other institution that has the primary purpose of lending money"
+    },
+    {
+     "term": "privately held company",
+     "definition": "company whose stock is available only to employees or select individuals or groups"
+    },
+    {
+     "term": "publicly traded company",
+     "definition": "company whose stock is traded (bought and sold) on an organized stock exchange"
+    },
+    {
+     "term": "Securities and Exchange Commission (SEC)",
+     "definition": "federal regulatory agency that regulates corporations with shares listed and traded on security exchanges through required periodic filings"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "someone affected by decisions made by a company; may include an investor, creditor, employee, manager, regulator, customer, supplier, and layperson"
+    },
+    {
+     "term": "stockholder",
+     "definition": "owner of stock, or shares, in a business"
+    },
+    {
+     "term": "auditing",
+     "definition": "process of ensuring activities are carried out as intended or designed"
+    },
+    {
+     "term": "consulting",
+     "definition": "process of giving advice or guidance on financial and nonfinancial impact of a course of action"
+    },
+    {
+     "term": "cost accounting",
+     "definition": "recording and tracking of costs in the manufacturing process"
+    },
+    {
+     "term": "governmental accounting",
+     "definition": "process of tracking the inflows and outflows of taxpayer funds using prescribed standards"
+    },
+    {
+     "term": "not-for-profit (NFP) accounting",
+     "definition": "including charities, universities, and foundations, helps ensure that donor funds are used for the intended mission of the not-for-profit entity"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Introduction to Financial Statements",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accrual basis accounting",
+     "definition": "accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid"
+    },
+    {
+     "term": "asset",
+     "definition": "tangible or intangible resource owned or controlled by a company, individual, or other entity with the intent that it will provide economic value"
+    },
+    {
+     "term": "balance sheet",
+     "definition": "financial statement that lists what the organization owns (assets), owes (liabilities), and is worth (equity) on a specific date"
+    },
+    {
+     "term": "cash basis accounting",
+     "definition": "method of accounting in which transactions are not recorded in the financial statements until there is an exchange of cash"
+    },
+    {
+     "term": "common stock",
+     "definition": "corporation’s primary class of stock issued, with each share representing a partial claim to ownership or a share of the company’s business"
+    },
+    {
+     "term": "corporation",
+     "definition": "legal business structure involving one or more individuals (owners) who are legally distinct (separate) from the business"
+    },
+    {
+     "term": "distribution to owner",
+     "definition": "periodic “reward” distributed to owner of cash or other assets"
+    },
+    {
+     "term": "dividend",
+     "definition": "portion of the net worth (equity) that is returned to owners of a corporation as a reward for their investment"
+    },
+    {
+     "term": "equity",
+     "definition": "residual interest in the assets of an entity that remains after deducting its liabilities"
+    },
+    {
+     "term": "expense",
+     "definition": "cost associated with providing goods or services"
+    },
+    {
+     "term": "gain",
+     "definition": "increase in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "income statement",
+     "definition": "financial statement that measures the organization’s financial performance for a given period of time"
+    },
+    {
+     "term": "initial public offering (IPO)",
+     "definition": "when a company issues shares of its stock to the public for the first time"
+    },
+    {
+     "term": "intangible asset",
+     "definition": "asset with financial value but no physical presence; examples include copyrights, patents, goodwill, and trademarks"
+    },
+    {
+     "term": "investment by owner",
+     "definition": "exchange of cash or other assets in exchange for an ownership interest in the organization"
+    },
+    {
+     "term": "liability",
+     "definition": "probable future sacrifice of economic benefits arising from present obligations of a particular entity to transfer assets or provide services to other entities in the future as a result of past transactions or events"
+    },
+    {
+     "term": "long-term asset",
+     "definition": "asset used ongoing in the normal course of business for more than one year that is not intended to be resold"
+    },
+    {
+     "term": "long-term liability",
+     "definition": "debt settled outside one year or one operating cycle, whichever is longer"
+    },
+    {
+     "term": "loss",
+     "definition": "decrease in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "net income",
+     "definition": "when revenues and gains are greater than expenses and losses"
+    },
+    {
+     "term": "net loss",
+     "definition": "when expenses and losses are greater than revenues and gains"
+    },
+    {
+     "term": "partnership",
+     "definition": "legal business structure consisting of an association of two or more people who contribute money, property, or services to operate as co-owners of a business"
+    },
+    {
+     "term": "publicly traded company",
+     "definition": "company whose stock is traded (bought and sold) on an organized stock exchange"
+    },
+    {
+     "term": "revenue",
+     "definition": "inflows or other enhancements of assets of an entity or settlements of its liabilities (or a combination of both) from delivering or producing goods, rendering services, or other activities that constitute the entity’s ongoing major or central operations"
+    },
+    {
+     "term": "Securities and Exchange Commission (SEC)",
+     "definition": "federal regulatory agency that regulates corporations with shares listed and traded on security exchanges through required periodic filings"
+    },
+    {
+     "term": "short-term asset",
+     "definition": "asset typically used up, sold, or converted to cash in one year or less"
+    },
+    {
+     "term": "short-term liability",
+     "definition": "liability typically expected to be paid within one year or less"
+    },
+    {
+     "term": "sole proprietorship",
+     "definition": "legal business structure consisting of a single individual"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "someone affected by decisions made by a company; may include an investor, creditor, employee, manager, regulator, customer, supplier, and layperson"
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "financial statement listing the cash inflows and cash outflows for the business for a period of time"
+    },
+    {
+     "term": "statement of owner’s equity",
+     "definition": "financial statement showing how the equity of the organization changed for a period of time"
+    },
+    {
+     "term": "tangible asset",
+     "definition": "asset that has physical substance"
+    },
+    {
+     "term": "accounting equation",
+     "definition": "assets = liabilities + owner’s equity"
+    },
+    {
+     "term": "accounts payable",
+     "definition": "value of goods or services purchased that will be paid for at a later date"
+    },
+    {
+     "term": "accounts receivable",
+     "definition": "outstanding customer debt on a credit sale, typically receivable within a short time period"
+    },
+    {
+     "term": "current asset",
+     "definition": "asset that will be used or consumed in one year or less"
+    },
+    {
+     "term": "current liability",
+     "definition": "debt or obligation due within one year or, in rare cases, a company’s standard operating cycle, whichever is greater"
+    },
+    {
+     "term": "inventory",
+     "definition": "value of products to be sold or items to be converted into sellable products"
+    },
+    {
+     "term": "noncurrent asset",
+     "definition": "asset that will be used or consumed over more than one year"
+    },
+    {
+     "term": "noncurrent liability",
+     "definition": "liability that is expected to be settled in more than one year"
+    },
+    {
+     "term": "notes payable",
+     "definition": "value of amounts borrowed that will be paid in the future with interest"
+    },
+    {
+     "term": "notes receivable",
+     "definition": "value of amounts loaned that will be received in the future with interest"
+    },
+    {
+     "term": "retained earnings",
+     "definition": "cumulative, undistributed net income or net loss for the business since its inception"
+    },
+    {
+     "term": "comprehensive income",
+     "definition": "change in equity of a business enterprise during a period from transactions and other events and circumstances from nonowner sources"
+    },
+    {
+     "term": "current ratio",
+     "definition": "current assets divided by current liabilities; used to determine a company’s liquidity (ability to meet short-term obligations)"
+    },
+    {
+     "term": "elements of the financial statements",
+     "definition": "categories or groupings used to record transactions and prepare financial statements"
+    },
+    {
+     "term": "liquidity",
+     "definition": "ability to convert assets into cash in order to meet primarily short-term cash needs or emergencies"
+    },
+    {
+     "term": "working capital",
+     "definition": "current assets less current liabilities; sometimes used as a measure of liquidity"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Analyzing and Recording Transactions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abnormal balance",
+     "definition": "account balance that is contrary to the expected normal balance of that account"
+    },
+    {
+     "term": "conceptual framework",
+     "definition": "interrelated objectives and fundamentals of accounting principles for financial reporting"
+    },
+    {
+     "term": "conservatism",
+     "definition": "concept that if there is uncertainty in a potential financial estimate, a company should err on the side of caution and report the most conservative amount"
+    },
+    {
+     "term": "cost principle",
+     "definition": "everything the company owns or controls (assets) must be recorded at its value at the date of acquisition"
+    },
+    {
+     "term": "credit",
+     "definition": "records financial information on the right side of an account"
+    },
+    {
+     "term": "debit",
+     "definition": "records financial information on the left side of each account"
+    },
+    {
+     "term": "double-entry accounting system",
+     "definition": "requires the sum of the debits to equal the sum of the credits for each transaction"
+    },
+    {
+     "term": "ending account balance",
+     "definition": "difference between debits and credits for an account"
+    },
+    {
+     "term": "expense recognition principle",
+     "definition": "(also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated"
+    },
+    {
+     "term": "full disclosure principle",
+     "definition": "business must report any business activities that could affect what is reported on the financial statements"
+    },
+    {
+     "term": "general ledger",
+     "definition": "comprehensive listing of all of a company’s accounts with their individual balances"
+    },
+    {
+     "term": "going concern assumption",
+     "definition": "absent any evidence to the contrary, assumption that a business will continue to operate in the indefinite future"
+    },
+    {
+     "term": "monetary measurement",
+     "definition": "system of using a monetary unit by which to value the transaction, such as the US dollar"
+    },
+    {
+     "term": "normal balance",
+     "definition": "expected balance each account type maintains, which is the side that increases"
+    },
+    {
+     "term": "revenue recognition principle",
+     "definition": "principle stating that a company must recognize revenue in the period in which it is earned; it is not considered earned until a product or service has been provided"
+    },
+    {
+     "term": "separate entity concept",
+     "definition": "business may only report activities on financial statements that are specifically related to company operations, not those activities that affect the owner personally"
+    },
+    {
+     "term": "stockholders‛ equity",
+     "definition": "owner (stockholders‛) investments in the business and earnings"
+    },
+    {
+     "term": "T-account",
+     "definition": "graphic representation of a general ledger account in which each account is visually split into left and right sides"
+    },
+    {
+     "term": "time period assumption",
+     "definition": "companies can present useful information in shorter time periods such as years, quarters, or months"
+    },
+    {
+     "term": "account",
+     "definition": "record showing increases and decreases to assets, liabilities, and equity found in the accounting equation"
+    },
+    {
+     "term": "chart of accounts",
+     "definition": "account numbering system that lists all the accounts a business uses in its day-to-day transactions"
+    },
+    {
+     "term": "contra account",
+     "definition": "account that has a normal balance opposite of normal balance for the broad category to which the account belongs"
+    },
+    {
+     "term": "contributed capital",
+     "definition": "owner’s investment (cash and other assets) in the business which typically comes in the form of common stock"
+    },
+    {
+     "term": "expanded accounting equation",
+     "definition": "breaks down the equity portion of the accounting equation into more detail to see the impact to equity from changes to revenues and expenses, and to owner investments and payouts"
+    },
+    {
+     "term": "prepaid expenses",
+     "definition": "items paid for in advance of their use"
+    },
+    {
+     "term": "unearned revenue",
+     "definition": "advance payment for a product or service that has yet to be provided by the company; the transaction is a liability until the product or service is provided"
+    },
+    {
+     "term": "accounting cycle",
+     "definition": "step-by-step process to record business activities and events to keep financial records up to date"
+    },
+    {
+     "term": "journal",
+     "definition": "record of all transactions"
+    },
+    {
+     "term": "original source",
+     "definition": "traceable record of information that contributes to the creation of a business transaction"
+    },
+    {
+     "term": "period",
+     "definition": "one operating cycle of a business, which could be a month, quarter, or year"
+    },
+    {
+     "term": "posting",
+     "definition": "takes all transactions from the journal during a period and moves the information to a general ledger (ledger)"
+    },
+    {
+     "term": "transaction",
+     "definition": "business activity or event that has an effect on financial information presented on financial statements"
+    },
+    {
+     "term": "book of original entry",
+     "definition": "journal is often referred to as this because it is the place the information originally enters into the system"
+    },
+    {
+     "term": "compound entry",
+     "definition": "more than one account is listed under the debit and/or credit column of a journal entry"
+    },
+    {
+     "term": "journalizing",
+     "definition": "entering information into a journal; second step in the accounting cycle"
+    },
+    {
+     "term": "simple entry",
+     "definition": "only one debit account and one credit account are listed under the debit and credit columns of a journal entry"
+    },
+    {
+     "term": "trial balance",
+     "definition": "list of all accounts in the general ledger that have nonzero balances"
+    },
+    {
+     "term": "unadjusted trial balance",
+     "definition": "trial balance that includes accounts before they have been adjusted"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Adjustment Process",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting period",
+     "definition": "breaks down company financial information into specific time spans and can cover a month, quarter, half-year, or full year"
+    },
+    {
+     "term": "calendar year",
+     "definition": "reports financial data from January 1 to December 31 of a specific year"
+    },
+    {
+     "term": "fiscal year",
+     "definition": "twelve-month reporting cycle that can begin in any month, and records financial data for that twelve-month consecutive period"
+    },
+    {
+     "term": "interim period",
+     "definition": "any reporting period shorter than a full year (fiscal or calendar)"
+    },
+    {
+     "term": "modified accrual accounting",
+     "definition": "commonly used in governmental accounting and combines accrual basis and cash basis accounting"
+    },
+    {
+     "term": "tax basis accounting",
+     "definition": "establishes the tax effects of transactions in determining the tax liability of an organization"
+    },
+    {
+     "term": "accrual",
+     "definition": "type of adjusting entry that accumulates during a period, where an amount was previously unrecorded"
+    },
+    {
+     "term": "accrued expense",
+     "definition": "expense incurred in a period but not yet recorded, and no money has been paid"
+    },
+    {
+     "term": "accrued revenue",
+     "definition": "revenue earned in a period but not yet recorded, and no money has been collected"
+    },
+    {
+     "term": "adjusting entries",
+     "definition": "update accounting records at the end of a period for any transactions that have not yet been recorded"
+    },
+    {
+     "term": "book value",
+     "definition": "difference between the asset’s value (cost) and accumulated depreciation; also, value at which assets or liabilities are recorded in a company’s financial statements"
+    },
+    {
+     "term": "contra account",
+     "definition": "account paired with another account type that has an opposite normal balance to the paired account; reduces or increases the balance in the paired account at the end of a period"
+    },
+    {
+     "term": "deferral",
+     "definition": "prepaid expense and revenue accounts that have delayed recognition until they have been used or earned"
+    },
+    {
+     "term": "useful life",
+     "definition": "time period over which an asset cost is allocated"
+    },
+    {
+     "term": "adjusted trial balance",
+     "definition": "list of all accounts in the general ledger, including adjusting entries, which have nonzero balances"
+    },
+    {
+     "term": "10-column worksheet",
+     "definition": "all-in-one spreadsheet showing the transition of account information from the trial balance through the financial statements"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Completing the Accounting Cycle",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "closing",
+     "definition": "returning the account to a zero balance"
+    },
+    {
+     "term": "closing entry",
+     "definition": "prepares a company for the next accounting period by clearing any outstanding balances in certain accounts that should not transfer over to the next period"
+    },
+    {
+     "term": "income summary",
+     "definition": "intermediary between revenues and expenses, and the Retained Earnings account, storing all the closing information for revenues and expenses, resulting in a “summary” of income or loss for the period"
+    },
+    {
+     "term": "permanent (real) account",
+     "definition": "account that transfers balances to the next period, and includes balance sheet accounts, such as assets, liabilities, and stockholder’s equity"
+    },
+    {
+     "term": "post-closing trial balance",
+     "definition": "trial balance that is prepared after all the closing entries have been recorded"
+    },
+    {
+     "term": "temporary (nominal) account",
+     "definition": "account that is closed at the end of each accounting period, and includes income statement, dividends, and income summary accounts"
+    },
+    {
+     "term": "classified balance sheet",
+     "definition": "presents information on your balance sheet in a more informative structure, where asset and liability categories are divided into smaller, more detailed sections"
+    },
+    {
+     "term": "current ratio",
+     "definition": "current assets divided by current liabilities; used to determine a company’s liquidity (ability to meet short-term obligations)"
+    },
+    {
+     "term": "intangible asset",
+     "definition": "asset with financial value but no physical presence; examples include copyrights, patents, goodwill, and trademarks"
+    },
+    {
+     "term": "liquidity",
+     "definition": "ability to convert assets into cash in order to meet primarily short-term cash needs or emergencies"
+    },
+    {
+     "term": "long-term investment",
+     "definition": "stocks, bonds, or other types of investments held for more than one operating cycle or one year, whichever is longer"
+    },
+    {
+     "term": "long-term liability",
+     "definition": "debt settled outside one year or one operating cycle, whichever is longer"
+    },
+    {
+     "term": "operating cycle",
+     "definition": "amount of time it takes a company to use its cash to provide a product or service and collect payment from the customer"
+    },
+    {
+     "term": "property, plant, and equipment",
+     "definition": "tangible assets (those that have a physical presence) held for more than one operating cycle or one year, whichever is longer"
+    },
+    {
+     "term": "working capital",
+     "definition": "current assets less current liabilities; sometimes used as a measure of liquidity"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Merchandising Transactions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cash discount",
+     "definition": "provides a discount on the final price after purchase, if a retailer pays within a discount window, typically stated in days"
+    },
+    {
+     "term": "cost of goods sold (COGS)",
+     "definition": "expense account that houses all costs associated with getting a product ready for sale"
+    },
+    {
+     "term": "gross purchases",
+     "definition": "original amount of the purchase without factoring in reductions for purchase discounts, returns, or allowances"
+    },
+    {
+     "term": "gross sales",
+     "definition": "original amount of the sale without factoring in reductions for sales discounts, returns, or allowances"
+    },
+    {
+     "term": "merchandising company",
+     "definition": "resells finished goods produced by a manufacturer (supplier) to customers"
+    },
+    {
+     "term": "net purchases",
+     "definition": "outcome of purchase discounts, returns, and allowances deducted from gross purchases"
+    },
+    {
+     "term": "net sales",
+     "definition": "outcome of sales discounts, returns, and allowances deducted from gross sales"
+    },
+    {
+     "term": "operating cycle",
+     "definition": "amount of time it takes a company to use its cash to provide a product or service and collect payment from the customer"
+    },
+    {
+     "term": "purchase discounts",
+     "definition": "provide an incentive for the retailer to pay early on their accounts, by issuing a reduced rate on their final purchase cost; the discount reduces the value of merchandise inventory"
+    },
+    {
+     "term": "purchase returns and allowances",
+     "definition": "retailer receives a partial or full refund from the manufacturer for defective merchandise"
+    },
+    {
+     "term": "sales discounts",
+     "definition": "reduction in the selling price offered to customers who pay their account within the discount period; the actual account is a contra revenue account that reduces sales"
+    },
+    {
+     "term": "sales returns and allowances",
+     "definition": "contra revenue account with a normal debit balance that reduces the gross sales figure at the end of the period; the customer returns merchandise with a sales return, and keeps the merchandise with a sales allowance"
+    },
+    {
+     "term": "service company",
+     "definition": "provides intangible services to customers, and does not have inventory"
+    },
+    {
+     "term": "trade discount",
+     "definition": "reduction to the advertised manufacturer’s price during negotiation of a final purchase price"
+    },
+    {
+     "term": "periodic inventory system",
+     "definition": "updates and records the inventory account at certain, scheduled times at the end of an operating cycle"
+    },
+    {
+     "term": "perpetual inventory system",
+     "definition": "system that automatically updates and records the inventory account every time a sale or purchase of inventory occurs"
+    },
+    {
+     "term": "physical inventory count",
+     "definition": "manual stock check of inventory to make sure what is recorded on the books matches what is actually in the warehouse and on the sales floor"
+    },
+    {
+     "term": "FOB destination point",
+     "definition": "transportation terms whereby the seller transfers ownership and financial responsibility at the time of delivery"
+    },
+    {
+     "term": "FOB shipping point",
+     "definition": "transportation terms whereby the seller transfers ownership and financial responsibility at the time of shipment"
+    },
+    {
+     "term": "freight-in",
+     "definition": "buyer is responsible for when receiving shipment from a seller"
+    },
+    {
+     "term": "freight-out",
+     "definition": "seller is responsible for when shipping to a buyer"
+    },
+    {
+     "term": "goods in transit",
+     "definition": "time in which the merchandise is being transported from the seller to the buyer"
+    },
+    {
+     "term": "ownership of inventory",
+     "definition": "which party owns the inventory at a particular point in time, the buyer or the seller"
+    },
+    {
+     "term": "point of transfer",
+     "definition": "when the responsibility for the inventory transfers from the seller to the buyer"
+    },
+    {
+     "term": "gross margin",
+     "definition": "amount available after deducting cost of goods sold from net sales, to cover operating expenses and profit"
+    },
+    {
+     "term": "gross profit margin ratio",
+     "definition": "proportion of margin a company attains, above their cost of goods sold to cover operating expenses and profit, calculated by subtracting cost of goods sold from total net revenue to arrive at gross profit and then taking gross profit divided by total net revenues"
+    },
+    {
+     "term": "income from operations",
+     "definition": "gross margin less deductions for operating expenses"
+    },
+    {
+     "term": "net income",
+     "definition": "when revenues and gains are greater than expenses and losses"
+    },
+    {
+     "term": "operating expenses",
+     "definition": "daily operational costs not associated with the direct selling of products or services"
+    },
+    {
+     "term": "other revenue and expenses",
+     "definition": "revenues and expenses not associated with daily operations, or the sale of goods and services"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Accounting Information Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting information system (AIS)",
+     "definition": "set of business processes that record transactions using journals and ledgers (for paper systems) and computer files (for computerized systems) to keep track of a company’s transactions, process the data associated with these transactions, and produce output useful for internal and external decision-making and analysis"
+    },
+    {
+     "term": "audit trail",
+     "definition": "step-by-step trail of evidence documenting the history of a transaction from its inception and all the steps it went through until its completion"
+    },
+    {
+     "term": "cloud computing",
+     "definition": "using the internet to access software and information storage facilities provided by companies (there is usually a charge) rather than, or in addition to, storing this data on the company’s computer hard drive or in paper form"
+    },
+    {
+     "term": "data",
+     "definition": "parts of accounting transactions that constitute the input to an accounting information system"
+    },
+    {
+     "term": "data/information storage",
+     "definition": "way to save data and information; can be on paper, computer hard drive, or through the internet to save in the cloud"
+    },
+    {
+     "term": "point of sale",
+     "definition": "point of time when a sales transaction occurs"
+    },
+    {
+     "term": "point-of-sale system (POS)",
+     "definition": "computerized system to record and process a sale immediately when it occurs, usually by scanning the product bar code"
+    },
+    {
+     "term": "source document",
+     "definition": "paper document or electronic record that provides evidence that a transaction has occurred and includes details about the transaction"
+    },
+    {
+     "term": "turn-around document",
+     "definition": "paper document that starts off as an output document from one part of the accounting information system (billing sends bill to customer), that becomes input to another part of the accounting information system upon completion of the next phase of the process (accounts receivable receives payment made on bill)"
+    },
+    {
+     "term": "accounts payable subsidiary ledger",
+     "definition": "special ledger that contains information about all vendors and the amounts we owe them; the total of all accounts in the accounts payable subsidiary ledger must equal the total of accounts payable control account in the general ledger"
+    },
+    {
+     "term": "accounts receivable control",
+     "definition": "accounts receivable account in the general ledger"
+    },
+    {
+     "term": "accounts receivable subsidiary ledger",
+     "definition": "special ledger that contains information about all customers and the amounts they owe; the total of all accounts in the accounts receivable subsidiary ledger must equal the total of accounts receivable control account in the general ledger"
+    },
+    {
+     "term": "cash disbursements journal",
+     "definition": "special journal that is used to record outflows of cash; every time cash leaves the business, usually when we issue a check, we record in this journal"
+    },
+    {
+     "term": "cash receipts journal",
+     "definition": "special journal that is used to record inflows of cash; every time we receive checks and currency from customers and others, we record these cash receipts in this journal"
+    },
+    {
+     "term": "purchases journal",
+     "definition": "special journal that is used to record purchases of merchandise inventory on credit; it always debits the merchandise inventory account (if using the perpetual inventory method) or the Purchases account (if using the periodic method)"
+    },
+    {
+     "term": "sales journal",
+     "definition": "special journal that is used to record all sales on credit; it always debits accounts receivable and credits sales, and if the company uses the perpetual inventory method it also debits cost of goods sold and credits merchandise inventory"
+    },
+    {
+     "term": "special journal",
+     "definition": "book of original entry that is used to record transactions of a similar type in addition to the general journal"
+    },
+    {
+     "term": "schedule of accounts payable",
+     "definition": "table showing each amount owed and to whom it must be paid; total of the schedule should equal the total of accounts payable in the general ledger"
+    },
+    {
+     "term": "schedule of accounts receivable",
+     "definition": "table showing each customer and the amount owed; total of the schedule should equal the total of accounts receivable in the general ledger"
+    },
+    {
+     "term": "artificial intelligence",
+     "definition": "computerized systems that are taught to use reasoning and other aspects of human intelligence to mimic some of the tasks humans perform"
+    },
+    {
+     "term": "big data",
+     "definition": "data sets from online transactions and other sources that are so large that new software and methods have been created to analyze and mine them so they can provide insight into trends and patterns of the business"
+    },
+    {
+     "term": "blockchain",
+     "definition": "underlying technology Bitcoin is built on; provides a single shared ledger used by all of the parties to a transaction resulting in cheaper, more secure, and more private transactions"
+    },
+    {
+     "term": "cryptocurrency",
+     "definition": "digital currency that uses encryption techniques to verify transfer of the funds but operates independently of a bank"
+    },
+    {
+     "term": "data analytics",
+     "definition": "analyzing the huge amount of data generated by all the electronic transactions occurring in a business"
+    },
+    {
+     "term": "enterprise resource planning (ERP)",
+     "definition": "system that helps a company streamline its operations and helps management respond quickly to change"
+    },
+    {
+     "term": "expert system",
+     "definition": "software program that is built on a database; software asks question and uses the response to ask the next question or offer advice"
+    },
+    {
+     "term": "forensic accounting",
+     "definition": "using accounting and computer skills to look for fraud and to analyze financial records in hard copy and electronic formats"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Fraud, Internal Controls, and Cash",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "external auditor",
+     "definition": "generally works for an outside CPA firm or his or her own private practice and conducts audits and other assignments, such as reviews"
+    },
+    {
+     "term": "fraud",
+     "definition": "act of intentionally deceiving a person or organization or misrepresenting a relationship in order to secure some type of benefit, either financial or nonfinancial"
+    },
+    {
+     "term": "fraud triangle",
+     "definition": "concept explaining the reasoning behind a person’s decision to commit fraud; the three elements are perceived opportunity, rationalization, and incentive"
+    },
+    {
+     "term": "internal auditor",
+     "definition": "employee of an organization whose job is to provide an independent and objective evaluation of the company’s accounting and operational activities"
+    },
+    {
+     "term": "Committee of Sponsoring Organizations (COSO)",
+     "definition": "independent, private-sector group whose five sponsoring organizations periodically identify and address specific accounting issues or projects related to internal controls"
+    },
+    {
+     "term": "internal control system",
+     "definition": "sum of all internal controls and policies within an organization that protect assets and data"
+    },
+    {
+     "term": "internal controls",
+     "definition": "systems used by an organization to manage risk and diminish the occurrence of fraud, consisting of the control environment, the accounting system, and control activities"
+    },
+    {
+     "term": "publicly traded company",
+     "definition": "company whose stock is traded (bought and sold) on an organized stock exchange"
+    },
+    {
+     "term": "Public Company Accounting Oversight Board (PCAOB)",
+     "definition": "organization created under the Sarbanes-Oxley Act to regulate conflict, control disclosures, and set sanction guidelines for any violation of regulation"
+    },
+    {
+     "term": "Sarbanes-Oxley Act (SOX)",
+     "definition": "federal law that regulates business practices; intended to protect investors by enhancing the accuracy and reliability of corporate financial statements and disclosures through governance guidelines including sanctions for criminal conduct"
+    },
+    {
+     "term": "collusion",
+     "definition": "private cooperation or agreement, between more than one person, primarily for a deceitful, illegal, or immoral cause or purpose"
+    },
+    {
+     "term": "control lapse",
+     "definition": "when there is a deviation from standard control protocol that leads to a failure in the internal control and/or fraud prevention processes or systems"
+    },
+    {
+     "term": "petty cash fund",
+     "definition": "amount of cash held on hand to be used to make payments for small day-to-day purchases"
+    },
+    {
+     "term": "imprest account",
+     "definition": "account that is only debited when the account is established or the total ending balance is increased"
+    },
+    {
+     "term": "chief executive officer (CEO)",
+     "definition": "executive within a company with the highest ranking title who has the overall responsibility for the management of a company; reports to the board of directors"
+    },
+    {
+     "term": "chief financial officer (CFO)",
+     "definition": "corporation officer who reports to the CEO and oversees all of the accounting and finance concerns of a company"
+    },
+    {
+     "term": "bank reconciliation",
+     "definition": "internal financial report that explains and documents any differences that may exist between a balance within a checking account and the company’s records"
+    },
+    {
+     "term": "bank service fee",
+     "definition": "fee often charged by a bank each month for management of the bank account"
+    },
+    {
+     "term": "deposit in transit",
+     "definition": "deposit that was made by the business and recorded on its books but has not yet been recorded by the bank"
+    },
+    {
+     "term": "nonsufficient funds (NSF) check",
+     "definition": "check written for an amount that is greater than the balance in the checking account"
+    },
+    {
+     "term": "outstanding check",
+     "definition": "check that was written and deducted from the financial records of the company but has not been cashed by the recipient, so the amount has not been removed from the bank account"
+    },
+    {
+     "term": "cooking the books",
+     "definition": "(also, financial statement fraud) financial statements are used to conceal the actual financial condition of a company or to hide specific transactions that may be illegal"
+    },
+    {
+     "term": "cybersecurity",
+     "definition": "practice of protecting software, hardware, and data from digital attacks"
+    },
+    {
+     "term": "financial statement fraud",
+     "definition": "using financial statements to conceal the actual financial condition of a company or to hide specific transactions that may be illegal"
+    },
+    {
+     "term": "revenue recognition",
+     "definition": "accounting for revenue when the company has met its obligation on a contract"
+    },
+    {
+     "term": "special purpose entities",
+     "definition": "separate, often complicated legal entities that are often used to absorb risk for a corporation"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Accounting for Receivables",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounts receivable",
+     "definition": "outstanding customer debt on a credit sale, typically receivable within a short time period"
+    },
+    {
+     "term": "accrual accounting",
+     "definition": "records transactions related to revenue earnings as they occur, not when cash is collected"
+    },
+    {
+     "term": "matching principle",
+     "definition": "(also, expense recognition principle) records expenses related to revenue generation in the period in which they are incurred"
+    },
+    {
+     "term": "receivable",
+     "definition": "outstanding amount owed from a customer"
+    },
+    {
+     "term": "revenue recognition principle",
+     "definition": "principle stating that company must recognize revenue in the period in which it is earned; it is not considered earned until a product or service has been provided"
+    },
+    {
+     "term": "allowance for doubtful accounts",
+     "definition": "contra asset account that is specifically contrary to accounts receivable; it is used to estimate bad debt when the specific customer is unknown"
+    },
+    {
+     "term": "allowance method",
+     "definition": "estimates bad debt during a period based on certain computational approaches, and it matches this to sales"
+    },
+    {
+     "term": "bad debts",
+     "definition": "uncollectible amounts from customer accounts"
+    },
+    {
+     "term": "balance sheet aging of receivables method",
+     "definition": "allowance method approach that estimates bad debt expenses based on the balance in accounts receivable, but it also considers the uncollectible time period for each account"
+    },
+    {
+     "term": "balance sheet method",
+     "definition": "(also, percentage of accounts receivable method) allowance method approach that estimates bad debt expenses based on the balance in accounts receivable"
+    },
+    {
+     "term": "contra account",
+     "definition": "account paired with another account type that has an opposite normal balance to the paired account; reduces or increases the balance in the paired account at the end of a period"
+    },
+    {
+     "term": "direct write-off method",
+     "definition": "delays recognition of bad debt until the specific customer accounts receivable is identified"
+    },
+    {
+     "term": "income statement method",
+     "definition": "allowance method approach that estimates bad debt expenses based on the assumption that at the end of the period, a certain percentage of sales during the period will not be collected"
+    },
+    {
+     "term": "net realizable value",
+     "definition": "amount of an account balance that is expected to be collected; for example, if a company has a balance of $10,000 in accounts receivable and a $300 balance in the allowance for doubtful accounts, the net realizable value is $9,700"
+    },
+    {
+     "term": "accounts receivable turnover ratio",
+     "definition": "how many times accounts receivable is collected during an operating period and converted to cash"
+    },
+    {
+     "term": "number of days’ sales in receivables",
+     "definition": "expected days it will take to convert accounts receivable into cash"
+    },
+    {
+     "term": "earnings management",
+     "definition": "works within GAAP constraints to improve stakeholders’ views of the company’s financial position"
+    },
+    {
+     "term": "earnings manipulation",
+     "definition": "ignores GAAP rules to alter earnings significantly to improve stakeholder’s views of the company’s financial position"
+    },
+    {
+     "term": "completed contract method",
+     "definition": "delays reporting of both revenues and expenses until the entire contract is complete"
+    },
+    {
+     "term": "installment sale",
+     "definition": "periodic installment payments from buyers"
+    },
+    {
+     "term": "percentage of completion method",
+     "definition": "percentage of work completed for the period divided by the total revenues from the contract"
+    },
+    {
+     "term": "interest",
+     "definition": "monetary incentive to the lender, which justifies loan risk; interest is paid to the lender by the borrower"
+    },
+    {
+     "term": "interest rate",
+     "definition": "part of a loan charged to the borrower, expressed as an annual percentage of the outstanding loan amount"
+    },
+    {
+     "term": "issue date",
+     "definition": "point at which the security agreement is initially established"
+    },
+    {
+     "term": "maturity date",
+     "definition": "date a bond or note becomes due and payable"
+    },
+    {
+     "term": "note receivable",
+     "definition": "formal legal contract between the buyer and the company, which requires a specific payment amount at a predetermined future date, usually includes interest, and is payable beyond a company’s operating cycle"
+    },
+    {
+     "term": "principal",
+     "definition": "initial borrowed amount of a loan, not including interest; also, face value or maturity value of a bond (the amount to be paid at maturity)"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Inventory",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conservatism",
+     "definition": "concept that if there is uncertainty in a potential financial estimate, a company should err on the side of caution and report the most conservative amount"
+    },
+    {
+     "term": "consignment",
+     "definition": "arrangement whereby goods are available to sell by one party, but owned by another party, without transfer of ownership"
+    },
+    {
+     "term": "consistency principle",
+     "definition": "accounting methods applied in a like manner, across multiple periods, allow for contrast and comparison between periods"
+    },
+    {
+     "term": "first-in, first-out method (FIFO)",
+     "definition": "inventory cost allocation method that assumes the earliest acquired inventory items are the first to be sold"
+    },
+    {
+     "term": "FOB destination point",
+     "definition": "transportation terms whereby the seller transfers ownership and financial responsibility at the time of delivery"
+    },
+    {
+     "term": "FOB shipping point",
+     "definition": "transportation terms whereby the seller transfers ownership and financial responsibility at the time of shipment"
+    },
+    {
+     "term": "goods available for sale",
+     "definition": "total of all inventory (beginning inventory plus purchased inventory); will either be sold this period or held in period-end inventory"
+    },
+    {
+     "term": "gross profit",
+     "definition": "net profit from sale of goods; sales revenue minus cost of goods sold"
+    },
+    {
+     "term": "gross profit method",
+     "definition": "inventory estimation tool that uses a company’s usual gross profit percentage, related to total sales revenue, to estimate the cost of the ending inventory"
+    },
+    {
+     "term": "last-in, first-out method (LIFO)",
+     "definition": "inventory cost allocation method that assumes the latest acquired inventory items are the first to sell"
+    },
+    {
+     "term": "lower-of-cost-or-market (LCM)",
+     "definition": "conservatism-based concept that mandates inventory be reported at the lower of the value of inventory reflected in the general ledger or replacement value"
+    },
+    {
+     "term": "merchandise inventory",
+     "definition": "goods held for sale at a given point in the period"
+    },
+    {
+     "term": "periodic inventory system",
+     "definition": "system that is updated at the end of the period, to match the physical count of goods on hand"
+    },
+    {
+     "term": "perpetual inventory system",
+     "definition": "system that automatically updates and records the inventory account every time a sale or purchase of inventory occurs"
+    },
+    {
+     "term": "purchases",
+     "definition": "new acquisitions of merchandise inventory during the period"
+    },
+    {
+     "term": "retail inventory method",
+     "definition": "inventory estimation tool that uses a company’s usual gross profit percentage, related to total sales revenue, to estimate the retail value of the ending inventory, which can then be reduced to an estimated cost figure"
+    },
+    {
+     "term": "specific identification method",
+     "definition": "inventory cost allocation method that traces actual cost of each specific item, whether sold or held in inventory; usually used for customized or differentiated products"
+    },
+    {
+     "term": "weighted-average method",
+     "definition": "inventory cost allocation method that calculates the average value inventory items by weighting each purchase lot’s goods available for sale, before dividing by the total number of units of that item"
+    },
+    {
+     "term": "inventory turnover ratio",
+     "definition": "computed by dividing cost of goods sold by average inventory; measures number of times inventory rotated through the sales cycle for the period"
+    },
+    {
+     "term": "number of days’ sales in inventory ratio",
+     "definition": "computed by dividing average merchandise inventory by average daily cost of goods sold; measures number of days it would take to clear remaining inventory"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Long-Term Assets",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contra account",
+     "definition": "account paired with another account type, has an opposite normal balance to the paired account, and reduces the balance in the paired account at the end of a period"
+    },
+    {
+     "term": "copyright",
+     "definition": "exclusive rights to reproduce and sell an artistic, literary, or musical asset"
+    },
+    {
+     "term": "fixed asset",
+     "definition": "tangible long-term asset"
+    },
+    {
+     "term": "goodwill",
+     "definition": "value of certain favorable factors that a business possesses that allows it to generate a greater rate of return or profit; includes price paid for an acquired company above the fair value of its identifiable net assets"
+    },
+    {
+     "term": "intangible asset",
+     "definition": "asset with financial value but no physical presence; examples include copyrights, patents, goodwill, and trademarks"
+    },
+    {
+     "term": "long-term asset",
+     "definition": "asset used ongoing in the normal course of business for more than one year that is not intended to be resold"
+    },
+    {
+     "term": "patent",
+     "definition": "contract providing exclusive rights to produce and sell a unique product without competition for twenty years"
+    },
+    {
+     "term": "tangible asset",
+     "definition": "asset that has physical substance"
+    },
+    {
+     "term": "trademark",
+     "definition": "exclusive right to a name, term, or symbol a company uses to identify itself or its products"
+    },
+    {
+     "term": "useful life",
+     "definition": "time period over which an asset cost is allocated"
+    },
+    {
+     "term": "capitalization",
+     "definition": "process in which a long-term asset is recorded on the balance sheet and its allocated costs are expensed on the income statement over the asset’s economic life"
+    },
+    {
+     "term": "current expense",
+     "definition": "cost to the business that is charged in the current period"
+    },
+    {
+     "term": "depreciation",
+     "definition": "process of allocating the costs of a tangible asset over the asset’s economic life"
+    },
+    {
+     "term": "investment",
+     "definition": "short-term and long-term asset that is not used in the day-to-day operations of the business"
+    },
+    {
+     "term": "accumulated depletion",
+     "definition": "contra account that records the total depletion expense for a natural resource over its life"
+    },
+    {
+     "term": "accumulated depreciation",
+     "definition": "contra account that records the total depreciation expense for a fixed asset over its life"
+    },
+    {
+     "term": "amortization",
+     "definition": "allocation of the costs of intangible assets over their useful economic lives; also, process of separating the principal and interest in loan payments over the life of a loan"
+    },
+    {
+     "term": "depletion",
+     "definition": "expense associated with consuming a natural resource"
+    },
+    {
+     "term": "double-declining-balance depreciation method",
+     "definition": "accelerated depreciation method that accounts for both time and usage, so it takes more expense in the first few years of the asset’s life"
+    },
+    {
+     "term": "natural resources",
+     "definition": "assets a company owns that are consumed when used; they are typically taken out of the earth"
+    },
+    {
+     "term": "salvage (residual) value",
+     "definition": "price that the asset will sell for or be worth as a trade-in when the useful life is over"
+    },
+    {
+     "term": "straight-line depreciation",
+     "definition": "depreciation method that evenly splits the depreciable amount across the useful life of the asset"
+    },
+    {
+     "term": "units-of-production depreciation method",
+     "definition": "depreciation method that considers the actual usage of the asset to determine the depreciation expense"
+    },
+    {
+     "term": "functional obsolescence",
+     "definition": "reduction of an asset’s value to the company, not including physical obsolescence"
+    },
+    {
+     "term": "physical obsolescence",
+     "definition": "reduction in the value of an asset to the company based on its physical deterioration"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Current Liabilities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "account payable",
+     "definition": "account for financial obligations to suppliers after purchasing products or services on credit"
+    },
+    {
+     "term": "current liability",
+     "definition": "debt or obligation due within one year or, in rare cases, a company’s standard operating cycle, whichever is greater"
+    },
+    {
+     "term": "current portion of a note payable",
+     "definition": "portion of a long-term note due during the company’s current operating period"
+    },
+    {
+     "term": "interest",
+     "definition": "monetary incentive to the lender, which justifies loan risk; interest is paid to the lender by the borrower"
+    },
+    {
+     "term": "note payable",
+     "definition": "legal document between a borrower and a lender specifying terms of a financial arrangement; in most situations, the debt is long-term"
+    },
+    {
+     "term": "principal",
+     "definition": "initial borrowed amount of a loan, not including interest; also, face value or maturity value of a bond (the amount to be paid at maturity)"
+    },
+    {
+     "term": "taxes payable",
+     "definition": "liability created when a company collects taxes on behalf of employees and customers"
+    },
+    {
+     "term": "unearned revenue",
+     "definition": "advance payment for a product or service that has yet to be provided by the company; the transaction is a liability until the product or service is provided"
+    },
+    {
+     "term": "contingency",
+     "definition": "current situation, where the outcome is unknown or uncertain and will not be resolved until a future point in time"
+    },
+    {
+     "term": "contingent liability",
+     "definition": "uncertain outcome to a current condition that could produce a future debt or negative obligation for the company"
+    },
+    {
+     "term": "likelihood of occurrence",
+     "definition": "contingent liability must be recognized and disclosed if there is a probable liability determination before the preparation of financial statements has occurred"
+    },
+    {
+     "term": "measurement requirement",
+     "definition": "company’s ability to reasonably estimate the amount of loss"
+    },
+    {
+     "term": "probable and estimable",
+     "definition": "contingent liability is likely to occur and can be reasonably estimated"
+    },
+    {
+     "term": "probable and inestimable",
+     "definition": "contingent liability is likely to occur but cannot be reasonably estimated"
+    },
+    {
+     "term": "reasonably possible",
+     "definition": "contingent liability could occur but is not probable"
+    },
+    {
+     "term": "remote",
+     "definition": "contingent liability is unlikely to occur"
+    },
+    {
+     "term": "short-term note payable",
+     "definition": "debt created and due within a company’s operating period (less than a year)"
+    },
+    {
+     "term": "Additional Medicare Tax",
+     "definition": "requirement for employers to withhold 0.9% from employee pay for individuals who exceed an income threshold based on their filing status"
+    },
+    {
+     "term": "defined contribution plans",
+     "definition": "money set aside and held in account for employee’s retirement with possible contribution from employers"
+    },
+    {
+     "term": "federal income tax withholding",
+     "definition": "amount withheld from employee pay based on employee responses given on Form W-4"
+    },
+    {
+     "term": "Federal Unemployment Tax Act (FUTA)",
+     "definition": "response to a law requiring employers to pay into a federal unemployment insurance system that covers employees in case of job disruption due to factors outside of their control"
+    },
+    {
+     "term": "Federal Insurance Contribution Act (FICA) tax",
+     "definition": "involuntary tax mandated by FICA that requires employers to withhold taxes from employee wages “to provide benefits for retirees, the disabled, and children”"
+    },
+    {
+     "term": "gross income (pay)",
+     "definition": "amount earned by the employee before any reductions in pay occur due to involuntary and voluntary deductions"
+    },
+    {
+     "term": "involuntary deduction",
+     "definition": "withholding that neither the employer nor the employee have control over, and is required by law"
+    },
+    {
+     "term": "local income tax withholding",
+     "definition": "applied to those living or working within a jurisdiction to cover schooling, social services, park maintenance, and law enforcement"
+    },
+    {
+     "term": "Medicare tax rate",
+     "definition": "currently 1.45% of employee gross income with no taxable earnings cap"
+    },
+    {
+     "term": "net income (pay)",
+     "definition": "(also, take home pay) remaining employee earnings balance after involuntary and voluntary deductions from employee pay"
+    },
+    {
+     "term": "Social Security tax rate",
+     "definition": "currently 6.2% of employees gross wage earnings with a maximum taxable earnings amount of $127,200 in 2017 and $128,400 in 2018"
+    },
+    {
+     "term": "state income tax withholding",
+     "definition": "reduction to employee pay determined by responses given on Form W-4, or on a state withholdings certificate"
+    },
+    {
+     "term": "State Unemployment Tax Act (SUTA)",
+     "definition": "response to a law requiring employers to pay into a state unemployment insurance system that covers employees in case of job disruption due to factors outside of their control"
+    },
+    {
+     "term": "vacation compensation",
+     "definition": "stipend provided by the employer to employees when they take time off for vacation"
+    },
+    {
+     "term": "voluntary deduction",
+     "definition": "not required to be removed from employee pay unless the employee designates reduction of this amount"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Long-Term Liabilities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bond",
+     "definition": "type of financial instrument that a company issues directly to investors, bypassing banks or other lending institutions, with a promise to pay the investor a specified rate of interest over a specified period of time"
+    },
+    {
+     "term": "bond indenture",
+     "definition": "contract that lists the features of the bond, such as the principal, the maturity date, and the interest rate"
+    },
+    {
+     "term": "callable bond",
+     "definition": "(also, redeemable bond) bond that can be repurchased or “called” by the issuer of the bond before its due date"
+    },
+    {
+     "term": "compound interest",
+     "definition": "in a loan, when interest earned also earns interest"
+    },
+    {
+     "term": "convertible bond",
+     "definition": "bond that can be converted into common stock at the option of the bond holder"
+    },
+    {
+     "term": "coupon rate",
+     "definition": "(also, stated interest rate or face rate) interest rate printed on the certificate, used to determine the amount of interest paid to the holder of the bond"
+    },
+    {
+     "term": "debenture",
+     "definition": "bond backed by the general credit worthiness of a company rather than specific assets"
+    },
+    {
+     "term": "default",
+     "definition": "failure to pay a debt as promised"
+    },
+    {
+     "term": "interest-only loan",
+     "definition": "type of loan that only requires regular interest payments with all the principal due at maturity"
+    },
+    {
+     "term": "long-term liability",
+     "definition": "debt settled outside one year or one operating cycle, whichever is longer"
+    },
+    {
+     "term": "market interest rate",
+     "definition": "(also, effective interest rate) rate determined by supply and demand and by the credit worthiness of the borrower"
+    },
+    {
+     "term": "maturity date",
+     "definition": "date a bond or note becomes due and payable"
+    },
+    {
+     "term": "maturity value",
+     "definition": "amount to be paid at the maturity date"
+    },
+    {
+     "term": "note payable",
+     "definition": "legal document between a borrower and a lender specifying terms of a financial arrangement; in most situations, the debt is long-term"
+    },
+    {
+     "term": "par value",
+     "definition": "value assigned to stock in the company’s charter, typically set at a very small arbitrary amount; serves as legal capital"
+    },
+    {
+     "term": "principal",
+     "definition": "face value or maturity value of a bond (the amount to be paid at maturity); also, initial borrowed amount of a loan, not including interest"
+    },
+    {
+     "term": "promissory note",
+     "definition": "represents a personal loan agreement that is a formal contract between a lender and borrower"
+    },
+    {
+     "term": "putable bond",
+     "definition": "bond that give the bondholder the right to decide whether to sell it back early or keep it until it matures"
+    },
+    {
+     "term": "secondary market",
+     "definition": "organized market where previously issued stocks and bonds can be traded after they are issued"
+    },
+    {
+     "term": "secured bond",
+     "definition": "bond backed by specific assets as collateral for the bond"
+    },
+    {
+     "term": "serial bond",
+     "definition": "bond that will mature over a period of time and will be repaid in a series of payments"
+    },
+    {
+     "term": "stated interest rate",
+     "definition": "(also, contract interest rate) interest rate printed on the face of the bond that the issuer agrees to pay the bondholder throughout the term of the bond; also known as the coupon rate and face rate"
+    },
+    {
+     "term": "term bond",
+     "definition": "bond that will be repaid all at once, rather than in a series of payments"
+    },
+    {
+     "term": "amortization",
+     "definition": "allocation of the costs of intangible assets over their useful economic lives; also, process of separating the principal and interest in loan payments over the life of a loan"
+    },
+    {
+     "term": "effective-interest method",
+     "definition": "method of calculating interest expense based on multiplying the carrying value of the bond by the market interest rate"
+    },
+    {
+     "term": "fully amortized notes",
+     "definition": "periodic loan payments that pay back the principal and interest over time with payments of equal amounts"
+    },
+    {
+     "term": "straight-line method",
+     "definition": "method of calculating interest expense that allocates the same amount of premium or discount amortization for each of the bond’s payment periods"
+    },
+    {
+     "term": "book value",
+     "definition": "difference between the asset’s value (cost) and accumulated depreciation; also, value at which assets or liabilities are recorded in a company’s financial statements"
+    },
+    {
+     "term": "discount on bonds payable",
+     "definition": "contra liability account associated with a bond that has a stated rate that is lower than the market rate and is sold at a discount"
+    },
+    {
+     "term": "premium on bonds payable",
+     "definition": "contra account associated with a bond that has a stated rate that is higher than the market rate and is sold at a premium"
+    },
+    {
+     "term": "bond retirement",
+     "definition": "when the company that issued the bonds pays their obligation"
+    },
+    {
+     "term": "carrying value",
+     "definition": "(also, book value) value that assets or liabilities are recorded at in the company’s financial statements"
+    },
+    {
+     "term": "debt financing",
+     "definition": "borrowing money that will be repaid on a specific date in the future in order to finance business operations"
+    },
+    {
+     "term": "equity financing",
+     "definition": "selling part of the business to obtain money to finance business operations"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Corporation Accounting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting entity concept",
+     "definition": "concept indicating that the financial activity of an entity (corporation) must be kept separate from that of the owners"
+    },
+    {
+     "term": "articles of incorporation",
+     "definition": "(also, charter) define the basic structure and purpose of a corporation and the amount of capital stock that can be issued or sold"
+    },
+    {
+     "term": "authorized shares",
+     "definition": "maximum number of shares that a corporation can issue to investors; approved by state in which company is incorporated and specified in the corporate charter"
+    },
+    {
+     "term": "brokers",
+     "definition": "buy and sell issues of stock on behalf of others"
+    },
+    {
+     "term": "capital",
+     "definition": "cash and other assets owned by a company"
+    },
+    {
+     "term": "common stock",
+     "definition": "corporation’s primary class of stock issued, with each share representing a partial claim to ownership or a share of the company’s business"
+    },
+    {
+     "term": "corporation",
+     "definition": "legal business structure involving one or more individuals (owners) who are legally distinct (separate) from the business"
+    },
+    {
+     "term": "debt-to-equity ratio",
+     "definition": "measures the portion of debt used by a company relative to the amount of stockholders’ equity, calculated by dividing total debt by total equity"
+    },
+    {
+     "term": "double taxation",
+     "definition": "occurs when income is taxed to the corporation that earned the income, and then taxed again to stockholders when they receive a distribution of the corporation’s income as dividends"
+    },
+    {
+     "term": "going concern assumption",
+     "definition": "absent any evidence to the contrary, assumption that a business will continue to operate in the indefinite future"
+    },
+    {
+     "term": "incorporation",
+     "definition": "process of constituting a company into a legal entity"
+    },
+    {
+     "term": "initial public offering (IPO)",
+     "definition": "when a company issues shares of its stock to the public for the first time"
+    },
+    {
+     "term": "investment banker",
+     "definition": "financial professional who provides advice to companies wishing to issue new stock, then purchase the stock from the company issuing the stock and resell the securities to the public"
+    },
+    {
+     "term": "issued shares",
+     "definition": "authorized shares that have been sold to shareholders"
+    },
+    {
+     "term": "market value of stock",
+     "definition": "price at which the stock of public companies trades on the stock market"
+    },
+    {
+     "term": "no-par stock",
+     "definition": "stock issued with no par value assigned to it in a corporate charter"
+    },
+    {
+     "term": "organization costs",
+     "definition": "costs of organizing the corporate entity that include attorney fees, promotion costs, and filing fees paid to the state"
+    },
+    {
+     "term": "outstanding shares",
+     "definition": "shares that have been issues and are currently held by shareholders"
+    },
+    {
+     "term": "par value",
+     "definition": "value assigned to stock in the company’s charter and is typically set at a very small arbitrary amount; serves as legal capital"
+    },
+    {
+     "term": "preemptive right",
+     "definition": "allows stockholders the option to maintain their ownership percentage when new shares of stock are issued by the company"
+    },
+    {
+     "term": "preferred stock",
+     "definition": "type of stock that entitles the holder to unique preferences that are advantageous over common stock features"
+    },
+    {
+     "term": "publicly traded company",
+     "definition": "company whose stock is traded (bought and sold) on an organized stock exchange"
+    },
+    {
+     "term": "private corporation",
+     "definition": "corporation usually owned by a relatively small number of investors; shares are not traded publicly, and the ownership of the stock is restricted to only those allowed by the board of directors"
+    },
+    {
+     "term": "secondary market",
+     "definition": "organized market where previously issued stocks and bonds can be traded after they are issued"
+    },
+    {
+     "term": "Securities and Exchange Commission (SEC)",
+     "definition": "federal regulatory agency that regulates corporations with shares listed and traded on security exchanges through required periodic filings"
+    },
+    {
+     "term": "stated value",
+     "definition": "is an amount a board of director’s assigns to each share of a company’s stock; functions as the legal capital"
+    },
+    {
+     "term": "stock discount",
+     "definition": "amount at which stock is issued below the par value of stock"
+    },
+    {
+     "term": "stockholder",
+     "definition": "owner of stock, or shares, in a business"
+    },
+    {
+     "term": "stock trading",
+     "definition": "buying and selling of shares by investors and brokers"
+    },
+    {
+     "term": "treasury stock",
+     "definition": "company’s own shares that it has repurchased from investors"
+    },
+    {
+     "term": "additional paid-in capital",
+     "definition": "account for recording excess of the proceeds received from the issuance of the stock over the stock’s par value"
+    },
+    {
+     "term": "cash dividend",
+     "definition": "corporate earnings that companies pass along to their shareholders in the form of cash payments"
+    },
+    {
+     "term": "date of declaration",
+     "definition": "date upon which a company’s board of directors votes and decides to give a cash dividend to all the company shareholders; the date on which the dividends become a legal liability"
+    },
+    {
+     "term": "date of payment",
+     "definition": "date that cash dividends are paid to shareholders"
+    },
+    {
+     "term": "date of record",
+     "definition": "date the list of dividend eligible shareholders is prepared; no journal entry is required"
+    },
+    {
+     "term": "dividend smoothing",
+     "definition": "practice of paying dividends that are relatively equal period after period even when earnings fluctuate"
+    },
+    {
+     "term": "ex dividend",
+     "definition": "status of stock sold between the record date and payment date during which the investor is not entitled to receive dividends"
+    },
+    {
+     "term": "large stock dividend",
+     "definition": "stock dividend distribution that is larger than 25% of the total outstanding shares just before the distribution"
+    },
+    {
+     "term": "property dividend",
+     "definition": "stock dividend distribution of assets other than cash"
+    },
+    {
+     "term": "reverse stock split",
+     "definition": "issuance of new shares to existing shareholders in place of the old shares by decreasing the number of shares and increasing the par value of each share"
+    },
+    {
+     "term": "small stock dividend",
+     "definition": "stock dividend distribution that is less than 25% of the total outstanding shares just before the distribution"
+    },
+    {
+     "term": "special dividend",
+     "definition": "one-time extra distribution of corporate earnings to shareholders, usually stemming from a period of extraordinary earnings or special transaction, such as the sale of a company division"
+    },
+    {
+     "term": "stock dividend",
+     "definition": "dividend payment consisting of additional shares rather than cash"
+    },
+    {
+     "term": "stock split",
+     "definition": "issuance of new shares to existing shareholders in place of the old shares by increasing the number of shares and reducing the par value of each share"
+    },
+    {
+     "term": "appropriated retained earnings",
+     "definition": "portion of a company’s retained earnings designated for a particular purpose such as future expansion, special projects, or as part of a company’s risk management plan"
+    },
+    {
+     "term": "contributed capital",
+     "definition": "owner’s investment (cash and other assets) in the business, which typically comes in the form of common stock"
+    },
+    {
+     "term": "deficit in retained earnings",
+     "definition": "negative or debit balance"
+    },
+    {
+     "term": "earned capital",
+     "definition": "capital earned by the corporation as part of business operations"
+    },
+    {
+     "term": "owners’ equity",
+     "definition": "business owners’ share of the company"
+    },
+    {
+     "term": "prior period adjustments",
+     "definition": "corrections of errors that occurred on previous periods’ financial statements"
+    },
+    {
+     "term": "restatement",
+     "definition": "correction of financial statement amounts due to an accounting error in a prior period"
+    },
+    {
+     "term": "restricted retained earnings",
+     "definition": "portion of a company’s earnings that has been designated for a particular purpose due to legal or contractual obligations"
+    },
+    {
+     "term": "statement of stockholders’ equity",
+     "definition": "provides the changes between the beginning and ending balances of each of the stockholders’ equity accounts during the period"
+    },
+    {
+     "term": "earnings per share (EPS)",
+     "definition": "measurement of the portion of a corporation’s profit allocated to each outstanding share of common stock"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Partnership Accounting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "dissolution",
+     "definition": "closing down of a partnership for economic, personal, or other reasons that may be unique to the particular partnership"
+    },
+    {
+     "term": "general partnership",
+     "definition": "partnership in which each partner is personally liable to the partnership’s creditors if the partnership has insufficient assets to pay its creditors"
+    },
+    {
+     "term": "mutual agency",
+     "definition": "ability of each partner to act as an agent of the partnership in dealing with persons outside the partnership"
+    },
+    {
+     "term": "limited liability",
+     "definition": "form of legal liability in which a partner’s obligation to creditors is limited to his or her capital contributions to the firm"
+    },
+    {
+     "term": "limited liability partnership (LLP)",
+     "definition": "partnership that provides all partners with limited personal liability against all other partners’ obligations"
+    },
+    {
+     "term": "limited partnership (LP)",
+     "definition": "partnership in which at least one partner is a general partner but the remaining partners can be limited partners, which means they are liable only for their own investment in the firm if the partnership cannot pay its creditors; thus, their personal assets are not at risk"
+    },
+    {
+     "term": "partner",
+     "definition": "individuals, corporations, and even other partnerships participating in a partnership entity"
+    },
+    {
+     "term": "partnership",
+     "definition": "legal business structure consisting of an association of two or more people who contribute money, property, or services to operate as co-owners of a business"
+    },
+    {
+     "term": "unlimited liability",
+     "definition": "form of legal liability in which general partners are liable for all business debts if the business cannot meet its liabilities"
+    },
+    {
+     "term": "partnership agreement",
+     "definition": "document that details the partners’ role, the way profits and loss are shared, and the contributions each partner makes to the partnership"
+    },
+    {
+     "term": "capital account",
+     "definition": "equity account for each partner that tracks all activities such as profit sharing, reductions due to distributions, and contributions by partners to partnership"
+    },
+    {
+     "term": "bonus",
+     "definition": "difference between the value of a partner’s capital account and the cash payment made at the time of that partner’s or another partner’s withdrawal"
+    },
+    {
+     "term": "liquidation",
+     "definition": "(also, dissolution) process of selling off non-cash assets"
+    },
+    {
+     "term": "realization",
+     "definition": "the sale of noncash assets for cash"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Statement of Cash Flows",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cash flow",
+     "definition": "cash receipts and cash disbursements as a result of business activity"
+    },
+    {
+     "term": "direct method",
+     "definition": "approach used to determine net cash flows from operating activities, whereby accrual basis revenue and expenses are converted to cash basis collections and payments"
+    },
+    {
+     "term": "indirect method",
+     "definition": "approach used to determine net cash flows from operating activities, starting with net income and adjusting for items that impact new income but do not require outlay of cash"
+    },
+    {
+     "term": "net cash flow",
+     "definition": "method used to determine profitability by measuring the difference between an entity’s cash inflows and cash outflows"
+    },
+    {
+     "term": "noncash expense",
+     "definition": "expense that reduces net income but is not associated with a cash flow; most common example is depreciation expense"
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "financial statement listing the cash inflows and cash outflows for the business for a period of time"
+    },
+    {
+     "term": "financing activity",
+     "definition": "cash business transaction reported on the statement of cash flows that obtains or retires financing"
+    },
+    {
+     "term": "investing activity",
+     "definition": "cash business transaction reported on the statement of cash flows from the acquisition or disposal of a long-term asset"
+    },
+    {
+     "term": "operating activity",
+     "definition": "cash business transaction reported on the statement of cash flows that relates to ongoing day-to-day operations"
+    },
+    {
+     "term": "free cash flow to assets ratio",
+     "definition": "ratio of free cash flow to total assets"
+    },
+    {
+     "term": "free cash flow",
+     "definition": "operating cash, reduced by expected capital expenditures and by cash dividends payments"
+    },
+    {
+     "term": "free cash flow to sales ratio",
+     "definition": "ratio of free cash flow to sales revenue"
+    }
+   ]
+  }
+ ]
+}

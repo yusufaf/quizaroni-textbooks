@@ -1,0 +1,1734 @@
+{
+ "slug": "university-physics-volume-3",
+ "title": "University Physics Volume 3",
+ "authors": [
+  "Stephen D. Druger",
+  "Alice Kolakowska",
+  "Samuel J. Ling",
+  "David Anderson",
+  "Daniel Bowman",
+  "Jeff Sanny",
+  "Dedra Demaree",
+  "Edw. S. Ginsberg",
+  "Joseph Trout",
+  "Gerald Friedman",
+  "Lev Gasparov",
+  "Lee LaRue",
+  "Mark Lattery",
+  "Richard Ludlow",
+  "Patrick Motl",
+  "Tao Pang",
+  "Kenneth Podolak",
+  "William Moebs",
+  "Kevin Wheelock",
+  "David Smith",
+  "Takashi Sato"
+ ],
+ "subject": "science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
+ "attribution": "University Physics Volume 3 by Stephen D. Druger, Alice Kolakowska, Samuel J. Ling, David Anderson, Daniel Bowman, Jeff Sanny, Dedra Demaree, Edw. S. Ginsberg, Joseph Trout, Gerald Friedman, Lev Gasparov, Lee LaRue, Mark Lattery, Richard Ludlow, Patrick Motl, Tao Pang, Kenneth Podolak, William Moebs, Kevin Wheelock, David Smith, Takashi Sato, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Nature of Light",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "geometric optics",
+     "definition": "part of optics dealing with the ray aspect of light"
+    },
+    {
+     "term": "index of refraction",
+     "definition": "for a material, the ratio of the speed of light in a vacuum to that in a material"
+    },
+    {
+     "term": "ray",
+     "definition": "straight line that originates at some point"
+    },
+    {
+     "term": "corner reflector",
+     "definition": "object consisting of two (or three) mutually perpendicular reflecting surfaces, so that the light that enters is reflected back exactly parallel to the direction from which it came"
+    },
+    {
+     "term": "law of reflection",
+     "definition": "angle of reflection equals the angle of incidence"
+    },
+    {
+     "term": "law of refraction",
+     "definition": "when a light ray crosses from one medium to another, it changes direction by an amount that depends on the index of refraction of each medium and the sines of the angle of incidence and angle of refraction"
+    },
+    {
+     "term": "refraction",
+     "definition": "changing of a light ray’s direction when it passes through variations in matter"
+    },
+    {
+     "term": "critical angle",
+     "definition": "incident angle that produces an angle of refraction of 90°"
+    },
+    {
+     "term": "fiber optics",
+     "definition": "field of study of the transmission of light down fibers of plastic or glass, applying the principle of total internal reflection"
+    },
+    {
+     "term": "total internal reflection",
+     "definition": "phenomenon at the boundary between two media such that all the light is reflected and no refraction occurs"
+    },
+    {
+     "term": "dispersion",
+     "definition": "spreading of light into its spectrum of wavelengths"
+    },
+    {
+     "term": "Huygens’s principle",
+     "definition": "every point on a wave front is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wave front is a plane tangent to all of the wavelets"
+    },
+    {
+     "term": "wave optics",
+     "definition": "part of optics dealing with the wave aspect of light"
+    },
+    {
+     "term": "birefringent",
+     "definition": "refers to crystals that split an unpolarized beam of light into two beams"
+    },
+    {
+     "term": "Brewster’s angle",
+     "definition": "angle of incidence at which the reflected light is completely polarized"
+    },
+    {
+     "term": "Brewster’s law",
+     "definition": "\\(\\tan \\;θ_{\\text{b}}=\\frac{n_{2}}{n_{1}}\\), where n₁ is the medium in which the incident and reflected light travel and n₂ is the index of refraction of the medium that forms the interface that reflects the light"
+    },
+    {
+     "term": "direction of polarization",
+     "definition": "direction parallel to the electric field for EM waves"
+    },
+    {
+     "term": "horizontally polarized",
+     "definition": "oscillations are in a horizontal plane"
+    },
+    {
+     "term": "Malus’s law",
+     "definition": "where I₀ is the intensity of the polarized wave before passing through the filter"
+    },
+    {
+     "term": "optically active",
+     "definition": "substances that rotate the plane of polarization of light passing through them"
+    },
+    {
+     "term": "polarization",
+     "definition": "attribute that wave oscillations have a definite direction relative to the direction of propagation of the wave"
+    },
+    {
+     "term": "polarized",
+     "definition": "refers to waves having the electric and magnetic field oscillations in a definite direction"
+    },
+    {
+     "term": "unpolarized",
+     "definition": "refers to waves that are randomly polarized"
+    },
+    {
+     "term": "vertically polarized",
+     "definition": "oscillations are in a vertical plane"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Geometric Optics and Image Formation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "plane mirror",
+     "definition": "plane (flat) reflecting surface"
+    },
+    {
+     "term": "image distance",
+     "definition": "distance of the image from the central axis of the optical element that produces the image"
+    },
+    {
+     "term": "object distance",
+     "definition": "distance of the object from the central axis of the optical element that produces its image"
+    },
+    {
+     "term": "real image",
+     "definition": "image that can be projected onto a screen because the rays physically go through the image"
+    },
+    {
+     "term": "virtual image",
+     "definition": "image that cannot be projected on a screen because the rays do not physically go through the image, they only appear to originate from the image"
+    },
+    {
+     "term": "aberration",
+     "definition": "distortion in an image caused by departures from the small-angle approximation"
+    },
+    {
+     "term": "coma",
+     "definition": "similar to spherical aberration, but arises when the incoming rays are not parallel to the optical axis"
+    },
+    {
+     "term": "concave mirror",
+     "definition": "spherical mirror with its reflecting surface on the inner side of the sphere; the mirror forms a “cave”"
+    },
+    {
+     "term": "convex mirror",
+     "definition": "spherical mirror with its reflecting surface on the outer side of the sphere"
+    },
+    {
+     "term": "curved mirror",
+     "definition": "mirror formed by a curved surface, such as spherical, elliptical, or parabolic"
+    },
+    {
+     "term": "focal length",
+     "definition": "distance along the optical axis from the focal point to the optical element that focuses the light rays"
+    },
+    {
+     "term": "focal point",
+     "definition": "for a converging lens or mirror, the point at which converging light rays cross; for a diverging lens or mirror, the point from which diverging light rays appear to originate"
+    },
+    {
+     "term": "linear magnification",
+     "definition": "ratio of image height to object height"
+    },
+    {
+     "term": "magnification",
+     "definition": "ratio of image size to object size"
+    },
+    {
+     "term": "optical axis",
+     "definition": "axis about which the mirror is rotationally symmetric; you can rotate the mirror about this axis without changing anything"
+    },
+    {
+     "term": "small-angle approximation",
+     "definition": "approximation that is valid when the size of a spherical mirror is significantly smaller than the mirror’s radius; in this approximation, spherical aberration is negligible and the mirror has a well-defined focal point"
+    },
+    {
+     "term": "spherical aberration",
+     "definition": "distortion in the image formed by a spherical mirror when rays are not all focused at the same point"
+    },
+    {
+     "term": "vertex",
+     "definition": "point where the mirror’s surface intersects with the optical axis"
+    },
+    {
+     "term": "apparent depth",
+     "definition": "depth at which an object is perceived to be located with respect to an interface between two media"
+    },
+    {
+     "term": "first focus or object focus",
+     "definition": "object located at this point will result in an image created at infinity on the opposite side of a spherical interface between two media"
+    },
+    {
+     "term": "second focus or image focus",
+     "definition": "for a converging interface, the point where a bundle of parallel rays refracting at a spherical interface; for a diverging interface, the point at which the backward continuation of the refracted rays will converge between two media will focus"
+    },
+    {
+     "term": "converging (or convex) lens",
+     "definition": "lens in which light rays that enter it parallel converge into a single point on the opposite side"
+    },
+    {
+     "term": "diverging (or concave) lens",
+     "definition": "lens that causes light rays to bend away from its optical axis"
+    },
+    {
+     "term": "focal plane",
+     "definition": "plane that contains the focal point and is perpendicular to the optical axis"
+    },
+    {
+     "term": "ray tracing",
+     "definition": "technique that uses geometric constructions to find and characterize the image formed by an optical system"
+    },
+    {
+     "term": "thin-lens approximation",
+     "definition": "assumption that the lens is very thin compared to the first image distance"
+    },
+    {
+     "term": "accommodation",
+     "definition": "use of the ciliary muscles to adjust the shape of the eye lens for focusing on near or far objects"
+    },
+    {
+     "term": "far point",
+     "definition": "furthest point an eye can see in focus"
+    },
+    {
+     "term": "farsightedness (or hyperopia)",
+     "definition": "visual defect in which near objects appear blurred because their images are focused behind the retina rather than on the retina; a farsighted person can see far objects clearly but near objects appear blurred"
+    },
+    {
+     "term": "near point",
+     "definition": "closest point an eye can see in focus"
+    },
+    {
+     "term": "nearsightedness (or myopia)",
+     "definition": "visual defect in which far objects appear blurred because their images are focused in front of the retina rather than on the retina; a nearsighted person can see near objects clearly but far objects appear blurred"
+    },
+    {
+     "term": "optical power",
+     "definition": "(P) inverse of the focal length of a lens, with the focal length expressed in meters. The optical power P of a lens is expressed in units of diopters D; that is, 1D = 1/m = 1 m⁻¹"
+    },
+    {
+     "term": "charge-coupled device (CCD)",
+     "definition": "semiconductor chip that converts a light image into tiny pixels that can be converted into electronic signals of color and intensity"
+    },
+    {
+     "term": "angular magnification",
+     "definition": "ratio of the angle subtended by an object observed with a magnifier to that observed by the naked eye"
+    },
+    {
+     "term": "simple magnifier (or magnifying glass)",
+     "definition": "converging lens that produces a virtual image of an object that is within the focal length of the lens"
+    },
+    {
+     "term": "Cassegrain design",
+     "definition": "arrangement of an objective and eyepiece such that the light-gathering concave mirror has a hole in the middle, and light then is incident on an eyepiece lens"
+    },
+    {
+     "term": "compound microscope",
+     "definition": "microscope constructed from two convex lenses, the first serving as the eyepiece and the second serving as the objective lens"
+    },
+    {
+     "term": "eyepiece",
+     "definition": "lens or combination of lenses in an optical instrument nearest to the eye of the observer"
+    },
+    {
+     "term": "net magnification",
+     "definition": "(Mₙₑₜ) of the compound microscope is the product of the linear magnification of the objective and the angular magnification of the eyepiece"
+    },
+    {
+     "term": "Newtonian design",
+     "definition": "arrangement of an objective and eyepiece such that the focused light from the concave mirror was reflected to one side of the tube into an eyepiece"
+    },
+    {
+     "term": "objective",
+     "definition": "lens nearest to the object being examined."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Interference",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "coherent waves",
+     "definition": "waves are in phase or have a definite phase relationship"
+    },
+    {
+     "term": "incoherent",
+     "definition": "waves have random phase relationships"
+    },
+    {
+     "term": "monochromatic",
+     "definition": "light composed of one wavelength only"
+    },
+    {
+     "term": "fringes",
+     "definition": "bright and dark patterns of interference"
+    },
+    {
+     "term": "order",
+     "definition": "integer m used in the equations for constructive and destructive interference for a double slit"
+    },
+    {
+     "term": "principal maximum",
+     "definition": "brightest interference fringes seen with multiple slits"
+    },
+    {
+     "term": "secondary maximum",
+     "definition": "bright interference fringes of intensity lower than the principal maxima"
+    },
+    {
+     "term": "Newton’s rings",
+     "definition": "circular interference pattern created by interference between the light reflected off two surfaces as a result of a slight gap between them"
+    },
+    {
+     "term": "thin-film interference",
+     "definition": "interference between light reflected from different surfaces of a thin film"
+    },
+    {
+     "term": "interferometer",
+     "definition": "instrument that uses interference of waves to make measurements"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Diffraction",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "destructive interference for a single slit",
+     "definition": "occurs when the width of the slit is comparable to the wavelength of light illuminating it"
+    },
+    {
+     "term": "diffraction",
+     "definition": "bending of a wave around the edges of an opening or an obstacle"
+    },
+    {
+     "term": "width of the central peak",
+     "definition": "angle between the minimum for m = 1 and m = −1"
+    },
+    {
+     "term": "missing order",
+     "definition": "interference maximum that is not seen because it coincides with a diffraction minimum"
+    },
+    {
+     "term": "two-slit diffraction pattern",
+     "definition": "diffraction pattern of two slits of width D that are separated by a distance d is the interference pattern of two point sources separated by d multiplied by the diffraction pattern of a slit of width D"
+    },
+    {
+     "term": "diffraction grating",
+     "definition": "large number of evenly spaced parallel slits"
+    },
+    {
+     "term": "diffraction limit",
+     "definition": "fundamental limit to resolution due to diffraction"
+    },
+    {
+     "term": "Rayleigh criterion",
+     "definition": "two images are just-resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other"
+    },
+    {
+     "term": "resolution",
+     "definition": "ability, or limit thereof, to distinguish small details in images"
+    },
+    {
+     "term": "Bragg planes",
+     "definition": "families of planes within crystals that can give rise to X-ray diffraction"
+    },
+    {
+     "term": "X-ray diffraction",
+     "definition": "technique that provides the detailed information about crystallographic structure of natural and manufactured materials"
+    },
+    {
+     "term": "hologram",
+     "definition": "three-dimensional image recorded on film by lasers; the word hologram means entire picture (from the Greek word holo, as in holistic)"
+    },
+    {
+     "term": "holography",
+     "definition": "process of producing holograms with the use of lasers"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Relativity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "first postulate of special relativity",
+     "definition": "laws of physics are the same in all inertial frames of reference"
+    },
+    {
+     "term": "Galilean relativity",
+     "definition": "if an observer measures a velocity in one frame of reference, and that frame of reference is moving with a velocity past a second reference frame, an observer in the second frame measures the original velocity as the vector sum of these velocities"
+    },
+    {
+     "term": "inertial frame of reference",
+     "definition": "reference frame in which a body at rest remains at rest and a body in motion moves at a constant speed in a straight line unless acted on by an outside force"
+    },
+    {
+     "term": "Michelson-Morley experiment",
+     "definition": "investigation performed in 1887 that showed that the speed of light in a vacuum is the same in all frames of reference from which it is viewed"
+    },
+    {
+     "term": "rest frame",
+     "definition": "frame of reference in which the observer is at rest"
+    },
+    {
+     "term": "second postulate of special relativity",
+     "definition": "light travels in a vacuum with the same speed c in any direction in all inertial frames"
+    },
+    {
+     "term": "special theory of relativity",
+     "definition": "theory that Albert Einstein proposed in 1905 that assumes all the laws of physics have the same form in every inertial frame of reference, and that the speed of light is the same within all inertial frames"
+    },
+    {
+     "term": "proper time",
+     "definition": "\\(\\mathbf{Δ}\\mathbf{τ}\\) is the time interval measured by an observer who sees the beginning and end of the process that the time interval measures occur at the same location"
+    },
+    {
+     "term": "time dilation",
+     "definition": "lengthening of the time interval between two events when seen in a moving inertial frame rather than the rest frame of the events (in which the events occur at the same location)"
+    },
+    {
+     "term": "length contraction",
+     "definition": "decrease in observed length of an object from its proper length L₀ to length L when its length is observed in a reference frame where it is traveling at speed v"
+    },
+    {
+     "term": "proper length",
+     "definition": "L₀; the distance between two points measured by an observer who is at rest relative to both of the points; for example, earthbound observers measure proper length when measuring the distance between two points that are stationary relative to Earth"
+    },
+    {
+     "term": "event",
+     "definition": "occurrence in space and time specified by its position and time coordinates (x, y, z, t) measured relative to a frame of reference"
+    },
+    {
+     "term": "Galilean transformation",
+     "definition": "relation between position and time coordinates of the same events as seen in different reference frames, according to classical mechanics"
+    },
+    {
+     "term": "Lorentz transformation",
+     "definition": "relation between position and time coordinates of the same events as seen in different reference frames, according to the special theory of relativity"
+    },
+    {
+     "term": "world line",
+     "definition": "path through space-time"
+    },
+    {
+     "term": "classical (Galilean) velocity addition",
+     "definition": "method of adding velocities when v ≪ c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
+    },
+    {
+     "term": "relativistic velocity addition",
+     "definition": "method of adding velocities of an object moving at a relativistic speeds"
+    },
+    {
+     "term": "relativistic momentum",
+     "definition": "\\(\\mathbf{\\overrightarrow{p}},\\) the momentum of an object moving at relativistic velocity; \\(\\mathbf{\\overrightarrow{p}}=γm\\mathbf{\\overrightarrow{u}}\\)"
+    },
+    {
+     "term": "rest mass",
+     "definition": "mass of an object as measured by an observer at rest relative to the object"
+    },
+    {
+     "term": "relativistic kinetic energy",
+     "definition": "kinetic energy of an object moving at relativistic speeds"
+    },
+    {
+     "term": "rest energy",
+     "definition": "energy stored in an object at rest: E₀ = mc²"
+    },
+    {
+     "term": "speed of light",
+     "definition": "ultimate speed limit for any particle having mass"
+    },
+    {
+     "term": "total energy",
+     "definition": "sum of all energies for a particle, including rest energy and kinetic energy, given for a particle of mass m and speed u by E = γmc², where \\(γ=\\frac{1}{\\sqrt{1-\\frac{u^{2}}{c^{2}}}}\\)"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Photons and Matter Waves",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absorber",
+     "definition": "any object that absorbs radiation"
+    },
+    {
+     "term": "blackbody",
+     "definition": "perfect absorber/emitter"
+    },
+    {
+     "term": "blackbody radiation",
+     "definition": "radiation emitted by a blackbody"
+    },
+    {
+     "term": "emitter",
+     "definition": "any object that emits radiation"
+    },
+    {
+     "term": "Planck’s hypothesis of energy quanta",
+     "definition": "energy exchanges between the radiation and the walls take place only in the form of discrete energy quanta"
+    },
+    {
+     "term": "power intensity",
+     "definition": "energy that passes through a unit surface per unit time"
+    },
+    {
+     "term": "quantized energies",
+     "definition": "discrete energies; not continuous"
+    },
+    {
+     "term": "quantum state of a Planck’s oscillator",
+     "definition": "any mode of vibration of Planck’s oscillator, enumerated by quantum number"
+    },
+    {
+     "term": "Stefan–Boltzmann constant",
+     "definition": "physical constant in Stefan’s law"
+    },
+    {
+     "term": "cut-off frequency",
+     "definition": "frequency of incident light below which the photoelectric effect does not occur"
+    },
+    {
+     "term": "cut-off wavelength",
+     "definition": "wavelength of incident light that corresponds to cut-off frequency"
+    },
+    {
+     "term": "energy of a photon",
+     "definition": "quantum of radiant energy, depends only on a photon’s frequency"
+    },
+    {
+     "term": "photocurrent",
+     "definition": "in a circuit, current that flows when a photoelectrode is illuminated"
+    },
+    {
+     "term": "photoelectric effect",
+     "definition": "emission of electrons from a metal surface exposed to electromagnetic radiation of the proper frequency"
+    },
+    {
+     "term": "photoelectrode",
+     "definition": "in a circuit, an electrode that emits photoelectrons"
+    },
+    {
+     "term": "photoelectron",
+     "definition": "electron emitted from a metal surface in the presence of incident radiation"
+    },
+    {
+     "term": "photon",
+     "definition": "particle of light"
+    },
+    {
+     "term": "quantum phenomenon",
+     "definition": "in interaction with matter, photon transfers either all its energy or nothing"
+    },
+    {
+     "term": "stopping potential",
+     "definition": "in a circuit, potential difference that stops photocurrent"
+    },
+    {
+     "term": "work function",
+     "definition": "energy needed to detach photoelectron from the metal surface"
+    },
+    {
+     "term": "Compton effect",
+     "definition": "the change in wavelength when an X-ray is scattered by its interaction with some materials"
+    },
+    {
+     "term": "Compton shift",
+     "definition": "difference between the wavelengths of the incident X-ray and the scattered X-ray"
+    },
+    {
+     "term": "Compton wavelength",
+     "definition": "physical constant with the value \\(λ_{c}=2.43\\;\\text{pm}\\)"
+    },
+    {
+     "term": "inelastic scattering",
+     "definition": "scattering effect where kinetic energy is not conserved but the total energy is conserved"
+    },
+    {
+     "term": "propagation vector",
+     "definition": "vector with magnitude 2π/λ that has the direction of the photon’s linear momentum"
+    },
+    {
+     "term": "reduced Planck’s constant",
+     "definition": "Planck’s constant divided by 2π"
+    },
+    {
+     "term": "scattering angle",
+     "definition": "angle between the direction of the scattered beam and the direction of the incident beam"
+    },
+    {
+     "term": "wave number",
+     "definition": "magnitude of the propagation vector"
+    },
+    {
+     "term": "absorption spectrum",
+     "definition": "wavelengths of absorbed radiation by atoms and molecules"
+    },
+    {
+     "term": "α-particle",
+     "definition": "doubly ionized helium atom"
+    },
+    {
+     "term": "α-ray",
+     "definition": "beam of α-particles (alpha-particles)"
+    },
+    {
+     "term": "Balmer formula",
+     "definition": "describes the emission spectrum of a hydrogen atom in the visible-light range"
+    },
+    {
+     "term": "Balmer series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 2 state of the hydrogen atom, described by the Balmer formula"
+    },
+    {
+     "term": "β-ray",
+     "definition": "beam of electrons"
+    },
+    {
+     "term": "Bohr radius of hydrogen",
+     "definition": "radius of the first Bohr’s orbit"
+    },
+    {
+     "term": "Bohr’s model of the hydrogen atom",
+     "definition": "first quantum model to explain emission spectra of hydrogen"
+    },
+    {
+     "term": "Brackett series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 4 state"
+    },
+    {
+     "term": "emission spectrum",
+     "definition": "wavelengths of emitted radiation by atoms and molecules"
+    },
+    {
+     "term": "energy spectrum of hydrogen",
+     "definition": "set of allowed discrete energies of an electron in a hydrogen atom"
+    },
+    {
+     "term": "excited energy states of the H atom",
+     "definition": "energy state other than the ground state"
+    },
+    {
+     "term": "Fraunhofer lines",
+     "definition": "dark absorption lines in the continuum solar emission spectrum"
+    },
+    {
+     "term": "γ-ray",
+     "definition": "beam of highly energetic photons"
+    },
+    {
+     "term": "ground state energy of the hydrogen atom",
+     "definition": "energy of an electron in the first Bohr orbit of the hydrogen atom"
+    },
+    {
+     "term": "Humphreys series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 6 state"
+    },
+    {
+     "term": "hydrogen-like atom",
+     "definition": "ionized atom with one electron remaining and nucleus with charge +Ze"
+    },
+    {
+     "term": "ionization energy",
+     "definition": "energy needed to remove an electron from an atom"
+    },
+    {
+     "term": "ionization limit of the hydrogen atom",
+     "definition": "ionization energy needed to remove an electron from the first Bohr orbit"
+    },
+    {
+     "term": "Lyman series",
+     "definition": "spectral lines corresponding to electron transitions to/from the ground state"
+    },
+    {
+     "term": "nuclear model of the atom",
+     "definition": "heavy positively charged nucleus at the center is surrounded by electrons, proposed by Rutherford"
+    },
+    {
+     "term": "Paschen series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 3 state"
+    },
+    {
+     "term": "Pfund series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 5 state"
+    },
+    {
+     "term": "postulates of Bohr’s model",
+     "definition": "three assumptions that set a frame for Bohr’s model"
+    },
+    {
+     "term": "quantum number",
+     "definition": "index that enumerates energy levels"
+    },
+    {
+     "term": "Rutherford’s gold foil experiment",
+     "definition": "first experiment to demonstrate the existence of the atomic nucleus"
+    },
+    {
+     "term": "Rydberg constant for hydrogen",
+     "definition": "physical constant in the Balmer formula"
+    },
+    {
+     "term": "Rydberg formula",
+     "definition": "experimentally found positions of spectral lines of hydrogen atom"
+    },
+    {
+     "term": "Davisson–Germer experiment",
+     "definition": "historically first electron-diffraction experiment that revealed electron waves"
+    },
+    {
+     "term": "de Broglie’s hypothesis of matter waves",
+     "definition": "particles of matter can behave like waves"
+    },
+    {
+     "term": "de Broglie wave",
+     "definition": "matter wave associated with any object that has mass and momentum"
+    },
+    {
+     "term": "group velocity",
+     "definition": "velocity of a wave, energy travels with the group velocity"
+    },
+    {
+     "term": "wave quantum mechanics",
+     "definition": "theory that explains the physics of atoms and subatomic particles"
+    },
+    {
+     "term": "double-slit interference experiment",
+     "definition": "Young’s double-slit experiment, which shows the interference of waves"
+    },
+    {
+     "term": "electron microscopy",
+     "definition": "microscopy that uses electron waves to “see” fine details of nano-size objects"
+    },
+    {
+     "term": "Heisenberg uncertainty principle",
+     "definition": "sets the limits on precision in simultaneous measurements of momentum and position of a particle"
+    },
+    {
+     "term": "wave-particle duality",
+     "definition": "particles can behave as waves and radiation can behave as particles"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Quantum Mechanics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anti-symmetric function",
+     "definition": "odd function"
+    },
+    {
+     "term": "Born interpretation",
+     "definition": "states that the square of a wave function is the probability density"
+    },
+    {
+     "term": "complex function",
+     "definition": "function containing both real and imaginary parts"
+    },
+    {
+     "term": "Copenhagen interpretation",
+     "definition": "states that when an observer is not looking or when a measurement is not being made, the particle has many values of measurable quantities, such as position"
+    },
+    {
+     "term": "correspondence principle",
+     "definition": "in the limit of large energies, the predictions of quantum mechanics agree with the predictions of classical mechanics"
+    },
+    {
+     "term": "expectation value",
+     "definition": "average value of the physical quantity assuming a large number of particles with the same wave function"
+    },
+    {
+     "term": "even function",
+     "definition": "in one dimension, a function symmetric with the origin of the coordinate system"
+    },
+    {
+     "term": "momentum operator",
+     "definition": "operator that corresponds to the momentum of a particle"
+    },
+    {
+     "term": "normalization condition",
+     "definition": "requires that the probability density integrated over the entire physical space results in the number one"
+    },
+    {
+     "term": "odd function",
+     "definition": "in one dimension, a function antisymmetric with the origin of the coordinate system"
+    },
+    {
+     "term": "position operator",
+     "definition": "operator that corresponds to the position of a particle"
+    },
+    {
+     "term": "probability density",
+     "definition": "square of the particle’s wave function"
+    },
+    {
+     "term": "state reduction",
+     "definition": "hypothetical process in which an observed or detected particle “jumps into” a definite state, often described in terms of the collapse of the particle’s wave function"
+    },
+    {
+     "term": "wave function",
+     "definition": "function that represents the quantum state of a particle (quantum system)"
+    },
+    {
+     "term": "wave function collapse",
+     "definition": "equivalent to state reduction"
+    },
+    {
+     "term": "Heisenberg’s uncertainty principle",
+     "definition": "places limits on what can be known from a simultaneous measurements of position and momentum; states that if the uncertainty on position is small then the uncertainty on momentum is large, and vice versa"
+    },
+    {
+     "term": "wave packet",
+     "definition": "superposition of many plane matter waves that can be used to represent a localized particle"
+    },
+    {
+     "term": "energy-time uncertainty principle",
+     "definition": "energy-time relation for uncertainties in the simultaneous measurements of the energy of a quantum state and of its lifetime"
+    },
+    {
+     "term": "Schrӧdinger’s time-dependent equation",
+     "definition": "equation in space and time that allows us to determine wave functions of a quantum particle"
+    },
+    {
+     "term": "Schrӧdinger’s time-independent equation",
+     "definition": "equation in space that allows us to determine wave functions of a quantum particle; this wave function must be multiplied by a time-modulation factor to obtain the time-dependent wave function"
+    },
+    {
+     "term": "time-modulation factor",
+     "definition": "factor \\(e^{-iωt}\\) that multiplies the time-independent wave function when the potential energy of the particle is time independent"
+    },
+    {
+     "term": "energy levels",
+     "definition": "states of definite energy, often represented by horizontal lines in an energy “ladder” diagram"
+    },
+    {
+     "term": "energy quantum number",
+     "definition": "index that labels the allowed energy states"
+    },
+    {
+     "term": "ground state energy",
+     "definition": "lowest energy state in the energy spectrum"
+    },
+    {
+     "term": "infinite square well",
+     "definition": "potential function that is zero in a fixed range and infinitely beyond this range"
+    },
+    {
+     "term": "principal quantum number",
+     "definition": "energy quantum number"
+    },
+    {
+     "term": "standing wave state",
+     "definition": "stationary state for which the real and imaginary parts of Ψ(x, t) oscillate up and down like a standing wave (often modeled with sine and cosine functions)"
+    },
+    {
+     "term": "stationary state",
+     "definition": "state for which the probability density function, \\({|Ψ(x,t)|}^{2}\\), does not vary in time"
+    },
+    {
+     "term": "field emission",
+     "definition": "electron emission from conductor surfaces when a strong external electric field is applied in normal direction to conductor’s surface"
+    },
+    {
+     "term": "nanotechnology",
+     "definition": "technology that is based on manipulation of nanostructures such as molecules or individual atoms to produce nano-devices such as integrated circuits"
+    },
+    {
+     "term": "potential barrier",
+     "definition": "potential function that rises and falls with increasing values of position"
+    },
+    {
+     "term": "quantum dot",
+     "definition": "small region of a semiconductor nanocrystal embedded in another semiconductor nanocrystal, acting as a potential well for electrons"
+    },
+    {
+     "term": "quantum tunneling",
+     "definition": "phenomenon where particles penetrate through a potential energy barrier with a height greater than the total energy of the particles"
+    },
+    {
+     "term": "resonant tunneling",
+     "definition": "tunneling of electrons through a finite-height potential well that occurs only when electron energies match an energy level in the well, occurs in quantum dots"
+    },
+    {
+     "term": "resonant-tunneling diode",
+     "definition": "quantum dot with an applied voltage bias across it"
+    },
+    {
+     "term": "scanning tunneling microscope (STM)",
+     "definition": "device that utilizes quantum-tunneling phenomenon at metallic surfaces to obtain images of nanoscale structures"
+    },
+    {
+     "term": "transmission probability",
+     "definition": "also called tunneling probability, the probability that a particle will tunnel through a potential barrier"
+    },
+    {
+     "term": "tunnel diode",
+     "definition": "electron tunneling-junction between two different semiconductors"
+    },
+    {
+     "term": "tunneling probability",
+     "definition": "also called transmission probability, the probability that a particle will tunnel through a potential barrier"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Atomic Structure",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angular momentum orbital quantum number (l)",
+     "definition": "quantum number associated with the orbital angular momentum of an electron in a hydrogen atom"
+    },
+    {
+     "term": "angular momentum projection quantum number (m)",
+     "definition": "quantum number associated with the z-component of the orbital angular momentum of an electron in a hydrogen atom"
+    },
+    {
+     "term": "atomic orbital",
+     "definition": "region in space that encloses a certain percentage (usually 90%) of the electron probability"
+    },
+    {
+     "term": "principal quantum number (n)",
+     "definition": "quantum number associated with the total energy of an electron in a hydrogen atom"
+    },
+    {
+     "term": "radial probability density function",
+     "definition": "function use to determine the probability of a electron to be found in a spatial interval in r"
+    },
+    {
+     "term": "Bohr magneton",
+     "definition": "magnetic moment of an electron, equal to 9.3 × 10⁻²⁴J/T or 5.8 × 10⁻⁵ eV/T"
+    },
+    {
+     "term": "magnetic orbital quantum number",
+     "definition": "another term for the angular momentum projection quantum number"
+    },
+    {
+     "term": "magnetogram",
+     "definition": "pictoral representation, or map, of the magnetic activity at the Sun’s surface"
+    },
+    {
+     "term": "orbital magnetic dipole moment",
+     "definition": "measure of the strength of the magnetic field produced by the orbital angular momentum of the electron"
+    },
+    {
+     "term": "Zeeman effect",
+     "definition": "splitting of energy levels by an external magnetic field"
+    },
+    {
+     "term": "fine structure",
+     "definition": "detailed structure of atomic spectra produced by spin-orbit coupling"
+    },
+    {
+     "term": "hyperfine structure",
+     "definition": "detailed structure of atomic spectra produced by spin-spin coupling"
+    },
+    {
+     "term": "spin-flip transitions",
+     "definition": "atomic transitions between states of an electron-proton system in which the magnetic moments are aligned and not aligned"
+    },
+    {
+     "term": "spin-orbit coupling",
+     "definition": "interaction between the electron magnetic moment and the magnetic field produced by the orbital angular momentum of the electron"
+    },
+    {
+     "term": "spin projection quantum number (mₛ)",
+     "definition": "quantum number associated with the z-component of the spin angular momentum of an electron"
+    },
+    {
+     "term": "spin quantum number (s)",
+     "definition": "quantum number associated with the spin angular momentum of an electron"
+    },
+    {
+     "term": "chemical group",
+     "definition": "group of elements in the same column of the periodic table that possess similar chemical properties"
+    },
+    {
+     "term": "covalent bond",
+     "definition": "chemical bond formed by the sharing of electrons between two atoms"
+    },
+    {
+     "term": "electron configuration",
+     "definition": "representation of the state of electrons in an atom, such as \\(1s^{2}2s^{1}\\) for lithium"
+    },
+    {
+     "term": "ionic bond",
+     "definition": "chemical bond formed by the electric attraction between two oppositely charged ions"
+    },
+    {
+     "term": "Pauli’s exclusion principle",
+     "definition": "no two electrons in an atom can have the same values for all four quantum numbers (n, l, m, mₛ)"
+    },
+    {
+     "term": "transition metal",
+     "definition": "element that is located in the gap between the first two columns and the last six columns of the table of elements that contains electrons that fill the d subshell"
+    },
+    {
+     "term": "valence electron",
+     "definition": "electron in the outer shell of an atom that participates in chemical bonding"
+    },
+    {
+     "term": "braking radiation",
+     "definition": "radiation produced by targeting metal with a high-energy electron beam (or radiation produced by the acceleration of any charged particle in a material)"
+    },
+    {
+     "term": "fluorescence",
+     "definition": "radiation produced by the excitation and subsequent, gradual de-excitation of an electron in an atom"
+    },
+    {
+     "term": "Moseley’s law",
+     "definition": "relationship between the atomic number and X-ray photon frequency for X-ray production"
+    },
+    {
+     "term": "Moseley plot",
+     "definition": "plot of the atomic number versus the square root of X-ray frequency"
+    },
+    {
+     "term": "selection rules",
+     "definition": "rules that determine whether atomic transitions are allowed or forbidden (rare)"
+    },
+    {
+     "term": "coherent light",
+     "definition": "light that consists of photons of the same frequency and phase"
+    },
+    {
+     "term": "laser",
+     "definition": "coherent light produced by a cascade of electron de-excitations"
+    },
+    {
+     "term": "metastable state",
+     "definition": "state in which an electron “lingers” in an excited state"
+    },
+    {
+     "term": "monochromatic",
+     "definition": "light that consists of photons with the same frequency"
+    },
+    {
+     "term": "population inversion",
+     "definition": "condition in which a majority of atoms contain electrons in a metastable state"
+    },
+    {
+     "term": "stimulated emission",
+     "definition": "when a photon of energy triggers an electron in a metastable state to drop in energy emitting an additional photon"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Condensed Matter Physics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "covalent bond",
+     "definition": "bond formed by the sharing of one or more electrons between atoms"
+    },
+    {
+     "term": "dissociation energy",
+     "definition": "amount of energy needed to break apart a molecule into atoms; also, total energy per ion pair to separate the crystal into isolated ions"
+    },
+    {
+     "term": "electron affinity",
+     "definition": "energy associated with an accepted (bound) electron"
+    },
+    {
+     "term": "equilibrium separation distance",
+     "definition": "distance between atoms in a molecule"
+    },
+    {
+     "term": "exchange symmetry",
+     "definition": "how a total wave function changes under the exchange of two electrons"
+    },
+    {
+     "term": "hybridization",
+     "definition": "change in the energy structure of an atom in which energetically favorable mixed states participate in bonding"
+    },
+    {
+     "term": "ionic bond",
+     "definition": "bond formed by the Coulomb attraction of a positive and negative ions"
+    },
+    {
+     "term": "Madelung constant",
+     "definition": "constant that depends on the geometry of a crystal used to determine the total potential energy of an ion in a crystal"
+    },
+    {
+     "term": "polyatomic molecule",
+     "definition": "molecule formed of more than one atom"
+    },
+    {
+     "term": "van der Waals bond",
+     "definition": "bond formed by the attraction of two electrically polarized molecules"
+    },
+    {
+     "term": "electric dipole transition",
+     "definition": "transition between energy levels brought by the absorption or emission of radiation"
+    },
+    {
+     "term": "rotational energy level",
+     "definition": "energy level associated with the rotational energy of a molecule"
+    },
+    {
+     "term": "selection rule",
+     "definition": "rule that limits the possible transitions from one quantum state to another"
+    },
+    {
+     "term": "vibrational energy level",
+     "definition": "energy level associated with the vibrational energy of a molecule"
+    },
+    {
+     "term": "body-centered cubic (BCC)",
+     "definition": "crystal structure in which an ion is surrounded by eight nearest neighbors located at the corners of a unit cell"
+    },
+    {
+     "term": "face-centered cubic (FCC)",
+     "definition": "crystal structure in which an ion is surrounded by six nearest neighbors located at the faces at the faces of a unit cell"
+    },
+    {
+     "term": "lattice",
+     "definition": "regular array or arrangement of atoms into a crystal structure"
+    },
+    {
+     "term": "repulsion constant",
+     "definition": "experimental parameter associated with a repulsive force between ions brought so close together that the exclusion principle is important"
+    },
+    {
+     "term": "simple cubic",
+     "definition": "basic crystal structure in which each ion is located at the nodes of a three-dimensional grid"
+    },
+    {
+     "term": "density of states",
+     "definition": "number of allowed quantum states per unit energy"
+    },
+    {
+     "term": "electron number density",
+     "definition": "number of electrons per unit volume"
+    },
+    {
+     "term": "Fermi energy",
+     "definition": "largest energy filled by electrons in a metal at T = 0 K"
+    },
+    {
+     "term": "Fermi factor",
+     "definition": "number that expresses the probability that a state of given energy will be filled"
+    },
+    {
+     "term": "Fermi temperature",
+     "definition": "effective temperature of electrons with energies equal to the Fermi energy"
+    },
+    {
+     "term": "free electron model",
+     "definition": "model of a metal that views electrons as a gas"
+    },
+    {
+     "term": "conduction band",
+     "definition": "above the valence band, the next available band in the energy structure of a crystal"
+    },
+    {
+     "term": "energy band",
+     "definition": "nearly continuous band of electronic energy levels in a solid"
+    },
+    {
+     "term": "energy gap",
+     "definition": "gap between energy bands in a solid"
+    },
+    {
+     "term": "semiconductor",
+     "definition": "solid with a relatively small energy gap between the lowest completely filled band and the next available unfilled band"
+    },
+    {
+     "term": "valence band",
+     "definition": "highest energy band that is filled in the energy structure of a crystal"
+    },
+    {
+     "term": "acceptor impurity",
+     "definition": "atom substituted for another in a semiconductor that results in a free electron"
+    },
+    {
+     "term": "donor impurity",
+     "definition": "atom substituted for another in a semiconductor that results in a free electron hole"
+    },
+    {
+     "term": "doping",
+     "definition": "alteration of a semiconductor by the substitution of one type of atom with another"
+    },
+    {
+     "term": "drift velocity",
+     "definition": "average velocity of a randomly moving particle"
+    },
+    {
+     "term": "hole",
+     "definition": "unoccupied states in an energy band"
+    },
+    {
+     "term": "impurity atom",
+     "definition": "acceptor or donor impurity atom"
+    },
+    {
+     "term": "impurity band",
+     "definition": "new energy band create by semiconductor doping"
+    },
+    {
+     "term": "majority carrier",
+     "definition": "free electrons (or holes) contributed by impurity atoms"
+    },
+    {
+     "term": "minority carrier",
+     "definition": "free electrons (or holes) produced by thermal excitations across the energy gap"
+    },
+    {
+     "term": "n-type semiconductor",
+     "definition": "doped semiconductor that conducts electrons"
+    },
+    {
+     "term": "p-type semiconductor",
+     "definition": "doped semiconductor that conducts holes"
+    },
+    {
+     "term": "amplifier",
+     "definition": "electrical device that amplifies an electric signal"
+    },
+    {
+     "term": "base current",
+     "definition": "current drawn from the base n-type material in a transistor"
+    },
+    {
+     "term": "breakdown voltage",
+     "definition": "in a diode, the reverse bias voltage needed to cause an avalanche of current"
+    },
+    {
+     "term": "collector current",
+     "definition": "current drawn from the collector p-type material"
+    },
+    {
+     "term": "depletion layer",
+     "definition": "region near the p-n junction that produces an electric field"
+    },
+    {
+     "term": "forward bias configuration",
+     "definition": "diode configuration that results in high current"
+    },
+    {
+     "term": "junction transistor",
+     "definition": "electrical valve based on a p-n-p junction"
+    },
+    {
+     "term": "p-n junction",
+     "definition": "junction formed by joining p- and n-type semiconductors"
+    },
+    {
+     "term": "reverse bias configuration",
+     "definition": "diode configuration that results in low current"
+    },
+    {
+     "term": "BCS theory",
+     "definition": "theory of superconductivity based on electron-lattice-electron interactions"
+    },
+    {
+     "term": "Cooper pair",
+     "definition": "coupled electron pair in a superconductor"
+    },
+    {
+     "term": "critical magnetic field",
+     "definition": "maximum field required to produce superconductivity"
+    },
+    {
+     "term": "critical temperature",
+     "definition": "maximum temperature to produce superconductivity"
+    },
+    {
+     "term": "type I superconductor",
+     "definition": "superconducting element, such as aluminum or mercury"
+    },
+    {
+     "term": "type II superconductor",
+     "definition": "superconducting compound or alloy, such as a transition metal or an actinide series element"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Nuclear Physics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atomic mass",
+     "definition": "total mass of the protons, neutrons, and electrons in a single atom"
+    },
+    {
+     "term": "atomic mass unit",
+     "definition": "unit used to express the mass of an individual nucleus, where 1u = 1.66054 × 10⁻²⁷ kg"
+    },
+    {
+     "term": "atomic nucleus",
+     "definition": "tightly packed group of nucleons at the center of an atom"
+    },
+    {
+     "term": "atomic number",
+     "definition": "number of protons in a nucleus"
+    },
+    {
+     "term": "chart of the nuclides",
+     "definition": "graph comprising stable and unstable nuclei"
+    },
+    {
+     "term": "isotopes",
+     "definition": "nuclei having the same number of protons but different numbers of neutrons"
+    },
+    {
+     "term": "mass number",
+     "definition": "number of nucleons in a nucleus"
+    },
+    {
+     "term": "neutron number",
+     "definition": "number of neutrons in a nucleus"
+    },
+    {
+     "term": "nucleons",
+     "definition": "protons and neutrons found inside the nucleus of an atom"
+    },
+    {
+     "term": "nuclide",
+     "definition": "nucleus"
+    },
+    {
+     "term": "radius of a nucleus",
+     "definition": "radius of a nucleus is defined as \\(r=r_{0}A^{1\\text{/}3}\\)"
+    },
+    {
+     "term": "strong nuclear force",
+     "definition": "force that binds nucleons together in the nucleus"
+    },
+    {
+     "term": "binding energy (BE)",
+     "definition": "energy needed to break a nucleus into its constituent protons and neutrons"
+    },
+    {
+     "term": "binding energy per nucleon (BEN)",
+     "definition": "energy need to remove a nucleon from a nucleus"
+    },
+    {
+     "term": "mass defect",
+     "definition": "difference between the mass of a nucleus and the total mass of its constituent nucleons"
+    },
+    {
+     "term": "activity",
+     "definition": "magnitude of the decay rate for radioactive nuclides"
+    },
+    {
+     "term": "becquerel (Bq)",
+     "definition": "SI unit for the decay rate of a radioactive material, equal to 1 decay/second"
+    },
+    {
+     "term": "carbon-14 dating",
+     "definition": "method to determine the age of formerly living tissue using the ratio \\({}^{14}\\text{C/}{}^{12}\\text{C}\\)"
+    },
+    {
+     "term": "curie (Ci)",
+     "definition": "unit of decay rate, or the activity of 1 g of \\({}^{226}\\text{Ra}\\), equal to 3.70 × 10¹⁰ Bq"
+    },
+    {
+     "term": "decay",
+     "definition": "process by which an individual atomic nucleus of an unstable atom loses mass and energy by emitting ionizing particles"
+    },
+    {
+     "term": "decay constant",
+     "definition": "quantity that is inversely proportional to the half-life and that is used in equation for number of nuclei as a function of time"
+    },
+    {
+     "term": "half-life",
+     "definition": "time for half of the original nuclei to decay (or half of the original nuclei remain)"
+    },
+    {
+     "term": "lifetime",
+     "definition": "average time that a nucleus exists before decaying"
+    },
+    {
+     "term": "radioactive dating",
+     "definition": "application of radioactive decay in which the age of a material is determined by the amount of radioactivity of a particular type that occurs"
+    },
+    {
+     "term": "radioactive decay law",
+     "definition": "describes the exponential decrease of parent nuclei in a radioactive sample"
+    },
+    {
+     "term": "radioactivity",
+     "definition": "spontaneous emission of radiation from nuclei"
+    },
+    {
+     "term": "alpha decay",
+     "definition": "radioactive nuclear decay associated with the emission of an alpha particle"
+    },
+    {
+     "term": "alpha (α) rays",
+     "definition": "one of the types of rays emitted from the nucleus of an atom as alpha particles"
+    },
+    {
+     "term": "antielectrons",
+     "definition": "another term for positrons"
+    },
+    {
+     "term": "antineutrino",
+     "definition": "antiparticle of an electron’s neutrino in β⁻ decay"
+    },
+    {
+     "term": "beta decay",
+     "definition": "radioactive nuclear decay associated with the emission of a beta particle"
+    },
+    {
+     "term": "beta (β) rays",
+     "definition": "one of the types of rays emitted from the nucleus of an atom as beta particles"
+    },
+    {
+     "term": "daughter nucleus",
+     "definition": "nucleus produced by the decay of a parent nucleus"
+    },
+    {
+     "term": "decay series",
+     "definition": "series of nuclear decays ending in a stable nucleus"
+    },
+    {
+     "term": "gamma decay",
+     "definition": "radioactive nuclear decay associated with the emission of gamma radiation"
+    },
+    {
+     "term": "gamma (γ) rays",
+     "definition": "one of the types of rays emitted from the nucleus of an atom as gamma particles"
+    },
+    {
+     "term": "neutrino",
+     "definition": "subatomic elementary particle which has no net electric charge"
+    },
+    {
+     "term": "parent nucleus",
+     "definition": "original nucleus before decay"
+    },
+    {
+     "term": "positron",
+     "definition": "electron with positive charge"
+    },
+    {
+     "term": "transuranic element",
+     "definition": "element that lies beyond uranium in the periodic table"
+    },
+    {
+     "term": "breeder reactor",
+     "definition": "reactor that is designed to make plutonium"
+    },
+    {
+     "term": "criticality",
+     "definition": "condition in which a chain reaction easily becomes self-sustaining"
+    },
+    {
+     "term": "critical mass",
+     "definition": "minimum mass required of a given nuclide in order for self-sustained fission to occur"
+    },
+    {
+     "term": "fission",
+     "definition": "splitting of a nucleus"
+    },
+    {
+     "term": "liquid drop model",
+     "definition": "model of nucleus (only to understand some of its features) in which nucleons in a nucleus act like atoms in a drop"
+    },
+    {
+     "term": "nuclear fusion",
+     "definition": "process of combining lighter nuclei to make heavier nuclei"
+    },
+    {
+     "term": "nuclear fusion reactor",
+     "definition": "nuclear reactor that uses the fusion chain to produce energy"
+    },
+    {
+     "term": "nucleosynthesis",
+     "definition": "process of fusion by which all elements on Earth are believed to have been created"
+    },
+    {
+     "term": "proton-proton chain",
+     "definition": "combined reactions that fuse hydrogen nuclei to produce He nuclei"
+    },
+    {
+     "term": "high dose",
+     "definition": "dose of radiation greater than 1 Sv (100 rem)"
+    },
+    {
+     "term": "low dose",
+     "definition": "dose of radiation less than 100 mSv (10 rem)"
+    },
+    {
+     "term": "moderate dose",
+     "definition": "dose of radiation from 0.1 Sv to 1 Sv (10 to 100 rem)"
+    },
+    {
+     "term": "positron emission tomography (PET)",
+     "definition": "tomography technique that uses β⁺ emitters and detects the two annihilation γ rays, aiding in source localization"
+    },
+    {
+     "term": "radiation dose unit (rad)",
+     "definition": "ionizing energy deposited per kilogram of tissue"
+    },
+    {
+     "term": "radioactive tags",
+     "definition": "special drugs (radiopharmaceuticals) that allow doctors to track movement of other drugs in the body"
+    },
+    {
+     "term": "radiopharmaceutical",
+     "definition": "compound used for medical imaging"
+    },
+    {
+     "term": "relative biological effectiveness (RBE)",
+     "definition": "number that expresses the relative amount of damage that a fixed amount of ionizing radiation of a given type can inflict on biological tissues"
+    },
+    {
+     "term": "roentgen equivalent man (rem)",
+     "definition": "dose unit more closely related to effects in biological tissue"
+    },
+    {
+     "term": "sievert (Sv)",
+     "definition": "SI equivalent of the rem"
+    },
+    {
+     "term": "single-photon-emission computed tomography (SPECT)",
+     "definition": "tomography performed with γ-emitting radiopharmaceuticals"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Particle Physics and Cosmology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antiparticle",
+     "definition": "subatomic particle with the same mass and lifetime as its associated particle, but opposite electric charge"
+    },
+    {
+     "term": "baryons",
+     "definition": "group of three quarks"
+    },
+    {
+     "term": "boson",
+     "definition": "particle with integral spin that are symmetric on exchange"
+    },
+    {
+     "term": "electroweak force",
+     "definition": "unification of electromagnetic force and weak-nuclear force interactions"
+    },
+    {
+     "term": "exchange symmetry",
+     "definition": "property of a system of indistinguishable particles that requires the exchange of any two particles to be unobservable"
+    },
+    {
+     "term": "fermion",
+     "definition": "particle with half-integral spin that is antisymmetric on exchange"
+    },
+    {
+     "term": "fundamental force",
+     "definition": "one of four forces that act between bodies of matter: the strong nuclear, electromagnetic, weak nuclear, and gravitational forces"
+    },
+    {
+     "term": "gluon",
+     "definition": "particle that that carry the strong nuclear force between quarks within an atomic nucleus"
+    },
+    {
+     "term": "grand unified theory",
+     "definition": "theory of particle interactions that unifies the strong nuclear, electromagnetic, and weak nuclear forces"
+    },
+    {
+     "term": "hadron",
+     "definition": "a meson or baryon"
+    },
+    {
+     "term": "lepton",
+     "definition": "a fermion that participates in the electroweak force"
+    },
+    {
+     "term": "mesons",
+     "definition": "a group of two quarks"
+    },
+    {
+     "term": "quark",
+     "definition": "a fermion that participates in the electroweak and strong nuclear force"
+    },
+    {
+     "term": "positron",
+     "definition": "antielectron"
+    },
+    {
+     "term": "strong nuclear force",
+     "definition": "relatively strong attractive force that acts over short distances (about 10⁻¹⁵ m) responsible for binding protons and neutrons together in atomic nuclei"
+    },
+    {
+     "term": "theory of everything",
+     "definition": "a theory of particle interactions that unifies all four fundamental forces"
+    },
+    {
+     "term": "W and Z boson",
+     "definition": "particle with a relatively large mass that carries the weak nuclear force between leptons and quarks"
+    },
+    {
+     "term": "weak nuclear force",
+     "definition": "relative weak force (about 10⁻⁶ the strength of the strong nuclear force) responsible for decays of elementary particles and neutrino interactions"
+    },
+    {
+     "term": "baryon number",
+     "definition": "baryon number has the value B = +1 for baryons, −1 for antibaryons, and 0 for all other particles and is conserved in particle interactions"
+    },
+    {
+     "term": "lepton number",
+     "definition": "electron-lepton number Lₑ, the muon-lepton number \\(L_{μ},\\) and the tau-lepton number \\(L_{τ}\\) are conserved separately in every particle interaction"
+    },
+    {
+     "term": "strangeness",
+     "definition": "particle property associated with the presence of a strange quark"
+    },
+    {
+     "term": "color",
+     "definition": "property of particles and that plays the same role in strong nuclear interactions as electric charge does in electromagnetic interactions"
+    },
+    {
+     "term": "particle accelerator",
+     "definition": "machine designed to accelerate charged particles; this acceleration is usually achieved with strong electric fields, magnetic fields, or both"
+    },
+    {
+     "term": "particle detector",
+     "definition": "detector designed to accurately measure the outcome of collisions created by a particle accelerator; particle detectors are hermetic and multipurpose"
+    },
+    {
+     "term": "synchrotron",
+     "definition": "circular accelerator that uses alternating voltage and increasing magnetic field strengths to accelerate particles to higher and higher energies"
+    },
+    {
+     "term": "synchrotron radiation",
+     "definition": "high-energy radiation produced in a synchrotron accelerator by the circular motion of a charged beam"
+    },
+    {
+     "term": "Feynman diagram",
+     "definition": "space-time diagram that describes how particles move and interact"
+    },
+    {
+     "term": "quantum chromodynamics (QCD)",
+     "definition": "theory that describes strong interactions between quarks"
+    },
+    {
+     "term": "quantum electrodynamics (QED)",
+     "definition": "theory that describes the interaction of electrons with photons"
+    },
+    {
+     "term": "Standard Model",
+     "definition": "model of particle interactions that contains the electroweak theory and quantum chromodynamics (QCD)"
+    },
+    {
+     "term": "virtual particle",
+     "definition": "particle that exists for too short of time to be observable"
+    },
+    {
+     "term": "Big Bang",
+     "definition": "rapid expansion of space that marked the beginning of the universe"
+    },
+    {
+     "term": "cosmology",
+     "definition": "study of the origin, evolution, and ultimate fate of the universe"
+    },
+    {
+     "term": "Hubble’s constant",
+     "definition": "constant that relates speed and distance in Hubble’s law"
+    },
+    {
+     "term": "Hubble’s law",
+     "definition": "relationship between the speed and distance of stars and galaxies"
+    },
+    {
+     "term": "redshift",
+     "definition": "lengthening of the wavelength of light (or reddening) due to cosmological expansion"
+    },
+    {
+     "term": "cosmic microwave background radiation (CMBR)",
+     "definition": "thermal radiation produced by the Big Bang event"
+    },
+    {
+     "term": "dark energy",
+     "definition": "form of energy believed to be responsible for the observed acceleration of the universe"
+    },
+    {
+     "term": "dark matter",
+     "definition": "matter in the universe that does not interact with other particles but that can be inferred by deflection of distance star light"
+    },
+    {
+     "term": "nucleosynthesis",
+     "definition": "creation of heavy elements, occurring during the Big Bang"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3191 @@
+{
+ "slug": "chemistry-atoms-first-2e",
+ "title": "Chemistry: Atoms First 2e",
+ "authors": [
+  "Jennifer Look",
+  "Paul Flowers",
+  "Allison Soult",
+  "Simon Bott",
+  "Donald Carpenetti",
+  "Andrew Eklund",
+  "Emad El-Giar",
+  "Don Frantz",
+  "Paul Hooker",
+  "Carol Martinez",
+  "Troy Milliken",
+  "Vicki Moravec",
+  "Edward J. Neth",
+  "William R. Robinson, PhD",
+  "George Kaminski",
+  "Mark Blaser",
+  "Klaus Theopold",
+  "Richard Langley",
+  "Jason Powell",
+  "Thomas Sorensen"
+ ],
+ "subject": "science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/1-introduction",
+ "attribution": "Chemistry: Atoms First 2e by Jennifer Look, Paul Flowers, Allison Soult, Simon Bott, Donald Carpenetti, Andrew Eklund, Emad El-Giar, Don Frantz, Paul Hooker, Carol Martinez, Troy Milliken, Vicki Moravec, Edward J. Neth, William R. Robinson, PhD, George Kaminski, Mark Blaser, Klaus Theopold, Richard Langley, Jason Powell, Thomas Sorensen, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/chemistry-atoms-first-2e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Essential Ideas",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chemistry",
+     "definition": "study of the composition, properties, and interactions of matter"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "tentative explanation of observations that acts as a guide for gathering and checking information"
+    },
+    {
+     "term": "law",
+     "definition": "statement that summarizes a vast number of experimental observations, and describes or predicts some aspect of the natural world"
+    },
+    {
+     "term": "macroscopic domain",
+     "definition": "realm of everyday things that are large enough to sense directly by human sight and touch"
+    },
+    {
+     "term": "microscopic domain",
+     "definition": "realm of things that are much too small to be sensed directly"
+    },
+    {
+     "term": "scientific method",
+     "definition": "path of discovery that leads from question and observation to law or hypothesis to theory, combined with experimental verification of the hypothesis and any necessary modification of the theory"
+    },
+    {
+     "term": "symbolic domain",
+     "definition": "specialized language used to represent components of the macroscopic and microscopic domains, such as chemical symbols, chemical formulas, chemical equations, graphs, drawings, and calculations"
+    },
+    {
+     "term": "theory",
+     "definition": "well-substantiated, comprehensive, testable explanation of a particular aspect of nature"
+    },
+    {
+     "term": "atom",
+     "definition": "smallest particle of an element that can enter into a chemical combination"
+    },
+    {
+     "term": "compound",
+     "definition": "pure substance that can be decomposed into two or more elements"
+    },
+    {
+     "term": "element",
+     "definition": "substance that is composed of a single type of atom; a substance that cannot be decomposed by a chemical change"
+    },
+    {
+     "term": "gas",
+     "definition": "state in which matter has neither definite volume nor shape"
+    },
+    {
+     "term": "heterogeneous mixture",
+     "definition": "combination of substances with a composition that varies from point to point"
+    },
+    {
+     "term": "homogeneous mixture",
+     "definition": "(also, solution) combination of substances with a composition that is uniform throughout"
+    },
+    {
+     "term": "liquid",
+     "definition": "state of matter that has a definite volume but indefinite shape"
+    },
+    {
+     "term": "law of conservation of matter",
+     "definition": "when matter converts from one type to another or changes form, there is no detectable change in the total amount of matter present"
+    },
+    {
+     "term": "mass",
+     "definition": "fundamental property indicating amount of matter"
+    },
+    {
+     "term": "matter",
+     "definition": "anything that occupies space and has mass"
+    },
+    {
+     "term": "mixture",
+     "definition": "matter that can be separated into its components by physical means"
+    },
+    {
+     "term": "molecule",
+     "definition": "bonded collection of two or more atoms of the same or different elements"
+    },
+    {
+     "term": "plasma",
+     "definition": "gaseous state of matter containing a large number of electrically charged atoms and/or molecules"
+    },
+    {
+     "term": "pure substance",
+     "definition": "homogeneous substance that has a constant composition"
+    },
+    {
+     "term": "solid",
+     "definition": "state of matter that is rigid, has a definite shape, and has a fairly constant volume"
+    },
+    {
+     "term": "solution (also, homogeneous mixture)",
+     "definition": "combination of substances with a composition that is uniform throughout"
+    },
+    {
+     "term": "weight",
+     "definition": "force that gravity exerts on an object"
+    },
+    {
+     "term": "chemical change",
+     "definition": "change producing a different kind of matter from the original kind of matter"
+    },
+    {
+     "term": "chemical property",
+     "definition": "behavior that is related to the change of one kind of matter into another kind of matter"
+    },
+    {
+     "term": "extensive property",
+     "definition": "property of a substance that depends on the amount of the substance"
+    },
+    {
+     "term": "intensive property",
+     "definition": "property of a substance that is independent of the amount of the substance"
+    },
+    {
+     "term": "physical change",
+     "definition": "change in the state or properties of matter that does not involve a change in its chemical composition"
+    },
+    {
+     "term": "physical property",
+     "definition": "characteristic of matter that is not associated with any change in its chemical composition"
+    },
+    {
+     "term": "Celsius (°C)",
+     "definition": "unit of temperature; water freezes at 0 °C and boils at 100 °C on this scale"
+    },
+    {
+     "term": "cubic centimeter (cm³ or cc)",
+     "definition": "volume of a cube with an edge length of exactly 1 cm"
+    },
+    {
+     "term": "cubic meter (m³)",
+     "definition": "SI unit of volume"
+    },
+    {
+     "term": "density",
+     "definition": "ratio of mass to volume for a substance or object"
+    },
+    {
+     "term": "kelvin (K)",
+     "definition": "SI unit of temperature; 273.15 K = 0 ºC"
+    },
+    {
+     "term": "kilogram (kg)",
+     "definition": "standard SI unit of mass"
+    },
+    {
+     "term": "length",
+     "definition": "measure of one dimension of an object"
+    },
+    {
+     "term": "liter (L)",
+     "definition": "(also, cubic decimeter) unit of volume; 1 L = 1,000 cm³"
+    },
+    {
+     "term": "meter (m)",
+     "definition": "standard metric and SI unit of length; 1 m = approximately 1.094 yards"
+    },
+    {
+     "term": "milliliter (mL)",
+     "definition": "1/1,000 of a liter; equal to 1 cm³"
+    },
+    {
+     "term": "second (s)",
+     "definition": "SI unit of time"
+    },
+    {
+     "term": "SI units (International System of Units)",
+     "definition": "standards fixed by international agreement in the International System of Units (Le Système International d’Unités)"
+    },
+    {
+     "term": "unit",
+     "definition": "standard of comparison for measurements"
+    },
+    {
+     "term": "volume",
+     "definition": "amount of space occupied by an object"
+    },
+    {
+     "term": "accuracy",
+     "definition": "how closely a measurement aligns with a correct value"
+    },
+    {
+     "term": "exact number",
+     "definition": "number derived by counting or by definition"
+    },
+    {
+     "term": "precision",
+     "definition": "how closely a measurement matches the same measurement when repeated"
+    },
+    {
+     "term": "rounding",
+     "definition": "procedure used to ensure that calculated results properly reflect the uncertainty in the measurements used in the calculation"
+    },
+    {
+     "term": "significant digits",
+     "definition": "(also, significant figures) all of the measured digits in a determination, including the uncertain last digit"
+    },
+    {
+     "term": "significant figures",
+     "definition": "(also, significant digits) all of the measured digits in a determination, including the uncertain last digit"
+    },
+    {
+     "term": "uncertainty",
+     "definition": "estimate of amount by which measurement differs from true value"
+    },
+    {
+     "term": "dimensional analysis",
+     "definition": "(also, factor-label method) versatile mathematical strategy for calculations involving quantities that subjects the quantities’ units to the same mathematical operations as their numbers"
+    },
+    {
+     "term": "factor-label method",
+     "definition": "(also, dimensional analysis) versatile mathematical strategy for calculations involving quantities that subjects the quantities’ units to the same mathematical operations as their numbers"
+    },
+    {
+     "term": "Fahrenheit",
+     "definition": "unit of temperature; water freezes at 32 °F and boils at 212 °F on this scale"
+    },
+    {
+     "term": "temperature",
+     "definition": "intensive property representing the hotness or coldness of matter"
+    },
+    {
+     "term": "unit conversion factor",
+     "definition": "ratio of equivalent quantities expressed with different units; used to convert from one unit to a different unit"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Atoms, Molecules, and Ions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Dalton’s atomic theory",
+     "definition": "set of postulates that established the fundamental properties of atoms"
+    },
+    {
+     "term": "law of constant composition",
+     "definition": "(also, law of definite proportions) all samples of a pure compound contain the same elements in the same proportions by mass"
+    },
+    {
+     "term": "law of definite proportions",
+     "definition": "(also, law of constant composition) all samples of a pure compound contain the same elements in the same proportions by mass"
+    },
+    {
+     "term": "law of multiple proportions",
+     "definition": "when two elements react to form more than one compound, a fixed mass of one element will react with masses of the other element in a ratio of small whole numbers"
+    },
+    {
+     "term": "alpha particle (α particle)",
+     "definition": "positively charged particle consisting of two protons and two neutrons"
+    },
+    {
+     "term": "electron",
+     "definition": "negatively charged, subatomic particle of relatively low mass located outside the nucleus"
+    },
+    {
+     "term": "isotopes",
+     "definition": "atoms that contain the same number of protons but different numbers of neutrons"
+    },
+    {
+     "term": "neutron",
+     "definition": "uncharged, subatomic particle located in the nucleus"
+    },
+    {
+     "term": "nucleus",
+     "definition": "massive, positively charged center of an atom made up of protons and neutrons"
+    },
+    {
+     "term": "proton",
+     "definition": "positively charged, subatomic particle located in the nucleus"
+    },
+    {
+     "term": "anion",
+     "definition": "negatively charged atom or molecule (contains more electrons than protons)"
+    },
+    {
+     "term": "atomic mass",
+     "definition": "average mass of atoms of an element, expressed in amu"
+    },
+    {
+     "term": "atomic mass unit (amu)",
+     "definition": "(also, unified atomic mass unit, u, or Dalton, Da) unit of mass equal to \\(\\frac{1}{12}\\) of the mass of a ¹²C atom"
+    },
+    {
+     "term": "atomic number (Z)",
+     "definition": "number of protons in the nucleus of an atom"
+    },
+    {
+     "term": "cation",
+     "definition": "positively charged atom or molecule (contains fewer electrons than protons)"
+    },
+    {
+     "term": "chemical symbol",
+     "definition": "one-, two-, or three-letter abbreviation used to represent an element or its atoms"
+    },
+    {
+     "term": "Dalton (Da)",
+     "definition": "alternative unit equivalent to the atomic mass unit"
+    },
+    {
+     "term": "fundamental unit of charge",
+     "definition": "(also called the elementary charge) equals the magnitude of the charge of an electron (e) with e = 1.602 × 10⁻¹⁹ C"
+    },
+    {
+     "term": "ion",
+     "definition": "electrically charged atom or molecule (contains unequal numbers of protons and electrons)"
+    },
+    {
+     "term": "mass number (A)",
+     "definition": "sum of the numbers of neutrons and protons in the nucleus of an atom"
+    },
+    {
+     "term": "unified atomic mass unit (u)",
+     "definition": "alternative unit equivalent to the atomic mass unit"
+    },
+    {
+     "term": "empirical formula",
+     "definition": "formula showing the composition of a compound given as the simplest whole-number ratio of atoms"
+    },
+    {
+     "term": "isomers",
+     "definition": "compounds with the same chemical formula but different structures"
+    },
+    {
+     "term": "molecular formula",
+     "definition": "formula indicating the composition of a molecule of a compound and giving the actual number of atoms of each element in a molecule of the compound."
+    },
+    {
+     "term": "spatial isomers",
+     "definition": "compounds in which the relative orientations of the atoms in space differ"
+    },
+    {
+     "term": "structural formula",
+     "definition": "shows the atoms in a molecule and how they are connected"
+    },
+    {
+     "term": "structural isomer",
+     "definition": "one of two substances that have the same molecular formula but different physical and chemical properties because their atoms are bonded differently"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Electronic Structure and Periodic Properties of Elements",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amplitude",
+     "definition": "extent of the displacement caused by a wave"
+    },
+    {
+     "term": "blackbody",
+     "definition": "idealized perfect absorber of all incident electromagnetic radiation; such bodies emit electromagnetic radiation in characteristic continuous spectra called blackbody radiation"
+    },
+    {
+     "term": "continuous spectrum",
+     "definition": "electromagnetic radiation given off in an unbroken series of wavelengths (e.g., white light from the sun)"
+    },
+    {
+     "term": "electromagnetic radiation",
+     "definition": "energy transmitted by waves that have an electric-field component and a magnetic-field component"
+    },
+    {
+     "term": "electromagnetic spectrum",
+     "definition": "range of energies that electromagnetic radiation can comprise, including radio, microwaves, infrared, visible, ultraviolet, X-rays, and gamma rays"
+    },
+    {
+     "term": "endothermic",
+     "definition": "processes that increase the energy of an atom and involve the absorption of light"
+    },
+    {
+     "term": "exothermic",
+     "definition": "processes that decrease the energy of an atom and involve the emission of light"
+    },
+    {
+     "term": "frequency (ν)",
+     "definition": "number of wave cycles (peaks or troughs) that pass a specified point in space per unit time"
+    },
+    {
+     "term": "hertz (Hz)",
+     "definition": "the unit of frequency, which is the number of cycles per second, s⁻¹"
+    },
+    {
+     "term": "intensity",
+     "definition": "property of wave-propagated energy related to the amplitude of the wave, such as brightness of light or loudness of sound"
+    },
+    {
+     "term": "interference pattern",
+     "definition": "pattern typically consisting of alternating bright and dark fringes; it results from constructive and destructive interference of waves"
+    },
+    {
+     "term": "line spectrum",
+     "definition": "electromagnetic radiation emitted at discrete wavelengths by a specific atom (or atoms) in an excited state"
+    },
+    {
+     "term": "node",
+     "definition": "any point of a standing wave with zero amplitude"
+    },
+    {
+     "term": "photon",
+     "definition": "smallest possible packet of electromagnetic radiation, a particle of light"
+    },
+    {
+     "term": "quantization",
+     "definition": "limitation of some property to specific discrete values, not continuous"
+    },
+    {
+     "term": "standing wave",
+     "definition": "(also, stationary wave) localized wave phenomenon characterized by discrete wavelengths determined by the boundary conditions used to generate the waves; standing waves are inherently quantized"
+    },
+    {
+     "term": "wave",
+     "definition": "oscillation of a property over time or space; can transport energy from one point to another"
+    },
+    {
+     "term": "wavelength (λ)",
+     "definition": "distance between two consecutive peaks or troughs in a wave"
+    },
+    {
+     "term": "wave-particle duality",
+     "definition": "observation that elementary particles can exhibit both wave-like and particle-like properties"
+    },
+    {
+     "term": "Bohr’s model of the hydrogen atom",
+     "definition": "structural model in which an electron moves around the nucleus only in circular orbits, each with a specific allowed radius"
+    },
+    {
+     "term": "excited state",
+     "definition": "state having an energy greater than the ground-state energy"
+    },
+    {
+     "term": "ground state",
+     "definition": "state in which the electrons in an atom, ion, or molecule have the lowest energy possible"
+    },
+    {
+     "term": "quantum number",
+     "definition": "number having only specific allowed values and used to characterize the arrangement of electrons in an atom"
+    },
+    {
+     "term": "secondary (angular momentum) quantum number (l)",
+     "definition": "quantum number distinguishing the different shapes of orbitals; it is also a measure of the orbital angular momentum"
+    },
+    {
+     "term": "atomic orbital",
+     "definition": "mathematical function that describes the behavior of an electron in an atom (also called the wavefunction)"
+    },
+    {
+     "term": "d orbital",
+     "definition": "region of space with high electron density that is either four lobed or contains a dumbbell and torus shape; describes orbitals with l = 2."
+    },
+    {
+     "term": "degenerate orbitals",
+     "definition": "orbitals that have the same energy"
+    },
+    {
+     "term": "electron density",
+     "definition": "a measure of the probability of locating an electron in a particular region of space, it is equal to the squared absolute value of the wave function ψ"
+    },
+    {
+     "term": "f orbital",
+     "definition": "multilobed region of space with high electron density, describes orbitals with l = 3"
+    },
+    {
+     "term": "Heisenberg uncertainty principle",
+     "definition": "rule stating that it is impossible to exactly determine both certain conjugate dynamical properties such as the momentum and the position of a particle at the same time. The uncertainty principle is a consequence of quantum particles exhibiting wave–particle duality"
+    },
+    {
+     "term": "magnetic quantum number (mₗ)",
+     "definition": "quantum number signifying the orientation of an atomic orbital around the nucleus"
+    },
+    {
+     "term": "p orbital",
+     "definition": "dumbbell-shaped region of space with high electron density, describes orbitals with l = 1"
+    },
+    {
+     "term": "Pauli exclusion principle",
+     "definition": "specifies that no two electrons in an atom can have the same value for all four quantum numbers"
+    },
+    {
+     "term": "principal quantum number (n)",
+     "definition": "quantum number specifying the shell an electron occupies in an atom"
+    },
+    {
+     "term": "quantum mechanics",
+     "definition": "field of study that includes quantization of energy, wave-particle duality, and the Heisenberg uncertainty principle to describe matter"
+    },
+    {
+     "term": "s orbital",
+     "definition": "spherical region of space with high electron density, describes orbitals with l = 0"
+    },
+    {
+     "term": "shell",
+     "definition": "atomic orbitals with the same principal quantum number, n"
+    },
+    {
+     "term": "spin quantum number (mₛ)",
+     "definition": "number specifying the electron spin direction, either \\(+\\;\\frac{1}{2}\\) or \\(-\\;\\frac{1}{2}\\)"
+    },
+    {
+     "term": "subshell",
+     "definition": "atomic orbitals with the same values of n and l"
+    },
+    {
+     "term": "wavefunction (ψ)",
+     "definition": "mathematical description of an atomic orbital that describes the shape of the orbital; it can be used to calculate the probability of finding the electron at any given location in the orbital, as well as dynamical variables such as the energy and the angular momentum"
+    },
+    {
+     "term": "Aufbau principle",
+     "definition": "procedure in which the electron configuration of the elements is determined by “building” them in order of atomic numbers, adding one proton to the nucleus and one electron to the proper subshell at a time"
+    },
+    {
+     "term": "core electron",
+     "definition": "electron in an atom that occupies the orbitals of the inner shells"
+    },
+    {
+     "term": "electron configuration",
+     "definition": "listing that identifies the electron occupancy of an atom’s shells and subshells"
+    },
+    {
+     "term": "Hund’s rule",
+     "definition": "every orbital in a subshell is singly occupied with one electron before any one orbital is doubly occupied, and all electrons in singly occupied orbitals have the same spin"
+    },
+    {
+     "term": "orbital diagram",
+     "definition": "pictorial representation of the electron configuration showing each orbital as a box and each electron as an arrow"
+    },
+    {
+     "term": "valence electrons",
+     "definition": "electrons in the high energy outer shell(s) of an atom"
+    },
+    {
+     "term": "valence shell",
+     "definition": "high energy outer shell(s) of an atom"
+    },
+    {
+     "term": "covalent radius",
+     "definition": "one-half the distance between the nuclei of two identical atoms when they are joined by a covalent bond"
+    },
+    {
+     "term": "effective nuclear charge",
+     "definition": "charge that leads to the Coulomb force exerted by the nucleus on an electron, calculated as the nuclear charge minus shielding"
+    },
+    {
+     "term": "electron affinity",
+     "definition": "energy change associated with addition of an electron to a gaseous atom or ion"
+    },
+    {
+     "term": "ionization energy",
+     "definition": "energy required to remove an electron from a gaseous atom or ion"
+    },
+    {
+     "term": "isoelectronic",
+     "definition": "group of ions or atoms that have identical electron configurations"
+    },
+    {
+     "term": "actinide",
+     "definition": "inner transition metal in the bottom of the bottom two rows of the periodic table"
+    },
+    {
+     "term": "alkali metal",
+     "definition": "element in group 1"
+    },
+    {
+     "term": "alkaline earth metal",
+     "definition": "element in group 2"
+    },
+    {
+     "term": "chalcogen",
+     "definition": "element in group 16"
+    },
+    {
+     "term": "group",
+     "definition": "vertical column of the periodic table"
+    },
+    {
+     "term": "halogen",
+     "definition": "element in group 17"
+    },
+    {
+     "term": "inert gas",
+     "definition": "(also, noble gas) element in group 18"
+    },
+    {
+     "term": "inner transition metal",
+     "definition": "(also, lanthanide or actinide) element in the bottom two rows; if in the first row, also called lanthanide, or if in the second row, also called actinide"
+    },
+    {
+     "term": "lanthanide",
+     "definition": "inner transition metal in the top of the bottom two rows of the periodic table"
+    },
+    {
+     "term": "main-group element",
+     "definition": "(also, representative element) element in groups 1, 2, and 13–18"
+    },
+    {
+     "term": "metal",
+     "definition": "element that is shiny, malleable, good conductor of heat and electricity"
+    },
+    {
+     "term": "metalloid",
+     "definition": "element that conducts heat and electricity moderately well, and possesses some properties of metals and some properties of nonmetals"
+    },
+    {
+     "term": "noble gas",
+     "definition": "(also, inert gas) element in group 18"
+    },
+    {
+     "term": "nonmetal",
+     "definition": "element that appears dull, poor conductor of heat and electricity"
+    },
+    {
+     "term": "period",
+     "definition": "(also, series) horizontal row of the periodic table"
+    },
+    {
+     "term": "periodic law",
+     "definition": "properties of the elements are periodic function of their atomic numbers"
+    },
+    {
+     "term": "periodic table",
+     "definition": "table of the elements that places elements with similar chemical properties close together"
+    },
+    {
+     "term": "pnictogen",
+     "definition": "element in group 15"
+    },
+    {
+     "term": "representative element",
+     "definition": "(also, main-group element) element in columns 1, 2, and 12–18"
+    },
+    {
+     "term": "series",
+     "definition": "(also, period) horizontal row of the period table"
+    },
+    {
+     "term": "transition metal",
+     "definition": "element in groups 3–12 (more strictly defined, 3–11; see chapter on transition metals and coordination chemistry)"
+    },
+    {
+     "term": "covalent bond",
+     "definition": "attractive force between the nuclei of a molecule’s atoms and pairs of electrons between the atoms"
+    },
+    {
+     "term": "covalent compound",
+     "definition": "(also, molecular compound) composed of molecules formed by atoms of two or more different elements"
+    },
+    {
+     "term": "ionic bond",
+     "definition": "electrostatic forces of attraction between the oppositely charged ions of an ionic compound"
+    },
+    {
+     "term": "ionic compound",
+     "definition": "compound composed of cations and anions combined in ratios, yielding an electrically neutral substance"
+    },
+    {
+     "term": "molecular compound",
+     "definition": "(also, covalent compound) composed of molecules formed by atoms of two or more different elements"
+    },
+    {
+     "term": "monatomic ion",
+     "definition": "ion composed of a single atom"
+    },
+    {
+     "term": "oxyanion",
+     "definition": "polyatomic anion composed of a central atom bonded to oxygen atoms"
+    },
+    {
+     "term": "polyatomic ion",
+     "definition": "ion composed of more than one atom"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Chemical Bonding and Molecular Geometry",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "inert pair effect",
+     "definition": "tendency of heavy atoms to form ions in which their valence s electrons are not lost"
+    },
+    {
+     "term": "ionic bond",
+     "definition": "strong electrostatic force of attraction between cations and anions in an ionic compound"
+    },
+    {
+     "term": "bond length",
+     "definition": "distance between the nuclei of two bonded atoms at which the lowest potential energy is achieved"
+    },
+    {
+     "term": "covalent bond",
+     "definition": "bond formed when electrons are shared between atoms"
+    },
+    {
+     "term": "electronegativity",
+     "definition": "tendency of an atom to attract electrons in a bond to itself"
+    },
+    {
+     "term": "polar covalent bond",
+     "definition": "covalent bond between atoms of different electronegativities; a covalent bond with a positive end and a negative end"
+    },
+    {
+     "term": "pure covalent bond",
+     "definition": "(also, nonpolar covalent bond) covalent bond between atoms of identical electronegativities"
+    },
+    {
+     "term": "binary acid",
+     "definition": "compound that contains hydrogen and one other element, bonded in a way that imparts acidic properties to the compound (ability to release H⁺ ions when dissolved in water)"
+    },
+    {
+     "term": "binary compound",
+     "definition": "compound containing two different elements."
+    },
+    {
+     "term": "nomenclature",
+     "definition": "system of rules for naming objects of interest"
+    },
+    {
+     "term": "oxyacid",
+     "definition": "compound that contains hydrogen, oxygen, and one other element, bonded in a way that imparts acidic properties to the compound (ability to release H⁺ ions when dissolved in water)"
+    },
+    {
+     "term": "double bond",
+     "definition": "covalent bond in which two pairs of electrons are shared between two atoms"
+    },
+    {
+     "term": "free radical",
+     "definition": "molecule that contains an odd number of electrons"
+    },
+    {
+     "term": "hypervalent molecule",
+     "definition": "molecule containing at least one main group element that has more than eight electrons in its valence shell"
+    },
+    {
+     "term": "Lewis structure",
+     "definition": "diagram showing lone pairs and bonding pairs of electrons in a molecule or an ion"
+    },
+    {
+     "term": "Lewis symbol",
+     "definition": "symbol for an element or monatomic ion that uses a dot to represent each valence electron in the element or ion"
+    },
+    {
+     "term": "lone pair",
+     "definition": "two (a pair of) valence electrons that are not used to form a covalent bond"
+    },
+    {
+     "term": "octet rule",
+     "definition": "guideline that states main group atoms will form structures in which eight valence electrons interact with each nucleus, counting bonding electrons as interacting with both atoms connected by the bond"
+    },
+    {
+     "term": "single bond",
+     "definition": "bond in which a single pair of electrons is shared between two atoms"
+    },
+    {
+     "term": "triple bond",
+     "definition": "bond in which three pairs of electrons are shared between two atoms"
+    },
+    {
+     "term": "formal charge",
+     "definition": "charge that would result on an atom by taking the number of valence electrons on the neutral atom and subtracting the nonbonding electrons and the number of bonds (one-half of the bonding electrons)"
+    },
+    {
+     "term": "molecular structure",
+     "definition": "arrangement of atoms in a molecule or ion"
+    },
+    {
+     "term": "resonance",
+     "definition": "situation in which one Lewis structure is insufficient to describe the bonding in a molecule and the average of multiple structures is observed"
+    },
+    {
+     "term": "resonance forms",
+     "definition": "two or more Lewis structures that have the same arrangement of atoms but different arrangements of electrons"
+    },
+    {
+     "term": "resonance hybrid",
+     "definition": "average of the resonance forms shown by the individual Lewis structures"
+    },
+    {
+     "term": "axial position",
+     "definition": "location in a trigonal bipyramidal geometry in which there is another atom at a 180° angle and the equatorial positions are at a 90° angle"
+    },
+    {
+     "term": "bond angle",
+     "definition": "angle between any two covalent bonds that share a common atom"
+    },
+    {
+     "term": "bond distance",
+     "definition": "(also, bond length) distance between the nuclei of two bonded atoms"
+    },
+    {
+     "term": "bond dipole moment",
+     "definition": "separation of charge in a bond that depends on the difference in electronegativity and the bond distance represented by partial charges or a vector"
+    },
+    {
+     "term": "dipole moment",
+     "definition": "property of a molecule that describes the separation of charge determined by the sum of the individual bond moments based on the molecular structure"
+    },
+    {
+     "term": "electron-pair geometry",
+     "definition": "arrangement around a central atom of all regions of electron density (bonds, lone pairs, or unpaired electrons)"
+    },
+    {
+     "term": "equatorial position",
+     "definition": "one of the three positions in a trigonal bipyramidal geometry with 120° angles between them; the axial positions are located at a 90° angle"
+    },
+    {
+     "term": "linear",
+     "definition": "shape in which two outside groups are placed on opposite sides of a central atom"
+    },
+    {
+     "term": "molecular structure",
+     "definition": "structure that includes only the placement of the atoms in the molecule"
+    },
+    {
+     "term": "octahedral",
+     "definition": "shape in which six outside groups are placed around a central atom such that a three-dimensional shape is generated with four groups forming a square and the other two forming the apex of two pyramids, one above and one below the square plane"
+    },
+    {
+     "term": "polar molecule",
+     "definition": "(also, dipole) molecule with an overall dipole moment"
+    },
+    {
+     "term": "tetrahedral",
+     "definition": "shape in which four outside groups are placed around a central atom such that a three-dimensional shape is generated with four corners and 109.5° angles between each pair and the central atom"
+    },
+    {
+     "term": "trigonal bipyramidal",
+     "definition": "shape in which five outside groups are placed around a central atom such that three form a flat triangle with 120° angles between each pair and the central atom, and the other two form the apex of two pyramids, one above and one below the triangular plane"
+    },
+    {
+     "term": "trigonal planar",
+     "definition": "shape in which three outside groups are placed in a flat triangle around a central atom with 120° angles between each pair and the central atom"
+    },
+    {
+     "term": "valence shell electron-pair repulsion theory (VSEPR)",
+     "definition": "theory used to predict the bond angles in a molecule based on positioning regions of high electron density as far apart as possible to minimize electrostatic repulsion"
+    },
+    {
+     "term": "vector",
+     "definition": "quantity having magnitude and direction"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Advanced Theories of Bonding",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "overlap",
+     "definition": "coexistence of orbitals from two different atoms sharing the same region of space, leading to the formation of a covalent bond"
+    },
+    {
+     "term": "node",
+     "definition": "plane separating different lobes of orbitals, where the probability of finding an electron is zero"
+    },
+    {
+     "term": "pi bond (π bond)",
+     "definition": "covalent bond formed by side-by-side overlap of atomic orbitals; the electron density is found on opposite sides of the internuclear axis"
+    },
+    {
+     "term": "sigma bond (σ bond)",
+     "definition": "covalent bond formed by overlap of atomic orbitals along the internuclear axis"
+    },
+    {
+     "term": "valence bond theory",
+     "definition": "description of bonding that involves atomic orbitals overlapping to form σ or π bonds, within which pairs of electrons are shared"
+    },
+    {
+     "term": "hybrid orbital",
+     "definition": "orbital created by combining atomic orbitals on a central atom"
+    },
+    {
+     "term": "hybridization",
+     "definition": "model that describes the changes in the atomic orbitals of an atom when it forms a covalent compound"
+    },
+    {
+     "term": "sp hybrid orbital",
+     "definition": "one of a set of two orbitals with a linear arrangement that results from combining one s and one p orbital"
+    },
+    {
+     "term": "sp² hybrid orbital",
+     "definition": "one of a set of three orbitals with a trigonal planar arrangement that results from combining one s and two p orbitals"
+    },
+    {
+     "term": "sp³ hybrid orbital",
+     "definition": "one of a set of four orbitals with a tetrahedral arrangement that results from combining one s and three p orbitals"
+    },
+    {
+     "term": "sp³d hybrid orbital",
+     "definition": "one of a set of five orbitals with a trigonal bipyramidal arrangement that results from combining one s, three p, and one d orbital"
+    },
+    {
+     "term": "sp³d² hybrid orbital",
+     "definition": "one of a set of six orbitals with an octahedral arrangement that results from combining one s, three p, and two d orbitals"
+    },
+    {
+     "term": "antibonding orbital",
+     "definition": "molecular orbital located outside of the region between two nuclei; electrons in an antibonding orbital destabilize the molecule"
+    },
+    {
+     "term": "bond order",
+     "definition": "number of pairs of electrons between two atoms; it can be found by the number of bonds in a Lewis structure or by the difference between the number of bonding and antibonding electrons divided by two"
+    },
+    {
+     "term": "bonding orbital",
+     "definition": "molecular orbital located between two nuclei; electrons in a bonding orbital stabilize a molecule"
+    },
+    {
+     "term": "degenerate orbitals",
+     "definition": "orbitals that have the same energy"
+    },
+    {
+     "term": "diamagnetism",
+     "definition": "phenomenon in which a material is not magnetic itself but is repelled by a magnetic field; it occurs when there are only paired electrons present"
+    },
+    {
+     "term": "homonuclear diatomic molecule",
+     "definition": "molecule consisting of two identical atoms"
+    },
+    {
+     "term": "linear combination of atomic orbitals",
+     "definition": "technique for combining atomic orbitals to create molecular orbitals"
+    },
+    {
+     "term": "molecular orbital",
+     "definition": "region of space in which an electron has a high probability of being found in a molecule"
+    },
+    {
+     "term": "molecular orbital diagram",
+     "definition": "visual representation of the relative energy levels of molecular orbitals"
+    },
+    {
+     "term": "molecular orbital theory",
+     "definition": "model that describes the behavior of electrons delocalized throughout a molecule in terms of the combination of atomic wave functions"
+    },
+    {
+     "term": "paramagnetism",
+     "definition": "phenomenon in which a material is not magnetic itself but is attracted to a magnetic field; it occurs when there are unpaired electrons present"
+    },
+    {
+     "term": "π bonding orbital",
+     "definition": "molecular orbital formed by side-by-side overlap of atomic orbitals, in which the electron density is found on opposite sides of the internuclear axis"
+    },
+    {
+     "term": "π* bonding orbital",
+     "definition": "antibonding molecular orbital formed by out of phase side-by-side overlap of atomic orbitals, in which the electron density is found on both sides of the internuclear axis, and there is a node between the nuclei"
+    },
+    {
+     "term": "σ bonding orbital",
+     "definition": "molecular orbital in which the electron density is found along the axis of the bond"
+    },
+    {
+     "term": "σ* bonding orbital",
+     "definition": "antibonding molecular orbital formed by out-of-phase overlap of atomic orbital along the axis of the bond, generating a node between the nuclei"
+    },
+    {
+     "term": "s-p mixing",
+     "definition": "change that causes σₚ orbitals to be less stable than πₚ orbitals due to the mixing of s and p-based molecular orbitals of similar energies."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Composition of Substances and Solutions",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "formula mass",
+     "definition": "sum of the average masses for all atoms represented in a chemical formula; for covalent compounds, this is also the molecular mass"
+    },
+    {
+     "term": "molar mass",
+     "definition": "mass in grams of 1 mole of a substance"
+    },
+    {
+     "term": "mole",
+     "definition": "amount of substance containing the same number of atoms, molecules, ions, or other entities as the number of atoms in exactly 12 grams of ¹²C"
+    },
+    {
+     "term": "empirical formula mass",
+     "definition": "sum of average atomic masses for all atoms represented in an empirical formula"
+    },
+    {
+     "term": "percent composition",
+     "definition": "percentage by mass of the various elements in a compound"
+    },
+    {
+     "term": "aqueous solution",
+     "definition": "solution for which water is the solvent"
+    },
+    {
+     "term": "concentrated",
+     "definition": "qualitative term for a solution containing solute at a relatively high concentration"
+    },
+    {
+     "term": "concentration",
+     "definition": "quantitative measure of the relative amounts of solute and solvent present in a solution"
+    },
+    {
+     "term": "dilute",
+     "definition": "qualitative term for a solution containing solute at a relatively low concentration"
+    },
+    {
+     "term": "dilution",
+     "definition": "process of adding solvent to a solution in order to lower the concentration of solutes"
+    },
+    {
+     "term": "dissolved",
+     "definition": "describes the process by which solute components are dispersed in a solvent"
+    },
+    {
+     "term": "molarity (M)",
+     "definition": "unit of concentration, defined as the number of moles of solute dissolved in 1 liter of solution"
+    },
+    {
+     "term": "solute",
+     "definition": "solution component present in a concentration less than that of the solvent"
+    },
+    {
+     "term": "solvent",
+     "definition": "solution component present in a concentration that is higher relative to other components"
+    },
+    {
+     "term": "mass percentage",
+     "definition": "ratio of solute-to-solution mass expressed as a percentage"
+    },
+    {
+     "term": "mass-volume percent",
+     "definition": "ratio of solute mass to solution volume, expressed as a percentage"
+    },
+    {
+     "term": "parts per billion (ppb)",
+     "definition": "ratio of solute-to-solution mass multiplied by 10⁹"
+    },
+    {
+     "term": "parts per million (ppm)",
+     "definition": "ratio of solute-to-solution mass multiplied by 10⁶"
+    },
+    {
+     "term": "volume percentage",
+     "definition": "ratio of solute-to-solution volume expressed as a percentage"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Stoichiometry of Chemical Reactions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balanced equation",
+     "definition": "chemical equation with equal numbers of atoms for each element in the reactant and product"
+    },
+    {
+     "term": "chemical equation",
+     "definition": "symbolic representation of a chemical reaction"
+    },
+    {
+     "term": "coefficient",
+     "definition": "number placed in front of symbols or formulas in a chemical equation to indicate their relative amount"
+    },
+    {
+     "term": "complete ionic equation",
+     "definition": "chemical equation in which all dissolved ionic reactants and products, including spectator ions, are explicitly represented by formulas for their dissociated ions"
+    },
+    {
+     "term": "molecular equation",
+     "definition": "chemical equation in which all reactants and products are represented as neutral substances"
+    },
+    {
+     "term": "net ionic equation",
+     "definition": "chemical equation in which only those dissolved ionic reactants and products that undergo a chemical or physical change are represented (excludes spectator ions)"
+    },
+    {
+     "term": "product",
+     "definition": "substance formed by a chemical or physical change; shown on the right side of the arrow in a chemical equation"
+    },
+    {
+     "term": "reactant",
+     "definition": "substance undergoing a chemical or physical change; shown on the left side of the arrow in a chemical equation"
+    },
+    {
+     "term": "spectator ion",
+     "definition": "ion that does not undergo a chemical or physical change during a reaction, but its presence is required to maintain charge neutrality"
+    },
+    {
+     "term": "acid",
+     "definition": "substance that produces H₃O⁺ when dissolved in water"
+    },
+    {
+     "term": "acid-base reaction",
+     "definition": "reaction involving the transfer of a hydrogen ion between reactant species"
+    },
+    {
+     "term": "base",
+     "definition": "substance that produces OH⁻ when dissolved in water"
+    },
+    {
+     "term": "combustion reaction",
+     "definition": "vigorous redox reaction producing significant amounts of energy in the form of heat and, sometimes, light"
+    },
+    {
+     "term": "half-reaction",
+     "definition": "an equation that shows whether each reactant loses or gains electrons in a reaction."
+    },
+    {
+     "term": "insoluble",
+     "definition": "of relatively low solubility; dissolving only to a slight extent"
+    },
+    {
+     "term": "neutralization reaction",
+     "definition": "reaction between an acid and a base to produce salt and water"
+    },
+    {
+     "term": "oxidation",
+     "definition": "process in which an element’s oxidation number is increased by loss of electrons"
+    },
+    {
+     "term": "oxidation-reduction reaction",
+     "definition": "(also, redox reaction) reaction involving a change in oxidation number for one or more reactant elements"
+    },
+    {
+     "term": "oxidation number",
+     "definition": "(also, oxidation state) the charge each atom of an element would have in a compound if the compound were ionic"
+    },
+    {
+     "term": "oxidizing agent",
+     "definition": "(also, oxidant) substance that brings about the oxidation of another substance, and in the process becomes reduced"
+    },
+    {
+     "term": "precipitate",
+     "definition": "insoluble product that forms from reaction of soluble reactants"
+    },
+    {
+     "term": "precipitation reaction",
+     "definition": "reaction that produces one or more insoluble products; when reactants are ionic compounds, sometimes called double-displacement or metathesis"
+    },
+    {
+     "term": "reduction",
+     "definition": "process in which an element’s oxidation number is decreased by gain of electrons"
+    },
+    {
+     "term": "reducing agent",
+     "definition": "(also, reductant) substance that brings about the reduction of another substance, and in the process becomes oxidized"
+    },
+    {
+     "term": "salt",
+     "definition": "ionic compound that can be formed by the reaction of an acid with a base that contains a cation and an anion other than hydroxide or oxide"
+    },
+    {
+     "term": "single-displacement reaction",
+     "definition": "(also, replacement) redox reaction involving the oxidation of an elemental substance by an ionic species"
+    },
+    {
+     "term": "soluble",
+     "definition": "of relatively high solubility; dissolving to a relatively large extent"
+    },
+    {
+     "term": "solubility",
+     "definition": "the extent to which a substance may be dissolved in water, or any solvent"
+    },
+    {
+     "term": "strong acid",
+     "definition": "acid that reacts completely when dissolved in water to yield hydronium ions"
+    },
+    {
+     "term": "strong base",
+     "definition": "base that reacts completely when dissolved in water to yield hydroxide ions"
+    },
+    {
+     "term": "weak acid",
+     "definition": "acid that reacts only to a slight extent when dissolved in water to yield hydronium ions"
+    },
+    {
+     "term": "weak base",
+     "definition": "base that reacts only to a slight extent when dissolved in water to yield hydroxide ions"
+    },
+    {
+     "term": "stoichiometric factor",
+     "definition": "ratio of coefficients in a balanced chemical equation, used in computations relating amounts of reactants and products"
+    },
+    {
+     "term": "stoichiometry",
+     "definition": "relationships between the amounts of reactants and products of a chemical reaction"
+    },
+    {
+     "term": "actual yield",
+     "definition": "amount of product formed in a reaction"
+    },
+    {
+     "term": "excess reactant",
+     "definition": "reactant present in an amount greater than required by the reaction stoichiometry"
+    },
+    {
+     "term": "limiting reactant",
+     "definition": "reactant present in an amount lower than required by the reaction stoichiometry, thus limiting the amount of product generated"
+    },
+    {
+     "term": "percent yield",
+     "definition": "measure of the efficiency of a reaction, expressed as a percentage of the theoretical yield"
+    },
+    {
+     "term": "theoretical yield",
+     "definition": "amount of product that may be produced from a given amount of reactant(s) according to the reaction stoichiometry"
+    },
+    {
+     "term": "analyte",
+     "definition": "chemical species of interest"
+    },
+    {
+     "term": "buret",
+     "definition": "device used for the precise delivery of variable liquid volumes, such as in a titration analysis"
+    },
+    {
+     "term": "combustion analysis",
+     "definition": "gravimetric technique used to determine the elemental composition of a compound via the collection and weighing of its gaseous combustion products"
+    },
+    {
+     "term": "end point",
+     "definition": "measured volume of titrant solution that yields the change in sample solution appearance or other property expected for stoichiometric equivalence (see equivalence point)"
+    },
+    {
+     "term": "equivalence point",
+     "definition": "volume of titrant solution required to react completely with the analyte in a titration analysis; provides a stoichiometric amount of titrant for the sample’s analyte according to the titration reaction"
+    },
+    {
+     "term": "gravimetric analysis",
+     "definition": "quantitative chemical analysis method involving the separation of an analyte from a sample by a physical or chemical process and subsequent mass measurements of the analyte, reaction product, and/or sample"
+    },
+    {
+     "term": "indicator",
+     "definition": "substance added to the sample in a titration analysis to permit visual detection of the end point"
+    },
+    {
+     "term": "quantitative analysis",
+     "definition": "the determination of the amount or concentration of a substance in a sample"
+    },
+    {
+     "term": "titrant",
+     "definition": "solution containing a known concentration of substance that will react with the analyte in a titration analysis"
+    },
+    {
+     "term": "titration analysis",
+     "definition": "quantitative chemical analysis method that involves measuring the volume of a reactant solution required to completely react with the analyte in a sample"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Gases",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atmosphere (atm)",
+     "definition": "unit of pressure; 1 atm = 101,325 Pa"
+    },
+    {
+     "term": "bar",
+     "definition": "(bar or b) unit of pressure; 1 bar = 100,000 Pa"
+    },
+    {
+     "term": "barometer",
+     "definition": "device used to measure atmospheric pressure"
+    },
+    {
+     "term": "hydrostatic pressure",
+     "definition": "pressure exerted by a fluid due to gravity"
+    },
+    {
+     "term": "manometer",
+     "definition": "device used to measure the pressure of a gas trapped in a container"
+    },
+    {
+     "term": "pascal (Pa)",
+     "definition": "SI unit of pressure; 1 Pa = 1 N/m²"
+    },
+    {
+     "term": "pounds per square inch (psi)",
+     "definition": "unit of pressure common in the US"
+    },
+    {
+     "term": "pressure",
+     "definition": "force exerted per unit area"
+    },
+    {
+     "term": "torr",
+     "definition": "unit of pressure; \\(\\text{1 torr}=\\;\\frac{1}{760}\\;\\text{atm}\\)"
+    },
+    {
+     "term": "absolute zero",
+     "definition": "temperature at which the volume of a gas would be zero according to Charles’s law."
+    },
+    {
+     "term": "Amontons’s law",
+     "definition": "(also, Gay-Lussac’s law) pressure of a given number of moles of gas is directly proportional to its kelvin temperature when the volume is held constant"
+    },
+    {
+     "term": "Avogadro’s law",
+     "definition": "volume of a gas at constant temperature and pressure is proportional to the number of gas molecules"
+    },
+    {
+     "term": "Boyle’s law",
+     "definition": "volume of a given number of moles of gas held at constant temperature is inversely proportional to the pressure under which it is measured"
+    },
+    {
+     "term": "Charles’s law",
+     "definition": "volume of a given number of moles of gas is directly proportional to its kelvin temperature when the pressure is held constant"
+    },
+    {
+     "term": "ideal gas",
+     "definition": "hypothetical gas whose physical properties are perfectly described by the gas laws"
+    },
+    {
+     "term": "ideal gas constant (R)",
+     "definition": "constant derived from the ideal gas equation R = 0.08206 L atm mol⁻¹ K⁻¹ or 8.314 L kPa mol⁻¹ K⁻¹"
+    },
+    {
+     "term": "ideal gas law",
+     "definition": "relation between the pressure, volume, amount, and temperature of a gas under conditions derived by combination of the simple gas laws"
+    },
+    {
+     "term": "standard conditions of temperature and pressure (STP)",
+     "definition": "273.15 K (0 °C) and 1 atm (101.325 kPa)"
+    },
+    {
+     "term": "standard molar volume",
+     "definition": "volume of 1 mole of gas at STP, approximately 22.4 L for gases behaving ideally"
+    },
+    {
+     "term": "Dalton’s law of partial pressures",
+     "definition": "total pressure of a mixture of ideal gases is equal to the sum of the partial pressures of the component gases."
+    },
+    {
+     "term": "mole fraction (X)",
+     "definition": "concentration unit defined as the ratio of the molar amount of a mixture component to the total number of moles of all mixture components"
+    },
+    {
+     "term": "partial pressure",
+     "definition": "pressure exerted by an individual gas in a mixture"
+    },
+    {
+     "term": "vapor pressure of water",
+     "definition": "pressure exerted by water vapor in equilibrium with liquid water in a closed container at a specific temperature"
+    },
+    {
+     "term": "diffusion",
+     "definition": "movement of an atom or molecule from a region of relatively high concentration to one of relatively low concentration (discussed in this chapter with regard to gaseous species, but applicable to species in any phase)"
+    },
+    {
+     "term": "effusion",
+     "definition": "transfer of gaseous atoms or molecules from a container to a vacuum through very small openings"
+    },
+    {
+     "term": "Graham’s law of effusion",
+     "definition": "rates of diffusion and effusion of gases are inversely proportional to the square roots of their molecular masses"
+    },
+    {
+     "term": "mean free path",
+     "definition": "average distance a molecule travels between collisions"
+    },
+    {
+     "term": "rate of diffusion",
+     "definition": "amount of gas diffusing through a given area over a given time"
+    },
+    {
+     "term": "kinetic molecular theory",
+     "definition": "theory based on simple principles and assumptions that effectively explains ideal gas behavior"
+    },
+    {
+     "term": "root mean square speed (uᵣₘₛ)",
+     "definition": "measure of average speed for a group of particles calculated as the square root of the average squared speed"
+    },
+    {
+     "term": "compressibility factor (Z)",
+     "definition": "ratio of the experimentally measured molar volume for a gas to its molar volume as computed from the ideal gas equation"
+    },
+    {
+     "term": "van der Waals equation",
+     "definition": "modified version of the ideal gas equation containing additional terms to account for non-ideal gas behavior"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Thermochemistry",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "calorie (cal)",
+     "definition": "unit of heat or other energy; the amount of energy required to raise 1 gram of water by 1 degree Celsius; 1 cal is defined as 4.184 J"
+    },
+    {
+     "term": "endothermic process",
+     "definition": "chemical reaction or physical change that absorbs heat"
+    },
+    {
+     "term": "energy",
+     "definition": "capacity to supply heat or do work"
+    },
+    {
+     "term": "exothermic process",
+     "definition": "chemical reaction or physical change that releases heat"
+    },
+    {
+     "term": "heat (q)",
+     "definition": "transfer of thermal energy between two bodies"
+    },
+    {
+     "term": "heat capacity (C)",
+     "definition": "extensive property of a body of matter that represents the quantity of heat required to increase its temperature by 1 degree Celsius (or 1 kelvin)"
+    },
+    {
+     "term": "joule (J)",
+     "definition": "SI unit of energy; amount of energy used when a force of 1 newton moves an object 1 meter, 1 J = 1 kg m²/s² and 4.184 J = 1 cal"
+    },
+    {
+     "term": "kinetic energy",
+     "definition": "energy associated with an object's motion, equal to one-half the product of the object's mass and the square of its velocity, \\(\\frac{1}{2}mv^{2}\\) (where m = mass and v = velocity)"
+    },
+    {
+     "term": "potential energy",
+     "definition": "energy of a particle or system of particles derived from relative position, composition, or condition"
+    },
+    {
+     "term": "specific heat capacity (c)",
+     "definition": "intensive property of a substance that represents the quantity of heat required to raise the temperature of 1 gram of the substance by 1 degree Celsius (or 1 kelvin)"
+    },
+    {
+     "term": "temperature",
+     "definition": "intensive property of matter that is a quantitative measure of “hotness” and “coldness”"
+    },
+    {
+     "term": "thermal energy",
+     "definition": "kinetic energy associated with the random motion of atoms and molecules"
+    },
+    {
+     "term": "thermochemistry",
+     "definition": "study of measuring the amount of heat absorbed or released during a chemical reaction or a physical change"
+    },
+    {
+     "term": "work (w)",
+     "definition": "energy transfer due to changes in external, macroscopic variables such as pressure and volume; or causing matter to move against an opposing force"
+    },
+    {
+     "term": "bomb calorimeter",
+     "definition": "device designed to measure the energy change for processes occurring under conditions of constant volume; commonly used for reactions involving solid and gaseous reactants or products"
+    },
+    {
+     "term": "calorimeter",
+     "definition": "device used to measure the amount of heat absorbed or released in a chemical or physical process"
+    },
+    {
+     "term": "calorimetry",
+     "definition": "process of measuring the amount of heat involved in a chemical or physical process"
+    },
+    {
+     "term": "nutritional calorie (Calorie)",
+     "definition": "unit used for quantifying energy provided by digestion of foods, defined as 1000 cal or 1 kcal"
+    },
+    {
+     "term": "surroundings",
+     "definition": "all matter other than the system being studied"
+    },
+    {
+     "term": "system",
+     "definition": "portion of matter undergoing a chemical or physical change being studied"
+    },
+    {
+     "term": "chemical thermodynamics",
+     "definition": "area of science that deals with the relationships between heat, work, and all forms of energy associated with chemical and physical processes"
+    },
+    {
+     "term": "enthalpy (H)",
+     "definition": "sum of a system’s internal energy and the mathematical product of its pressure and volume"
+    },
+    {
+     "term": "enthalpy change (ΔH)",
+     "definition": "heat released or absorbed by a system under constant pressure during a chemical or physical process"
+    },
+    {
+     "term": "expansion work (pressure-volume work)",
+     "definition": "work done as a system expands or contracts against external pressure"
+    },
+    {
+     "term": "first law of thermodynamics",
+     "definition": "internal energy of a system changes due to heat flow in or out of the system or work done on or by the system"
+    },
+    {
+     "term": "Hess’s law",
+     "definition": "if a process can be represented as the sum of several steps, the enthalpy change of the process equals the sum of the enthalpy changes of the steps"
+    },
+    {
+     "term": "hydrocarbon",
+     "definition": "compound composed only of hydrogen and carbon; the major component of fossil fuels"
+    },
+    {
+     "term": "internal energy (U)",
+     "definition": "total of all possible kinds of energy present in a substance or substances"
+    },
+    {
+     "term": "standard enthalpy of combustion \\(\\text{(}ΔH_{\\text{c}}^{°}\\text{)}\\)",
+     "definition": "heat released when one mole of a compound undergoes complete combustion under standard conditions"
+    },
+    {
+     "term": "standard enthalpy of formation \\(\\text{(}ΔH_{\\text{f}}^{°}\\text{)}\\)",
+     "definition": "enthalpy change of a chemical reaction in which 1 mole of a pure substance is formed from its elements in their most stable states under standard state conditions"
+    },
+    {
+     "term": "standard state",
+     "definition": "set of physical conditions as accepted as common reference conditions for reporting thermodynamic properties; 1 bar of pressure, and solutions at 1 molar concentrations, usually at a temperature of 298.15 K"
+    },
+    {
+     "term": "state function",
+     "definition": "property depending only on the state of a system, and not the path taken to reach that state"
+    },
+    {
+     "term": "bond energy",
+     "definition": "(also, bond dissociation energy) energy required to break a covalent bond in a gaseous substance"
+    },
+    {
+     "term": "Born-Haber cycle",
+     "definition": "thermochemical cycle relating the various energetic steps involved in the formation of an ionic solid from the relevant elements"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Liquids and Solids",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "dipole-dipole attraction",
+     "definition": "intermolecular attraction between two permanent dipoles"
+    },
+    {
+     "term": "dispersion force",
+     "definition": "(also, London dispersion force) attraction between two rapidly fluctuating, temporary dipoles; significant only when particles are very close together"
+    },
+    {
+     "term": "hydrogen bonding",
+     "definition": "occurs when exceptionally strong dipoles attract; bonding that exists when hydrogen is bonded to one of the three most electronegative elements: F, O, or N"
+    },
+    {
+     "term": "induced dipole",
+     "definition": "temporary dipole formed when the electrons of an atom or molecule are distorted by the instantaneous dipole of a neighboring atom or molecule"
+    },
+    {
+     "term": "instantaneous dipole",
+     "definition": "temporary dipole that occurs for a brief moment in time when the electrons of an atom or molecule are distributed asymmetrically"
+    },
+    {
+     "term": "intermolecular force",
+     "definition": "noncovalent attractive force between atoms, molecules, and/or ions"
+    },
+    {
+     "term": "polarizability",
+     "definition": "measure of the ability of a charge to distort a molecule’s charge distribution (electron cloud)"
+    },
+    {
+     "term": "van der Waals force",
+     "definition": "attractive or repulsive force between molecules, including dipole-dipole, dipole-induced dipole, and London dispersion forces; does not include forces due to covalent or ionic bonding, or the attraction between ions and molecules"
+    },
+    {
+     "term": "adhesive force",
+     "definition": "force of attraction between molecules of different chemical identities"
+    },
+    {
+     "term": "capillary action",
+     "definition": "flow of liquid within a porous material due to the attraction of the liquid molecules to the surface of the material and to other liquid molecules"
+    },
+    {
+     "term": "cohesive force",
+     "definition": "force of attraction between identical molecules"
+    },
+    {
+     "term": "surface tension",
+     "definition": "energy required to increase the area, or length, of a liquid surface by a given amount"
+    },
+    {
+     "term": "viscosity",
+     "definition": "measure of a liquid’s resistance to flow"
+    },
+    {
+     "term": "boiling point",
+     "definition": "temperature at which the vapor pressure of a liquid equals the pressure of the gas above it"
+    },
+    {
+     "term": "Clausius-Clapeyron equation",
+     "definition": "mathematical relationship between the temperature, vapor pressure, and enthalpy of vaporization for a substance"
+    },
+    {
+     "term": "condensation",
+     "definition": "change from a gaseous to a liquid state"
+    },
+    {
+     "term": "deposition",
+     "definition": "change from a gaseous state directly to a solid state"
+    },
+    {
+     "term": "dynamic equilibrium",
+     "definition": "state of a system in which reciprocal processes are occurring at equal rates"
+    },
+    {
+     "term": "freezing",
+     "definition": "change from a liquid state to a solid state"
+    },
+    {
+     "term": "freezing point",
+     "definition": "temperature at which the solid and liquid phases of a substance are in equilibrium; see also melting point"
+    },
+    {
+     "term": "melting",
+     "definition": "change from a solid state to a liquid state"
+    },
+    {
+     "term": "melting point",
+     "definition": "temperature at which the solid and liquid phases of a substance are in equilibrium; see also freezing point"
+    },
+    {
+     "term": "normal boiling point",
+     "definition": "temperature at which a liquid’s vapor pressure equals 1 atm (760 torr)"
+    },
+    {
+     "term": "sublimation",
+     "definition": "change from solid state directly to gaseous state"
+    },
+    {
+     "term": "vapor pressure",
+     "definition": "(also, equilibrium vapor pressure) pressure exerted by a vapor in equilibrium with a solid or a liquid at a given temperature"
+    },
+    {
+     "term": "vaporization",
+     "definition": "change from liquid state to gaseous state"
+    },
+    {
+     "term": "critical point",
+     "definition": "temperature and pressure above which a gas cannot be condensed into a liquid"
+    },
+    {
+     "term": "phase diagram",
+     "definition": "pressure-temperature graph summarizing conditions under which the phases of a substance can exist"
+    },
+    {
+     "term": "supercritical fluid",
+     "definition": "substance at a temperature and pressure higher than its critical point; exhibits properties intermediate between those of gaseous and liquid states"
+    },
+    {
+     "term": "triple point",
+     "definition": "temperature and pressure at which three phases of a substance are in equilibrium"
+    },
+    {
+     "term": "amorphous solid",
+     "definition": "(also, noncrystalline solid) solid in which the particles lack an ordered internal structure"
+    },
+    {
+     "term": "covalent network solid",
+     "definition": "solid whose particles are held together by covalent bonds"
+    },
+    {
+     "term": "crystalline solid",
+     "definition": "solid in which the particles are arranged in a definite repeating pattern"
+    },
+    {
+     "term": "interstitial sites",
+     "definition": "spaces between the regular particle positions in any array of atoms or ions"
+    },
+    {
+     "term": "ionic solid",
+     "definition": "solid composed of positive and negative ions held together by strong electrostatic attractions"
+    },
+    {
+     "term": "metallic solid",
+     "definition": "solid composed of metal atoms"
+    },
+    {
+     "term": "molecular solid",
+     "definition": "solid composed of neutral molecules held together by intermolecular forces of attraction"
+    },
+    {
+     "term": "vacancy",
+     "definition": "defect that occurs when a position that should contain an atom or ion is vacant"
+    },
+    {
+     "term": "body-centered cubic (BCC) solid",
+     "definition": "crystalline structure that has a cubic unit cell with lattice points at the corners and in the center of the cell"
+    },
+    {
+     "term": "body-centered cubic unit cell",
+     "definition": "simplest repeating unit of a body-centered cubic crystal; it is a cube containing lattice points at each corner and in the center of the cube"
+    },
+    {
+     "term": "Bragg equation",
+     "definition": "equation that relates the angles at which X-rays are diffracted by the atoms within a crystal"
+    },
+    {
+     "term": "coordination number",
+     "definition": "number of atoms closest to any given atom in a crystal or to the central metal atom in a complex"
+    },
+    {
+     "term": "cubic closest packing (CCP)",
+     "definition": "crystalline structure in which planes of closely packed atoms or ions are stacked as a series of three alternating layers of different relative orientations (ABC)"
+    },
+    {
+     "term": "diffraction",
+     "definition": "redirection of electromagnetic radiation that occurs when it encounters a physical barrier of appropriate dimensions"
+    },
+    {
+     "term": "face-centered cubic (FCC) solid",
+     "definition": "crystalline structure consisting of a cubic unit cell with lattice points on the corners and in the center of each face"
+    },
+    {
+     "term": "face-centered cubic unit cell",
+     "definition": "simplest repeating unit of a face-centered cubic crystal; it is a cube containing lattice points at each corner and in the center of each face"
+    },
+    {
+     "term": "hexagonal closest packing (HCP)",
+     "definition": "crystalline structure in which close packed layers of atoms or ions are stacked as a series of two alternating layers of different relative orientations (AB)"
+    },
+    {
+     "term": "hole",
+     "definition": "(also, interstice) space between atoms within a crystal"
+    },
+    {
+     "term": "isomorphous",
+     "definition": "possessing the same crystalline structure"
+    },
+    {
+     "term": "octahedral hole",
+     "definition": "open space in a crystal at the center of six particles located at the corners of an octahedron"
+    },
+    {
+     "term": "simple cubic unit cell",
+     "definition": "(also, primitive cubic unit cell) unit cell in the simple cubic structure"
+    },
+    {
+     "term": "simple cubic structure",
+     "definition": "crystalline structure with a cubic unit cell with lattice points only at the corners"
+    },
+    {
+     "term": "space lattice",
+     "definition": "all points within a crystal that have identical environments"
+    },
+    {
+     "term": "tetrahedral hole",
+     "definition": "tetrahedral space formed by four atoms or ions in a crystal"
+    },
+    {
+     "term": "unit cell",
+     "definition": "smallest portion of a space lattice that is repeated in three dimensions to form the entire lattice"
+    },
+    {
+     "term": "X-ray crystallography",
+     "definition": "experimental technique for determining distances between atoms in a crystal by measuring the angles at which X-rays are diffracted when passing through the crystal"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Solutions and Colloids",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alloy",
+     "definition": "solid mixture of a metallic element and one or more additional elements"
+    },
+    {
+     "term": "ideal solution",
+     "definition": "solution that forms with no accompanying energy change"
+    },
+    {
+     "term": "solvation",
+     "definition": "exothermic process in which intermolecular attractive forces between the solute and solvent in a solution are established"
+    },
+    {
+     "term": "spontaneous process",
+     "definition": "physical or chemical change that occurs without the addition of energy from an external source"
+    },
+    {
+     "term": "dissociation",
+     "definition": "physical process accompanying the dissolution of an ionic compound in which the compound’s constituent ions are solvated and dispersed throughout the solution"
+    },
+    {
+     "term": "electrolyte",
+     "definition": "substance that produces ions when dissolved in water"
+    },
+    {
+     "term": "ion-dipole attraction",
+     "definition": "electrostatic attraction between an ion and a polar molecule"
+    },
+    {
+     "term": "nonelectrolyte",
+     "definition": "substance that does not produce ions when dissolved in water"
+    },
+    {
+     "term": "strong electrolyte",
+     "definition": "substance that dissociates or ionizes completely when dissolved in water"
+    },
+    {
+     "term": "weak electrolyte",
+     "definition": "substance that ionizes only partially when dissolved in water"
+    },
+    {
+     "term": "Henry’s law",
+     "definition": "the proportional relationship between the concentration of dissolved gas in a solution and the partial pressure of the gas in contact with the solution"
+    },
+    {
+     "term": "immiscible",
+     "definition": "of negligible mutual solubility; typically refers to liquid substances"
+    },
+    {
+     "term": "miscible",
+     "definition": "mutually soluble in all proportions; typically refers to liquid substances"
+    },
+    {
+     "term": "partially miscible",
+     "definition": "of moderate mutual solubility; typically refers to liquid substances"
+    },
+    {
+     "term": "saturated",
+     "definition": "of concentration equal to solubility; containing the maximum concentration of solute possible for a given temperature and pressure"
+    },
+    {
+     "term": "solubility",
+     "definition": "extent to which a solute may be dissolved in water, or any solvent"
+    },
+    {
+     "term": "supersaturated",
+     "definition": "of concentration that exceeds solubility; a nonequilibrium state"
+    },
+    {
+     "term": "unsaturated",
+     "definition": "of concentration less than solubility"
+    },
+    {
+     "term": "boiling point elevation",
+     "definition": "elevation of the boiling point of a liquid by addition of a solute"
+    },
+    {
+     "term": "boiling point elevation constant",
+     "definition": "the proportionality constant in the equation relating boiling point elevation to solute molality; also known as the ebullioscopic constant"
+    },
+    {
+     "term": "colligative property",
+     "definition": "property of a solution that depends only on the concentration of a solute species"
+    },
+    {
+     "term": "crenation",
+     "definition": "process whereby biological cells become shriveled due to loss of water by osmosis"
+    },
+    {
+     "term": "freezing point depression",
+     "definition": "lowering of the freezing point of a liquid by addition of a solute"
+    },
+    {
+     "term": "freezing point depression constant",
+     "definition": "(also, cryoscopic constant) proportionality constant in the equation relating freezing point depression to solute molality"
+    },
+    {
+     "term": "hemolysis",
+     "definition": "rupture of red blood cells due to the accumulation of excess water by osmosis"
+    },
+    {
+     "term": "hypertonic",
+     "definition": "of greater osmotic pressure"
+    },
+    {
+     "term": "hypotonic",
+     "definition": "of less osmotic pressure"
+    },
+    {
+     "term": "ion pair",
+     "definition": "solvated anion/cation pair held together by moderate electrostatic attraction"
+    },
+    {
+     "term": "isotonic",
+     "definition": "of equal osmotic pressure"
+    },
+    {
+     "term": "molality (m)",
+     "definition": "a concentration unit defined as the ratio of the numbers of moles of solute to the mass of the solvent in kilograms"
+    },
+    {
+     "term": "osmosis",
+     "definition": "diffusion of solvent molecules through a semipermeable membrane"
+    },
+    {
+     "term": "osmotic pressure (Π)",
+     "definition": "opposing pressure required to prevent bulk transfer of solvent molecules through a semipermeable membrane"
+    },
+    {
+     "term": "Raoult’s law",
+     "definition": "the relationship between a solution’s vapor pressure and the vapor pressures and concentrations of its components"
+    },
+    {
+     "term": "semipermeable membrane",
+     "definition": "a membrane that selectively permits passage of certain ions or molecules"
+    },
+    {
+     "term": "van’t Hoff factor (i)",
+     "definition": "the ratio of the number of moles of particles in a solution to the number of moles of formula units dissolved in the solution"
+    },
+    {
+     "term": "amphiphilic",
+     "definition": "molecules possessing both hydrophobic (nonpolar) and a hydrophilic (polar) parts"
+    },
+    {
+     "term": "colloid",
+     "definition": "(also, colloidal dispersion) mixture in which relatively large solid or liquid particles are dispersed uniformly throughout a gas, liquid, or solid"
+    },
+    {
+     "term": "dispersion medium",
+     "definition": "solid, liquid, or gas in which colloidal particles are dispersed"
+    },
+    {
+     "term": "dispersed phase",
+     "definition": "substance present as relatively large solid or liquid particles in a colloid"
+    },
+    {
+     "term": "emulsifying agent",
+     "definition": "amphiphilic substance used to stabilize the particles of some emulsions"
+    },
+    {
+     "term": "emulsion",
+     "definition": "colloid formed from immiscible liquids"
+    },
+    {
+     "term": "gel",
+     "definition": "colloidal dispersion of a liquid in a solid"
+    },
+    {
+     "term": "suspension",
+     "definition": "heterogeneous mixture in which relatively large component particles are temporarily dispersed but settle out over time"
+    },
+    {
+     "term": "Tyndall effect",
+     "definition": "scattering of visible light by a colloidal dispersion"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Thermodynamics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "nonspontaneous process",
+     "definition": "process that requires continual input of energy from an external source"
+    },
+    {
+     "term": "spontaneous change",
+     "definition": "process that takes place without a continuous input of energy from an external source"
+    },
+    {
+     "term": "entropy (S)",
+     "definition": "state function that is a measure of the matter and/or energy dispersal within a system, determined by the number of system microstates; often described as a measure of the disorder of the system"
+    },
+    {
+     "term": "microstate",
+     "definition": "possible configuration or arrangement of matter and energy within a system"
+    },
+    {
+     "term": "reversible process",
+     "definition": "process that takes place so slowly as to be capable of reversing direction in response to an infinitesimally small change in conditions; hypothetical construct that can only be approximated by real processes"
+    },
+    {
+     "term": "second law of thermodynamics",
+     "definition": "all spontaneous processes involve an increase in the entropy of the universe"
+    },
+    {
+     "term": "standard entropy (S°)",
+     "definition": "entropy for one mole of a substance at 1 bar pressure; tabulated values are usually determined at 298.15 K"
+    },
+    {
+     "term": "standard entropy change (ΔS°)",
+     "definition": "change in entropy for a reaction calculated using the standard entropies"
+    },
+    {
+     "term": "third law of thermodynamics",
+     "definition": "entropy of a perfect crystal at absolute zero (0 K) is zero"
+    },
+    {
+     "term": "Gibbs free energy change (G)",
+     "definition": "thermodynamic property defined in terms of system enthalpy and entropy; all spontaneous processes involve a decrease in G"
+    },
+    {
+     "term": "standard free energy change (ΔG°)",
+     "definition": "change in free energy for a process occurring under standard conditions (1 bar pressure for gases, 1 M concentration for solutions)"
+    },
+    {
+     "term": "standard free energy of formation \\((ΔG_{\\text{f}}^{°})\\)",
+     "definition": "change in free energy accompanying the formation of one mole of substance from its elements in their standard states"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Fundamental Equilibrium Concepts",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "equilibrium",
+     "definition": "state of a reversible reaction in which the forward and reverse processes occur at equal rates"
+    },
+    {
+     "term": "reversible reaction",
+     "definition": "chemical reaction that can proceed in both the forward and reverse directions under given conditions"
+    },
+    {
+     "term": "heterogeneous equilibria",
+     "definition": "equilibria in which reactants and products occupy two or more different phases"
+    },
+    {
+     "term": "homogeneous equilibria",
+     "definition": "equilibria in which all reactants and products occupy the same phase"
+    },
+    {
+     "term": "law of mass action",
+     "definition": "when a reversible reaction has attained equilibrium at a given temperature, the reaction quotient remains constant"
+    },
+    {
+     "term": "Le Châtelier’s principle",
+     "definition": "an equilibrium subjected to stress will shift in a way to counter the stress and re-establish equilibrium"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Acid-Base Equilibria",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "acid ionization",
+     "definition": "reaction involving the transfer of a proton from an acid to water, yielding hydronium ions and the conjugate base of the acid"
+    },
+    {
+     "term": "amphiprotic",
+     "definition": "species that may either donate or accept a proton in a Brønsted-Lowry acid-base reaction"
+    },
+    {
+     "term": "amphoteric",
+     "definition": "species that can act as either an acid or a base"
+    },
+    {
+     "term": "autoionization",
+     "definition": "reaction between identical species yielding ionic products; for water, this reaction involves transfer of protons to yield hydronium and hydroxide ions"
+    },
+    {
+     "term": "base ionization",
+     "definition": "reaction involving the transfer of a proton from water to a base, yielding hydroxide ions and the conjugate acid of the base"
+    },
+    {
+     "term": "Brønsted-Lowry acid",
+     "definition": "proton donor"
+    },
+    {
+     "term": "Brønsted-Lowry base",
+     "definition": "proton acceptor"
+    },
+    {
+     "term": "conjugate acid",
+     "definition": "substance formed when a base gains a proton"
+    },
+    {
+     "term": "conjugate base",
+     "definition": "substance formed when an acid loses a proton"
+    },
+    {
+     "term": "acidic",
+     "definition": "a solution in which [H₃O⁺] > [OH⁻]"
+    },
+    {
+     "term": "basic",
+     "definition": "a solution in which [H₃O⁺] < [OH⁻]"
+    },
+    {
+     "term": "neutral",
+     "definition": "describes a solution in which [H₃O⁺] = [OH⁻]"
+    },
+    {
+     "term": "pH",
+     "definition": "logarithmic measure of the concentration of hydronium ions in a solution"
+    },
+    {
+     "term": "pOH",
+     "definition": "logarithmic measure of the concentration of hydroxide ions in a solution"
+    },
+    {
+     "term": "acid ionization constant (Kₐ)",
+     "definition": "equilibrium constant for an acid ionization reaction"
+    },
+    {
+     "term": "leveling effect",
+     "definition": "observation that acid-base strength of solutes in a given solvent is limited to that of the solvent’s characteristic acid and base species (in water, hydronium and hydroxide ions, respectively)"
+    },
+    {
+     "term": "oxyacid",
+     "definition": "ternary compound with acidic properties, molecules of which contain a central nonmetallic atom bonded to one or more O atoms, at least one of which is bonded to an ionizable H atom"
+    },
+    {
+     "term": "percent ionization",
+     "definition": "ratio of the concentration of ionized acid to initial acid concentration expressed as a percentage"
+    },
+    {
+     "term": "diprotic acid",
+     "definition": "acid containing two ionizable hydrogen atoms per molecule"
+    },
+    {
+     "term": "diprotic base",
+     "definition": "base capable of accepting two protons"
+    },
+    {
+     "term": "monoprotic acid",
+     "definition": "acid containing one ionizable hydrogen atom per molecule"
+    },
+    {
+     "term": "stepwise ionization",
+     "definition": "process in which a polyprotic acid is ionized by losing protons sequentially"
+    },
+    {
+     "term": "triprotic acid",
+     "definition": "acid that contains three ionizable hydrogen atoms per molecule"
+    },
+    {
+     "term": "buffer capacity",
+     "definition": "amount of an acid or base that can be added to a volume of a buffer solution before its pH changes significantly (usually by one pH unit)"
+    },
+    {
+     "term": "buffer",
+     "definition": "mixture of appreciable amounts of a weak acid-base pair. The pH of a buffer resists change when small amounts of acid or base are added"
+    },
+    {
+     "term": "Henderson-Hasselbalch equation",
+     "definition": "logarithmic version of the acid ionization constant expression, conveniently formatted for calculating the pH of buffer solutions"
+    },
+    {
+     "term": "acid-base indicator",
+     "definition": "weak acid or base whose conjugate partner imparts a different solution color; used in visual assessments of solution pH"
+    },
+    {
+     "term": "color-change interval",
+     "definition": "range in pH over which the color change of an indicator is observed"
+    },
+    {
+     "term": "titration curve",
+     "definition": "plot of some sample property (such as pH) versus volume of added titrant"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Equilibria of Other Reaction Classes",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "common ion effect",
+     "definition": "effect on equilibrium when a substance with an ion in common with the dissolved species is added to the solution; causes a decrease in the solubility of an ionic species, or a decrease in the ionization of a weak acid or base"
+    },
+    {
+     "term": "molar solubility",
+     "definition": "solubility of a compound expressed in units of moles per liter (mol/L)"
+    },
+    {
+     "term": "selective precipitation",
+     "definition": "process in which ions are separated using differences in their solubility with a given precipitating reagent"
+    },
+    {
+     "term": "solubility product constant (Kₛₚ)",
+     "definition": "equilibrium constant for the dissolution of an ionic compound"
+    },
+    {
+     "term": "complex ion",
+     "definition": "ion consisting of a central atom surrounding molecules or ions called ligands via coordinate covalent bonds"
+    },
+    {
+     "term": "coordinate covalent bond",
+     "definition": "(also, dative bond) covalent bond in which both electrons originated from the same atom"
+    },
+    {
+     "term": "Lewis acid",
+     "definition": "any species that can accept a pair of electrons and form a coordinate covalent bond"
+    },
+    {
+     "term": "Lewis acid-base adduct",
+     "definition": "compound or ion that contains a coordinate covalent bond between a Lewis acid and a Lewis base"
+    },
+    {
+     "term": "Lewis acid-base chemistry",
+     "definition": "reactions involving the formation of coordinate covalent bonds"
+    },
+    {
+     "term": "Lewis base",
+     "definition": "any species that can donate a pair of electrons and form a coordinate covalent bond"
+    },
+    {
+     "term": "ligand",
+     "definition": "molecule or ion acting as a Lewis base in complex ion formation; bonds to the central atom of the complex"
+    },
+    {
+     "term": "coupled equilibria",
+     "definition": "system characterized the simultaneous establishment of two or more equilibrium reactions sharing one or more reactant or product"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Electrochemistry",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "half cell",
+     "definition": "component of a cell that contains the redox conjugate pair (“couple”) of a single reactant"
+    },
+    {
+     "term": "active electrode",
+     "definition": "electrode that participates as a reactant or product in the oxidation-reduction reaction of an electrochemical cell; the mass of an active electrode changes during the oxidation-reduction reaction"
+    },
+    {
+     "term": "anode",
+     "definition": "electrode in an electrochemical cell at which oxidation occurs"
+    },
+    {
+     "term": "cathode",
+     "definition": "electrode in an electrochemical cell at which reduction occurs"
+    },
+    {
+     "term": "cell notation (schematic)",
+     "definition": "symbolic representation of the components and reactions in an electrochemical cell"
+    },
+    {
+     "term": "galvanic (voltaic) cell",
+     "definition": "electrochemical cell in which a spontaneous redox reaction takes place; also called a voltaic cell"
+    },
+    {
+     "term": "inert electrode",
+     "definition": "electrode that conducts electrons to and from the reactants in a half-cell but that is not itself oxidized or reduced"
+    },
+    {
+     "term": "standard cell potential \\((E_{\\text{cell}}^{°})\\)",
+     "definition": "the cell potential when all reactants and products are in their standard states (1 bar or 1 atm or gases; 1 M for solutes), usually at 298.15 K"
+    },
+    {
+     "term": "standard hydrogen electrode (SHE)",
+     "definition": "half-cell based on hydrogen ion production, assigned a potential of exactly 0 V under standard state conditions, used as the universal reference for measuring electrode potential"
+    },
+    {
+     "term": "standard electrode potential (\\((E_X^{°})\\))",
+     "definition": "electrode potential measured under standard conditions (1 bar or 1 atm for gases; 1 M for solutes) usually at 298.15 K"
+    },
+    {
+     "term": "concentration cell",
+     "definition": "galvanic cell comprising half-cells of identical composition but for the concentration of one redox reactant or product"
+    },
+    {
+     "term": "Faraday’s constant (F)",
+     "definition": "charge on 1 mol of electrons; F = 96,485 C/mol e⁻"
+    },
+    {
+     "term": "Nernst equation",
+     "definition": "relating the potential of a redox system to its composition"
+    },
+    {
+     "term": "alkaline battery",
+     "definition": "primary battery similar to a dry cell that uses an alkaline (often potassium hydroxide) electrolyte; designed to be an improved replacement for the dry cell, but with more energy storage and less electrolyte leakage than typical dry cell"
+    },
+    {
+     "term": "battery",
+     "definition": "single or series of galvanic cells designed for use as a source of electrical power"
+    },
+    {
+     "term": "dry cell",
+     "definition": "primary battery, also called a zinc-carbon battery, based on the spontaneous oxidation of zinc by manganese(IV)"
+    },
+    {
+     "term": "fuel cell",
+     "definition": "devices similar to galvanic cells that require a continuous feed of redox reactants; also called a flow battery"
+    },
+    {
+     "term": "lead acid battery",
+     "definition": "rechargeable battery commonly used in automobiles; it typically comprises six galvanic cells based on Pb half-reactions in acidic solution"
+    },
+    {
+     "term": "lithium ion battery",
+     "definition": "widely used rechargeable battery commonly used in portable electronic devices, based on lithium ion transfer between the anode and cathode"
+    },
+    {
+     "term": "nickel-cadmium battery",
+     "definition": "rechargeable battery based on Ni/Cd half-cells with applications similar to those of lithium ion batteries"
+    },
+    {
+     "term": "primary cell",
+     "definition": "nonrechargeable battery, suitable for single use only"
+    },
+    {
+     "term": "secondary cell",
+     "definition": "battery designed to allow recharging"
+    },
+    {
+     "term": "cathodic protection",
+     "definition": "approach to preventing corrosion of a metal object by connecting it to a sacrificial anode composed of a more readily oxidized metal"
+    },
+    {
+     "term": "corrosion",
+     "definition": "degradation of metal via a natural electrochemical process"
+    },
+    {
+     "term": "galvanization",
+     "definition": "method of protecting iron or similar metals from corrosion by coating with a thin layer of more easily oxidized zinc."
+    },
+    {
+     "term": "sacrificial anode",
+     "definition": "electrode constructed from an easily oxidized metal, often magnesium or zinc, used to prevent corrosion of metal objects via cathodic protection"
+    },
+    {
+     "term": "salt bridge",
+     "definition": "tube filled with inert electrolyte solution"
+    },
+    {
+     "term": "electrolysis",
+     "definition": "process using electrical energy to cause a nonspontaneous process to occur"
+    },
+    {
+     "term": "electrolytic cell",
+     "definition": "electrochemical cell in which an external source of electrical power is used to drive an otherwise nonspontaneous process"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Kinetics",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "average rate",
+     "definition": "rate of a chemical reaction computed as the ratio of a measured change in amount or concentration of substance to the time interval over which the change occurred"
+    },
+    {
+     "term": "initial rate",
+     "definition": "instantaneous rate of a chemical reaction at t = 0 s (immediately after the reaction has begun)"
+    },
+    {
+     "term": "instantaneous rate",
+     "definition": "rate of a chemical reaction at any instant in time, determined by the slope of the line tangential to a graph of concentration as a function of time"
+    },
+    {
+     "term": "rate of reaction",
+     "definition": "measure of the speed at which a chemical reaction takes place"
+    },
+    {
+     "term": "rate expression",
+     "definition": "mathematical representation defining reaction rate as change in amount, concentration, or pressure of reactant or product species per unit time"
+    },
+    {
+     "term": "catalyst",
+     "definition": "substance that increases the rate of a reaction without itself being consumed by the reaction"
+    },
+    {
+     "term": "method of initial rates",
+     "definition": "common experimental approach to determining rate laws that involves measuring reaction rates at varying initial reactant concentrations"
+    },
+    {
+     "term": "overall reaction order",
+     "definition": "sum of the reaction orders for each substance represented in the rate law"
+    },
+    {
+     "term": "rate constant (k)",
+     "definition": "proportionality constant in a rate law"
+    },
+    {
+     "term": "rate law",
+     "definition": "(also, rate equation) (also, differential rate laws) mathematical equation showing the dependence of reaction rate on the rate constant and the concentration of one or more reactants"
+    },
+    {
+     "term": "reaction order",
+     "definition": "value of an exponent in a rate law (for example, zero order for 0, first order for 1, second order for 2, and so on)"
+    },
+    {
+     "term": "integrated rate law",
+     "definition": "equation that relates the concentration of a reactant to elapsed time of reaction"
+    },
+    {
+     "term": "activated complex",
+     "definition": "(also, transition state) unstable combination of reactant species formed during a chemical reaction"
+    },
+    {
+     "term": "activation energy (Eₐ)",
+     "definition": "minimum energy necessary in order for a reaction to take place"
+    },
+    {
+     "term": "Arrhenius equation",
+     "definition": "mathematical relationship between a reaction’s rate constant, activation energy, and temperature"
+    },
+    {
+     "term": "collision theory",
+     "definition": "model that emphasizes the energy and orientation of molecular collisions to explain and predict reaction kinetics"
+    },
+    {
+     "term": "frequency factor (A)",
+     "definition": "proportionality constant in the Arrhenius equation, related to the relative number of collisions having an orientation capable of leading to product formation"
+    },
+    {
+     "term": "reaction diagram",
+     "definition": "used in chemical kinetics to illustrate various properties of a reaction"
+    },
+    {
+     "term": "bimolecular reaction",
+     "definition": "elementary reaction involving two reactant entities"
+    },
+    {
+     "term": "elementary reaction",
+     "definition": "reaction that takes place in a single step, precisely as depicted in its chemical equation"
+    },
+    {
+     "term": "intermediate",
+     "definition": "entities produced in one step of a reaction mechanism and consumed in a subsequent step"
+    },
+    {
+     "term": "molecularity",
+     "definition": "number of reactant entities involved in an elementary reaction"
+    },
+    {
+     "term": "rate-determining step",
+     "definition": "(also, rate-limiting step) slowest elementary reaction in a reaction mechanism; determines the rate of the overall reaction"
+    },
+    {
+     "term": "reaction mechanism",
+     "definition": "stepwise sequence of elementary reactions by which a chemical change takes place"
+    },
+    {
+     "term": "termolecular reaction",
+     "definition": "elementary reaction involving three reactant entities"
+    },
+    {
+     "term": "unimolecular reaction",
+     "definition": "elementary reaction involving a single reactant entity"
+    },
+    {
+     "term": "heterogeneous catalyst",
+     "definition": "catalyst present in a different phase from the reactants, furnishing a surface at which a reaction can occur"
+    },
+    {
+     "term": "homogeneous catalyst",
+     "definition": "catalyst present in the same phase as the reactants"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Representative Metals, Metalloids, and Nonmetals",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alkaline earth metal",
+     "definition": "any of the metals (beryllium, magnesium, calcium, strontium, barium, and radium) occupying group 2 of the periodic table; they are reactive, divalent metals that form basic oxides"
+    },
+    {
+     "term": "allotropes",
+     "definition": "two or more forms of the same element, in the same physical state, with different chemical structures"
+    },
+    {
+     "term": "bismuth",
+     "definition": "heaviest member of group 15; a less reactive metal than other representative metals"
+    },
+    {
+     "term": "metal (representative)",
+     "definition": "atoms of the metallic elements of groups 1, 2, 12, 13, 14, 15, and 16, which form ionic compounds by losing electrons from their outer s or p orbitals"
+    },
+    {
+     "term": "metalloid",
+     "definition": "element that has properties that are between those of metals and nonmetals; these elements are typically semiconductors"
+    },
+    {
+     "term": "passivation",
+     "definition": "metals with a protective nonreactive film of oxide or other compound that creates a barrier for chemical reactions; physical or chemical removal of the passivating film allows the metals to demonstrate their expected chemical reactivity"
+    },
+    {
+     "term": "representative element",
+     "definition": "element where the s and p orbitals are filling"
+    },
+    {
+     "term": "representative metal",
+     "definition": "metal among the representative elements"
+    },
+    {
+     "term": "chemical reduction",
+     "definition": "method of preparing a representative metal using a reducing agent"
+    },
+    {
+     "term": "Downs cell",
+     "definition": "electrochemical cell used for the commercial preparation of metallic sodium (and chlorine) from molten sodium chloride"
+    },
+    {
+     "term": "Hall–Héroult cell",
+     "definition": "electrolysis apparatus used to isolate pure aluminum metal from a solution of alumina in molten cryolite"
+    },
+    {
+     "term": "Pidgeon process",
+     "definition": "chemical reduction process used to produce magnesium through the thermal reaction of magnesium oxide with silicon"
+    },
+    {
+     "term": "amorphous",
+     "definition": "solid material such as a glass that does not have a regular repeating component to its three-dimensional structure; a solid but not a crystal"
+    },
+    {
+     "term": "borate",
+     "definition": "compound containing boron-oxygen bonds, typically with clusters or chains as a part of the chemical structure"
+    },
+    {
+     "term": "polymorph",
+     "definition": "variation in crystalline structure that results in different physical properties for the resulting compound"
+    },
+    {
+     "term": "silicate",
+     "definition": "compound containing silicon-oxygen bonds, with silicate tetrahedra connected in rings, sheets, or three-dimensional networks, depending on the other elements involved in the formation of the compounds"
+    },
+    {
+     "term": "acid anhydride",
+     "definition": "compound that reacts with water to form an acid or acidic solution"
+    },
+    {
+     "term": "disproportionation reaction",
+     "definition": "chemical reaction where a single reactant is simultaneously reduced and oxidized; it is both the reducing agent and the oxidizing agent"
+    },
+    {
+     "term": "Haber process",
+     "definition": "main industrial process used to produce ammonia from nitrogen and hydrogen; involves the use of an iron catalyst and elevated temperatures and pressures"
+    },
+    {
+     "term": "hydrogen halide",
+     "definition": "binary compound formed between hydrogen and the halogens: HF, HCl, HBr, and HI"
+    },
+    {
+     "term": "hydrogenation",
+     "definition": "addition of hydrogen (H₂) to reduce a compound"
+    },
+    {
+     "term": "bicarbonate anion",
+     "definition": "salt of the hydrogen carbonate ion, \\({\\text{HCO}}_{3}{}^{-}\\)"
+    },
+    {
+     "term": "carbonate",
+     "definition": "salt of the anion \\({\\text{CO}}_{3}{}^{2-};\\) often formed by the reaction of carbon dioxide with bases"
+    },
+    {
+     "term": "hydrogen carbonate",
+     "definition": "salt of carbonic acid, H₂CO₃ (containing the anion \\({\\text{HCO}}_{3}{}^{-})\\) in which one hydrogen atom has been replaced; an acid carbonate; also known as bicarbonate ion"
+    },
+    {
+     "term": "nitrogen fixation",
+     "definition": "formation of nitrogen compounds from molecular nitrogen"
+    },
+    {
+     "term": "base anhydride",
+     "definition": "metal oxide that behaves as a base towards acids"
+    },
+    {
+     "term": "chlor-alkali process",
+     "definition": "electrolysis process for the synthesis of chlorine and sodium hydroxide"
+    },
+    {
+     "term": "hydrogen sulfate",
+     "definition": "\\({\\text{HSO}}_{4}{}^{-}\\) ion"
+    },
+    {
+     "term": "hydrogen sulfite",
+     "definition": "\\({\\text{HSO}}_{3}{}^{-}\\) ion"
+    },
+    {
+     "term": "hydroxide",
+     "definition": "compound of a metal with the hydroxide ion OH⁻ or the group −OH"
+    },
+    {
+     "term": "nitrate",
+     "definition": "\\({\\text{NO}}_{3}{}^{-}\\) ion; salt of nitric acid"
+    },
+    {
+     "term": "Ostwald process",
+     "definition": "industrial process used to convert ammonia into nitric acid"
+    },
+    {
+     "term": "oxide",
+     "definition": "binary compound of oxygen with another element or group, typically containing O²⁻ ions or the group –O– or =O"
+    },
+    {
+     "term": "ozone",
+     "definition": "allotrope of oxygen; O₃"
+    },
+    {
+     "term": "peroxide",
+     "definition": "molecule containing two oxygen atoms bonded together or as the anion, \\({\\text{O}}_{2}{}^{2-}\\)"
+    },
+    {
+     "term": "photosynthesis",
+     "definition": "process whereby light energy promotes the reaction of water and carbon dioxide to form carbohydrates and oxygen; this allows photosynthetic organisms to store energy"
+    },
+    {
+     "term": "sulfate",
+     "definition": "\\({\\text{SO}}_{4}{}^{2-}\\) ion"
+    },
+    {
+     "term": "sulfite",
+     "definition": "\\({\\text{SO}}_{3}{}^{2-}\\) ion"
+    },
+    {
+     "term": "superoxide",
+     "definition": "oxide containing the anion \\({\\text{O}}_{2}{}^{-}\\)"
+    },
+    {
+     "term": "Frasch process",
+     "definition": "important in the mining of free sulfur from enormous underground deposits"
+    },
+    {
+     "term": "halide",
+     "definition": "compound containing an anion of a group 17 element in the 1− oxidation state (fluoride, F⁻; chloride, Cl⁻; bromide, Br⁻; and iodide, I⁻)"
+    },
+    {
+     "term": "interhalogen",
+     "definition": "compound formed from two or more different halogens"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Transition Metals and Coordination Chemistry",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "actinide series",
+     "definition": "(also, actinoid series) actinium and the elements in the second row or the f-block, atomic numbers 89–103"
+    },
+    {
+     "term": "coordination compound",
+     "definition": "stable compound in which the central metal atom or ion acts as a Lewis acid and accepts one or more pairs of electrons"
+    },
+    {
+     "term": "d-block element",
+     "definition": "one of the elements in groups 3–11 with valence electrons in d orbitals"
+    },
+    {
+     "term": "f-block element",
+     "definition": "(also, inner transition element) one of the elements with atomic numbers 58–71 or 90–103 that have valence electrons in f orbitals; they are frequently shown offset below the periodic table"
+    },
+    {
+     "term": "first transition series",
+     "definition": "transition elements in the fourth period of the periodic table (first row of the d-block), atomic numbers 21–29"
+    },
+    {
+     "term": "fourth transition series",
+     "definition": "transition elements in the seventh period of the periodic table (fourth row of the d-block), atomic numbers 89 and 104–111"
+    },
+    {
+     "term": "hydrometallurgy",
+     "definition": "process in which a metal is separated from a mixture by first converting it into soluble ions, extracting the ions, and then reducing the ions to precipitate the pure metal"
+    },
+    {
+     "term": "lanthanide series",
+     "definition": "(also, lanthanoid series) lanthanum and the elements in the first row or the f-block, atomic numbers 57–71"
+    },
+    {
+     "term": "platinum metals",
+     "definition": "group of six transition metals consisting of ruthenium, osmium, rhodium, iridium, palladium, and platinum that tend to occur in the same minerals and demonstrate similar chemical properties"
+    },
+    {
+     "term": "rare earth element",
+     "definition": "collection of 17 elements including the lanthanides, scandium, and yttrium that often occur together and have similar chemical properties, making separation difficult"
+    },
+    {
+     "term": "second transition series",
+     "definition": "transition elements in the fifth period of the periodic table (second row of the d-block), atomic numbers 39–47"
+    },
+    {
+     "term": "smelting",
+     "definition": "process of extracting a pure metal from a molten ore"
+    },
+    {
+     "term": "steel",
+     "definition": "material made from iron by removing impurities in the iron and adding substances that produce alloys with properties suitable for specific uses"
+    },
+    {
+     "term": "superconductor",
+     "definition": "material that conducts electricity with no resistance"
+    },
+    {
+     "term": "third transition series",
+     "definition": "transition elements in the sixth period of the periodic table (third row of the d-block), atomic numbers 57 and 72–79"
+    },
+    {
+     "term": "bidentate ligand",
+     "definition": "ligand that coordinates to one central metal through coordinate bonds from two different atoms"
+    },
+    {
+     "term": "central metal",
+     "definition": "ion or atom to which one or more ligands is attached through coordinate covalent bonds"
+    },
+    {
+     "term": "chelate",
+     "definition": "complex formed from a polydentate ligand attached to a central metal"
+    },
+    {
+     "term": "chelating ligand",
+     "definition": "ligand that attaches to a central metal ion by bonds from two or more donor atoms"
+    },
+    {
+     "term": "cis configuration",
+     "definition": "configuration of a geometrical isomer in which two similar groups are on the same side of an imaginary reference line on the molecule"
+    },
+    {
+     "term": "coordination compound",
+     "definition": "substance consisting of atoms, molecules, or ions attached to a central atom through Lewis acid-base interactions"
+    },
+    {
+     "term": "coordination number",
+     "definition": "number of coordinate covalent bonds to the central metal atom in a complex or the number of closest contacts to an atom in a crystalline form"
+    },
+    {
+     "term": "coordination sphere",
+     "definition": "central metal atom or ion plus the attached ligands of a complex"
+    },
+    {
+     "term": "donor atom",
+     "definition": "atom in a ligand with a lone pair of electrons that forms a coordinate covalent bond to a central metal"
+    },
+    {
+     "term": "ionization isomer",
+     "definition": "(or coordination isomer) isomer in which an anionic ligand is replaced by the counter ion in the inner coordination sphere"
+    },
+    {
+     "term": "ligand",
+     "definition": "ion or neutral molecule attached to the central metal ion in a coordination compound"
+    },
+    {
+     "term": "linkage isomer",
+     "definition": "coordination compound that possesses a ligand that can bind to the transition metal in two different ways (CN⁻ vs. NC⁻)"
+    },
+    {
+     "term": "monodentate",
+     "definition": "ligand that attaches to a central metal through just one coordinate covalent bond"
+    },
+    {
+     "term": "optical isomer",
+     "definition": "(also, enantiomer) molecule that is a nonsuperimposable mirror image with identical chemical and physical properties, except when it reacts with other optical isomers"
+    },
+    {
+     "term": "polydentate ligand",
+     "definition": "ligand that is attached to a central metal ion by bonds from two or more donor atoms, named with prefixes specifying how many donors are present (e.g., hexadentate = six coordinate bonds formed)"
+    },
+    {
+     "term": "trans configuration",
+     "definition": "configuration of a geometrical isomer in which two similar groups are on opposite sides of an imaginary reference line on the molecule"
+    },
+    {
+     "term": "crystal field theory",
+     "definition": "model that explains the energies of the orbitals in transition metals in terms of electrostatic interactions with the ligands but does not include metal ligand bonding"
+    },
+    {
+     "term": "geometric isomers",
+     "definition": "isomers that differ in the way in which atoms are oriented in space relative to each other, leading to different physical and chemical properties"
+    },
+    {
+     "term": "high-spin complex",
+     "definition": "complex in which the electrons maximize the total electron spin by singly populating all of the orbitals before pairing two electrons into the lower-energy orbitals"
+    },
+    {
+     "term": "low-spin complex",
+     "definition": "complex in which the electrons minimize the total electron spin by pairing in the lower-energy orbitals before populating the higher-energy orbitals"
+    },
+    {
+     "term": "pairing energy (P)",
+     "definition": "energy required to place two electrons with opposite spins into a single orbital"
+    },
+    {
+     "term": "spectrochemical series",
+     "definition": "ranking of ligands according to the magnitude of the crystal field splitting they induce"
+    },
+    {
+     "term": "strong-field ligand",
+     "definition": "ligand that causes larger crystal field splittings"
+    },
+    {
+     "term": "weak-field ligand",
+     "definition": "ligand that causes small crystal field splittings"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Nuclear Chemistry",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "band of stability",
+     "definition": "(also, belt of stability, zone of stability, or valley of stability) region of graph of number of protons versus number of neutrons containing stable (nonradioactive) nuclides"
+    },
+    {
+     "term": "binding energy per nucleon",
+     "definition": "total binding energy for the nucleus divided by the number of nucleons in the nucleus"
+    },
+    {
+     "term": "electron volt (eV)",
+     "definition": "measurement unit of nuclear binding energies, with 1 eV equaling the amount energy due to the moving an electron across an electric potential difference of 1 volt"
+    },
+    {
+     "term": "magic number",
+     "definition": "nuclei with specific numbers of nucleons that are within the band of stability"
+    },
+    {
+     "term": "mass defect",
+     "definition": "difference between the mass of an atom and the summed mass of its constituent subatomic particles (or the mass “lost” when nucleons are brought together to form a nucleus)"
+    },
+    {
+     "term": "mass-energy equivalence equation",
+     "definition": "Albert Einstein’s relationship showing that mass and energy are equivalent"
+    },
+    {
+     "term": "nuclear binding energy",
+     "definition": "energy lost when an atom’s nucleons are bound together (or the energy needed to break a nucleus into its constituent protons and neutrons)"
+    },
+    {
+     "term": "nuclear chemistry",
+     "definition": "study of the structure of atomic nuclei and processes that change nuclear structure"
+    },
+    {
+     "term": "nucleon",
+     "definition": "collective term for protons and neutrons in a nucleus"
+    },
+    {
+     "term": "nuclide",
+     "definition": "nucleus of a particular isotope"
+    },
+    {
+     "term": "radioactivity",
+     "definition": "phenomenon exhibited by an unstable nucleon that spontaneously undergoes change into a nucleon that is more stable; an unstable nucleon is said to be radioactive"
+    },
+    {
+     "term": "radioisotope",
+     "definition": "isotope that is unstable and undergoes conversion into a different, more stable isotope"
+    },
+    {
+     "term": "strong nuclear force",
+     "definition": "force of attraction between nucleons that holds a nucleus together"
+    },
+    {
+     "term": "alpha particle",
+     "definition": "(α or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\textbf{He}\\) or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\mathbf{α})\\) high-energy helium nucleus; a helium atom that has lost two electrons and contains two protons and two neutrons"
+    },
+    {
+     "term": "antimatter",
+     "definition": "particles with the same mass but opposite properties (such as charge) of ordinary particles"
+    },
+    {
+     "term": "beta particle",
+     "definition": "\\(\\mathbf{(β}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\textbf{e}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\mathbf{β}\\textbf{)}\\) high-energy electron"
+    },
+    {
+     "term": "gamma ray",
+     "definition": "(γ or \\({}_{\\mathbf{0}}^{\\mathbf{0}}\\mathbf{γ}\\textbf{)}\\) short wavelength, high-energy electromagnetic radiation that exhibits wave-particle duality"
+    },
+    {
+     "term": "nuclear reaction",
+     "definition": "change to a nucleus resulting in changes in the atomic number, mass number, or energy state"
+    },
+    {
+     "term": "positron \\(\\text{(}{}_{+1}^{\\;0}β\\) or \\({}_{+1}^{\\;0}\\text{e}\\text{)}\\)",
+     "definition": "antiparticle to the electron; it has identical properties to an electron, except for having the opposite (positive) charge"
+    },
+    {
+     "term": "alpha (α) decay",
+     "definition": "loss of an alpha particle during radioactive decay"
+    },
+    {
+     "term": "beta (β) decay",
+     "definition": "breakdown of a neutron into a proton, which remains in the nucleus, and an electron, which is emitted as a beta particle"
+    },
+    {
+     "term": "daughter nuclide",
+     "definition": "nuclide produced by the radioactive decay of another nuclide; may be stable or may decay further"
+    },
+    {
+     "term": "electron capture",
+     "definition": "combination of a core electron with a proton to yield a neutron within the nucleus"
+    },
+    {
+     "term": "gamma (γ) emission",
+     "definition": "decay of an excited-state nuclide accompanied by emission of a gamma ray"
+    },
+    {
+     "term": "parent nuclide",
+     "definition": "unstable nuclide that changes spontaneously into another (daughter) nuclide"
+    },
+    {
+     "term": "positron emission",
+     "definition": "(also, β⁺ decay) conversion of a proton into a neutron, which remains in the nucleus, and a positron, which is emitted"
+    },
+    {
+     "term": "radioactive decay",
+     "definition": "spontaneous decay of an unstable nuclide into another nuclide"
+    },
+    {
+     "term": "radioactive decay series",
+     "definition": "chains of successive disintegrations (radioactive decays) that ultimately lead to a stable end-product"
+    },
+    {
+     "term": "radiocarbon dating",
+     "definition": "highly accurate means of dating objects 30,000–50,000 years old that were derived from once-living matter; achieved by calculating the ratio of \\({}_{\\;6}^{14}\\text{C}\\text{:}\\;{}_{\\;6}^{12}\\text{C}\\) in the object vs. the ratio of \\({}_{\\;6}^{14}\\text{C}\\text{:}\\;{}_{\\;6}^{12}\\text{C}\\) in the present-day atmosphere"
+    },
+    {
+     "term": "radiometric dating",
+     "definition": "use of radioisotopes and their properties to date the formation of objects such as archeological artifacts, formerly living organisms, or geological formations"
+    },
+    {
+     "term": "chain reaction",
+     "definition": "repeated fission caused when the neutrons released in fission bombard other atoms"
+    },
+    {
+     "term": "containment system",
+     "definition": "(also, shield) a three-part structure of materials that protects the exterior of a nuclear fission reactor and operating personnel from the high temperatures, pressures, and radiation levels inside the reactor"
+    },
+    {
+     "term": "control rod",
+     "definition": "material inserted into the fuel assembly that absorbs neutrons and can be raised or lowered to adjust the rate of a fission reaction"
+    },
+    {
+     "term": "critical mass",
+     "definition": "amount of fissionable material that will support a self-sustaining (nuclear fission) chain reaction"
+    },
+    {
+     "term": "fissile (or fissionable)",
+     "definition": "when a material is capable of sustaining a nuclear fission reaction"
+    },
+    {
+     "term": "fission",
+     "definition": "splitting of a heavier nucleus into two or more lighter nuclei, usually accompanied by the conversion of mass into large amounts of energy"
+    },
+    {
+     "term": "fusion",
+     "definition": "combination of very light nuclei into heavier nuclei, accompanied by the conversion of mass into large amounts of energy"
+    },
+    {
+     "term": "fusion reactor",
+     "definition": "nuclear reactor in which fusion reactions of light nuclei are controlled"
+    },
+    {
+     "term": "nuclear fuel",
+     "definition": "fissionable isotope present in sufficient quantities to provide a self-sustaining chain reaction in a nuclear reactor"
+    },
+    {
+     "term": "nuclear moderator",
+     "definition": "substance that slows neutrons to a speed low enough to cause fission"
+    },
+    {
+     "term": "nuclear reactor",
+     "definition": "environment that produces energy via nuclear fission in which the chain reaction is controlled and sustained without explosion"
+    },
+    {
+     "term": "nuclear transmutation",
+     "definition": "conversion of one nuclide into another nuclide"
+    },
+    {
+     "term": "particle accelerator",
+     "definition": "device that uses electric and magnetic fields to increase the kinetic energy of nuclei used in transmutation reactions"
+    },
+    {
+     "term": "reactor coolant",
+     "definition": "assembly used to carry the heat produced by fission in a reactor to an external boiler and turbine where it is transformed into electricity"
+    },
+    {
+     "term": "subcritical mass",
+     "definition": "amount of fissionable material that cannot sustain a chain reaction; less than a critical mass"
+    },
+    {
+     "term": "supercritical mass",
+     "definition": "amount of material in which there is an increasing rate of fission"
+    },
+    {
+     "term": "transmutation reaction",
+     "definition": "bombardment of one type of nuclei with other nuclei or neutrons"
+    },
+    {
+     "term": "transuranium element",
+     "definition": "element with an atomic number greater than 92; these elements do not occur in nature"
+    },
+    {
+     "term": "chemotherapy",
+     "definition": "similar to internal radiation therapy, but chemical rather than radioactive substances are introduced into the body to kill cancer cells"
+    },
+    {
+     "term": "external beam radiation therapy",
+     "definition": "radiation delivered by a machine outside the body"
+    },
+    {
+     "term": "internal radiation therapy",
+     "definition": "(also, brachytherapy) radiation from a radioactive substance introduced into the body to kill cancer cells"
+    },
+    {
+     "term": "radiation therapy",
+     "definition": "use of high-energy radiation to damage the DNA of cancer cells, which kills them or keeps them from dividing"
+    },
+    {
+     "term": "radioactive tracer",
+     "definition": "(also, radioactive label) radioisotope used to track or follow a substance by monitoring its radioactive emissions"
+    },
+    {
+     "term": "becquerel (Bq)",
+     "definition": "SI unit for rate of radioactive decay; 1 Bq = 1 disintegration/s"
+    },
+    {
+     "term": "curie (Ci)",
+     "definition": "larger unit for rate of radioactive decay frequently used in medicine; 1 Ci = 3.7 × 10¹⁰ disintegrations/s"
+    },
+    {
+     "term": "Geiger counter",
+     "definition": "instrument that detects and measures radiation via the ionization produced in a Geiger-Müller tube"
+    },
+    {
+     "term": "gray (Gy)",
+     "definition": "SI unit for measuring radiation dose; 1 Gy = 1 J absorbed/kg tissue"
+    },
+    {
+     "term": "ionizing radiation",
+     "definition": "radiation that can cause a molecule to lose an electron and form an ion"
+    },
+    {
+     "term": "millicurie (mCi)",
+     "definition": "larger unit for rate of radioactive decay frequently used in medicine; 1 Ci = 3.7 × 10¹⁰ disintegrations/s"
+    },
+    {
+     "term": "nonionizing radiation",
+     "definition": "radiation that speeds up the movement of atoms and molecules; it is equivalent to heating a sample, but is not energetic enough to cause the ionization of molecules"
+    },
+    {
+     "term": "radiation absorbed dose (rad)",
+     "definition": "SI unit for measuring radiation dose, frequently used in medical applications; 1 rad = 0.01 Gy"
+    },
+    {
+     "term": "radiation dosimeter",
+     "definition": "device that measures ionizing radiation and is used to determine personal radiation exposure"
+    },
+    {
+     "term": "relative biological effectiveness (RBE)",
+     "definition": "measure of the relative damage done by radiation"
+    },
+    {
+     "term": "roentgen equivalent man (rem)",
+     "definition": "unit for radiation damage, frequently used in medicine; 100 rem = 1 Sv"
+    },
+    {
+     "term": "scintillation counter",
+     "definition": "instrument that uses a scintillator—a material that emits light when excited by ionizing radiation—to detect and measure radiation"
+    },
+    {
+     "term": "sievert (Sv)",
+     "definition": "SI unit measuring tissue damage caused by radiation; takes into account energy and biological effects of radiation"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Organic Chemistry",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "addition reaction",
+     "definition": "reaction in which a double carbon-carbon bond forms a single carbon-carbon bond by the addition of a reactant. Typical reaction for an alkene."
+    },
+    {
+     "term": "alkane",
+     "definition": "molecule consisting of only carbon and hydrogen atoms connected by single (σ) bonds"
+    },
+    {
+     "term": "alkene",
+     "definition": "molecule consisting of carbon and hydrogen containing at least one carbon-carbon double bond"
+    },
+    {
+     "term": "alkyl group",
+     "definition": "substituent, consisting of an alkane missing one hydrogen atom, attached to a larger structure"
+    },
+    {
+     "term": "alkyne",
+     "definition": "molecule consisting of carbon and hydrogen containing at least one carbon-carbon triple bond"
+    },
+    {
+     "term": "aromatic hydrocarbon",
+     "definition": "cyclic molecule consisting of carbon and hydrogen with delocalized alternating carbon-carbon single and double bonds, resulting in enhanced stability"
+    },
+    {
+     "term": "functional group",
+     "definition": "part of an organic molecule that imparts a specific chemical reactivity to the molecule"
+    },
+    {
+     "term": "organic compound",
+     "definition": "natural or synthetic compound that contains carbon"
+    },
+    {
+     "term": "saturated hydrocarbon",
+     "definition": "molecule containing carbon and hydrogen that has only single bonds between carbon atoms"
+    },
+    {
+     "term": "skeletal structure",
+     "definition": "shorthand method of drawing organic molecules in which carbon atoms are represented by the ends of lines and bends in between lines, and hydrogen atoms attached to the carbon atoms are not shown (but are understood to be present by the context of the structure)"
+    },
+    {
+     "term": "substituent",
+     "definition": "branch or functional group that replaces hydrogen atoms in a larger hydrocarbon chain"
+    },
+    {
+     "term": "substitution reaction",
+     "definition": "reaction in which one atom replaces another in a molecule"
+    },
+    {
+     "term": "alcohol",
+     "definition": "organic compound with a hydroxyl group (–OH) bonded to a carbon atom"
+    },
+    {
+     "term": "ether",
+     "definition": "organic compound with an oxygen atom that is bonded to two carbon atoms"
+    },
+    {
+     "term": "aldehyde",
+     "definition": "organic compound containing a carbonyl group bonded to two hydrogen atoms or a hydrogen atom and a carbon substituent"
+    },
+    {
+     "term": "carbonyl group",
+     "definition": "carbon atom double bonded to an oxygen atom"
+    },
+    {
+     "term": "carboxylic acid",
+     "definition": "organic compound containing a carbonyl group with an attached hydroxyl group"
+    },
+    {
+     "term": "ester",
+     "definition": "organic compound containing a carbonyl group with an attached oxygen atom that is bonded to a carbon substituent"
+    },
+    {
+     "term": "ketone",
+     "definition": "organic compound containing a carbonyl group with two carbon substituents attached to it"
+    },
+    {
+     "term": "amine",
+     "definition": "organic molecule in which a nitrogen atom is bonded to one or more alkyl group"
+    },
+    {
+     "term": "amide",
+     "definition": "organic molecule that features a nitrogen atom connected to the carbon atom in a carbonyl group"
+    }
+   ]
+  }
+ ]
+}

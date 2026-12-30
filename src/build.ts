@@ -1,18 +1,25 @@
 import { mkdir, readdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { $ } from 'bun';
-import { fetchCatalog } from './catalog.ts';
+import { fetchCatalog, type CatalogBook } from './catalog.ts';
 import { findErrors, findRegressions } from './check.ts';
 import {
     readCollection,
     readSourceChapters,
     type Collection,
 } from './cnxml.ts';
-import { toBookFile, toIndexBook, toJson, type Index } from './output.ts';
+import type { Chapter } from './glossary.ts';
+import {
+    FEEDS,
+    toBookFile,
+    toIndexBook,
+    toJson,
+    type Feed,
+    type Index,
+} from './output.ts';
 import { readSiteChapters } from './site.ts';
 
 const SOURCES = process.env.SOURCES_DIR ?? '.sources';
-const OUTPUT = 'v1';
 
 const fetchPage = async (url: string): Promise<string> => {
     for (let attempt = 1; ; attempt++) {
@@ -73,7 +80,7 @@ const [catalog, sources] = await Promise.all([
     readSources(),
 ]);
 
-const results = [];
+const books: { book: CatalogBook; chapters: Chapter[] }[] = [];
 for (const book of catalog) {
     const source = sources.get(book.uuid);
     const chapters = source
@@ -81,15 +88,20 @@ for (const book of catalog) {
               Bun.file(join(source.dir, 'modules', id, 'index.cnxml')).text()
           )
         : await readSiteChapters(book.url, fetchPage);
-    const file = toBookFile(book, chapters);
-    const skipped = chapters.reduce((sum, chapter) => sum + chapter.skipped, 0);
-    results.push({ file, entry: toIndexBook(file, skipped) });
+    books.push({ book, chapters });
+    const count = (feed: Feed, key: 'cards' | 'skipped') =>
+        chapters.reduce((sum, { [feed]: glossary }) => {
+            const value = glossary[key];
+            return sum + (typeof value === 'number' ? value : value.length);
+        }, 0);
     console.log(
         [
             source ? 'source ' : 'website',
-            String(file.chapters.length).padStart(3),
-            String(results.at(-1)!.entry.cards).padStart(5),
-            String(skipped).padStart(4),
+            String(chapters.length).padStart(3),
+            ...FEEDS.flatMap((feed) => [
+                String(count(feed, 'cards')).padStart(5),
+                String(count(feed, 'skipped')).padStart(4),
+            ]),
             book.title,
         ].join('  ')
     );
@@ -97,31 +109,52 @@ for (const book of catalog) {
 
 const byTitle = (a: { title: string }, b: { title: string }) =>
     a.title.localeCompare(b.title, 'en');
-const usable = results.filter(({ entry }) => entry.cards > 0);
-const index: Index = {
-    publisher: 'OpenStax',
-    books: usable.map(({ entry }) => entry).sort(byTitle),
-    unavailable: results
-        .filter(({ entry }) => entry.cards === 0)
-        .map(({ file }) => file.title)
-        .sort((a, b) => a.localeCompare(b, 'en')),
-};
-console.log(
-    `${index.books.length} books, ${index.books.reduce((sum, { cards }) => sum + cards, 0)} cards`
-);
 
-const errors = findErrors(usable.map(({ file }) => file));
-const previous = Bun.file(join(OUTPUT, 'index.json'));
-if ((await previous.exists()) && !process.env.ACCEPT_CHANGES) {
-    errors.push(...findRegressions(await previous.json(), index));
-}
+const buildFeed = async (feed: Feed) => {
+    const results = books.map(({ book, chapters }) => {
+        const file = toBookFile(book, chapters, feed);
+        const skipped = chapters.reduce(
+            (sum, { [feed]: glossary }) => sum + glossary.skipped,
+            0
+        );
+        return { file, entry: toIndexBook(file, skipped) };
+    });
+    const usable = results.filter(({ entry }) => entry.cards > 0);
+    const index: Index = {
+        publisher: 'OpenStax',
+        books: usable.map(({ entry }) => entry).sort(byTitle),
+        unavailable: results
+            .filter(({ entry }) => entry.cards === 0)
+            .map(({ file }) => file.title)
+            .sort((a, b) => a.localeCompare(b, 'en')),
+    };
+    console.log(
+        `${feed}: ${index.books.length} books, ${index.books.reduce((sum, { cards }) => sum + cards, 0)} cards`
+    );
+    const errors = findErrors(usable.map(({ file }) => file));
+    const previous = Bun.file(join(feed, 'index.json'));
+    if ((await previous.exists()) && !process.env.ACCEPT_CHANGES) {
+        errors.push(...findRegressions(await previous.json(), index));
+    }
+    return {
+        feed,
+        files: usable.map(({ file }) => file),
+        index,
+        errors: errors.map((error) => `${feed}: ${error}`),
+    };
+};
+
+const feeds = await Promise.all(FEEDS.map(buildFeed));
+const errors = feeds.flatMap(({ errors }) => errors);
 if (errors.length > 0) {
     console.error(errors.join('\n'));
     process.exit(1);
 }
 
-await rm(OUTPUT, { recursive: true, force: true });
-for (const { file } of usable) {
-    await Bun.write(join(OUTPUT, 'books', `${file.slug}.json`), toJson(file));
+for (const { feed, files, index } of feeds) {
+    await rm(feed, { recursive: true, force: true });
+    for (const file of files) {
+        await Bun.write(join(feed, 'books', `${file.slug}.json`), toJson(file));
+    }
+    await Bun.write(join(feed, 'index.json'), toJson(index));
 }
-await Bun.write(join(OUTPUT, 'index.json'), toJson(index));

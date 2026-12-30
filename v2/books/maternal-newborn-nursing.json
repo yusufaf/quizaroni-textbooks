@@ -1,0 +1,2977 @@
+{
+ "slug": "maternal-newborn-nursing",
+ "title": "Maternal-Newborn Nursing",
+ "authors": [
+  "Amy Giles",
+  "Regina Prusinski",
+  "Laura Wallace",
+  "Leah Elliott",
+  "Rachel Hill",
+  "Debra Hrelic",
+  "Kelly LaMonica",
+  "Emily Langley",
+  "Rachael Mooney",
+  "JoAnn Peterson",
+  "Courtney Watson",
+  "Nicole Wheeler"
+ ],
+ "subject": "medicine-health",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+ "attribution": "Maternal-Newborn Nursing by Amy Giles, Regina Prusinski, Laura Wallace, Leah Elliott, Rachel Hill, Debra Hrelic, Kelly LaMonica, Emily Langley, Rachael Mooney, JoAnn Peterson, Courtney Watson, Nicole Wheeler, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Foundations in Maternal-Newborn and Women’s Health Nursing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abortion",
+     "definition": "any pregnancy loss before 20 weeks' gestation."
+    },
+    {
+     "term": "childhood mortality",
+     "definition": "death of a child under 5 years of age"
+    },
+    {
+     "term": "community health nurse",
+     "definition": "provide education and health promotion outside the hospital setting, directly to the public"
+    },
+    {
+     "term": "community-based nursing",
+     "definition": "delivery of nursing care in the community"
+    },
+    {
+     "term": "error of omission",
+     "definition": "treatment or an assessment by a nurse that is not performed"
+    },
+    {
+     "term": "family-centered care",
+     "definition": "set of principles that guide health-care delivery according to the strengths and needs of the person, family, and community, promoting involvement of the family in informed decision making"
+    },
+    {
+     "term": "female genital mutilation and cutting (FGM/C)",
+     "definition": "removal of all or part of the external female genitalia for nonmedical reasons"
+    },
+    {
+     "term": "fetal mortality",
+     "definition": "intrauterine demise of the fetus at any gestational age"
+    },
+    {
+     "term": "infant mortality",
+     "definition": "death of an infant before their first birthday"
+    },
+    {
+     "term": "maternal mortality",
+     "definition": "death of a person while pregnant or within 42 days of birth or termination of pregnancy that was not accidental"
+    },
+    {
+     "term": "maternal-fetal conflict",
+     "definition": "when maternal interests and fetal interests are incompatible"
+    },
+    {
+     "term": "risk management",
+     "definition": "identifying risk factors by analyzing processes and procedures and implementing programs to address risk and prevent patient harm"
+    },
+    {
+     "term": "stem cells",
+     "definition": "undifferentiated cells that can renew themselves and develop into different types of cells"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Culturally Competent Nursing Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "blended family",
+     "definition": "parents and children who are not biologically related to the other parent, usually created after a death or divorce but also include those who have never married; also called a binuclear or stepfamily"
+    },
+    {
+     "term": "collectivism",
+     "definition": "culture in which people believe in interconnectedness with others and respect relationships"
+    },
+    {
+     "term": "cultural competence",
+     "definition": "lifelong process of applying evidence-based nursing in agreement with the cultural values, beliefs, worldview, and practices of patients to produce improved patient outcomes"
+    },
+    {
+     "term": "culturally responsive care",
+     "definition": "occurs when a person’s cultural beliefs are integrated into their health care; culturally responsive care is required for a trusting, effective relationship with the patient and their family"
+    },
+    {
+     "term": "culture",
+     "definition": "set of beliefs, attitudes, and practices shared by a group of people or community that is accepted, followed, and passed down to other members of the group"
+    },
+    {
+     "term": "Culture Care Theory",
+     "definition": "states that health care cannot be effectively provided without considering the person's cultural background"
+    },
+    {
+     "term": "diversity",
+     "definition": "differences in social and ethnic backgrounds, gender, and sexual orientation within a community"
+    },
+    {
+     "term": "dual-career family",
+     "definition": "household in which both parents work"
+    },
+    {
+     "term": "extended family",
+     "definition": "grandparents, aunts, uncles, and cousins"
+    },
+    {
+     "term": "Four Cs of Culture model",
+     "definition": "example of a quick cultural assessment tool that asks questions about what the patient Considers to be a problem, the Cause of the problem, how they are Coping with the problem, and how Concerned they are about the problem"
+    },
+    {
+     "term": "gender-affirming language",
+     "definition": "language that describes one’s gender identity"
+    },
+    {
+     "term": "Healthy People 2030",
+     "definition": "national objectives aimed at improving health and well-being over the next 10 years"
+    },
+    {
+     "term": "historical trauma",
+     "definition": "cumulative trauma associated with a specific cultural, racial, marginalized, or ethnic group"
+    },
+    {
+     "term": "individualism",
+     "definition": "culture in which people respect independence and view themselves as separate from others, with personal ideals and goals"
+    },
+    {
+     "term": "single-career family",
+     "definition": "household in which one parent works and the other stays home"
+    },
+    {
+     "term": "social determinants of health",
+     "definition": "nonmedical factors that influence health outcomes, including conditions in which people are born, grow, work, live, and age, and the wider sets of forces and systems shaping the conditions of daily life"
+    },
+    {
+     "term": "traditional healing",
+     "definition": "various medicines and healing practices around the world that differ from the modern, Western health-care system"
+    },
+    {
+     "term": "transcultural nursing",
+     "definition": "incorporates cultural beliefs and practices of people to help them maintain and regain health or to face death in a meaningful way"
+    },
+    {
+     "term": "trauma-informed care",
+     "definition": "care that acknowledges all past and present parts of a person’s life situation, including any trauma they have endured (Center for Health Care Strategies, 2021) in an effort to provide treatment that supports the patient’s autonomy, strength, and control over making health-care decisions"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Health Promotion, Disease and Injury Prevention, and Well-Person Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advanced maternal age",
+     "definition": "persons 35 years or older at the time of birth"
+    },
+    {
+     "term": "carrier screening",
+     "definition": "testing offered prior to pregnancy to determine if a couple is at risk for having a child with a particular genetic disorder"
+    },
+    {
+     "term": "disordered eating",
+     "definition": "maladaptive nutritional practices that are not severe enough to meet the diagnostic criteria for a specific eating disorder but still involve problematic attitudes and behaviors toward food and eating"
+    },
+    {
+     "term": "dyspareunia",
+     "definition": "pain during sexual intercourse"
+    },
+    {
+     "term": "eating disorder",
+     "definition": "serious mental health condition characterized by abnormal eating patterns, attitudes, and behaviors toward food and weight; often involves a preoccupation with food, weight, body shape, and a distorted perception of one's body image"
+    },
+    {
+     "term": "excitement phase",
+     "definition": "phase of the sexual response in which sexual desire and arousal begin in reaction to sexual stimuli, such as physical touch, erotic thoughts, or visual cues"
+    },
+    {
+     "term": "human trafficking",
+     "definition": "recruiting, transporting, transferring, harboring, or receipt of persons through force, fraud, or coercion for exploitation"
+    },
+    {
+     "term": "intimate partner violence",
+     "definition": "violence or abuse within an intimate relationship, such as physical assault, sexual violence, emotional or psychologic abuse, controlling behaviors, and economic abuse"
+    },
+    {
+     "term": "kyphosis",
+     "definition": "rounding of the upper back due to bone loss"
+    },
+    {
+     "term": "menarche",
+     "definition": "first menstrual period"
+    },
+    {
+     "term": "menarche",
+     "definition": "onset of menstruation, marking the beginning of reproductive capacity"
+    },
+    {
+     "term": "menopause",
+     "definition": "permanent cessation of ovarian function, signaling the end of reproductive capability"
+    },
+    {
+     "term": "morbidity",
+     "definition": "being ill from a particular condition"
+    },
+    {
+     "term": "mortality",
+     "definition": "death from a particular condition"
+    },
+    {
+     "term": "oogenesis",
+     "definition": "egg cell development and maturation process within the reproductive system that occurs during the follicular phase of the menstrual cycle"
+    },
+    {
+     "term": "orgasmic phase",
+     "definition": "peak of sexual pleasure and release of accumulated sexual tension"
+    },
+    {
+     "term": "plateau phase",
+     "definition": "phase of the sexual response in which a heightened state of arousal and sexual tension continues to build as the body prepares for a potential orgasm"
+    },
+    {
+     "term": "preconception risk factors",
+     "definition": "factors or conditions that can increase the likelihood of complications during pregnancy or affect the fetus’s health if a person becomes pregnant"
+    },
+    {
+     "term": "pubarche",
+     "definition": "growth of pubic hair"
+    },
+    {
+     "term": "reproductive health",
+     "definition": "complete physical, mental, and social well-being in all matters related to the reproductive system and its functions"
+    },
+    {
+     "term": "resolution phase",
+     "definition": "return to baseline where muscles are relaxed and pulse, blood pressure, and respirations return to normal"
+    },
+    {
+     "term": "self-esteem",
+     "definition": "subjective evaluation of one's worth and capabilities, the degree to which a person believes in their value, abilities, and self-worth"
+    },
+    {
+     "term": "sexual violence",
+     "definition": "any nonconsensual sexual act or behavior, including rape, sexual assault, sexual harassment, and coerced or forced sexual acts"
+    },
+    {
+     "term": "substance misuse",
+     "definition": "problematic use of alcohol or drugs that leads to adverse physical, psychologic, social, and functional outcomes"
+    },
+    {
+     "term": "teratogens",
+     "definition": "substances or agents that can cause congenital abnormalities or birth defects in a developing embryo or fetus during pregnancy"
+    },
+    {
+     "term": "thelarche",
+     "definition": "growth of breasts"
+    },
+    {
+     "term": "vaginismus",
+     "definition": "involuntary muscle contractions that make penetration difficult or impossible"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Influences on Fertility",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amniocentesis",
+     "definition": "test that evaluates the amniotic fluid surrounding the fetus"
+    },
+    {
+     "term": "aneuploidy",
+     "definition": "abnormal number of chromosomes"
+    },
+    {
+     "term": "anovulation",
+     "definition": "complete absence of ovulation"
+    },
+    {
+     "term": "antral follicle",
+     "definition": "small ovarian follicle that can be seen and counted on transvaginal ultrasound"
+    },
+    {
+     "term": "autosomal dominant",
+     "definition": "type of inheritance that occurs when only one copy of the dominant allele is needed to express the trait"
+    },
+    {
+     "term": "autosomal recessive",
+     "definition": "type of inheritance that requires the presence of both recessive alleles for the trait to be expressed"
+    },
+    {
+     "term": "autosome",
+     "definition": "body chromosome"
+    },
+    {
+     "term": "azoospermia",
+     "definition": "complete absence of sperm cells"
+    },
+    {
+     "term": "chromosome",
+     "definition": "contains thousands of genes, which make up the basic unit of heredity and are composed of proteins and DNA"
+    },
+    {
+     "term": "cryopreservation",
+     "definition": "freezing of embryos after in vitro fertilization for later use"
+    },
+    {
+     "term": "diploid",
+     "definition": "cell containing two sets of chromosomes, such as the body cells"
+    },
+    {
+     "term": "fallopian tube",
+     "definition": "small tube that allows the passage of the egg from the ovary to the uterus"
+    },
+    {
+     "term": "fertility",
+     "definition": "person’s ability to become pregnant"
+    },
+    {
+     "term": "fertilization",
+     "definition": "penetration of an ovum by a single sperm cell"
+    },
+    {
+     "term": "gamete intrafallopian transfer (GIFT)",
+     "definition": "procedure that includes ovulation induction and laparoscopic egg retrieval (performed through an incision in the abdomen instead of transvaginally), the mixing of retrieved eggs and sperm provided by the male partner, and the transfer of those gametes immediately into the fallopian tube for fertilization to occur inside the body"
+    },
+    {
+     "term": "gonadotoxin",
+     "definition": "chemical or substance that can affect the production of sperm or ova"
+    },
+    {
+     "term": "haploid",
+     "definition": "cell containing one set of chromosomes, such as the gametes"
+    },
+    {
+     "term": "hysterosalpingography",
+     "definition": "infusion of radioactive dye through a small catheter in the cervix and into the uterus and fallopian tubes."
+    },
+    {
+     "term": "in vitro fertilization (IVF)",
+     "definition": "intense process that involves the stimulation of superovulation, the removal of eggs through surgical aspiration, fertilization in the lab, and transfer of resulting embryos back to the female patient"
+    },
+    {
+     "term": "infertility",
+     "definition": "inability to become pregnant after 1 year of regular sexual intercourse without using any form of birth control"
+    },
+    {
+     "term": "intrauterine insemination (IUI)",
+     "definition": "medical procedure performed by medical providers or specially trained nurses, in which specially washed sperm cells are injected through a catheter into the uterus"
+    },
+    {
+     "term": "karyotype",
+     "definition": "simple blood test where the sample is treated with a special stain that allows the chromosomes to be visualized, sorted into their 23 matching pairs so that they can be identified and evaluated"
+    },
+    {
+     "term": "laparoscopy",
+     "definition": "minimally invasive surgical procedure that allows direct observation of the uterus and other pelvic structures"
+    },
+    {
+     "term": "meiotic",
+     "definition": "occurring by the process of meiosis, when a parent cell divides to produce two daughter cells, each with only one set of chromosomes"
+    },
+    {
+     "term": "mitotic",
+     "definition": "occurring by the process of mitosis, when a single parent cell divides to produce two daughter cells with the full set of parental chromosomes"
+    },
+    {
+     "term": "multifactorial inheritance",
+     "definition": "controlled by multiple genes"
+    },
+    {
+     "term": "newborn screen",
+     "definition": "capillary blood test that occurs after birth; mandated by U.S. law but is run by each state and recommends testing for 31 core disorders and an additional secondary 26 disorders"
+    },
+    {
+     "term": "nondisjunction",
+     "definition": "abnormal separation of chromosomes (or lack of separation) during mitosis or meiosis that results in an extra chromosome, or set of chromosomes, found in one daughter cell, with the other daughter cell missing chromosomes"
+    },
+    {
+     "term": "oligoovulation",
+     "definition": "pattern of irregular ovulation"
+    },
+    {
+     "term": "oligospermia",
+     "definition": "low sperm count"
+    },
+    {
+     "term": "ovarian reserve",
+     "definition": "number of immature eggs that remain in the ovary"
+    },
+    {
+     "term": "ovulation",
+     "definition": "release of a mature egg"
+    },
+    {
+     "term": "polyploidy",
+     "definition": "abnormal number of chromosome sets"
+    },
+    {
+     "term": "prenatal screening",
+     "definition": "series of tests that occur during pregnancy to determine the risk that the fetus has an aneuploidy, neural tube defect, or other abnormality suggestive of a genetic disorder"
+    },
+    {
+     "term": "primary infertility",
+     "definition": "lack of fertility in a person who has never been pregnant"
+    },
+    {
+     "term": "primary ovarian insufficiency (POI)",
+     "definition": "ovarian failure before the age of 40"
+    },
+    {
+     "term": "secondary infertility",
+     "definition": "lack of fertility in a person who has previously carried and delivered a pregnancy"
+    },
+    {
+     "term": "semen analysis",
+     "definition": "simple test that evaluates the quantity and quality of sperm in a sample"
+    },
+    {
+     "term": "sonohysterogram",
+     "definition": "in-office procedure that can be performed to evaluate the uterine lining and cavity"
+    },
+    {
+     "term": "spermatogenesis",
+     "definition": "production of mature sperm cells"
+    },
+    {
+     "term": "superovulation",
+     "definition": "development and maturation of several egg follicles"
+    },
+    {
+     "term": "third party reproduction",
+     "definition": "use of a third party, usually a sperm donor, an egg donor, or a gestational carrier, in conjunction with an IVF cycle"
+    },
+    {
+     "term": "unifactorial inheritance",
+     "definition": "controlled by single genes"
+    },
+    {
+     "term": "varicocele",
+     "definition": "mass of varicose veins in the spermatic cord"
+    },
+    {
+     "term": "vertical transmission",
+     "definition": "tendency of disorders to run in families across multiple generations"
+    },
+    {
+     "term": "X-linked",
+     "definition": "type of inheritance in which genes carried on the X chromosome are passed down to the next generation"
+    },
+    {
+     "term": "zygote",
+     "definition": "diploid cell that results from the joining of an egg and sperm"
+    },
+    {
+     "term": "zygote intrafallopian transfer (ZIFT)",
+     "definition": "procedure that starts as a traditional GIFT, but fertilization is allowed to occur in the laboratory; once the fertilized eggs have formed zygotes, they are transferred back into the fallopian tubes"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Family Planning",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amenorrhea",
+     "definition": "absence of menstruation in a person with ovaries and a uterus, who is of reproductive age"
+    },
+    {
+     "term": "barrier method",
+     "definition": "contraceptive method that prevents pregnancy by blocking the passage of sperm through the reproductive tract, which prevents sperm from reaching the egg for fertilization"
+    },
+    {
+     "term": "cervical cap",
+     "definition": "small cup made of silicone that fits snugly over the cervix, blocking sperm from entering and reaching the ovum"
+    },
+    {
+     "term": "coitus interruptus",
+     "definition": "method of contraception, called withdrawal or pulling out, when the penis is withdrawn from the vagina prior to ejaculation"
+    },
+    {
+     "term": "contraceptive abstinence",
+     "definition": "abstaining from vaginal intercourse, with avoidance of semen entering the vagina to fertilize an ovum, preventing pregnancy"
+    },
+    {
+     "term": "contraceptive implant",
+     "definition": "contraceptive device that is placed subdermally, releasing etonogestrel over a 3-year period to prevent pregnancy"
+    },
+    {
+     "term": "contraceptive sponge",
+     "definition": "small, round sponge, with indents on one side and a loop on the other side, that releases a continuous flow of nonoxynol-9 spermicide"
+    },
+    {
+     "term": "diaphragm",
+     "definition": "dome-shaped silicone cup that is inserted into the vagina to cover the cervix, preventing sperm from reaching the uterus"
+    },
+    {
+     "term": "dysmenorrhea",
+     "definition": "very painful menstrual cramping that interferes with the person’s daily living"
+    },
+    {
+     "term": "emergency contraception (EC)",
+     "definition": "form of contraception that is effective in interrupting a pregnancy before it begins if administered within a specific time frame after sexual intercourse"
+    },
+    {
+     "term": "endometrial hyperplasia",
+     "definition": "condition in which the endometrium of the uterus becomes very thick, causing unusual bleeding"
+    },
+    {
+     "term": "external condom",
+     "definition": "sheath placed on a penis or sex toy, providing both contraception and STI protection"
+    },
+    {
+     "term": "female sterilization",
+     "definition": "term used to describe a surgical procedure that permanently terminates fertility and pregnancy in a person with a uterus"
+    },
+    {
+     "term": "ferning",
+     "definition": "pattern cervical mucus makes when placed on a glass slide under a microscope"
+    },
+    {
+     "term": "fertility awareness methods (FAM)",
+     "definition": "methods requiring the person who is menstruating to monitor the menstruation cycle and fertile window and to avoid vaginal coitus intimate contact during the fertile window"
+    },
+    {
+     "term": "internal condom",
+     "definition": "soft polyurethane sheath that is inserted into the vagina for contraception and STI protection"
+    },
+    {
+     "term": "intrauterine contraception (IUC) device (IUD)",
+     "definition": "small, plastic T-shaped contraceptive device that is placed inside the uterus to prevent pregnancy"
+    },
+    {
+     "term": "long-acting reversible contraception (LARC)",
+     "definition": "long-lasting and easily reversible birth control, including intrauterine contraception devices and contraceptive implants"
+    },
+    {
+     "term": "male sterilization",
+     "definition": "term used to describe a surgical procedure that permanently blocks the small tubes in the scrotum that carry sperm so they cannot be ejaculated and cause pregnancy"
+    },
+    {
+     "term": "medically induced abortion",
+     "definition": "termination of pregnancy induced by medications"
+    },
+    {
+     "term": "menstrual start method",
+     "definition": "method in which the patient begins taking COC pills on the first day of their next menstrual cycle"
+    },
+    {
+     "term": "mittelschmerz",
+     "definition": "midcycle abdominal pain related to ovulation"
+    },
+    {
+     "term": "pelvic inflammatory disease (PID)",
+     "definition": "infection of the female reproductive organs, most often occurring when sexually transmitted bacteria spread from the vagina to the uterus, fallopian tubes, or ovaries"
+    },
+    {
+     "term": "perfect use effectiveness",
+     "definition": "rate of effectiveness of a contraceptive method measured in clinical trial"
+    },
+    {
+     "term": "quick start method",
+     "definition": "method in which the patient begins taking COC pills on the day of the appointment because they have been deemed “reasonably certain” of not being pregnant due to history taking and point-of-care pregnancy test; with this method, a “backup method” (barrier method) is necessary for the next 7 days."
+    },
+    {
+     "term": "reanastomosis",
+     "definition": "reconnecting of the vas deferens (or any tissue) after it has been surgically opened"
+    },
+    {
+     "term": "spermicide",
+     "definition": "cream, foam, gel, suppository, or vaginal film that acts as an adjunct therapy when used with barrier methods, destroying sperm by disrupting the cell membrane"
+    },
+    {
+     "term": "spinnbarkeit",
+     "definition": "cervical mucus that is more estrogen dominant, presents as clear, stretchable, and much more amenable to sperm mobility, occurring at ovulation"
+    },
+    {
+     "term": "Sunday start method",
+     "definition": "in which the patient is educated to begin taking COC pills on the Sunday that follows the first day of the next menstrual cycle"
+    },
+    {
+     "term": "surgically induced abortion",
+     "definition": "procedure in which manual dilation of the cervix occurs, followed by emptying of the uterine cavity using a suction curettage"
+    },
+    {
+     "term": "tubal ligation",
+     "definition": "surgical procedure for female sterilization in which the fallopian tubes are permanently blocked, clipped, or removed"
+    },
+    {
+     "term": "typical use effectiveness",
+     "definition": "rate of effectiveness of a contraceptive method when used in real life over a year, impacted by persons not following instructions for use every time"
+    },
+    {
+     "term": "U.S. Medical Eligibility Criteria for Contraceptive Use (US MEC)",
+     "definition": "tool developed by the Centers for Disease Control and Prevention to assess if a patient is eligible for a type of contraception based on medical conditions or previous medical conditions"
+    },
+    {
+     "term": "unintended pregnancy",
+     "definition": "unwanted or mistimed pregnancy"
+    },
+    {
+     "term": "vaginal coitus",
+     "definition": "penile-vaginal intercourse"
+    },
+    {
+     "term": "vasectomy",
+     "definition": "procedure in which a small opening is made in the scrotum to sever the vas deferens by ligation or cautery, preventing sperm from being ejaculated"
+    },
+    {
+     "term": "venous thromboembolism",
+     "definition": "blood clot that forms within a vein"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Structural and Tissue Disorders of the Reproductive System",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "abnormal uterine bleeding (AUB)",
+     "definition": "common gynecologic condition characterized by atypical bleeding patterns that deviate from a person’s normal menstrual cycle"
+    },
+    {
+     "term": "Bartholin’s cyst",
+     "definition": "fluid-filled sac created when the Bartholin gland becomes blocked"
+    },
+    {
+     "term": "cervical cancer",
+     "definition": "slow-growing cancer found in the cervix"
+    },
+    {
+     "term": "congenital malformation",
+     "definition": "abnormality of a structure that develops during formation of the embryo and presents with a wide variety of symptoms"
+    },
+    {
+     "term": "cystocele",
+     "definition": "prolapse of the bladder into the anterior vaginal wall"
+    },
+    {
+     "term": "endometriosis",
+     "definition": "chronic and often painfully debilitating gynecologic disorder characterized by the presence of endometrial-like tissue outside the uterus"
+    },
+    {
+     "term": "fistula",
+     "definition": "abnormal connection between two surfaces in the body that are not meant to be connected"
+    },
+    {
+     "term": "hypermenorrhea",
+     "definition": "prolonged menstrual bleeding"
+    },
+    {
+     "term": "hysterectomy",
+     "definition": "surgical removal of the uterus"
+    },
+    {
+     "term": "leiomyoma",
+     "definition": "(also, fibroid) benign tumor that develops from the smooth muscle tissue of the uterus"
+    },
+    {
+     "term": "menorrhagia",
+     "definition": "heavy menstrual bleeding"
+    },
+    {
+     "term": "metrorrhagia",
+     "definition": "irregular menstrual cycles"
+    },
+    {
+     "term": "ovarian cyst",
+     "definition": "blood- or fluid-filled sac found on or near the ovary"
+    },
+    {
+     "term": "pelvic floor disorders",
+     "definition": "any condition that decreases the integrity of the pelvic muscular structures"
+    },
+    {
+     "term": "perimenopause",
+     "definition": "phase of menstrual irregularities that is attributed to fluctuating hormone levels lasting for months up to several years and that ends when menses has ceased for 12 months"
+    },
+    {
+     "term": "premenstrual dysphoric disorder (PMDD)",
+     "definition": "similar to PMS but has a more extreme presentation, causing extreme depression and anxiety in the luteal phase of the cycle"
+    },
+    {
+     "term": "premenstrual syndrome (PMS)",
+     "definition": "common and cyclic disorder that occurs during the luteal phase of the menstrual cycle in people who menstruate; characterized by mood swings, irritability, anxiety, fatigue, breast tenderness, bloating, and changes in appetite or sleep patterns"
+    },
+    {
+     "term": "primary amenorrhea",
+     "definition": "absence of menarche by the age of 16 years"
+    },
+    {
+     "term": "primary dysmenorrhea",
+     "definition": "typical menstrual pain that occurs before or during a period"
+    },
+    {
+     "term": "rectocele",
+     "definition": "prolapse of the rectum into the posterior vaginal wall"
+    },
+    {
+     "term": "secondary amenorrhea",
+     "definition": "absence of menstruation for a duration of three or more cycles"
+    },
+    {
+     "term": "secondary dysmenorrhea",
+     "definition": "menstrual pain caused by an underlying condition"
+    },
+    {
+     "term": "uterine malformation",
+     "definition": "congenital malformation that includes changes to the shape of the uterus"
+    },
+    {
+     "term": "uterine polyp",
+     "definition": "benign growth that develops in the cervix or uterus"
+    },
+    {
+     "term": "uterine prolapse",
+     "definition": "occurs when the pelvic floor weakens and the uterus descends into the vagina"
+    },
+    {
+     "term": "vaginal fistula",
+     "definition": "opening between the vagina to another anatomical structure"
+    },
+    {
+     "term": "vasomotor symptoms",
+     "definition": "cardinal symptoms of perimenopause and menopause known as hot flashes and night sweats"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Commonly Occurring Reproductive and Genitourinary System Infections",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bacterial vaginitis (BV)",
+     "definition": "bacterial infection of the vagina"
+    },
+    {
+     "term": "chancre",
+     "definition": "genital sore or lesion where syphilis pathogens enter the body"
+    },
+    {
+     "term": "chlamydia",
+     "definition": "bacterial STI caused by the C. trachomatis bacterium"
+    },
+    {
+     "term": "cystitis",
+     "definition": "infection of the lower urinary tract and the bladder"
+    },
+    {
+     "term": "cytology",
+     "definition": "study of cells"
+    },
+    {
+     "term": "gonorrhea",
+     "definition": "bacterial STI caused by the N. gonorrhoeae bacterium"
+    },
+    {
+     "term": "group B streptococcus",
+     "definition": "type of bacteria that can live in a person’s gastrointestinal and genital tracts without causing problems but that can invade the body and cause infection"
+    },
+    {
+     "term": "hepatitis",
+     "definition": "viral infection with three main types, hepatitis A, hepatitis B, and hepatitis C"
+    },
+    {
+     "term": "herpes simplex virus (HSV)",
+     "definition": "virus that causes herpes and is not curable"
+    },
+    {
+     "term": "human immunodeficiency virus (HIV)",
+     "definition": "enveloped retrovirus that is encapsulated by two single-stranded RNAs and can be the cause of AIDS"
+    },
+    {
+     "term": "human papillomavirus (HPV)",
+     "definition": "double-stranded DNA virus that replicates in the basal cell layer of stratified squamous epithelial cells, which then replicate and cause hyperplasia and possible cancer"
+    },
+    {
+     "term": "interstitial cystitis",
+     "definition": "chronic bladder condition that causes pain and has no known cause"
+    },
+    {
+     "term": "pyelonephritis",
+     "definition": "bacterial infection of the upper urinary tract that causes inflammation of the kidneys"
+    },
+    {
+     "term": "stigma",
+     "definition": "negative attitudes and beliefs that motivate the general public to fear, reject, avoid, and discriminate against a group of people"
+    },
+    {
+     "term": "syphilis",
+     "definition": "bacterial STI caused by T. pallidum"
+    },
+    {
+     "term": "trichomoniasis",
+     "definition": "STI caused by a protozoan parasite"
+    },
+    {
+     "term": "urethritis",
+     "definition": "infection of the lower urinary tract that causes inflammation of the urethra"
+    },
+    {
+     "term": "vulvovaginal candidiasis (VVC)",
+     "definition": "fungal infection caused by the yeast Candida"
+    },
+    {
+     "term": "whiff test",
+     "definition": "test on vaginal sample in which a few drops of potassium hydroxide (KOH) are mixed with the sample; the KOH kills bacteria and leaves only yeast behind, revealing if there is a yeast infection"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Disorders of the Breast",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "benign breast changes",
+     "definition": "umbrella term that encompasses several different noncancerous conditions that occur in the breast tissue, including trauma, breast pain, infection, skin changes, nipple discharge, and tumors"
+    },
+    {
+     "term": "biologic response modifier",
+     "definition": "medication that uses the patient’s own immune system to recognize and get rid of cancer cells"
+    },
+    {
+     "term": "BRCA1",
+     "definition": "gene associated with increased risk of breast cancer when mutations occur in it"
+    },
+    {
+     "term": "BRCA2",
+     "definition": "gene associated with increased risk of breast cancer when mutations occur in it"
+    },
+    {
+     "term": "calcification",
+     "definition": "calcium deposit found in the breast tissue that is usually benign but can sometimes indicate an early breast cancer"
+    },
+    {
+     "term": "core needle biopsy (CNA)",
+     "definition": "procedure that removes a larger amount of tissue for analysis because it uses a larger hollow needle"
+    },
+    {
+     "term": "fibroadenoma",
+     "definition": "painless, noncancerous tumor found in the breast tissue"
+    },
+    {
+     "term": "fibrocystic breast changes",
+     "definition": "changes in either or both breasts that can cause lumpiness, or nodularity, or pain in the affected breast(s)"
+    },
+    {
+     "term": "fibrosis",
+     "definition": "thickening of the glandular tissue"
+    },
+    {
+     "term": "fine needle aspiration (FNA)",
+     "definition": "placement of a small needle (21 g to 25 g) into the lesion to obtain a tissue or fluid sample"
+    },
+    {
+     "term": "HER2 (human epidermal growth factor receptor 2)",
+     "definition": "protein important in cell growth that, when found in high levels in breast cancer cells, causes the cancer to grow more quickly and spread more aggressively"
+    },
+    {
+     "term": "intraductal papilloma",
+     "definition": "benign tumor that grows inside the milk ducts of the breasts"
+    },
+    {
+     "term": "lumpectomy",
+     "definition": "surgical procedure that removes the tumor, a small ring of healthy tissue around the tumor (to ensure that all cancer cells are removed) and, possibly, some axillary lymph nodes"
+    },
+    {
+     "term": "mammary ductal ectasia",
+     "definition": "(also: periductal mastitis) chronic inflammation of the breast tissue that also causes dilated mammary ducts with thickened walls; plasma cell infiltration; leakage of fluid into the surrounding tissue, leading to inflammation and fat necrosis; and sometimes the formation of an abscess"
+    },
+    {
+     "term": "mammography",
+     "definition": "the x-ray visualization of the breast tissue, obtained by compressing the breast between two plates"
+    },
+    {
+     "term": "mastalgia",
+     "definition": "breast pain"
+    },
+    {
+     "term": "mastectomy",
+     "definition": "the removal of the entire breast, including the nipple and areola"
+    },
+    {
+     "term": "multiple papillomas",
+     "definition": "papillomas found in the smaller milk ducts farther from the nipple"
+    },
+    {
+     "term": "nonlactation mastitis",
+     "definition": "an inflammation of the breast tissue in a non–breast-feeding person, which may or may not occur with an infection"
+    },
+    {
+     "term": "periductal mastitis (PDM)",
+     "definition": "(also: mammary ductal ectasia) chronic inflammation of the breast tissue that also causes dilated mammary ducts with thickened walls; plasma cell infiltration; leakage of fluid into the surrounding tissue, leading to inflammation and fat necrosis; and sometimes the formation of an abscess"
+    },
+    {
+     "term": "solitary papilloma",
+     "definition": "individual, single tumor that grows close to the nipple in the larger milk ducts"
+    },
+    {
+     "term": "triple negative cancer",
+     "definition": "cancer that is negative for HER2 protein and estrogen/progesterone receptors"
+    },
+    {
+     "term": "triple positive cancer",
+     "definition": "cancer that is positive for HER2 protein and estrogen/progesterone receptors"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Violence Against Women",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acid attack",
+     "definition": "premeditated attack in which acid is thrown on someone to torment, hurt, burn, and disfigure them"
+    },
+    {
+     "term": "acquaintance rape",
+     "definition": "(also: date rape) occurs between two people who know one another"
+    },
+    {
+     "term": "age-related rape",
+     "definition": "also known as statutory rape; occurs when one sexual partner is below the age of consent, determined by each state"
+    },
+    {
+     "term": "aggravated rape",
+     "definition": "rape that includes the threat of death or bodily harm"
+    },
+    {
+     "term": "date rape",
+     "definition": "(also: acquaintance rape) occurs between two people who know one another"
+    },
+    {
+     "term": "diminished capacity rape",
+     "definition": "occurs when the victim cannot consent to a sexual act because of physical or intellectual disability or intoxication"
+    },
+    {
+     "term": "domestic violence",
+     "definition": "form of abuse that occurs within a family or household; can take many forms, including physical, emotional, sexual, and financial abuse"
+    },
+    {
+     "term": "financial abuse",
+     "definition": "exploitation or misuse of a person’s financial resources, often by a trusted person, such as a family member or caregiver"
+    },
+    {
+     "term": "hate crime",
+     "definition": "criminal offense motivated by prejudice or bias against an individual or group based on their race, ethnicity, religion, sexual orientation, gender identity, or other characteristic"
+    },
+    {
+     "term": "honor killing",
+     "definition": "killing of a family member who has brought shame on the family"
+    },
+    {
+     "term": "incest",
+     "definition": "rape of a close family member (e.g., parent and child, uncle and niece or nephew, etc.)"
+    },
+    {
+     "term": "intimate partner rape",
+     "definition": "occurs when a partner or previous partner sexually assaults the other partner"
+    },
+    {
+     "term": "physical abuse",
+     "definition": "any use of force or violence to cause physical harm, such as hitting, kicking, or choking"
+    },
+    {
+     "term": "psychologic abuse",
+     "definition": "abuse that can include harassment; verbal abuse such as name-calling, degradation, and blaming; threats; stalking; and isolation"
+    },
+    {
+     "term": "rape",
+     "definition": "any vaginal or anal penetration, or oral penetration by a sex organ without consent"
+    },
+    {
+     "term": "sexual abuse",
+     "definition": "(also: sexual assault) any unwanted sexual behavior, such as touching, groping, or rape, that violates a person’s bodily autonomy and consent"
+    },
+    {
+     "term": "sexual assault",
+     "definition": "(also: sexual abuse) any unwanted sexual behavior, such as touching, groping, or rape, that violates a person’s bodily autonomy and consent"
+    },
+    {
+     "term": "sexual violence",
+     "definition": "continuum of sexual activity that covers unwanted kissing, touching, or fondling; sexual coercion; rape; and control of the outcome of a pregnancy and the forbidding of sterilization or reproductive health services"
+    },
+    {
+     "term": "violence against women",
+     "definition": "any act of gender-based violence that results in, or is likely to result in, physical, sexual, or mental harm or suffering to women, including threats of such acts, coercion, or arbitrary deprivation of liberty, whether occurring in public or private life"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Pregnancy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "baby-friendly hospital",
+     "definition": "facility promoting and supporting breast-feeding that does not separate the birthing person from their newborn during the entire hospital stay"
+    },
+    {
+     "term": "blastocyst",
+     "definition": "group of pre-embryonic cells forming the embryo and the amnion"
+    },
+    {
+     "term": "Braxton Hicks contractions",
+     "definition": "spontaneous, irregular, and painless uterine contractions that occur throughout the pregnancy; Braxton Hicks contractions normally have no effect on the cervix"
+    },
+    {
+     "term": "Chadwick sign",
+     "definition": "bluish discoloration of the vagina and cervix due to the vasocongestion needed to support the growing uterus during pregnancy"
+    },
+    {
+     "term": "common discomforts of pregnancy",
+     "definition": "symptoms experienced by pregnant persons due to the physiologic and anatomic changes of pregnancy, including gastrointestinal, cardiovascular, integumentary, and musculoskeletal manifestations"
+    },
+    {
+     "term": "couvade syndrome",
+     "definition": "the pregnant person’s partner taking on the symptoms associated with pregnancy"
+    },
+    {
+     "term": "diastasis recti abdominis",
+     "definition": "separation of the abdominal muscles caused by stretching and widening of the connective tissue that holds the muscles on each side of the abdomen"
+    },
+    {
+     "term": "ductus arteriosus",
+     "definition": "shunt that connects with the pulmonary artery to the descending aorta in the fetus"
+    },
+    {
+     "term": "ductus venosus",
+     "definition": "shunt that connects the umbilical vein to the inferior vena cava of the fetus"
+    },
+    {
+     "term": "embryonic stage",
+     "definition": "stage of development that begins with the completion of implantation and ends at the start of week 9 of gestation"
+    },
+    {
+     "term": "fetal stage",
+     "definition": "stage of development that begins at 9 weeks of gestation and ends with birth"
+    },
+    {
+     "term": "foramen ovale",
+     "definition": "shunt that moves the oxygenated blood from the right to left atrium in the fetus"
+    },
+    {
+     "term": "free-standing birthing center",
+     "definition": "provides intrapartum, postpartum, and normal newborn care to low-risk persons whose pregnancy is uncomplicated and there is only one fetus in a vertex presentation"
+    },
+    {
+     "term": "genetics",
+     "definition": "study of heredity and the patterns of inherited traits"
+    },
+    {
+     "term": "Goodell sign",
+     "definition": "softening of the cervix and vagina and increase in vaginal mucus discharge during pregnancy"
+    },
+    {
+     "term": "Hegar sign",
+     "definition": "softening of the lower uterine segment during pregnancy"
+    },
+    {
+     "term": "hypercoagulability",
+     "definition": "increase in the ability of the blood to coagulate"
+    },
+    {
+     "term": "implantation",
+     "definition": "when the trophoblast has successfully attached to the endometrium"
+    },
+    {
+     "term": "labor and birth suite",
+     "definition": "designed to provide care to the person during the entire labor and birth process, immediate care to the newborn, and care in the first hours of recovery for the birthing person and transition for the newborn"
+    },
+    {
+     "term": "labor, delivery, recovery, postpartum (LDRP) suite",
+     "definition": "provides care during the entire labor and birth process, and the entire postpartum stay, and provide immediate care to the newborn"
+    },
+    {
+     "term": "linea nigra",
+     "definition": "vertical line of increased pigmentation that starts at the pubic hair line, passes through the umbilicus, and goes up to the xiphoid process"
+    },
+    {
+     "term": "melasma",
+     "definition": "hyperpigmentation, or mask of pregnancy, on the face from the cheekbones to the forehead"
+    },
+    {
+     "term": "morula",
+     "definition": "when the zygote has divided into 16 cells"
+    },
+    {
+     "term": "organogenesis",
+     "definition": "formation and development of the organs of the body; starts in the embryonic stage"
+    },
+    {
+     "term": "physiologic anemia of pregnancy",
+     "definition": "anemia caused by the increase in plasma volume being proportionally higher than the increase in RBCs during pregnancy"
+    },
+    {
+     "term": "pica",
+     "definition": "strong craving for and consuming a nonfood substance, such as clay"
+    },
+    {
+     "term": "positive signs of pregnancy",
+     "definition": "signs that directly confirm a person is pregnant"
+    },
+    {
+     "term": "presumptive signs of pregnancy",
+     "definition": "symptoms noticed by the patient and are the least reliable symptoms of confirming a pregnancy because the signs can also occur with other medical conditions"
+    },
+    {
+     "term": "probable signs of pregnancy",
+     "definition": "objective cues occurring during pregnancy and noticed by the provider and are also associated with gynecologic conditions, not just pregnancy"
+    },
+    {
+     "term": "pruritic urticarial papules and plaques of pregnancy (PUPPP)",
+     "definition": "benign skin condition of pregnancy; the rash is a combination of hives, bumps, microvesicles, and plaques"
+    },
+    {
+     "term": "ptyalism",
+     "definition": "excessive salivation"
+    },
+    {
+     "term": "quickening",
+     "definition": "perception of fetal movement by the pregnant person"
+    },
+    {
+     "term": "self-care practices",
+     "definition": "daily activities to replenish oneself physically, mentally, emotionally, socially, and spiritually, promoting health"
+    },
+    {
+     "term": "striae gravidarum",
+     "definition": "reddish lines where the skin has stretched to accommodate the growth in the breasts, abdomen, and buttocks during pregnancy; also called stretch marks"
+    },
+    {
+     "term": "surfactant",
+     "definition": "mixture of fats and proteins produced in the lungs that coats the alveoli; when the newborn exhales, the surfactant keeps the alveoli from sticking together, interfering with expansion of the alveoli during the next inhalation"
+    },
+    {
+     "term": "teratogen",
+     "definition": "anything known to affect the normal growth and development of the embryo or fetus"
+    },
+    {
+     "term": "TORCH",
+     "definition": "group of infectious diseases that can be passed from the pregnant person to the fetus and is a known teratogen; diseases included are toxoplasmosis, other (originally only syphilis), rubella, cytomegalovirus, and herpes simplex virus"
+    },
+    {
+     "term": "trophoblast",
+     "definition": "group of pre-embryonic cells forming the placenta and the chorion"
+    },
+    {
+     "term": "vena cava syndrome",
+     "definition": "when the pregnant person starts feeling dizzy, weak, and sometimes nauseated when lying flat on their back because of the pressure the enlarging uterus places on the vena cava starting around 28 weeks of gestation"
+    },
+    {
+     "term": "viability",
+     "definition": "ability of the fetus to survive outside the uterus"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Prenatal Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "breech presentation",
+     "definition": "when the fetal buttocks (or legs) present into the pelvis first"
+    },
+    {
+     "term": "cephalic presentation",
+     "definition": "when the fetal head presents into the pelvis first"
+    },
+    {
+     "term": "cervical ripening",
+     "definition": "softening and opening of the cervix as it prepares for labor"
+    },
+    {
+     "term": "clinical pelvimetry",
+     "definition": "assessment of the general shape and size of the patient’s pelvis"
+    },
+    {
+     "term": "consanguinity",
+     "definition": "shared ancestry, such as when the parents are first cousins"
+    },
+    {
+     "term": "estimated date of delivery (EDD)",
+     "definition": "date the pregnant patient is expected to give birth, plus or minus 2 weeks"
+    },
+    {
+     "term": "fetal lie",
+     "definition": "relationship of the fetal spine to the pregnant patient’s spine"
+    },
+    {
+     "term": "fetal presentation",
+     "definition": "part of the fetus entering the pregnant patient’s pelvis first"
+    },
+    {
+     "term": "first trimester",
+     "definition": "0 to 13 weeks and 6 days of gestation"
+    },
+    {
+     "term": "fundal height",
+     "definition": "measurement from the symphysis pubis to where the fundus (or top) of the uterus is palpated in a patient who is pregnant"
+    },
+    {
+     "term": "gravidity",
+     "definition": "total number of times the patient has been pregnant (including the current pregnancy) regardless of the outcome or number of fetuses"
+    },
+    {
+     "term": "integrated or sequential screenings",
+     "definition": "tests performed in the first and second trimesters of pregnancy to determine if there is an increased risk for abnormal chromosome and neural tube defects in the fetus"
+    },
+    {
+     "term": "Leopold’s maneuvers",
+     "definition": "a specific method of palpating the pregnant patient’s abdomen to determine the fetal lie, fetal presentation, location of the fetal back, and, with deeper palpation, the fetal position; can also be used, along with measurement of the fundal height, to estimate the fetal weight"
+    },
+    {
+     "term": "longitudinal lie",
+     "definition": "when the fetal spine lines up vertically with the pregnant patient’s spine"
+    },
+    {
+     "term": "multiparous",
+     "definition": "pregnant person who has given birth one or more times after 20 weeks of gestation"
+    },
+    {
+     "term": "Naegele’s Rule",
+     "definition": "three-step calculation based on a 28-day menstrual cycle, used to determine a pregnant patient’s due date: subtract 3 months from the first day of the last menstrual period (LMP); add 7 days to the LMP; and adjust the year as needed"
+    },
+    {
+     "term": "oblique lie",
+     "definition": "when the fetal spine lies on the diagonal of the pregnant patient’s spine"
+    },
+    {
+     "term": "parity",
+     "definition": "number of pregnancies where the patient has reached 20 weeks of gestation or more regardless of whether the pregnancy ended in a live birth or stillbirth"
+    },
+    {
+     "term": "primiparous",
+     "definition": "person who is pregnant for the first time"
+    },
+    {
+     "term": "quad marker screen",
+     "definition": "measures the maternal serum levels of four pregnancy markers, alpha fetoprotein, hCG, unconjugated estriol, and inhibin-A, to determine if there is an increased risk for abnormal chromosome and neural tube defects in the fetus and is performed at 15 to 20 weeks of pregnancy"
+    },
+    {
+     "term": "second trimester",
+     "definition": "14 to 27 weeks and 6 days of gestation"
+    },
+    {
+     "term": "shoulder presentation",
+     "definition": "when the fetus is in a transverse lie and the shoulder is presenting into the pelvis first"
+    },
+    {
+     "term": "third trimester",
+     "definition": "week 28 until delivery (usually by 42 weeks’ gestation)"
+    },
+    {
+     "term": "transverse lie",
+     "definition": "when the fetal spine lines up horizontally with the pregnant patient’s spine, like the plus (+) sign"
+    },
+    {
+     "term": "trimester",
+     "definition": "14 weeks of pregnancy; the 280 days of gestation during pregnancy are divided into three periods, called trimesters"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Pregnancy at Risk",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adolescent pregnancy",
+     "definition": "one that occurs in persons between 10 and 19 years of age"
+    },
+    {
+     "term": "anemia",
+     "definition": "level of red blood cells or hemoglobin that is too low to supply enough oxygen to the tissues of the body"
+    },
+    {
+     "term": "blighted ovum",
+     "definition": "also known as an anembryonic pregnancy, occurs when a fertilized egg implants into the uterus, but an embryo does not form"
+    },
+    {
+     "term": "cerclage",
+     "definition": "surgical procedure in which sutures are placed around the cervix to prevent it from dilating"
+    },
+    {
+     "term": "cervical insufficiency",
+     "definition": "painless dilation of the cervix during pregnancy that often leads to inability to carry the fetus beyond the second trimester"
+    },
+    {
+     "term": "chronic hypertension",
+     "definition": "high blood pressure that is present prior to pregnancy or before 20 weeks’ gestation"
+    },
+    {
+     "term": "complete abortion",
+     "definition": "occurs when there is a termination of pregnancy that results in all the products of conception being expelled from the uterus, such as the fetus, placenta, and other tissue"
+    },
+    {
+     "term": "cystic fibrosis",
+     "definition": "genetic disorder caused by a mutation in the transmembrane conductance regulator (CFTR) gene, which causes thick mucus to build up in various organs of the body, such as the lungs, pancreas, and intestines"
+    },
+    {
+     "term": "dilation and curettage (D&C)",
+     "definition": "surgical procedure in which the contents of the uterus are removed by dilating the cervix and using a surgical instrument (curette) to evacuate the uterine tissue and lining"
+    },
+    {
+     "term": "disseminated intravascular coagulation (DIC)",
+     "definition": "serious condition where there is widespread coagulopathy and tiny blood clots form throughout the body"
+    },
+    {
+     "term": "eclampsia",
+     "definition": "occurs when preeclampsia progresses and the patient develops seizure activity"
+    },
+    {
+     "term": "ectopic pregnancy",
+     "definition": "occurs when a fertilized egg becomes implanted outside the uterus"
+    },
+    {
+     "term": "fetal resorption",
+     "definition": "occurs when fetal tissues are broken down into simple molecules, which are easily absorbed by the body of the pregnant person"
+    },
+    {
+     "term": "gestational trophoblastic disease",
+     "definition": "rare group of tumors caused by an abnormal growth of placental trophoblastic tissue during pregnancy"
+    },
+    {
+     "term": "HELLP syndrome",
+     "definition": "acronym that stands for Hemolysis, Elevated Liver enzymes, and Low Platelet count and is a complication of liver involvement related to preeclampsia"
+    },
+    {
+     "term": "high-risk pregnancy",
+     "definition": "pregnancy that has an increased likelihood of maternal and fetal complications"
+    },
+    {
+     "term": "hyperemesis gravidarum",
+     "definition": "condition characterized by severe nausea and vomiting during the first trimester that can lead to electrolyte imbalances, weight loss, malnutrition, and dehydration"
+    },
+    {
+     "term": "hyperthyroidism",
+     "definition": "diagnosed in the setting of high thyroxine (free T4) levels and low thyroid-stimulating hormone (TSH) levels; clinical signs and symptoms include heat intolerance, weight loss, frequent stools, sweating, palpitations, insomnia, tachycardia, and hypertension."
+    },
+    {
+     "term": "hypothyroidism",
+     "definition": "diagnosed in the setting of high thyroid-stimulating hormone (TSH) levels and low thyroxine (free T4) levels; clinical signs and symptoms include fatigue, weight gain, constipation, muscle cramps, cold intolerance, edema, hair loss, and dry skin"
+    },
+    {
+     "term": "immune thrombocytopenia (ITP)",
+     "definition": "autoimmune disorder in which platelets are destroyed, which leads to low platelet levels"
+    },
+    {
+     "term": "incomplete abortion",
+     "definition": "occurs when some of the products of conception are still present in the uterus after the pregnancy has been terminated"
+    },
+    {
+     "term": "inevitable pregnancy loss",
+     "definition": "occurs when the cervix dilates or the membranes rupture without delivery of the fetus or placenta at less than 20 weeks’ gestation"
+    },
+    {
+     "term": "intrauterine fetal demise",
+     "definition": "death of the fetus that occurs at any time during pregnancy"
+    },
+    {
+     "term": "missed abortion",
+     "definition": "also referred to as a missed miscarriage, a type of spontaneous abortion where there is no expulsion of the products of conception and the cervix is closed; the patient may experience minimal to no signs or symptoms of miscarriage"
+    },
+    {
+     "term": "multiple gestation",
+     "definition": "term used to describe a pregnancy in which there is more than one fetus"
+    },
+    {
+     "term": "oligohydramnios",
+     "definition": "abnormally low volume of amniotic fluid present during pregnancy"
+    },
+    {
+     "term": "overnutrition",
+     "definition": "imbalance of nutrition that results from excessive food intake"
+    },
+    {
+     "term": "placenta accreta",
+     "definition": "occurs when the placenta grows into or through the uterine wall, which can lead to the placenta attaching to nearby pelvic and abdominal organs"
+    },
+    {
+     "term": "placenta previa",
+     "definition": "placenta that is located near the internal cervical os or covering it"
+    },
+    {
+     "term": "placental abruption",
+     "definition": "occurs when the placenta separates from the uterine lining, which may lead to significant maternal-fetal blood loss, intrauterine fetal demise, or maternal death"
+    },
+    {
+     "term": "polyhydramnios",
+     "definition": "abnormally high volume of amniotic fluid that is present during pregnancy"
+    },
+    {
+     "term": "preeclampsia",
+     "definition": "multisystem disorder that can occur after 20 weeks’ gestation and, if untreated, can lead to damage in the vital organs and cause seizures"
+    },
+    {
+     "term": "preexisting medical condition",
+     "definition": "medical condition that is present prior to conception"
+    },
+    {
+     "term": "preterm labor",
+     "definition": "onset of labor before 37 weeks’ gestation, which is considered term gestation"
+    },
+    {
+     "term": "preterm premature rupture of membranes (PPROM)",
+     "definition": "occurs when the membranes rupture before term gestation at 37 weeks and there is concern for imminent delivery"
+    },
+    {
+     "term": "recurrent abortion",
+     "definition": "also known as a recurrent pregnancy loss, refers to two or more consecutive spontaneous abortions that occur before 20 weeks’ gestation"
+    },
+    {
+     "term": "rheumatoid arthritis (RA)",
+     "definition": "systemic autoimmune disease characterized primarily by joint inflammation"
+    },
+    {
+     "term": "systemic lupus erythematosus (SLE)",
+     "definition": "autoimmune disorder in which the body’s immune system attacks healthy tissues in multiple organ systems"
+    },
+    {
+     "term": "threatened abortion",
+     "definition": "diagnosed when bleeding occurs without cervical dilation during the first trimester or before 20 weeks’ gestation"
+    },
+    {
+     "term": "tuberculosis (TB)",
+     "definition": "infection caused by the bacterium Mycobacterium tuberculosis that primarily impacts the lungs and can cause symptoms such as a chronic cough, hemoptysis, fever, night sweats, chills, fatigue, and chest pain, and symptoms can range from mild to severe"
+    },
+    {
+     "term": "type 1 diabetes",
+     "definition": "caused by an insulin shortage from an autoimmune process that destroys the pancreatic beta cells that produce insulin"
+    },
+    {
+     "term": "type 2 diabetes",
+     "definition": "caused by beta cells that do not secrete a sufficient amount of insulin in the setting of insulin resistance"
+    },
+    {
+     "term": "undernutrition",
+     "definition": "imbalance of nutrition related to inadequate intake of food and necessary nutrients"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Prenatal Testing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amniotic fluid index (AFI)",
+     "definition": "standardized way to assess the sufficiency of the amniotic fluid quantity in pregnancy"
+    },
+    {
+     "term": "antibody titer",
+     "definition": "simple blood test that determines the presence of antibodies to Rh-positive blood in a person with Rh-negative blood"
+    },
+    {
+     "term": "biophysical profile (BPP)",
+     "definition": "scoring system to evaluate fetal well-being in the following areas: fetal heart rate, fetal breathing movements, fetal body movements, fetal muscle tone, and amount of amniotic fluid"
+    },
+    {
+     "term": "cell-free DNA (cfDNA) screening",
+     "definition": "blood test that can be done as early as 10 weeks’ gestation and up until delivery that screens for certain conditions caused by an abnormal number of chromosomes"
+    },
+    {
+     "term": "chorionic villus sampling (CVS)",
+     "definition": "prenatal diagnostic test conducted between the 10th and 13th week of pregnancy to diagnose fetal chromosomal, metabolic, or DNA abnormalities"
+    },
+    {
+     "term": "contraction stress test (CST)",
+     "definition": "allows the provider to see how the fetal heart rate reacts when the uterus contracts"
+    },
+    {
+     "term": "fetal movement count",
+     "definition": "(also called “kick count”) test that keeps track of the fetus’s movements and that can be performed at home by the pregnant person"
+    },
+    {
+     "term": "fetoscopy",
+     "definition": "procedure that involves inserting a thin fiber-optic tube, or fetoscope, into the uterus through a small incision made in the abdomen of the pregnant person"
+    },
+    {
+     "term": "integrated screen part 2",
+     "definition": "(also called quad screen) blood test taken between 15 and 20 weeks’ gestation to screen for neural tube defects such as spina bifida and chromosomal disorders such as Down syndrome and trisomy 18"
+    },
+    {
+     "term": "multiple marker screen",
+     "definition": "blood test for pregnant persons that screens for chromosomal disorders and neural tube defects"
+    },
+    {
+     "term": "nonstress test (NST)",
+     "definition": "noninvasive test for fetal well-being that provides a graphic of the fetal heart pattern in relation to the movement of the fetus"
+    },
+    {
+     "term": "nuchal translucency screening",
+     "definition": "ultrasound that measures the thickness of space at the back of the fetus’s neck, known as the nuchal fold thickness"
+    },
+    {
+     "term": "percutaneous umbilical blood sampling (PUBS)",
+     "definition": "diagnostic test that looks for specific genetic or blood disorders in the fetus"
+    },
+    {
+     "term": "screening",
+     "definition": "test used to identify whether a fetus is more or less likely to have certain birth defects, many which are genetic disorders"
+    },
+    {
+     "term": "ultrasound",
+     "definition": "safe and painless diagnostic procedure using high-frequency sound waves that allows health-care providers to see inside the uterus and examine the developing fetus without invasive measures"
+    },
+    {
+     "term": "umbilical Doppler study",
+     "definition": "used to check blood flow in the umbilical artery, a blood vessel located in the umbilical cord"
+    },
+    {
+     "term": "vibroacoustic stimulation (VAS)",
+     "definition": "noninvasive technique that uses vibratory and sound stimulation to determine fetal well-being in the antepartum period"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Childbirth Education Options",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "birth plan",
+     "definition": "form of communication between a birthing person, their support people, and the care team they have chosen for their birth outlining their wishes for the labor and birth"
+    },
+    {
+     "term": "childbirth education",
+     "definition": "becoming educated in the process of pregnancy, labor, birth, and postpartum and newborn care"
+    },
+    {
+     "term": "deepening",
+     "definition": "relaxation to the point where the birthing person is in a limp, almost anesthetized state"
+    },
+    {
+     "term": "directing",
+     "definition": "consciously organizing one’s body prior to and during an action so that the head leads the body’s movement"
+    },
+    {
+     "term": "inhibiting",
+     "definition": "conscious act of preventing oneself from rushing into an action without thoughtful consideration of the body"
+    },
+    {
+     "term": "physiologic birth",
+     "definition": "birth that occurs vaginally and without medical intervention"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Process of Labor and Birth",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "active phase",
+     "definition": "phase of labor in the first stage that lasts from 6 cm (nulliparous) or 4 cm (multiparous) to 10 cm/100 percent effacement"
+    },
+    {
+     "term": "early phase",
+     "definition": "early part of the first stage of labor lasting until 6 cm in a nulliparous person and 4 cm in a multiparous person"
+    },
+    {
+     "term": "external cephalic version (ECV)",
+     "definition": "procedure that attempts to change the fetal position and, if successful, can negate the need for a cesarean birth"
+    },
+    {
+     "term": "fetal attitude",
+     "definition": "description of the presence of flexion or extension (also referred to as deflexed) of the fetal head and neck"
+    },
+    {
+     "term": "fetal position",
+     "definition": "relation of the presenting fetal part to the pelvic anatomic landmarks"
+    },
+    {
+     "term": "first stage",
+     "definition": "stage of labor in which contractions and cervical dilation occur; ends with complete dilation/effacement"
+    },
+    {
+     "term": "fourth stage",
+     "definition": "stage of labor that begins after the placenta delivery and the end of perineal assessment/repair and ends 1 to 4 hours later"
+    },
+    {
+     "term": "labor",
+     "definition": "uterine contractions that lead to dilation and effacement of the cervix and move the presenting fetal part through the pelvis"
+    },
+    {
+     "term": "lightening",
+     "definition": "process by which the fetal presenting part descends into the maternal pelvis; occurs prior to or during labor"
+    },
+    {
+     "term": "molding",
+     "definition": "compression of the cranial bones, sutures, and fontanelles of the fetus to allow for the fetus to pass through the birthing person’s pelvis"
+    },
+    {
+     "term": "oblique lie",
+     "definition": "describes a fetus with the long axis at an angle between the perpendicular and parallel"
+    },
+    {
+     "term": "passage",
+     "definition": "pelvic anatomy that the fetus navigates during birth"
+    },
+    {
+     "term": "passenger",
+     "definition": "fetus and how they proceed through the passage"
+    },
+    {
+     "term": "position",
+     "definition": "position of the laboring and birthing person; impacts much of the birth process and often changes the course of labor"
+    },
+    {
+     "term": "power",
+     "definition": "strength of the uterine muscle contractions and the birthing person’s expulsive efforts"
+    },
+    {
+     "term": "psyche",
+     "definition": "mind of the laboring and birthing person, which can have a lasting impact on every stage of labor and birth"
+    },
+    {
+     "term": "restitution",
+     "definition": "external rotation of the fetal head once the head is born, whereby the fetus then turns to the left or right oblique diameter of the pelvis to allow passage of the shoulders under the maternal pubic arch"
+    },
+    {
+     "term": "second stage",
+     "definition": "stage of labor in which the cervix reaches 10 cm dilation/100 percent effacement; lasts until birth occurs"
+    },
+    {
+     "term": "third stage",
+     "definition": "stage of labor that begins after birth and ends with completion of the placenta delivery and perineal assessment/repair"
+    },
+    {
+     "term": "transverse lie",
+     "definition": "describes a fetus with the long axis perpendicular to the maternal long axis"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Electronic Fetal and Uterine Contraction Monitoring",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absent FHR variability",
+     "definition": "lack of FHR baseline fluctuation"
+    },
+    {
+     "term": "accelerations",
+     "definition": "abrupt increases in the FHR above the baseline 15 bpm or more lasting 15 seconds or more"
+    },
+    {
+     "term": "bradycardia",
+     "definition": "FHR baseline less than 110 bpm lasting greater than 10 minutes"
+    },
+    {
+     "term": "contraction frequency",
+     "definition": "how often the contractions are occurring, determined by measuring from the beginning of one contraction to the beginning of the next contraction"
+    },
+    {
+     "term": "contraction length",
+     "definition": "how long the contraction lasts, determined by measuring the time between the beginning of the contraction to the end of the contraction"
+    },
+    {
+     "term": "contraction strength",
+     "definition": "intensity of the contraction, determined externally by palpation or internally by the intrauterine pressure catheter"
+    },
+    {
+     "term": "early decelerations",
+     "definition": "usually, symmetrical, gradual FHR declines that then return to baseline, mirroring the uterine contraction"
+    },
+    {
+     "term": "fetal heart rate (FHR)",
+     "definition": "heart rate and rhythm of the fetus"
+    },
+    {
+     "term": "fetal reserve",
+     "definition": "fetus’s capacity to tolerate the normal intermittent interruptions in oxygenation during labor and recover back to full oxygenation"
+    },
+    {
+     "term": "fetal scalp electrode (FSE)",
+     "definition": "affixed to the scalp of the fetus and provides close monitoring of the fetal heart rate"
+    },
+    {
+     "term": "FHR baseline",
+     "definition": "average beats per minute in a 10-minute segment, excluding periodic changes or marked variability"
+    },
+    {
+     "term": "FHR variability",
+     "definition": "beat-to-beat fluctuations in the FHR baseline"
+    },
+    {
+     "term": "intermittent auscultation (IA)",
+     "definition": "technique of assessing fetal well-being by listening to and counting the fetal heart rate for a specified amount of time and at specified intervals, depending upon the stage of labor"
+    },
+    {
+     "term": "intrauterine pressure catheter (IUPC)",
+     "definition": "device placed between the uterus and fetus that measures the exact pressure inside the uterus at rest and during contractions"
+    },
+    {
+     "term": "intrauterine resuscitation",
+     "definition": "specific interventions aimed at increasing oxygen to the placenta and to the umbilical cord to reverse fetal hypoxia"
+    },
+    {
+     "term": "late decelerations",
+     "definition": "symmetrical, gradual decreases in FHR after the start of a uterine contraction, with return to baseline after the ending of the contraction"
+    },
+    {
+     "term": "marked FHR variability",
+     "definition": "FHR baseline fluctuation greater than 25 bpm"
+    },
+    {
+     "term": "minimal FHR variability",
+     "definition": "FHR fluctuations of 5 bpm or fewer"
+    },
+    {
+     "term": "mm Hg",
+     "definition": "millimeters of mercury, abbreviated mm Hg; measurement unit of intrauterine pressure catheter"
+    },
+    {
+     "term": "moderate FHR variability",
+     "definition": "FHR fluctuations between 6 and 25 bpm"
+    },
+    {
+     "term": "Montevideo unit",
+     "definition": "unit of measurement of uterine contraction strength via IUPC"
+    },
+    {
+     "term": "periodic changes in the FHR",
+     "definition": "accelerations and decelerations of the FHR, abrupt or gradual, in relation to the FHR baseline"
+    },
+    {
+     "term": "prolonged decelerations",
+     "definition": "isolated, sporadic decelerations of at least 15 bpm from the FHR baseline that last 2 to 10 minutes from onset to return to baseline"
+    },
+    {
+     "term": "tachycardia",
+     "definition": "FHR baseline greater than 160 bpm"
+    },
+    {
+     "term": "tocodynamometer",
+     "definition": "device that detects the frequency of uterine contractions"
+    },
+    {
+     "term": "uterine contraction (UC)",
+     "definition": "tightening and shortening of the uterine muscles"
+    },
+    {
+     "term": "uteroplacental insufficiency",
+     "definition": "disruption of the delivery of oxygen and nutrients to the fetus from the placenta"
+    },
+    {
+     "term": "variable decelerations",
+     "definition": "abrupt decelerations of the FHR of at least 15 bpm below the baseline that last at least 15 seconds and less than 2 minutes, regardless of any uterine contraction"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Pain Management During Labor and Birth",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acupressure",
+     "definition": "practice of stimulating or putting pressure on specific areas of the body"
+    },
+    {
+     "term": "aromatherapy",
+     "definition": "use of essential oils to aid in relaxation"
+    },
+    {
+     "term": "biofeedback",
+     "definition": "mind-body practice where a sensor monitors different pain reactions in the body while the person uses techniques to control those reactions."
+    },
+    {
+     "term": "counter pressure",
+     "definition": "act of giving sustained pressure to the back, hips, sacrum, or other joints"
+    },
+    {
+     "term": "doulas",
+     "definition": "trained support laypersons who provide emotional, physical, and social support during pregnancy, labor, and postpartum"
+    },
+    {
+     "term": "effleurage",
+     "definition": "light stroking massage using the tips of the fingers in slow, long strokes"
+    },
+    {
+     "term": "epidural anesthesia",
+     "definition": "regional anesthesia produced by injection and infusion of a local anesthetic (bupivacaine [Marcaine]) and a narcotic (fentanyl) around the spinal nerves to block pain from T10 to S5 during labor"
+    },
+    {
+     "term": "failed intubation",
+     "definition": "difficult airway with lack of success on more than two attempts"
+    },
+    {
+     "term": "focal points",
+     "definition": "used when the laboring person focuses on a picture or an object during the contraction to direct attention away from the contraction"
+    },
+    {
+     "term": "hydrotherapy",
+     "definition": "process of the laboring person submerging in water for pain relief"
+    },
+    {
+     "term": "imagery",
+     "definition": "uses the mind-body connection to focus the laboring person’s awareness on a positive image"
+    },
+    {
+     "term": "pelvic tilts",
+     "definition": "rocking of the pelvis by moving the back up, then sinking the back down"
+    },
+    {
+     "term": "pudendal block",
+     "definition": "local anesthetizing of the pudendal nerve that provides sensation to the perineum, anus, vulva, and clitoris"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Nursing Care and Interventions During Labor and Birth",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amniotomy",
+     "definition": "procedure performed during labor and delivery in which a health-care provider intentionally breaks the amniotic sac or amniotic membrane; known as the artificial rupture of membranes (AROM)"
+    },
+    {
+     "term": "delayed cord clamping",
+     "definition": "allowing extra time for blood in the cord and placenta to flow to the baby by waiting to clamp the cord, usually for 1 minute after birth"
+    },
+    {
+     "term": "first-degree laceration",
+     "definition": "tear of the labia and perineum that affects the skin and subcutaneous tissue"
+    },
+    {
+     "term": "fourth-degree laceration",
+     "definition": "tear that extends through the skin, subcuticular tissue, muscles of the perineum, and anal sphincter into the rectal mucosa; includes damage to the pelvic floor and surrounding anal and rectal mucosa"
+    },
+    {
+     "term": "involution",
+     "definition": "process by which the uterus begins to return to its prepregnant size"
+    },
+    {
+     "term": "lochia",
+     "definition": "vaginal discharge composed of blood, mucus, and tissue during the postpartum period"
+    },
+    {
+     "term": "obstetric examination",
+     "definition": "medical assessment conducted by a health-care provider to evaluate and monitor the health and progress of the pregnant person and their developing fetus throughout pregnancy"
+    },
+    {
+     "term": "obstetric triage",
+     "definition": "rapid assessment and prioritization of care based on the specific obstetric and gynecologic needs"
+    },
+    {
+     "term": "open glottis pushing",
+     "definition": "spontaneous or natural pushing, a technique used during the second stage of labor"
+    },
+    {
+     "term": "postpartum hemorrhage",
+     "definition": "postpartum bleeding that exceeds 500 mL for a vaginal delivery and 1,000 mL for a cesarean birth"
+    },
+    {
+     "term": "retained placenta",
+     "definition": "when the placenta fails to spontaneously separate from the uterus during the third stage of labor within 30 minutes after birth"
+    },
+    {
+     "term": "second-degree laceration",
+     "definition": "tear that affects the skin, subcutaneous tissue, and muscle of the perineum as well as the vagina"
+    },
+    {
+     "term": "shoulder dystocia",
+     "definition": "condition presenting during delivery in which the head of the newborn is delivered but a shoulder is trapped behind the birthing person’s pubic bone"
+    },
+    {
+     "term": "skin-to-skin contact",
+     "definition": "placing of the newborn directly on the skin of a parent to promote bonding"
+    },
+    {
+     "term": "third-degree laceration",
+     "definition": "perineal tear that extends to or through the anal sphincter"
+    },
+    {
+     "term": "uterine atony",
+     "definition": "lack of muscle tone in the uterus following birth"
+    },
+    {
+     "term": "uterotonics",
+     "definition": "medications that increase the tone and contractility of the uterus"
+    },
+    {
+     "term": "vaginal examination",
+     "definition": "medical assessment conducted by a health-care provider to evaluate and monitor the health and progress of the pregnant person during labor, to include cervical dilation, effacement, cervical position, station, and presenting part and position of the fetus"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Complications of Labor and Birth",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amnioinfusion",
+     "definition": "process of replacing amniotic fluid by adding fluid back to the uterus"
+    },
+    {
+     "term": "anaphylactoid syndrome of pregnancy (ASP)",
+     "definition": "(also: amniotic fluid embolus) anaphylactic reaction to amniotic fluid entering the respiratory system"
+    },
+    {
+     "term": "Bishop score",
+     "definition": "tool used to determine if the cervix is favorable"
+    },
+    {
+     "term": "dystocia",
+     "definition": "lack of progress during labor, which could make it prolonged or difficult"
+    },
+    {
+     "term": "fetal dystocia",
+     "definition": "complication in which the fetal head is unable to navigate through the pelvis"
+    },
+    {
+     "term": "induction of labor",
+     "definition": "stimulation of uterine contractions prior to the spontaneous onset of labor"
+    },
+    {
+     "term": "inversion of the uterus",
+     "definition": "uterus turning inside out, protruding through the vagina, and causing a life-threatening complication in the third stage of labor"
+    },
+    {
+     "term": "labor augmentation",
+     "definition": "enhancement of inadequate uterine contractions that have failed to cause cervical dilation, effacement, or fetal descent"
+    },
+    {
+     "term": "McRoberts maneuver",
+     "definition": "process of flexing the laboring person’s legs until the thigh touches the abdomen"
+    },
+    {
+     "term": "meconium-stained amniotic fluid",
+     "definition": "brown or green staining of amniotic fluid due to the fetal passage of meconium"
+    },
+    {
+     "term": "obstetric forceps",
+     "definition": "metal instruments placed on the fetal head to assist in delivery of the fetus"
+    },
+    {
+     "term": "operative delivery",
+     "definition": "refers to the use of forceps or vacuum to assist with a vaginal birth"
+    },
+    {
+     "term": "pelvic dystocia",
+     "definition": "labor complication that occurs when the size of the fetal head is larger than the size of the maternal pelvis due to a small capacity of the pelvic inlet, midpelvis, or pelvic outlet"
+    },
+    {
+     "term": "precipitous labor",
+     "definition": "delivery that is extremely rapid and usually less than 3 hours from start of the contractions to birth"
+    },
+    {
+     "term": "prolapsed cord",
+     "definition": "umbilical cord lying beside or in front of the fetal presenting part"
+    },
+    {
+     "term": "shoulder dystocia",
+     "definition": "impaction of the fetal shoulder into the symphysis pubis or sacral promontory, preventing the delivery of the fetus"
+    },
+    {
+     "term": "spontaneous abortion (SAB)",
+     "definition": "loss of a pregnancy prior to 20 weeks’ gestation"
+    },
+    {
+     "term": "succenturiate lobe",
+     "definition": "accessory lobe that is separate from the main placenta"
+    },
+    {
+     "term": "uterine dystocia",
+     "definition": "labor complication in which lack of cervical dilation occurs due to insufficient contraction strength, frequency, or duration"
+    },
+    {
+     "term": "uterine rupture",
+     "definition": "tearing or opening in the muscle of the uterus"
+    },
+    {
+     "term": "uterine tachysystole",
+     "definition": "more than five contractions occurring in 10 minutes averaged over 30 minutes"
+    },
+    {
+     "term": "vacuum extractor",
+     "definition": "device that uses suction to help deliver the fetal head"
+    },
+    {
+     "term": "vaginal birth after cesarean (VBAC)",
+     "definition": "successful trial of labor and eventual birth after a previous cesarean birth"
+    },
+    {
+     "term": "vasa previa",
+     "definition": "condition in which fetal vessels implant into the membranes and cross over the cervix in front of the fetal presenting part"
+    },
+    {
+     "term": "velamentous insertion of the cord",
+     "definition": "complication in which the vessels of the umbilical cord branch before reaching the placenta"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Postpartum Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "couplet",
+     "definition": "newborn and postpartum person considered as one unit or patient"
+    },
+    {
+     "term": "diaphoresis",
+     "definition": "process of excessive sweating stimulated by a physiologic event or drug reaction"
+    },
+    {
+     "term": "engorgement",
+     "definition": "painful sensation of filling of the breasts, described as a feeling of hard breasts that ache and are hot to the touch"
+    },
+    {
+     "term": "foremilk",
+     "definition": "milk low in fat content, released at the beginning of a breast-feeding session"
+    },
+    {
+     "term": "hindmilk",
+     "definition": "milk high in fat and calories, released later in the breast-feeding session"
+    },
+    {
+     "term": "lactogenesis",
+     "definition": "physiologic process of developing the means to secrete milk"
+    },
+    {
+     "term": "lochia alba",
+     "definition": "final postpartum discharge that is yellow-white and consists of white blood cells, epithelial cells, and mucus; occurs from approximately day 10 to 28."
+    },
+    {
+     "term": "lochia rubra",
+     "definition": "bright to dark red discharge during the first few postpartum days that originates at the placental site and consists of blood, cervical discharge, and uterine lining"
+    },
+    {
+     "term": "lochia serosa",
+     "definition": "pinkish-brown discharge that lasts approximately 4 to 10 days"
+    },
+    {
+     "term": "Maternal Role Attainment Theory",
+     "definition": "theory suggesting that early skin-to-skin contact, breast-feeding, and minimizing time apart promote bonding, decrease maternal anxiety, and allow for maternal role attainment"
+    },
+    {
+     "term": "postpartum blues",
+     "definition": "(also: baby blues) low moods that are common during the first 2 weeks of the postpartum period that resolve by themselves without treatment or medication"
+    },
+    {
+     "term": "postpartum depression",
+     "definition": "mood disorder whose symptoms are feelings of extreme stress, detachment from the newborn, anxiety, and feelings of being overwhelmed that last longer than 2 weeks and are more severe than postpartum blues"
+    },
+    {
+     "term": "sitz bath",
+     "definition": "warm bath for soaking the perineum, which can be used for 15 to 20 minutes multiple times during the facility stay and after returning home"
+    },
+    {
+     "term": "taking-hold phase",
+     "definition": "phase starting 2 to 4 days after delivery, in which the postpartum person begins to initiate actions without relying on the nurse or partner"
+    },
+    {
+     "term": "taking-in phase",
+     "definition": "phase starting 1 or 2 days after birth, in which the postpartum person is concerned with physical recovery, adapting to body changes, and caring for the newborn"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Postpartum Complications",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cognitive behavioral therapy",
+     "definition": "evidence-based therapy that helps people change their thinking patterns"
+    },
+    {
+     "term": "early PPH",
+     "definition": "(also: primary PPH) hemorrhage that occurs after birth of the placenta up to 24 hours postpartum"
+    },
+    {
+     "term": "late PPH",
+     "definition": "(also: secondary PPH) hemorrhage that occurs after the first 24 hours up to 12 weeks postpartum"
+    },
+    {
+     "term": "mastitis",
+     "definition": "inflammation and/or infection of the breast"
+    },
+    {
+     "term": "postpartum endometritis",
+     "definition": "infection of the uterus in the first 6 weeks after birth"
+    },
+    {
+     "term": "postpartum psychosis (PPP)",
+     "definition": "mood disorder that occurs suddenly and can be very dangerous, with symptoms occurring within a few hours to weeks after birth; characterized by delusional thinking, hallucinations, and other psychotic symptoms"
+    },
+    {
+     "term": "primary PPH",
+     "definition": "(also: early PPH) hemorrhage that occurs after birth of the placenta up to 24 hours postpartum"
+    },
+    {
+     "term": "quantitative blood loss (QBL)",
+     "definition": "process of weighing and measuring the amount of blood loss during the birth and immediate postpartum period"
+    },
+    {
+     "term": "secondary PPH",
+     "definition": "(also: late PPH) hemorrhage that occurs after the first 24 hours up to 12 weeks postpartum"
+    },
+    {
+     "term": "subinvolution",
+     "definition": "inability of the postpartum uterus to return to its original size"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Immediate Care of the Newborn",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acrocyanosis",
+     "definition": "cyanosis occurring only on the hands and feet, an expected finding in a newborn, that lasts up to a week"
+    },
+    {
+     "term": "Apgar assessment",
+     "definition": "standardized assessment to evaluate the response of the newborn’s transition to extrauterine life based on heart rate, respiration, reflex irritability, muscle tone, and color at 1 minute and 5 minutes post birth"
+    },
+    {
+     "term": "cold stress",
+     "definition": "occurs when excessive heat loss requires the infant to use compensatory mechanisms (increased respirations and nonshivering thermogenesis) to maintain core body temperature"
+    },
+    {
+     "term": "conduction",
+     "definition": "heat loss occurring from direct contact with a cooler surface"
+    },
+    {
+     "term": "convection",
+     "definition": "heat loss occurring when heat is transferred from the body surface to the surrounding air by a current"
+    },
+    {
+     "term": "encephalopathy with hyperammonemia",
+     "definition": "high levels of ammonia in the blood that cause brain damage"
+    },
+    {
+     "term": "evaporation",
+     "definition": "heat loss that occurs when liquid is converted to vapor"
+    },
+    {
+     "term": "extrauterine life",
+     "definition": "life outside the uterus"
+    },
+    {
+     "term": "first period of reactivity",
+     "definition": "initial episode of neonatal behavior beginning at birth, lasting about 30 minutes, and characterized by activity, alertness, responsiveness, and interaction with anyone nearby"
+    },
+    {
+     "term": "galactosemia",
+     "definition": "buildup of galactose in the blood"
+    },
+    {
+     "term": "homeothermic",
+     "definition": "attempting stabilization internally despite significant temperature variations in the environment the neonate is presently in"
+    },
+    {
+     "term": "intrauterine life",
+     "definition": "life inside the uterus"
+    },
+    {
+     "term": "meconium",
+     "definition": "first stool the newborn passes, consisting of amniotic fluid, mucus, lanugo, and bile"
+    },
+    {
+     "term": "muscle tone",
+     "definition": "tension of healthy muscles that contributes a slight resistance to passive displacement of a limb"
+    },
+    {
+     "term": "neutral thermal environment",
+     "definition": "the temperature range necessary for heat production to be at a minimum to maintain normal body temperature"
+    },
+    {
+     "term": "nonshivering thermogenesis",
+     "definition": "increase in metabolic heat production above the basal metabolism that is not associated with muscle activity"
+    },
+    {
+     "term": "patent ductus arteriosus (PDA)",
+     "definition": "cardiac defect that occurs when a fetal anatomic shunt, the ductus arteriosus, fails to close after birth"
+    },
+    {
+     "term": "patent foramen ovale (PFO)",
+     "definition": "cardiac defect that occurs when a fetal anatomic shunt, the foramen ovale, fails to close after birth"
+    },
+    {
+     "term": "period of decreased responsiveness",
+     "definition": "secondary episode of neonatal behavior, lasting about 30 minutes to 2 hours, characterized by a marked decrease in motor activity, decreased vital signs, and deep sleep"
+    },
+    {
+     "term": "radiation",
+     "definition": "heat loss occurring from transfer of heat to cool solid objects not in direct contact with the newborn"
+    },
+    {
+     "term": "reflex irritability",
+     "definition": "newborn’s response to stimulation from the nurse"
+    },
+    {
+     "term": "second period of reactivity",
+     "definition": "third and final episode of neonatal behavior lasting about 2 to 8 hours, characterized by increased activity, alertness, oral secretions, and an interest in feeding and parental-neonatal bonding; this is the final stage in neonatal transition"
+    },
+    {
+     "term": "ten-step warm chain",
+     "definition": "standardized program developed in 1997 by the World Health Organization to support thermal stability in the newborn"
+    },
+    {
+     "term": "thermoregulation",
+     "definition": "maintenance of thermal balance by the loss of heat to the environment at a rate equal to the heat being produced"
+    },
+    {
+     "term": "transient neonatal thrombocytopenia",
+     "definition": "condition of decreased platelets that develops in neonates"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Newborn Assessment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adrenogenital syndrome",
+     "definition": "(also: congenital adrenal hyperplasia) syndrome in which excessive amounts of androgen and other hormones secreted by the adrenal gland can present as edema of the genitalia"
+    },
+    {
+     "term": "anterior fontanelle",
+     "definition": "larger of the two fontanelles, located in the anterior of the fetal skull, diamond shaped"
+    },
+    {
+     "term": "apnea",
+     "definition": "condition occurring when breathing has stopped for 20 seconds or longer"
+    },
+    {
+     "term": "appropriate for gestational age (AGA)",
+     "definition": "newborn whose weight and/or length measures within the 10th and the 90th percentile compared to all other newborns their age, according to the CDC growth chart"
+    },
+    {
+     "term": "arm recoil",
+     "definition": "part of the Ballard estimation of gestational age assessment, assessing passive flexor tone of the biceps"
+    },
+    {
+     "term": "Ballard Score",
+     "definition": "(also: estimation of gestational age by maturity rating) tool developed by Ballard that measures physical and neuromuscular findings to determine the approximate gestational age of the newborn"
+    },
+    {
+     "term": "Barlow maneuver",
+     "definition": "assessment of the newborn for congenital hip dysplasia done by adducting the hip while applying pressure on the knee to direct the force posteriorly"
+    },
+    {
+     "term": "brachial palsy",
+     "definition": "partial or complete paralysis of portions of the arm resulting from trauma to the clavicle during the birth process"
+    },
+    {
+     "term": "Brazelton Behavioral Assessment",
+     "definition": "comprehensive psychologic assessment completed on a newborn to assess their capabilities for social relationships"
+    },
+    {
+     "term": "caput succedaneum",
+     "definition": "benign condition that crosses the suture lines in which edema is observed on a newborn’s scalp shortly after birth and is related to trauma during the delivery"
+    },
+    {
+     "term": "cephalohematoma",
+     "definition": "condition in which there is an accumulation of serosanguineous or bloody fluid below the periosteum of the skull that does not cross the suture line, typically from an instrument-assisted birth"
+    },
+    {
+     "term": "cryptorchidism",
+     "definition": "condition in which the testes do not descend"
+    },
+    {
+     "term": "dermal melanocytosis",
+     "definition": "bluish-gray spots of the skin occurring on the back across the shoulders, hips, near the buttocks, and legs (formerly called Mongolian spots)"
+    },
+    {
+     "term": "Dimension I: Interactive Process",
+     "definition": "assesses the newborn’s alertness, orientation, and responsiveness to visual and auditory cues"
+    },
+    {
+     "term": "Dimension II: Motoric Process",
+     "definition": "assesses the newborn’s motor tone and activity level"
+    },
+    {
+     "term": "Dimension III: Organizational Process",
+     "definition": "assesses the newborn’s ability to achieve and maintain a state of alertness, not be irritable, and not be disturbed by stimuli"
+    },
+    {
+     "term": "Dimension IV: Physical Response to Stress",
+     "definition": "assesses physical symptoms in the newborn in response to being handled and dressed"
+    },
+    {
+     "term": "epispadias",
+     "definition": "condition in which the urethral meatus is located on the dorsal side of the penis"
+    },
+    {
+     "term": "Epstein pearls",
+     "definition": "small, firm, white cysts containing keratin that are sometimes found on the gums of a newborn’s mouth"
+    },
+    {
+     "term": "erythema toxicum",
+     "definition": "normal newborn rash abruptly occurring as yellow or white papules over an erythematous base on the newborn’s body except the palms; occurs in 30 percent to 70 percent of newborns"
+    },
+    {
+     "term": "fontanelle",
+     "definition": "soft spot located on the newborn’s head where the cranial bones meet and leave openings to allow for molding of the head during birth"
+    },
+    {
+     "term": "frenulum",
+     "definition": "tiny fold of mucous membrane that runs from the floor of the mouth to the midline of the tongue’s underside"
+    },
+    {
+     "term": "hydrocele",
+     "definition": "condition in which there is a collection of fluid in the scrotal sac"
+    },
+    {
+     "term": "hypospadias",
+     "definition": "condition in which the urethral meatus is located on the ventral side of the penis"
+    },
+    {
+     "term": "imperforate anus",
+     "definition": "condition in which the opening to the anus is missing or blocked"
+    },
+    {
+     "term": "lanugo",
+     "definition": "fine, soft hair that covers the newborn’s back, shoulders, cheeks, forehead, and scalp; more common in newborns that are born early and often disappears within 4 weeks after birth"
+    },
+    {
+     "term": "large for gestational age (LGA)",
+     "definition": "newborn whose weight and/or length measures above the 90th percentile compared to all other newborns their age, according to the CDC growth chart"
+    },
+    {
+     "term": "meconium ileus",
+     "definition": "condition in which there is no passage of meconium in the first 24 to 48 hours after birth"
+    },
+    {
+     "term": "milia",
+     "definition": "exposed sebaceous glands that look like baby acne on the newborn’s face, nose, or chin, or all three"
+    },
+    {
+     "term": "neonatal jaundice",
+     "definition": "condition that arises from an excess of bilirubin in the blood due to an increase in breakdown of red blood cells and that manifests in a newborn as a yellowish discoloration of the skin, sclera, and mucous membranes"
+    },
+    {
+     "term": "Ortolani maneuver",
+     "definition": "assessment of the newborn for congenital hip dysplasia done by placing anterior pressure on the greater trochanters, then gently and smoothly abducting the newborn’s legs"
+    },
+    {
+     "term": "phimosis",
+     "definition": "condition in which the opening of the foreskin is small and cannot be pulled back over the tip of the penis"
+    },
+    {
+     "term": "polydactyly",
+     "definition": "condition in which there are more than five digits in the newborn’s hands"
+    },
+    {
+     "term": "posterior fontanelle",
+     "definition": "smaller of the two fontanelles, located at the junction of the parietal bones and the occipital bone on the fetal skull"
+    },
+    {
+     "term": "small for gestational age (SGA)",
+     "definition": "newborn whose weight and/or length measures below the 10th percentile compared to all other newborns their age, according to the CDC growth chart"
+    },
+    {
+     "term": "square window sign",
+     "definition": "part of the Ballard estimation of gestational age assessment, assessing passive flexor tone of the biceps muscle"
+    },
+    {
+     "term": "strawberry hemangioma",
+     "definition": "raised capillary nevi, occurring anywhere on the body, that often increase in size for the first few months of life, slowly decreasing in size over time, and disappearing by 10 years of age"
+    },
+    {
+     "term": "syndactyly",
+     "definition": "condition in which there is a presence of webbing or fusion of fingers or toes"
+    },
+    {
+     "term": "telangiectatic nevus",
+     "definition": "(also: stork bite) pale pink or reddish discoloration at the base of the neck, lower axilla, around the nasal bridge, and on the eyelids"
+    },
+    {
+     "term": "tongue-tie",
+     "definition": "(also: ankyloglossia) abnormally short frenulum or a frenulum that is attached near the bottom of the tongue"
+    },
+    {
+     "term": "vernix caseosa",
+     "definition": "cheesy, white substance covering and protecting the skin during intrauterine life; coverage at birth directly related to gestational age"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Care of the Typical Newborn",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analgesic",
+     "definition": "drug or medication that reduces pain or discomfort"
+    },
+    {
+     "term": "apnea",
+     "definition": "stopped breathing"
+    },
+    {
+     "term": "axillary temperature",
+     "definition": "temperature taken under the arm (in the armpit)"
+    },
+    {
+     "term": "baby acne",
+     "definition": "common short-term skin condition that causes papules and pustules to break out on a baby’s face, chest, or scalp"
+    },
+    {
+     "term": "bacterial meningitis",
+     "definition": "bacterial infection in the lining of the brain and spinal column"
+    },
+    {
+     "term": "breast milk jaundice",
+     "definition": "(also: late-onset breast milk jaundice) jaundice occurring in the first 3 to 5 days of life and lasting 3 weeks to as long as 3 months for some infants"
+    },
+    {
+     "term": "breast-feeding jaundice",
+     "definition": "(also: early-onset jaundice) type of jaundice in which bilirubin levels of >12 mg/dL develop in 13 percent of breast-fed infants by 1 week of life; most commonly caused this early in breast-fed infants by insufficient intake"
+    },
+    {
+     "term": "circumcision",
+     "definition": "surgical removal of the foreskin, the layer of skin that covers the glans (head) of the penis"
+    },
+    {
+     "term": "cluster feeding",
+     "definition": "when an infant chooses to space several feedings closely together with little time between the end of one feeding and the beginning of another"
+    },
+    {
+     "term": "colostrum",
+     "definition": "first breast milk produced in breast-feeding"
+    },
+    {
+     "term": "concavity",
+     "definition": "curving in of a surface"
+    },
+    {
+     "term": "cord care",
+     "definition": "keeping the cord stump and surrounding skin clean and dry, which prevents infection and helps the stump to fall off and the navel to heal more quickly"
+    },
+    {
+     "term": "COVID-19",
+     "definition": "infectious illness caused by the coronavirus SARS-CoV-2 that became a pandemic disease in 2020"
+    },
+    {
+     "term": "cradle cap",
+     "definition": "(also: seborrheic dermatitis) common, harmless skin condition on an infant’s scalp that presents as yellow, scaly patches with a red rash"
+    },
+    {
+     "term": "crepitus",
+     "definition": "crackling or crunching sound made by the damaged bone"
+    },
+    {
+     "term": "cyanosis",
+     "definition": "blue tint to skin and lips"
+    },
+    {
+     "term": "dermatitis",
+     "definition": "skin inflammation"
+    },
+    {
+     "term": "diaper rash",
+     "definition": "common form of dermatitis (skin irritation) in the diaper area of the buttocks, thighs, and genitals"
+    },
+    {
+     "term": "donor breast milk",
+     "definition": "milk from lactating persons who pump or express breast milk and donate it to a regulated breast milk bank, following their policies and procedures"
+    },
+    {
+     "term": "early-onset jaundice",
+     "definition": "(also: breast-feeding jaundice) type of jaundice in which bilirubin levels of >12 mg/dL develop in 13 percent of breast-fed infants by 1 week of life; most commonly caused this early in breast-fed infants by insufficient intake"
+    },
+    {
+     "term": "eczema",
+     "definition": "common skin condition that causes patches of skin to become dry, itchy, and scaly"
+    },
+    {
+     "term": "erythema toxicum neonatorum (ETN)",
+     "definition": "skin condition in newborns that causes a red rash and small, fluid-filled bumps on the face and/or limbs"
+    },
+    {
+     "term": "fissure",
+     "definition": "crack, opening, or split in the skin or tissues of the body, such as the anus from stooling"
+    },
+    {
+     "term": "gastroesophageal reflux (GER)",
+     "definition": "spitting up of liquid or food, when the stomach contents move back up from a baby’s stomach into the esophagus"
+    },
+    {
+     "term": "grunting",
+     "definition": "while breathing out (expiratory grunting), the infant’s way of trying to keep air in the lungs so they will stay open"
+    },
+    {
+     "term": "hyperbilirubinemia",
+     "definition": "increase in the concentration of bilirubin in the serum"
+    },
+    {
+     "term": "hypoglycemia",
+     "definition": "blood glucose level below 40 mg/dL in the term infant; a common transient occurrence in the immediate postbirth period"
+    },
+    {
+     "term": "immunization",
+     "definition": "process by which someone becomes protected against a disease through injections into the skin, nasal spray, or by mouth"
+    },
+    {
+     "term": "influenza",
+     "definition": "viral illness that can cause many of the same symptoms as the common cold but is accompanied by severe body aches and higher fever; commonly referred to as the flu"
+    },
+    {
+     "term": "intercostal retraction",
+     "definition": "sucking-in between the ribs when the infant breathes in"
+    },
+    {
+     "term": "jaundice",
+     "definition": "hyperbilirubinemia in which the skin and sclera of the eyes of the newborn may appear noticeably yellow due to the breakdown of fetal red blood cells"
+    },
+    {
+     "term": "kernicterus",
+     "definition": "type of brain injury that can result from high levels of bilirubin in the baby’s blood"
+    },
+    {
+     "term": "lethargy",
+     "definition": "lack of movement and energy, out-of-the-ordinary sleepiness"
+    },
+    {
+     "term": "nasal flaring",
+     "definition": "when the nostrils flare out with each breath"
+    },
+    {
+     "term": "nonphysiologic jaundice",
+     "definition": "(also: pathologic jaundice) jaundice that may appear in the first 24 hours of life"
+    },
+    {
+     "term": "omphalitis",
+     "definition": "life-threatening infection of the umbilical cord"
+    },
+    {
+     "term": "physiologic jaundice",
+     "definition": "(also: developmental jaundice) jaundice not present in the first 24 hours of life in term infants"
+    },
+    {
+     "term": "physiologic regurgitation",
+     "definition": "(also: reflux) spitting up of stomach contents in infants, or reflux, that occurs when the lower esophageal sphincter muscle lets the stomach contents back into the esophagus because it is not fully developed"
+    },
+    {
+     "term": "respiratory syncytial virus (RSV)",
+     "definition": "contagious virus causing an illness that is more serious than a cold or upper respiratory infection"
+    },
+    {
+     "term": "seborrheic dermatitis",
+     "definition": "(also: cradle cap) common, harmless skin condition on an infant’s scalp that presents as yellow, scaly patches with a red rash"
+    },
+    {
+     "term": "sepsis",
+     "definition": "bacterial infection in the blood"
+    },
+    {
+     "term": "serum",
+     "definition": "amber-colored, protein-rich liquid that separates out when blood coagulates"
+    },
+    {
+     "term": "sudden infant death syndrome (SIDS)",
+     "definition": "unexplained death, usually during sleep, of a seemingly healthy baby that is less than a year old"
+    },
+    {
+     "term": "swaddling",
+     "definition": "traditional practice of wrapping up a baby gently in a light, breathable blanket to help them feel calm and sleepy, thereby offering comfort"
+    },
+    {
+     "term": "temporal artery thermometry",
+     "definition": "measures the temperature of the blood flowing through the temporal artery on the forehead"
+    },
+    {
+     "term": "transcutaneous bilirubin (TCB) monitor",
+     "definition": "painless handheld light meter that is routinely used to scan for bilirubin in the skin"
+    },
+    {
+     "term": "transient neonatal pustular melanosis (TNPM)",
+     "definition": "normal and harmless skin condition that affects term newborns and presents with skin bumps, pustules, or blisters anywhere on the infant’s body"
+    },
+    {
+     "term": "transitional stool",
+     "definition": "stool that follows meconium and is yellowish-green"
+    },
+    {
+     "term": "tympanic thermometer",
+     "definition": "thermometer that uses an infrared ray to measure the temperature inside the ear canal"
+    },
+    {
+     "term": "umbilical cord granuloma",
+     "definition": "small nodule of tissue, which can measure up to 1 cm, that may become evident after the separation of the umbilical cord"
+    },
+    {
+     "term": "umbilical hernia",
+     "definition": "hernia caused by a small hole in the muscular part of the abdominal wall that allows the tissue to bulge out when there is increased abdominal pressure (e.g., crying)"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Care of the Newborn at Risk",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acyanotic",
+     "definition": "cardiac defects that result in oxygen saturations of 90 percent or greater, with a left-to-right shunt"
+    },
+    {
+     "term": "apnea of prematurity (AOP)",
+     "definition": "condition in which breathing stops for 15 to 20 seconds or more, shorter if associated with bradycardia or desaturation"
+    },
+    {
+     "term": "asocial stage",
+     "definition": "general lack of attachment"
+    },
+    {
+     "term": "attachment",
+     "definition": "more integral provision of a secure environment for the infant throughout their progression and exploration"
+    },
+    {
+     "term": "birth injury",
+     "definition": "(also, birth trauma) any physical injury to a newborn caused by labor and delivery"
+    },
+    {
+     "term": "birth trauma",
+     "definition": "(also, birth injury) any physical injury to a newborn caused by labor and delivery"
+    },
+    {
+     "term": "bonding",
+     "definition": "infant and caregiver having experiences they enjoy together"
+    },
+    {
+     "term": "brachial plexus injury (BPI)",
+     "definition": "injury resulting in paralysis involving muscles of the upper extremity due to trauma of C5 through T1"
+    },
+    {
+     "term": "bronchomalacia",
+     "definition": "mobile cartilage in the airways; can cause airway collapse during exhalation"
+    },
+    {
+     "term": "bronchopulmonary dysplasia (BPD)",
+     "definition": "preterm respiratory disease with significant mortality and morbidity"
+    },
+    {
+     "term": "cardiorespiratory compromise",
+     "definition": "apnea, bradycardia, or oxygen desaturation"
+    },
+    {
+     "term": "cleft lip",
+     "definition": "and cleft palate a failure of the tissues to come together at the frontonasal and maxillary processes"
+    },
+    {
+     "term": "congenital disorder",
+     "definition": "any disorder or abnormality present at birth"
+    },
+    {
+     "term": "congenital talipes equinovarus (CTEV)",
+     "definition": "(also, clubfoot) common congenital lower limb deformity"
+    },
+    {
+     "term": "cranial deformities",
+     "definition": "congenital or genetic disorders that affect the development of the cranial anatomy resulting in abnormal form or function"
+    },
+    {
+     "term": "cyanotic",
+     "definition": "cardiac defects that result in oxygen saturations less than 90 percent due to a right-to-left cardiac shunt"
+    },
+    {
+     "term": "drug-resistant seizure",
+     "definition": "occurs when no AED is effective in stopping the recurrence of seizures"
+    },
+    {
+     "term": "dystocia",
+     "definition": "slow, greater than 12 to 24 hours, or difficult labor or delivery"
+    },
+    {
+     "term": "Erb-Duchenne paralysis",
+     "definition": "paralysis due to injury of the nerves C5 and C6 from pulling the head away from the shoulder during a difficult birth"
+    },
+    {
+     "term": "esophageal atresia (EA)",
+     "definition": "(also, tracheoesophageal fistula (TEF)) fetal development anomaly where the esophagus connects to the trachea"
+    },
+    {
+     "term": "extracorporeal membrane oxygenation (ECMO)",
+     "definition": "a life-support method involving a modified form of heart-lung bypass"
+    },
+    {
+     "term": "extremely preterm",
+     "definition": "born at or before 25 weeks of pregnancy"
+    },
+    {
+     "term": "facial paralysis",
+     "definition": "paralysis of cranial nerve 7, the facial nerve, from birth injury"
+    },
+    {
+     "term": "G-tube",
+     "definition": "invasive tube placed directly into the stomach via interventional radiology or surgery"
+    },
+    {
+     "term": "gastroschisis",
+     "definition": "common congenital abdominal wall defect where the abdominal contents are outside the abdomen"
+    },
+    {
+     "term": "gavage",
+     "definition": "route for administering medications and/or liquids, including formula or breast milk, through a small tube placed through the nose or mouth to the stomach or small intestine"
+    },
+    {
+     "term": "genetic disorder",
+     "definition": "any disorder caused by an abnormality in the genetic material, chromosomes, or the genes within the chromosomes"
+    },
+    {
+     "term": "hospice care",
+     "definition": "specialized medical care for an infant nearing the end of life"
+    },
+    {
+     "term": "hypothermia",
+     "definition": "measured auxiliary temperature below 36.5° C"
+    },
+    {
+     "term": "hypoxic ischemia (HI)",
+     "definition": "death of tissue due to lack of oxygen to that area over a period of time"
+    },
+    {
+     "term": "indiscriminate stage",
+     "definition": "where the 6-week-old to 6-month-old infant is interested in others but consolable by all"
+    },
+    {
+     "term": "intracerebellar hemorrhage",
+     "definition": "bleeding in the cerebellar region"
+    },
+    {
+     "term": "intraventricular hemorrhage",
+     "definition": "bleeding in the spaces (ventricles) and fluid-filled areas of the brain"
+    },
+    {
+     "term": "J-tube",
+     "definition": "nasally placed tube that reaches beyond the gastric sphincter to the duodenum or jejunum of the small intestine to provide continuous feeds"
+    },
+    {
+     "term": "Klumpke palsy",
+     "definition": "paralysis defined by the lower portion of the arm being flaccid with an absent grasp reflex, affecting nerves C8 to T1"
+    },
+    {
+     "term": "late preterm",
+     "definition": "born between 34 and 36 completed weeks of pregnancy"
+    },
+    {
+     "term": "macrosomia",
+     "definition": "size larger than expected for gestational age in a neonate"
+    },
+    {
+     "term": "meconium aspiration syndrome (MAS)",
+     "definition": "respiratory distress in a newborn delivered with meconium-stained amniotic fluid with no other underlying reason for respiratory distress"
+    },
+    {
+     "term": "microcephaly",
+     "definition": "head circumference at least two standard deviations below the average findings for someone of the same age and gender"
+    },
+    {
+     "term": "moderately preterm",
+     "definition": "born between 32 and 34 weeks of pregnancy"
+    },
+    {
+     "term": "multiple stage",
+     "definition": "infant 10 or more months old who has many attachments and persons who can console them"
+    },
+    {
+     "term": "murmur",
+     "definition": "sound that is heard where turbulent blood flow occurs through a heart defect"
+    },
+    {
+     "term": "necrotizing enterocolitis (NEC)",
+     "definition": "ischemic necrosis of the intestinal mucosa"
+    },
+    {
+     "term": "neonatal abstinence syndrome (NAS)",
+     "definition": "occurs when the newborn has been exposed to drugs, legal or illegal, that are no longer available, resulting in withdrawal"
+    },
+    {
+     "term": "NG tube",
+     "definition": "feeding tube placed in the infant’s nostril down to their stomach"
+    },
+    {
+     "term": "OG tube",
+     "definition": "feeding tube placed in the infant’s mouth down to their stomach"
+    },
+    {
+     "term": "omphalocele",
+     "definition": "common congenital abdominal wall defect where abdominal contents are held within a sac outside the abdomen"
+    },
+    {
+     "term": "persistent pulmonary hypertension of the newborn (PPHN)",
+     "definition": "elevated pulmonary pressures beyond that time period that the pulmonary vascular resistance is expected to decrease"
+    },
+    {
+     "term": "phrenic nerve paralysis",
+     "definition": "paralysis of the diaphragm"
+    },
+    {
+     "term": "Ponseti method",
+     "definition": "gold standard treatment for clubfoot serial manipulation of the foot and ankle with casting and percutaneous Achilles tenotomy followed by long-term use of a foot abduction brace"
+    },
+    {
+     "term": "positive pressure ventilation (PPV)",
+     "definition": "positive pressure breaths given mechanically to improve ventilation"
+    },
+    {
+     "term": "postterm",
+     "definition": "born after 42 weeks of gestation"
+    },
+    {
+     "term": "psychosocial assessment",
+     "definition": "assessment to determine a family's mental health and social well-being; is performed by a social worker prior to discharge to identify and support any social or financial needs for the family"
+    },
+    {
+     "term": "respiratory distress",
+     "definition": "a state when the increased efforts of breathing cannot meet ventilation and oxygenation demands"
+    },
+    {
+     "term": "respiratory distress syndrome (RDS)",
+     "definition": "once known as hyaline membrane disease, is a common breathing disorder in preterm infants and newborns"
+    },
+    {
+     "term": "resuscitation",
+     "definition": "external ventilation along with chest compressions"
+    },
+    {
+     "term": "sibling rivalry",
+     "definition": "jealousy of the sibling"
+    },
+    {
+     "term": "specific stage",
+     "definition": "usually only one person is able to console the infant"
+    },
+    {
+     "term": "subarachnoid hemorrhage",
+     "definition": "bleeding within the subarachnoid space; occurs in full-term infants as a result of trauma and is the most common"
+    },
+    {
+     "term": "subdural hemorrhage",
+     "definition": "bleeding within the subdural space"
+    },
+    {
+     "term": "Trisomy 13",
+     "definition": "three copies of the chromosome 13"
+    },
+    {
+     "term": "Trisomy 18",
+     "definition": "(also, Edwards syndrome) three copies of the chromosome 18"
+    },
+    {
+     "term": "Trisomy 21",
+     "definition": "(also, Down syndrome (DS)) primarily caused by trisomy of chromosome 21, which results in multiple systemic complications that make up the signs and symptoms of the syndrome"
+    },
+    {
+     "term": "Turner syndrome (TS)",
+     "definition": "monosomy X is a random formation of reproductive cells in the parent giving birth to the person with the syndrome"
+    },
+    {
+     "term": "ventilation",
+     "definition": "effective breaths that result in chest rise with air entry to the lungs"
+    },
+    {
+     "term": "very preterm",
+     "definition": "born at less than 32 weeks of pregnancy"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Perinatal Bereavement",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antepartum fetal death",
+     "definition": "death that occurs before the onset of labor"
+    },
+    {
+     "term": "early pregnancy loss",
+     "definition": "occurs before 20 weeks’ gestation and is most often the result of an abortion"
+    },
+    {
+     "term": "intrapartum fetal death (IPFD)",
+     "definition": "death that occurs after 20 weeks of gestation and after the onset of labor but before birth"
+    },
+    {
+     "term": "late pregnancy loss",
+     "definition": "occurs after 20 weeks’ gestation and is commonly defined as intrauterine fetal demise"
+    },
+    {
+     "term": "neonatal death",
+     "definition": "when a baby dies within the first 28 days of life"
+    },
+    {
+     "term": "neonatal loss",
+     "definition": "when a newborn dies before 28 days of life"
+    },
+    {
+     "term": "perinatal bereavement",
+     "definition": "experience of perinatal persons, their partners, support persons, and family members during and after a perinatal loss"
+    },
+    {
+     "term": "perinatal loss",
+     "definition": "involuntary end of pregnancy after implantation or death of a newborn within 28 days after birth"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Unfolding Case Study: Applying Clinical Judgment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analyze cues",
+     "definition": "ability to determine what the patient cues mean within the context of the patient situation"
+    },
+    {
+     "term": "clinical judgment",
+     "definition": "cognitive, decision-making process nurses perform while carrying out the nursing process"
+    },
+    {
+     "term": "evaluate outcomes",
+     "definition": "ability to determine if the expected patient outcomes are met"
+    },
+    {
+     "term": "generate solutions",
+     "definition": "ability to develop a plan to achieve patient outcomes"
+    },
+    {
+     "term": "prioritize hypotheses",
+     "definition": "ability to arrange the identified patient problems based on urgency"
+    },
+    {
+     "term": "recognize cues",
+     "definition": "ability to determine what information related to the patient situation is most important"
+    },
+    {
+     "term": "take actions",
+     "definition": "ability to implement what intervention(s) to do first, next, or in order of sequence"
+    }
+   ]
+  }
+ ]
+}

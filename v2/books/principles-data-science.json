@@ -1,0 +1,1867 @@
+{
+ "slug": "principles-data-science",
+ "title": "Principles of Data Science",
+ "authors": [
+  "Dr. Shaun V. Ault",
+  "Dr. Soohyun Nam Liao",
+  "Larry Musolino",
+  "Wisam Bukaita",
+  "Aeron Zentner"
+ ],
+ "subject": "computer-science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-data-science/pages/1-introduction",
+ "attribution": "Principles of Data Science by Dr. Shaun V. Ault, Dr. Soohyun Nam Liao, Larry Musolino, Wisam Bukaita, Aeron Zentner, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-data-science/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "What Are Data and Data Science?",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "data analysis",
+     "definition": "the process of examining and interpreting raw data to uncover patterns, discover meaningful insights, and make informed decisions"
+    },
+    {
+     "term": "data collection",
+     "definition": "the systematic process of gathering information on variables of interest"
+    },
+    {
+     "term": "data preparation (data processing)",
+     "definition": "the second step within the data science cycle; converts the collected data into an optimal form for analysis"
+    },
+    {
+     "term": "data reporting",
+     "definition": "the presentation of data in a way that will best convey the information learned from data analysis"
+    },
+    {
+     "term": "data science",
+     "definition": "a field of study that investigates how to collect, manage, and analyze data in order to retrieve meaningful information from some seemingly arbitrary data"
+    },
+    {
+     "term": "data science cycle",
+     "definition": "a process used when investigating data"
+    },
+    {
+     "term": "data visualization",
+     "definition": "the graphical representation of data to point out the patterns and trends involving the use of visual elements such as charts, graphs, and maps"
+    },
+    {
+     "term": "data warehousing",
+     "definition": "the process of storing and managing large volumes of data from various sources in a central location for easier access and analysis by businesses"
+    },
+    {
+     "term": "Internet of Things (IoT)",
+     "definition": "the network of multiple objects interacting with each other through the Internet"
+    },
+    {
+     "term": "predictive analytics",
+     "definition": "statistical techniques, algorithms, and machine learning that analyze historical data and make predictions about future events, an approach often used in medicine to offer more accurate diagnosis and treatment"
+    },
+    {
+     "term": "recommendation system",
+     "definition": "a system that makes data-driven, personalized suggestions for users"
+    },
+    {
+     "term": "sabermetrics",
+     "definition": "a statistical approach to sports team management"
+    },
+    {
+     "term": "sports analytics",
+     "definition": "use of data and business analytics in sports"
+    },
+    {
+     "term": "attribute",
+     "definition": "characteristic or feature that defines an item in a dataset"
+    },
+    {
+     "term": "categorical data",
+     "definition": "data that is represented in different forms and do not indicate measurable quantities"
+    },
+    {
+     "term": "comma-separated values (CSV)",
+     "definition": "format of a dataset in which each item takes up a single line and its values are separated by commas (“,”)"
+    },
+    {
+     "term": "continuous data",
+     "definition": "data whose value is chosen from an infinite set of numbers"
+    },
+    {
+     "term": "data",
+     "definition": "anything that we can analyze to compile some high-level insights"
+    },
+    {
+     "term": "dataset",
+     "definition": "a collection of related and organized information or data points grouped together for reference or analysis"
+    },
+    {
+     "term": "discrete data",
+     "definition": "data that follows a specific precision"
+    },
+    {
+     "term": "Extensible Markup Language (XML)",
+     "definition": "format of a dataset with which uses tags"
+    },
+    {
+     "term": "information",
+     "definition": "some high-level insights that are compiled from data"
+    },
+    {
+     "term": "item",
+     "definition": "an element that makes up a dataset; also referred to as an entry and an instance"
+    },
+    {
+     "term": "JavaScript Object Notation (JSON)",
+     "definition": "format of a dataset that follows the syntax of the JavaScript programming language"
+    },
+    {
+     "term": "nominal data",
+     "definition": "data whose values do not include any ordering notion"
+    },
+    {
+     "term": "numeric data",
+     "definition": "data that are represented in numbers and indicate measurable quantities"
+    },
+    {
+     "term": "ordinal data",
+     "definition": "data whose values include an ordering notion"
+    },
+    {
+     "term": "qualitative data",
+     "definition": "non-numerical data that generally describe subjective attributes or characteristics and are analyzed using methods such as thematic analysis or content analysis"
+    },
+    {
+     "term": "quantitative data",
+     "definition": "data that can be measured by specific quantities and amounts and are often analyzed using statistical methods"
+    },
+    {
+     "term": "structured data",
+     "definition": "dataset whose individual items have the same structure"
+    },
+    {
+     "term": "unstructured data",
+     "definition": "dataset whose individual items have different structures"
+    },
+    {
+     "term": "XML tag",
+     "definition": "any block of text that consists of a pair of angle brackets (< >) with some text inside"
+    },
+    {
+     "term": "Excel",
+     "definition": "a spreadsheet program with a graphical user interface developed by Microsoft to help with the manipulation and analysis of data"
+    },
+    {
+     "term": "Google Sheets",
+     "definition": "a spreadsheet program with a graphical user interface developed by Google to help with the manipulation and analysis of data"
+    },
+    {
+     "term": "programming language",
+     "definition": "a formal language that consists of a set of instructions or commands used to communicate with a computer and instruct it to perform specific tasks"
+    },
+    {
+     "term": "Python",
+     "definition": "a programming language that has extensive libraries and is commonly used for data analysis"
+    },
+    {
+     "term": "R",
+     "definition": "an open-source programming language that is specifically designed for statistical computing and graphics"
+    },
+    {
+     "term": "spreadsheet program",
+     "definition": "a software application consisting of electronic worksheets with rows and columns where data can be entered, manipulated, and calculated"
+    },
+    {
+     "term": "cell",
+     "definition": "a block or rectangle on a table that is specified with a combination of a row number and a column number"
+    },
+    {
+     "term": "DataFrame",
+     "definition": "a data type that Pandas uses to store a multi-column tabular data"
+    },
+    {
+     "term": "Google Colaboratory (Colab)",
+     "definition": "software for editing and running Jupyter Notebook files"
+    },
+    {
+     "term": "Jupyter Notebook",
+     "definition": "a web-based document that helps users run Python programs more interactively"
+    },
+    {
+     "term": "Pandas",
+     "definition": "a Python library specialized for data manipulation and analysis"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Collecting and Preparing Data",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "observational data",
+     "definition": "data that is collected by observing and recording natural events or behaviors in their normal setting without any manipulation or experimentation; typically collected through direct observation or through the use of instruments such as cameras or sensors"
+    },
+    {
+     "term": "transactional data",
+     "definition": "a type of information that records financial transactions, including purchases, sales, and payments. It includes details such as the date, time, and parties involved in the transaction."
+    },
+    {
+     "term": "closed-ended questions",
+     "definition": "clear, structured questions with predetermined answer choices that are effective in gathering quantitative data"
+    },
+    {
+     "term": "measurement error",
+     "definition": "inaccuracies or discrepancies that surface during the process of collecting, recording, or analyzing data caused by human error, environmental factors, or inconsistencies in the data"
+    },
+    {
+     "term": "open-ended questions",
+     "definition": "survey questions that allow for more in-depth responses and provide the opportunity for unexpected insights"
+    },
+    {
+     "term": "sampling",
+     "definition": "the process of selecting a subset of a larger population to represent and gather information about that population"
+    },
+    {
+     "term": "sampling bias",
+     "definition": "occurs when the sample used in a study isn’t representative of the population it intends to generalize; can lead to skewed or inaccurate conclusions"
+    },
+    {
+     "term": "sampling error",
+     "definition": "the difference between the results obtained from a sample and the true value of the population parameter it is intended to represent"
+    },
+    {
+     "term": "sampling frame",
+     "definition": "serves as a guide for selecting a representative sample of the population and determining the coverage of the survey and ultimately affects the validity and accuracy of the results"
+    },
+    {
+     "term": "standardizing data",
+     "definition": "the process of transforming data into a common scale or range to help remove any unit differences or variations in magnitude"
+    },
+    {
+     "term": "application programming interface (API)",
+     "definition": "set of protocols, tools, and definitions for building software applications that allow different software systems to communicate and interact with each other and enable developers to access data and services from other applications, operating systems, or platforms"
+    },
+    {
+     "term": "data dictionary",
+     "definition": "a data structure that stores data in key-value pairs, allowing for efficient retrieval of data using its key"
+    },
+    {
+     "term": "DataFrame",
+     "definition": "a two-dimensional data structure in Python that is used for data manipulation and analysis"
+    },
+    {
+     "term": "data processing",
+     "definition": "the process of collecting, organizing, and manipulating data to produce meaningful information involving the transformation of raw data into a more useful and understandable format"
+    },
+    {
+     "term": "network analysis",
+     "definition": "the examination of relationships and connections between users, data, or entities within a network to identify and analyze influential individuals or groups and understand patterns and trends within the network"
+    },
+    {
+     "term": "regular expressions (regex)",
+     "definition": "a sequence of characters that define a search pattern, used for matching and manipulating strings of text; commonly used for cleaning, processing, and manipulating data in a structured or unstructured format"
+    },
+    {
+     "term": "slicing a string",
+     "definition": "extracting a portion or section of a string based on a specified range of indices"
+    },
+    {
+     "term": "social listening",
+     "definition": "the process of monitoring and analyzing conversations and discussions happening online, specifically on social media platforms, to track mentions, keywords, and hashtags related to a specific topic or business to understand the sentiment, trends, and overall public perception"
+    },
+    {
+     "term": "splitting a string",
+     "definition": "dividing a text string into smaller parts or substrings based on a specified separator"
+    },
+    {
+     "term": "string",
+     "definition": "a data type used to represent a sequence of characters, such as letters, numbers, and symbols, in a computer program"
+    },
+    {
+     "term": "tokenizing",
+     "definition": "the process of breaking down a piece of text or string of characters into smaller units called tokens, which can be words, phrases, symbols, or individual characters"
+    },
+    {
+     "term": "web scraping",
+     "definition": "a method of collecting data from websites using software or scripts. It involves extracting data from the HTML code of a web page and converting it into a usable format."
+    },
+    {
+     "term": "BCNF (Boyce-Codd Normal Form)",
+     "definition": "a normal form that is similar to 3NF but stricter in its requirements for data independence; it ensures that all attributes in a table are functionally dependent on the primary key and nothing else"
+    },
+    {
+     "term": "data aggregation",
+     "definition": "the process of collecting and combining information from multiple sources into a single database or dataset"
+    },
+    {
+     "term": "data discretization",
+     "definition": "the process of converting continuous data into discrete categories or intervals to allow for easier analysis and processing of the data"
+    },
+    {
+     "term": "data integration",
+     "definition": "the process of combining data from multiple sources, such as databases, applications, and files, into a unified view"
+    },
+    {
+     "term": "data standardization",
+     "definition": "the process of transforming data into a common scale or range to help remove any unit differences or variations in magnitude"
+    },
+    {
+     "term": "data transformation",
+     "definition": "the process of modifying data to make it more suitable for the planned analysis"
+    },
+    {
+     "term": "data validation",
+     "definition": "procedure to ensure that the data is reliable and trustworthy for use in the data science project, done by performing checks and tests to identify and correct any errors in the data"
+    },
+    {
+     "term": "exponential transformation",
+     "definition": "a data transformation operation that involves taking the exponent of the data values"
+    },
+    {
+     "term": "imputation",
+     "definition": "the process of estimating missing values in a dataset by substituting them with a statistically reasonable value"
+    },
+    {
+     "term": "log transformation",
+     "definition": "data transformation technique that requires taking the logarithm of the data values and is often used when the data is highly skewed"
+    },
+    {
+     "term": "missing at random (MAR) data",
+     "definition": "missing data related to other variables but not to any unknown or unmeasured variables; the missing data can be accounted for and included in the analysis through statistical techniques"
+    },
+    {
+     "term": "missing completely at random (MCAR) data",
+     "definition": "type of missing data that is not related to any other variables, with no underlying cause for its absence"
+    },
+    {
+     "term": "missing not at random (MNAR) data",
+     "definition": "type of data missing in a way that depends on unobserved data"
+    },
+    {
+     "term": "noisy data",
+     "definition": "data that contains errors, inconsistencies, or random fluctuations that can negatively impact the accuracy and reliability of data analysis and interpretation"
+    },
+    {
+     "term": "normalization",
+     "definition": "the process of transforming numerical data into a standard or common range, usually between 0 and 1, to eliminate differences in scale and magnitude that may exist between different variables in a dataset"
+    },
+    {
+     "term": "normal form",
+     "definition": "a guideline or set of rules used in database design to ensure that a database is well-structured, organized, and free from certain types of data irregularities, such as redundancy and inconsistency"
+    },
+    {
+     "term": "outlier",
+     "definition": "a data point that differs significantly from other data points in a given dataset"
+    },
+    {
+     "term": "scaling",
+     "definition": "one of the steps involved in data normalization; refers to the process of transforming the numerical values of a feature to a particular range"
+    },
+    {
+     "term": "square root transformation",
+     "definition": "data transformation technique that requires taking the square root of the data values; is useful when the data contains values close to zero"
+    },
+    {
+     "term": "text preprocessing",
+     "definition": "the process of cleaning, formatting, and transforming raw text data into a form that is more suitable and easier for natural language processing to understand and analyze"
+    },
+    {
+     "term": "big data",
+     "definition": "complex, high-volume and varied data that are challenging to process with traditional methods"
+    },
+    {
+     "term": "cloud computing",
+     "definition": "the delivery of computing services, such as storage, processing power, and software applications, over the internet"
+    },
+    {
+     "term": "cloud storage",
+     "definition": "type of online storage that allows users and organizations to store, access, and manage data over the internet with data. This data is stored on remote servers managed by a cloud storage service provider."
+    },
+    {
+     "term": "data chunking",
+     "definition": "a technique used to break down large datasets into smaller, more manageable chunks and make them easier to manage, process, analyze, and store; also known as data segmentation"
+    },
+    {
+     "term": "data compression",
+     "definition": "the process of reducing the size of a data file or transmission to make it easier and faster to store, transmit, or manipulate"
+    },
+    {
+     "term": "data indexing",
+     "definition": "the process of organizing and storing data in a way that makes it easier to search and retrieve information"
+    },
+    {
+     "term": "data warehouse",
+     "definition": "a large, organized repository of integrated data from various sources used to support decision-making processes within a company or organization"
+    },
+    {
+     "term": "Huffman coding",
+     "definition": "reduces file size by assigning shorter binary codes to the most frequently used characters or symbols in a given dataset and longer codes to less frequently used characters"
+    },
+    {
+     "term": "lossless compression",
+     "definition": "aims to reduce file size without removing any data, achieving compression by finding patterns and redundancies in the data and representing them more efficiently"
+    },
+    {
+     "term": "lossy compression",
+     "definition": "reduces the size of data by permanently extracting particular data that is considered irrelevant or redundant"
+    },
+    {
+     "term": "metadata",
+     "definition": "data that provides information about other data"
+    },
+    {
+     "term": "NoSQL databases",
+     "definition": "databases designed to handle unstructured data, such as social media content or data from sensors, using non-relational data models"
+    },
+    {
+     "term": "object storage",
+     "definition": "method of storage where data are stored as objects that consist of both data and metadata and often used for storing large volumes of unstructured data, such as images and videos"
+    },
+    {
+     "term": "relational databases",
+     "definition": "databases that organize data in tables and use structured query language (SQL) for data retrieval and management; often used with financial data"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Descriptive Statistics: Statistical Measurements and Probability Distributions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "central tendency",
+     "definition": "the statistical measure that represents the center of a dataset"
+    },
+    {
+     "term": "descriptive statistics",
+     "definition": "the organization, summarization, and graphical display of data"
+    },
+    {
+     "term": "frequency",
+     "definition": "a count of the number of times that an event or observation occurs in an experiment or study"
+    },
+    {
+     "term": "frequency distribution",
+     "definition": "a method of organizing and summarizing a dataset that provides the frequency with which each value in the dataset occurs"
+    },
+    {
+     "term": "mean (also called arithmetic mean)",
+     "definition": "a measure of center of a dataset, calculated by adding up the data values and dividing the sum by the number of data values; average"
+    },
+    {
+     "term": "median",
+     "definition": "the middle value in an ordered dataset"
+    },
+    {
+     "term": "mode",
+     "definition": "the most frequently occurring data value in a dataset"
+    },
+    {
+     "term": "outliers",
+     "definition": "data values that are significantly different from the other data values in a dataset"
+    },
+    {
+     "term": "population data",
+     "definition": "data representing all the outcomes or measurements that are of interest"
+    },
+    {
+     "term": "population mean",
+     "definition": "the average for all measurements of interest corresponding to the entire group under study"
+    },
+    {
+     "term": "population size",
+     "definition": "the number of measurements for the entire group under study"
+    },
+    {
+     "term": "sample data",
+     "definition": "data representing outcomes or measurements collected from a subset or part of a population"
+    },
+    {
+     "term": "sample mean",
+     "definition": "the average for a subset of the measurements of interest"
+    },
+    {
+     "term": "sample size",
+     "definition": "the number of measurements for the subset taken from the overall population"
+    },
+    {
+     "term": "statistical analysis",
+     "definition": "the science of collecting, organizing, and interpreting data to make decisions"
+    },
+    {
+     "term": "trimmed mean",
+     "definition": "a calculation for the average or mean of a dataset where some percentage of data values are removed from the lower and upper end of the dataset; typically used to mitigate the effects of outliers on the mean"
+    },
+    {
+     "term": "coefficient of variation (CV)",
+     "definition": "measures the variation of a dataset by calculating the standard deviation as a percentage of the mean"
+    },
+    {
+     "term": "range",
+     "definition": "a measure of dispersion for a dataset calculated by subtracting the minimum from the maximum of the dataset"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a measure of the spread of a dataset, given in the same units as the data, that indicates how far a typical data value is from the mean"
+    },
+    {
+     "term": "variance",
+     "definition": "the measure of the spread of data values in a dataset based on the squared deviations from the mean, which is the average of the squared deviations of the observations from the mean"
+    },
+    {
+     "term": "conditional probability",
+     "definition": "the probability of an event given that another event has already occurred"
+    },
+    {
+     "term": "interquartile range (IQR)",
+     "definition": "a number that indicates the spread of the middle half, or middle 50%, of the data; the difference between the third quartile (Q₃) and the first quartile (Q₁)"
+    },
+    {
+     "term": "percentiles",
+     "definition": "numbers that divide an ordered dataset into hundredths; used to describe the relative standing of a particular value within a dataset by indicating the percentage of data points that fall below it"
+    },
+    {
+     "term": "quartiles",
+     "definition": "numbers that divide an ordered dataset into quarters; the second quartile is the same as the median"
+    },
+    {
+     "term": "\\(\\boldsymbol{z}\\)-score",
+     "definition": "a measure of the position of a data value in the dataset, calculated by subtracting the mean from the data value and then dividing the difference by the standard deviation"
+    },
+    {
+     "term": "Bayes’ Theorem",
+     "definition": "a method used to calculate a conditional probability when additional information is obtained to refine a probability estimate"
+    },
+    {
+     "term": "complement of an event",
+     "definition": "the set of all outcomes in the sample space that are not included in the event"
+    },
+    {
+     "term": "dependent events",
+     "definition": "events where the probability of occurrence of one event is affected by the occurrence of another event"
+    },
+    {
+     "term": "empirical probability",
+     "definition": "a probability that is calculated based on data that has been collected from an experiment"
+    },
+    {
+     "term": "event",
+     "definition": "a subset of the sample space"
+    },
+    {
+     "term": "independent events",
+     "definition": "events where the probability of occurrence of one event is not affected by the occurrence of another event"
+    },
+    {
+     "term": "mutually exclusive events",
+     "definition": "events that cannot occur at the same time"
+    },
+    {
+     "term": "outcome",
+     "definition": "the result of a single trial in a probability experiment"
+    },
+    {
+     "term": "probability",
+     "definition": "a numerical measure that assesses the likelihood of occurrence of an event"
+    },
+    {
+     "term": "probability analysis",
+     "definition": "provides the tools to model, understand, and quantify uncertainties, allowing data scientists to make informed decisions from data"
+    },
+    {
+     "term": "sample space",
+     "definition": "the set of all possible outcomes in a probability experiment"
+    },
+    {
+     "term": "relative frequency probability",
+     "definition": "a method of determining the likelihood of an event occurring based on the observed frequency of its occurrence in a given sample or population"
+    },
+    {
+     "term": "theoretical probability",
+     "definition": "a probability that is calculated based on an assessment of equally likely outcomes"
+    },
+    {
+     "term": "binomial distribution",
+     "definition": "a probability distribution for a discrete random variable that is the number of successes in n independent trials. Each of these trials has two possible outcomes, success or failure, with the probability of success in each trial the same."
+    },
+    {
+     "term": "continuous probability distribution",
+     "definition": "probability distribution that deals with random variables that can take on any value within a given range or interval"
+    },
+    {
+     "term": "continuous random variable",
+     "definition": "a random variable where there is an infinite number of values that the variable can take on"
+    },
+    {
+     "term": "discrete probability distribution",
+     "definition": "probability distribution associated with variables that take on a finite or countably infinite number of distinct values"
+    },
+    {
+     "term": "discrete random variable",
+     "definition": "a random variable where there is only a finite or countable infinite number of values that the variable can take on"
+    },
+    {
+     "term": "empirical rule",
+     "definition": "a rule that provides the percentages of data values falling within one, two, and three standard deviations from the mean for a bell-shaped (normal) distribution"
+    },
+    {
+     "term": "normal distribution",
+     "definition": "a bell-shaped distribution curve that is used to model many measurements, including IQ scores, salaries, heights, weights, blood pressures, etc."
+    },
+    {
+     "term": "Poisson distribution",
+     "definition": "a probability distribution for discrete random variables used to calculate probabilities for a certain number of occurrences in a specific interval"
+    },
+    {
+     "term": "probability density function (PDF)",
+     "definition": "a function that is used to describe the probability distribution of a continuous random variable"
+    },
+    {
+     "term": "probability distribution",
+     "definition": "a mathematical function that assigns probabilities to various outcomes"
+    },
+    {
+     "term": "probability mass function (PMF)",
+     "definition": "a function that is used to define the probability distribution of a discrete random variable"
+    },
+    {
+     "term": "random variable",
+     "definition": "a variable where a single numerical value is assigned to a specific outcome from an experiment"
+    },
+    {
+     "term": "standard normal distribution",
+     "definition": "a normal distribution with mean of 0 and standard deviation of 1"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Inferential Statistics and Regression Analysis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alternative hypothesis",
+     "definition": "a complementary statement regarding an unknown population parameter used in hypothesis testing"
+    },
+    {
+     "term": "bootstrapping",
+     "definition": "a method to construct a confidence interval that is based on repeated sampling and does not rely on any assumptions regarding the underlying distribution"
+    },
+    {
+     "term": "central limit theorem",
+     "definition": "describes the relationship between the sample distribution of sample means and the underlying population"
+    },
+    {
+     "term": "confidence interval",
+     "definition": "an interval where sample data is used to provide an estimate for a population parameter"
+    },
+    {
+     "term": "confidence level",
+     "definition": "the probability that the interval estimate will contain the population parameter, given that the estimation process on the parameter is repeated over and over"
+    },
+    {
+     "term": "correlation",
+     "definition": "a measure of association between two numeric variables"
+    },
+    {
+     "term": "correlation analysis",
+     "definition": "a statistical method used to evaluate and quantify the strength and direction of the linear relationship between two quantitative variables"
+    },
+    {
+     "term": "critical value",
+     "definition": "z-score that cuts off an area under the normal curve corresponding to a specified confidence level"
+    },
+    {
+     "term": "hypothesis testing",
+     "definition": "a statistical method to test claims regarding population parameters using sample data"
+    },
+    {
+     "term": "inferential statistics",
+     "definition": "statistical methods that allow researchers to infer or generalize observations from samples to the larger population from which they were selected"
+    },
+    {
+     "term": "margin of error",
+     "definition": "an indication of the maximum error of the estimate"
+    },
+    {
+     "term": "modeling",
+     "definition": "the process of creating a mathematical representation that describes the relationship between different variables in a dataset; the model is then used to understand, explain, and predict the behavior of the data"
+    },
+    {
+     "term": "nonparametric methods",
+     "definition": "statistical methods that do not rely on any assumptions regarding the underlying distribution"
+    },
+    {
+     "term": "null hypothesis",
+     "definition": "statement of no effect or no change in the population"
+    },
+    {
+     "term": "parametric methods",
+     "definition": "statistical methods that assume a specific form for the underlying distribution"
+    },
+    {
+     "term": "p-value",
+     "definition": "the probability of obtaining a sample statistic with a value as extreme as (or more extreme than) the value determined by the sample data under the assumption that the null hypothesis is true"
+    },
+    {
+     "term": "point estimate",
+     "definition": "a sample statistic used to estimate a population parameter"
+    },
+    {
+     "term": "sample mean",
+     "definition": "a point estimate for the unknown population mean chosen as the most unbiased estimate of the population"
+    },
+    {
+     "term": "sample proportion",
+     "definition": "chosen as the most unbiased estimate of the population, calculated as the number of successes divided by the sample size: \\(p=\\frac{x}{n}\\)"
+    },
+    {
+     "term": "sample statistic",
+     "definition": "a numerical summary or measure that describes a characteristic of a sample, such as a sample mean or sample proportion"
+    },
+    {
+     "term": "sampling distribution",
+     "definition": "a probability distribution of a sample statistic based on all possible random samples of a certain size from a population or the distribution of a statistic (such as the mean) that would result from taking random samples from the same population repeatedly and calculating the statistic for each sample"
+    },
+    {
+     "term": "standard error of the mean",
+     "definition": "the standard deviation of the sample mean, calculated as the population standard deviation divided by the square root of the sample size"
+    },
+    {
+     "term": "t-distribution",
+     "definition": "a bell-shaped, symmetric distribution similar to the normal distribution, though the t-distribution has “thicker tails” as compared to the normal distribution"
+    },
+    {
+     "term": "test statistic",
+     "definition": "a numerical value used to assess the strength of evidence against a null hypothesis, calculated from sample data that is used in hypothesis testing"
+    },
+    {
+     "term": "Type I error",
+     "definition": "an error made in hypothesis testing where a researcher rejects the null hypothesis when in fact the null hypothesis is actually true"
+    },
+    {
+     "term": "Type II error",
+     "definition": "an error made in hypothesis testing where a researcher fails to reject the null hypothesis when the null hypothesis is actually false"
+    },
+    {
+     "term": "unbiased estimator",
+     "definition": "a statistic that provides a valid estimate for the corresponding population parameter without overestimating or underestimating the parameter"
+    },
+    {
+     "term": "variable",
+     "definition": "a characteristic or attribute that can be measured or observed."
+    },
+    {
+     "term": "dependent samples",
+     "definition": "samples from one population that can be paired or matched to the samples taken from the second population"
+    },
+    {
+     "term": "independent samples",
+     "definition": "the sample from one population that is not related to the sample taken from the second population"
+    },
+    {
+     "term": "level of significance (a)",
+     "definition": "the maximum allowed probability of making a Type I error; the level of significance is the probability value used to determine when the sample data indicates significant evidence against the null hypothesis"
+    },
+    {
+     "term": "matched pairs",
+     "definition": "samples from one population that can be paired or matched to the samples taken from the second population"
+    },
+    {
+     "term": "standardized test statistic",
+     "definition": "a numerical measure that describes how many standard deviations a particular value is from the mean of a distribution; a standardized test statistic is typically used to assess whether an observed sample statistic is significantly different from what would be expected under a null hypothesis"
+    },
+    {
+     "term": "best-fit linear equation",
+     "definition": "an equation of the form \\(\\widehat{y}=a+bx\\) that provides the best-fit straight line to the (x, y) data points"
+    },
+    {
+     "term": "bivariate data",
+     "definition": "data collected on two variables where the data values are paired with one another"
+    },
+    {
+     "term": "correlation coefficient",
+     "definition": "a measure of the strength and direction of the linear relationship between two variables"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "in correlation analysis, the variable being studied or measured; the dependent variable is the outcome that is measured or observed to determine the impact of changes in the independent variable"
+    },
+    {
+     "term": "F distribution",
+     "definition": "a skewed probability distribution that arises in statistical hypothesis testing, such as ANOVA analysis"
+    },
+    {
+     "term": "independent variable",
+     "definition": "in correlation analysis, the variable that is manipulated or changed in an experiment or study; the value of the independent variable is controlled or chosen by the experimenter to observe its effect on the dependent variable"
+    },
+    {
+     "term": "least squares method",
+     "definition": "a method used in linear regression that generates a straight line fit to the data values such that the sum of the squares of the residual is the least sum possible"
+    },
+    {
+     "term": "linear correlation",
+     "definition": "a measure of the association between two variables that exhibit an approximate straight-line fit when plotted on a scatterplot"
+    },
+    {
+     "term": "method of least squares",
+     "definition": "a mathematical method to generate a linear equation that is the “best fit” to the points on the scatterplot in the sense that the line minimizes the differences between the predicted values and observed values for y"
+    },
+    {
+     "term": "prediction",
+     "definition": "a forecast for the dependent variable based on a specific value of the independent variable generated using the linear model"
+    },
+    {
+     "term": "proportion",
+     "definition": "a measure that expresses the relationship between a part and the whole; a proportion represents the fraction or percentage of a dataset that exhibits a particular characteristic or falls into a specific category"
+    },
+    {
+     "term": "scatterplot (or scatter diagram)",
+     "definition": "graphical display that shows values of the independent variable plotted on the x-axis and values of the dependent variable plotted on the y-axis"
+    },
+    {
+     "term": "analysis of variance (ANOVA)",
+     "definition": "statistical method to compare three or more means and determine if the means are all statistically the same or if at least one mean is different from the others"
+    },
+    {
+     "term": "regression analysis",
+     "definition": "a statistical technique used to model the relationship between a dependent variable and one or more independent variables"
+    },
+    {
+     "term": "residual",
+     "definition": "the difference between an observed y-value and the predicted y-value obtained from the linear regression equation"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Time Series and Forecasting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "error",
+     "definition": "extent to which predictions differ from actual observations"
+    },
+    {
+     "term": "forecasting",
+     "definition": "making predictions about future, unknown values of a time series"
+    },
+    {
+     "term": "naïve (or flat) forecasting method",
+     "definition": "using only the last observed value of a time series to predicting the next term"
+    },
+    {
+     "term": "sequence",
+     "definition": "ordered list of numbers, measurements, or other data"
+    },
+    {
+     "term": "terms",
+     "definition": "in mathematics, the individual values of a sequence"
+    },
+    {
+     "term": "time series",
+     "definition": "data that has a time component, or an ordered sequence of data points"
+    },
+    {
+     "term": "time series analysis",
+     "definition": "the examination of data points collected at specific time intervals, enabling the identification of trends, patterns, and seasonal variations crucial for making informed predictions and decisions"
+    },
+    {
+     "term": "time series model",
+     "definition": "function, algorithm, or method for finding, approximating, or predicting the values of a given time series"
+    },
+    {
+     "term": "volatility",
+     "definition": "displaying significant fluctuations from the mean, typically due to factors that are difficult to analyze or predict"
+    },
+    {
+     "term": "additive decomposition",
+     "definition": "time series decomposition into the sum of its components"
+    },
+    {
+     "term": "level",
+     "definition": "the mean of all the time series data"
+    },
+    {
+     "term": "multiplicative decomposition",
+     "definition": "time series decomposition into the product of its components"
+    },
+    {
+     "term": "noise (or random error)",
+     "definition": "random, unpredictable variations that occur in the time series that cannot be attributed to the trend, cycles, or seasonal components"
+    },
+    {
+     "term": "period",
+     "definition": "smallest time interval over which a seasonal variation pattern repeats"
+    },
+    {
+     "term": "residuals",
+     "definition": "the difference between the given time series and the model \\((x_{n}-{\\widehat{x}}_{n})\\) quantifying the error of the model, or noise (random variation) of the time series"
+    },
+    {
+     "term": "seasonal component (seasonality)",
+     "definition": "variation in the data that occurs at fixed time periods"
+    },
+    {
+     "term": "trend",
+     "definition": "long-term direction of time series data in the absence of any other variation"
+    },
+    {
+     "term": "trend curve (or trendline)",
+     "definition": "line or curve that models the trend of a time series"
+    },
+    {
+     "term": "trend-cycle component",
+     "definition": "component of a time series that combines the trend and long-term cycles"
+    },
+    {
+     "term": "white noise",
+     "definition": "time series data that has constant mean value close to zero, constant variance, and no correlation from one part of the series to another"
+    },
+    {
+     "term": "window",
+     "definition": "term used to describe a fixed number of consecutive terms of a time series"
+    },
+    {
+     "term": "augmented Dickey-Fuller (ADF) test",
+     "definition": "statistical test for stationarity of a time series"
+    },
+    {
+     "term": "autocorrelation",
+     "definition": "measure of correlation between a time series and a shifted copy of itself"
+    },
+    {
+     "term": "autoregressive (AR) model",
+     "definition": "model or component of a model that captures how the time series depends on its own previous values"
+    },
+    {
+     "term": "cyclic component",
+     "definition": "large variations in the data that recur over longer time periods than seasonal fluctuations, having no fixed frequency"
+    },
+    {
+     "term": "detrending",
+     "definition": "one of two complementary operations that separate the trend component from a time series"
+    },
+    {
+     "term": "exponential moving average (EMA)",
+     "definition": "type of weighted moving average in which the most recent values are given larger weights and the weights decay exponentially the further back in time the values are in the series"
+    },
+    {
+     "term": "integrative (I) component",
+     "definition": "component of the ARIMA model that represents the differencing operation"
+    },
+    {
+     "term": "lag",
+     "definition": "number of time steps that a time series is shifted for the purpose of computing autocorrelation"
+    },
+    {
+     "term": "normalized (weights)",
+     "definition": "weights or coefficients that add up to a total of 1"
+    },
+    {
+     "term": "order (or degree)",
+     "definition": "the number of terms or lags used in a model to describe the time series; for a sequence that is modeled by a polynomial formula, the value of the exponent on the term of highest order of the polynomial formula that models the sequence"
+    },
+    {
+     "term": "peak",
+     "definition": "when computing ACF, a correlation value that is significantly larger than the previous values"
+    },
+    {
+     "term": "Seasonal-Trend decomposition using LOESS (STL)",
+     "definition": "a powerful tool that decomposes a time series into the trend-cycle, seasonal, and noise components"
+    },
+    {
+     "term": "simple moving average (SMA)",
+     "definition": "average (arithmetic mean) of a fixed number of consecutive data points in a time series"
+    },
+    {
+     "term": "stationary",
+     "definition": "characterizing a time series in which the variance is relatively constant over time, an overall upward or downward trend cannot be found, and no seasonal patterns exist"
+    },
+    {
+     "term": "weighted moving average (WMA)",
+     "definition": "moving average in which terms are given weights according to some formula or rule"
+    },
+    {
+     "term": "differencing",
+     "definition": "found by taking differences of consecutive terms, that is, xₙ₊₁ − xₙ"
+    },
+    {
+     "term": "mean absolute error (MAE)",
+     "definition": "measure of error; \\(\\text{MAE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}|ε_{i}|\\)"
+    },
+    {
+     "term": "mean absolute percentage error (MAPE)",
+     "definition": "measure of relative error; \\(\\text{MAPE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}|\\frac{ε_{i}}{x_{i}}|\\)"
+    },
+    {
+     "term": "measures of error (or measures of fit)",
+     "definition": "the metrics used to assess how well a model's predictions align with observed data"
+    },
+    {
+     "term": "prediction interval",
+     "definition": "range of values the variable could take with some level of probability in a forecast"
+    },
+    {
+     "term": "root mean squared error (RMSE)",
+     "definition": "measure of error; \\(\\text{RMSE}\\;=\\sqrt{\\frac{1}{n}\\sum\\limits_{i=1}^{n}({ε_{i}}^{2})}\\)"
+    },
+    {
+     "term": "scale-dependent",
+     "definition": "regarding a measure or error that is in direct proportion with the data"
+    },
+    {
+     "term": "symmetric mean absolute percentage error (sMAPE)",
+     "definition": "measure of relative error; \\(\\text{sMAPE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}\\frac{2|ε_{i}|}{|x_{i}|+|{\\widehat{x}}_{i}|}\\)"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Decision-Making Using Machine Learning Basics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accuracy",
+     "definition": "for machine learning in general, a measure of the correctness of a machine learning model with respect to predictions."
+    },
+    {
+     "term": "bias",
+     "definition": "error introduced by overly-simplistic or overly-rigid models that do not capture important features of the data"
+    },
+    {
+     "term": "F1 Score",
+     "definition": "combination of precision (p) and recall (r). \\(F1=\\frac{2(p)(r)}{p+r}=\\frac{2TP}{2TP+FP+FN}\\)"
+    },
+    {
+     "term": "labeled data",
+     "definition": "data that has classification labels"
+    },
+    {
+     "term": "machine learning (ML) model",
+     "definition": "any algorithm that trains on data to determine or adjust parameters of a model for use in classification, clustering, decision making, prediction, or pattern recognition"
+    },
+    {
+     "term": "mean absolute error (MAE)",
+     "definition": "measure of error: \\(\\text{MAE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}|y_{i}-{\\widehat{y}}_{i}|\\)"
+    },
+    {
+     "term": "mean absolute percentage error (MAPE)",
+     "definition": "measure of relative error: \\(\\text{MAPE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}|\\frac{y_{i}-{\\widehat{y}}_{i}}{y_{i}}|\\)"
+    },
+    {
+     "term": "mean squared error (MSE)",
+     "definition": "measure of error: \\(\\text{MSE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}(y_{i}-{\\widehat{y}}_{i}{)}^{2}\\)"
+    },
+    {
+     "term": "overfitting",
+     "definition": "modeling using a method that yields high variance; the model captures too much of the noise and so may perform well on training data but very poorly on testing data"
+    },
+    {
+     "term": "precision",
+     "definition": "ratio of true positive predictions to the total number of positive predictions: \\(p=\\frac{TP}{TP+FP}\\)"
+    },
+    {
+     "term": "recall",
+     "definition": "ratio of true positive predictions to the total number of actual positives: \\(r=\\frac{TP}{TP+FN}\\)"
+    },
+    {
+     "term": "root mean squared error (RMSE)",
+     "definition": "measure of error: \\(\\text{RMSE}\\;=\\sqrt{\\frac{1}{n}\\sum\\limits_{i=1}^{n}(y_{i}-{\\widehat{y}}_{i}{)}^{2}}\\)"
+    },
+    {
+     "term": "supervised learning",
+     "definition": "machine learning methods that train on labeled data"
+    },
+    {
+     "term": "testing set (or data)",
+     "definition": "portion of the dataset that is set aside and used after the training of the algorithm to test for accuracy of the model"
+    },
+    {
+     "term": "training set (or data)",
+     "definition": "portion of the dataset that is used to train a machine learning algorithm"
+    },
+    {
+     "term": "underfitting",
+     "definition": "modeling using a method that yields high bias; the model does not capture important features of the data"
+    },
+    {
+     "term": "unlabeled data",
+     "definition": "data that has not been classified or for which classification data is not known yet"
+    },
+    {
+     "term": "unsupervised learning",
+     "definition": "machine learning methods that do not require data to be labeled in order to learn; often, unsupervised learning is a first step in discovering meaningful clusters that will be used to define labels"
+    },
+    {
+     "term": "variance",
+     "definition": "error due to an overly sensitive model that reacts to small changes in the data"
+    },
+    {
+     "term": "binary (binomial) classification",
+     "definition": "classification of data into one of two categories"
+    },
+    {
+     "term": "centroid",
+     "definition": "geometric center of a subset of points"
+    },
+    {
+     "term": "cluster",
+     "definition": "a subset of a dataset consisting of points that have similar characteristics or are near one another"
+    },
+    {
+     "term": "confusion matrix",
+     "definition": "table of values indicating how data was classified correctly or incorrectly by a given model. Entry in row i and column j gives the number of times (or percentage) that data with label i was classified by the model as label j"
+    },
+    {
+     "term": "DBScan algorithm",
+     "definition": "common density-based clustering algorithm"
+    },
+    {
+     "term": "density-based clustering algorithm",
+     "definition": "clustering algorithm that builds clusters of relatively dense subsets"
+    },
+    {
+     "term": "heatmap",
+     "definition": "shading or coloring of a table to show contrasts in low versus high values"
+    },
+    {
+     "term": "k-means clustering algorithm",
+     "definition": "clustering algorithm that iteratively locates centroids of clusters"
+    },
+    {
+     "term": "likelihood",
+     "definition": "measure of accuracy of a classifier algorithm, useful for setting up logistic regression models"
+    },
+    {
+     "term": "logistic regression",
+     "definition": "modeling method that fits data to a logistic (sigmoid) function and typically performs binary classification"
+    },
+    {
+     "term": "logit function",
+     "definition": "function of the form \\(\\ln \\left(\\frac{p}{1-p}\\right)\\) used to compute log-odds and transform data when performing logistic regression"
+    },
+    {
+     "term": "multiclass (multinomial) classification",
+     "definition": "classification of data into more than two categories"
+    },
+    {
+     "term": "odds",
+     "definition": "probability of an event E occurring divided by the probability of E not occurring"
+    },
+    {
+     "term": "sigmoid function",
+     "definition": "function useful in logistic regression: \\(σ(x)=\\frac{1}{1+e^{-x}}\\)"
+    },
+    {
+     "term": "silhouette score",
+     "definition": "a measure of how well-separated the clusters are when using a clustering algorithm"
+    },
+    {
+     "term": "bootstrapping",
+     "definition": "resampling portions of the data multiple times in order to generate a distribution that determines a confidence interval for parameters in a model"
+    },
+    {
+     "term": "multiple regression",
+     "definition": "regression techniques that use more than one input variable"
+    },
+    {
+     "term": "decision tree",
+     "definition": "classifier algorithm that builds a hierarchical structure where each internal node represents a decision based on a feature of the data, and each leaf node represents a final decision, label, or prediction"
+    },
+    {
+     "term": "depth",
+     "definition": "number of levels of a decision tree, or equivalently, the length of the longest branch of the tree"
+    },
+    {
+     "term": "depth-limiting pruning",
+     "definition": "pre-pruning method that restricts the total depth (number of levels) of a decision tree"
+    },
+    {
+     "term": "entropy",
+     "definition": "measure of the average amount of information or uncertainty"
+    },
+    {
+     "term": "error-based (reduced-error) pruning",
+     "definition": "pruning method that removes branches that do not significantly improve the overall accuracy of the decision tree"
+    },
+    {
+     "term": "information gain",
+     "definition": "comparison of entropy change due to adding child nodes to a parent node in a decision tree"
+    },
+    {
+     "term": "information theory",
+     "definition": "framework for measuring and managing the uniqueness of data, or the degree of surprise or uncertainty associated with an event or message"
+    },
+    {
+     "term": "leaf-limiting pruning",
+     "definition": "pre-pruning method that restricts the total number of leaf nodes of a decision tree"
+    },
+    {
+     "term": "minimum description length (MDL) pruning",
+     "definition": "post-pruning method that seeks to find the least complex form of a decision tree that meets an acceptable measure of accuracy"
+    },
+    {
+     "term": "pruning",
+     "definition": "reducing the size of a decision tree by removing branches that split the data too finely"
+    },
+    {
+     "term": "regression tree",
+     "definition": "type of decision tree in which the decisions are based on numerical comparisons of continuous data"
+    },
+    {
+     "term": "big data",
+     "definition": "Extremely large and complex datasets that require special methods to handle"
+    },
+    {
+     "term": "bootstrap aggregating (bagging)",
+     "definition": "resampling from the same testing data multiple times to create a number of models (for example, decision trees) that all contribute to the overall model"
+    },
+    {
+     "term": "data cleaning",
+     "definition": "process of identifying and correcting errors, typos, inconsistencies, missing data, and other anomalies in a dataset"
+    },
+    {
+     "term": "data mining",
+     "definition": "process of discovering patterns, trends, and insights from large datasets"
+    },
+    {
+     "term": "facial recognition",
+     "definition": "application of machine learning that involves categorizing or labeling images of faces based on the identities of individuals depicted in those images"
+    },
+    {
+     "term": "Gaussian naïve Bayes",
+     "definition": "classification algorithm that is useful when variables are assumed to come from normal distributions"
+    },
+    {
+     "term": "naïve Bayes classification",
+     "definition": "also known as multinomial naïve Bayes classification, a classification algorithm that makes use of prior probabilities and Bayes’ Theorem to predict the class or label of new data"
+    },
+    {
+     "term": "one-hot encoding",
+     "definition": "replacing categorical/text values in a dataset with vectors that contain a single 1 and all other entries being 0; each category vector has the 1 in a distinct place"
+    },
+    {
+     "term": "prior probability",
+     "definition": "estimate of a probability, which may be updated or corrected based on Bayes’ Theorem"
+    },
+    {
+     "term": "random forest",
+     "definition": "classifier algorithm that uses multiple decision trees and bootstrap aggregating"
+    },
+    {
+     "term": "weak learners",
+     "definition": "individual models that are trained on parts of the dataset and then combined in a bootstrap aggregating method such as random forest"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Deep Learning and AI Basics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "activation",
+     "definition": "for a neuron, the process of sending an output signal after having received appropriate input signals"
+    },
+    {
+     "term": "activation function",
+     "definition": "non-decreasing function f that determines whether the neuron activates"
+    },
+    {
+     "term": "artificial intelligence (AI)",
+     "definition": "branch of computer science that aims to create intelligent systems capable of simulating humanlike cognitive abilities, including learning, reasoning, perception, and decision-making"
+    },
+    {
+     "term": "bias",
+     "definition": "value b that is added to the weighted signal, making the neuron more likely (or less likely, if b is negative) to activate on any given input"
+    },
+    {
+     "term": "dimension",
+     "definition": "the number of components in a vector"
+    },
+    {
+     "term": "hidden layers",
+     "definition": "layers between the input and output layers"
+    },
+    {
+     "term": "hyperbolic tangent (tanh)",
+     "definition": "common activation function, \\(\\tanh x=\\frac{e^{x}-e^{-x}}{e^{x}+e^{-x}}\\)"
+    },
+    {
+     "term": "input layer",
+     "definition": "neurons that accept the initial input data"
+    },
+    {
+     "term": "leaky ReLU",
+     "definition": "common activation function, LReLU(x) = max(cx, x), for some small positive parameter c"
+    },
+    {
+     "term": "multilayer perceptron (MLP)",
+     "definition": "basic paradigm for neural networks having multiple hidden layers"
+    },
+    {
+     "term": "neural network",
+     "definition": "structure made up of neurons that takes in input and produces output that classifies the input information"
+    },
+    {
+     "term": "neuron",
+     "definition": "individual decision-making unit of a neural network that takes some number of inputs and produces an output"
+    },
+    {
+     "term": "nonlinear",
+     "definition": "not linear; that is, not of the form f(x) = mx + b"
+    },
+    {
+     "term": "output layer",
+     "definition": "neurons that are used to interpret the answer or give classification information"
+    },
+    {
+     "term": "perceptron",
+     "definition": "single-layer neural network using the step function as activation function, designed for binary classification tasks"
+    },
+    {
+     "term": "rectified linear unit (ReLU)",
+     "definition": "common activation function, ReLU(x) = max(0, x)"
+    },
+    {
+     "term": "sigmoid function",
+     "definition": "common activation function, \\(σ(x)=\\frac{1}{1+e^{-x}}\\)"
+    },
+    {
+     "term": "softmax",
+     "definition": "activation function that takes a vector of real-number values and yields a vector of values scaled into the interval between 0 and 1, which can be interpreted as discrete probability distribution"
+    },
+    {
+     "term": "softplus",
+     "definition": "common activation function, f(x) = ln(1 + eˣ)"
+    },
+    {
+     "term": "sparse categorical cross entropy",
+     "definition": "generalization of binary cross entropy, useful when the target labels are integers"
+    },
+    {
+     "term": "step function",
+     "definition": "function that returns 0 when input is below a threshold and returns 1 when input is above the threshold"
+    },
+    {
+     "term": "vector",
+     "definition": "ordered list of numbers, \\(\\mathbf{x}=(x_{1},x_{2},\\dots ,x_{n})\\)"
+    },
+    {
+     "term": "weight",
+     "definition": "value w that is multiplied to the incoming signal, essentially determining the strength of the connection"
+    },
+    {
+     "term": "backpropagation",
+     "definition": "an algorithm used to train neural networks by determining how the errors depend on changes in the weights and biases of all the neurons, starting from the output layer and working backward through the layers, recursively updating the parameters based on how the error changes in each layer"
+    },
+    {
+     "term": "binary cross entropy loss",
+     "definition": "loss function commonly used in binary classification tasks: \\(-\\frac{1}{n}\\sum\\limits_{i=1}^{n}[y_{i}\\ln {\\widehat{y}}_{i}-(1-y_{i})\\ln {(1-\\widehat{y}}_{i})]\\)"
+    },
+    {
+     "term": "connecting weight",
+     "definition": "in a recurrent neural network, a weight that exists on a connection from one neuron to itself or to a cycle of neurons in a feedback loop"
+    },
+    {
+     "term": "dynamic backpropagation",
+     "definition": "adjustment of parameters (weights and biases) and the underlying structure (neurons, layers, connections, etc.) in the training of a neural network"
+    },
+    {
+     "term": "epoch",
+     "definition": "single round of training of a neural network using the entire training set (or a batch thereof)"
+    },
+    {
+     "term": "exploding gradient problem",
+     "definition": "failure to train an RNN due to instability introduced by having connecting weights at values larger than 1"
+    },
+    {
+     "term": "feedback loop",
+     "definition": "internal connection from one neuron to itself or among multiple neurons in a cycle"
+    },
+    {
+     "term": "gradient descent",
+     "definition": "method for locating minimum values of a multivariable function using small steps in the direction of greatest decrease from a given point"
+    },
+    {
+     "term": "hinge loss",
+     "definition": "loss function commonly used in binary classification tasks: \\(-\\frac{1}{n}\\sum\\limits_{i=1}^{n}\\max (0,1-y_{i}{\\widehat{y}}_{i})\\)"
+    },
+    {
+     "term": "long short-term memory (LSTM) network",
+     "definition": "type of RNN incorporating memory cells that can capture long-term dependencies"
+    },
+    {
+     "term": "loss (or cost) function",
+     "definition": "measure of error between the predicted output and the actual target values for a neural network"
+    },
+    {
+     "term": "memory cells",
+     "definition": "internal structures that allow the network to store and access information over long time intervals"
+    },
+    {
+     "term": "recurrent neural network (RNN)",
+     "definition": "neural network that incorporates feedback loops"
+    },
+    {
+     "term": "static backpropagation",
+     "definition": "adjustment of parameters (weights and biases) only in the training of a neural network"
+    },
+    {
+     "term": "tensor",
+     "definition": "multidimensional array, generalizing the concept of vector"
+    },
+    {
+     "term": "vanishing gradient problem",
+     "definition": "failure to train an RNN due to very slow learning rates caused by having connecting weights at values smaller than 1"
+    },
+    {
+     "term": "deep learning",
+     "definition": "training and implementation of neural networks with many layers to learn hierarchical (structured) representations of data"
+    },
+    {
+     "term": "convolutional layers",
+     "definition": "layers of a CNN that applies convolution filters to the input data to produce a feature map"
+    },
+    {
+     "term": "convolutional neural network (CNN)",
+     "definition": "class of neural network models developed to process structured, grid-like data, such as images, making use of the mathematical operation of convolution"
+    },
+    {
+     "term": "depth",
+     "definition": "number of hidden layers in a neural network"
+    },
+    {
+     "term": "feature map",
+     "definition": "output of convolutional layers in a CNN, representing the learned features of the input data"
+    },
+    {
+     "term": "fully connected layers",
+     "definition": "layers of a neural network in which every neuron in one layer is connected to every neuron in the next layer"
+    },
+    {
+     "term": "imbalanced data",
+     "definition": "datasets that contain significantly more data points of one class than another class"
+    },
+    {
+     "term": "margin",
+     "definition": "measure of the separation of data points belonging to different classifications"
+    },
+    {
+     "term": "pooling layers",
+     "definition": "layers of a CNN that reduce the dimensions of data coming from the feature maps produced by the convolutional layers while retaining important information"
+    },
+    {
+     "term": "semantic segmentation",
+     "definition": "process of partitioning a digital image into multiple components by classifying each pixel of an image into a specific category or class"
+    },
+    {
+     "term": "ChatGPT",
+     "definition": "Powerful natural language processing platform, created by OpenAI"
+    },
+    {
+     "term": "deepfake",
+     "definition": "product of an AI system that seem realistic, created with malicious intent to mislead people"
+    },
+    {
+     "term": "generative art",
+     "definition": "use of AI tools to enhance or create new artistic works"
+    },
+    {
+     "term": "hallucinations",
+     "definition": "in the context of NLP, AI-generated responses that have no basis in reality"
+    },
+    {
+     "term": "large language model (LLM)",
+     "definition": "powerful natural language processing model designed to understand and generate humanlike text based on massive amounts of training data"
+    },
+    {
+     "term": "natural language processing (NLP)",
+     "definition": "area of AI concerned with recognizing written or spoken language and generating new language content"
+    },
+    {
+     "term": "responsible AI",
+     "definition": "ethical and socially conscious development and deployment of artificial intelligence systems"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Ethics Throughout the Data Science Cycle",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anonymization",
+     "definition": "act of removing personal identifying information from datasets and other forms of data to make sensitive information usable for analysis without the risk of exposing personal information"
+    },
+    {
+     "term": "anonymous data",
+     "definition": "data that has been stripped of personally identifiable information (or never contained such information in the first place)"
+    },
+    {
+     "term": "autonomy",
+     "definition": "in data science, the ideal that individuals maintain control over the decisions regarding the collection and use of their data"
+    },
+    {
+     "term": "confidentiality",
+     "definition": "safeguarding of privacy and security of data by controlling access to it"
+    },
+    {
+     "term": "cookies",
+     "definition": "small data files from websites that are deposited on users’ hard disk to keep track of browsing and search history and to collect information about potential interests to tailor advertisements and product placement on websites"
+    },
+    {
+     "term": "copyright",
+     "definition": "protection under the law for original creative work"
+    },
+    {
+     "term": "data breach",
+     "definition": "the act of data being stolen by a malicious third party"
+    },
+    {
+     "term": "data governance protocols",
+     "definition": "set of rules, policies, and procedures that enable precise control over data access while ensuring that it is safeguarded"
+    },
+    {
+     "term": "data privacy",
+     "definition": "the assurance that individual data is collected, processed, and stored securely with respect for individuals' rights and preferences"
+    },
+    {
+     "term": "data retention",
+     "definition": "how long personal data may be stored"
+    },
+    {
+     "term": "data security",
+     "definition": "steps taken to keep data secure from unauthorized access or manipulation"
+    },
+    {
+     "term": "data sharing",
+     "definition": "processes of allowing access to or transferring data from one entity (individual, organization, or system) to another"
+    },
+    {
+     "term": "data sovereignty",
+     "definition": "laws that require data collected from a country’s citizens to be stored and processed within its borders"
+    },
+    {
+     "term": "encryption",
+     "definition": "the process of converting sensitive or confidential data into a code in order to protect it from unauthorized access or interception"
+    },
+    {
+     "term": "ethics in data science",
+     "definition": "responsible collection, analysis, use, and dissemination of data"
+    },
+    {
+     "term": "Family Educational Rights and Privacy Act (FERPA)",
+     "definition": "legislation providing protections for student educational records and defining certain rights for parents regarding their children’s records"
+    },
+    {
+     "term": "Health Insurance Portability and Accountability Act (HIPAA)",
+     "definition": "U.S. legislation requiring the safeguarding of sensitive information related to patient health"
+    },
+    {
+     "term": "informed consent",
+     "definition": "the process of obtaining permission from a research subject indicating that they understand the scope of collecting data"
+    },
+    {
+     "term": "intellectual property",
+     "definition": "original artistic works, trademarks and trade secrets, patents, and other creative output"
+    },
+    {
+     "term": "personally identifiable information (PII)",
+     "definition": "information that directly and unambiguously identifies an individual"
+    },
+    {
+     "term": "pseudonymization",
+     "definition": "act of replacing sensitive information in a dataset with artificial identifiers or codes while still maintaining its usefulness for analysis"
+    },
+    {
+     "term": "regulatory compliance officer (RCO)",
+     "definition": "a trained individual responsible for confirming that a company or organization follows the laws, regulations, and policies that rule its functions to avoid legal and financial risks"
+    },
+    {
+     "term": "transparency",
+     "definition": "being open and honest about how data is collected, stored, and used"
+    },
+    {
+     "term": "cross-validation",
+     "definition": "comparison of the results of a model with different subsets of the data or with the entire dataset by repeatedly breaking the data into training and testing sets and evaluating the model's performance on different subsets of the data"
+    },
+    {
+     "term": "explainable AI (XAI)",
+     "definition": "set of processes, methodologies, and techniques designed to make artificial intelligence (AI) models, particularly complex ones like deep learning models, more understandable and interpretable to humans"
+    },
+    {
+     "term": "fairness",
+     "definition": "absence of bias in the models and algorithms used to process data"
+    },
+    {
+     "term": "hashing",
+     "definition": "process of transforming data into a fixed-length value or string (called a hash), typically using an algorithm called a hash function"
+    },
+    {
+     "term": "k-anonymization",
+     "definition": "principle of ensuring that each record within a dataset is indistinguishable from at least k – 1 other records with respect to a specified set of identifying attributes or features"
+    },
+    {
+     "term": "outlier detection",
+     "definition": "identification of observations that are significantly different from the rest of the data"
+    },
+    {
+     "term": "data source attribution",
+     "definition": "the practice of clearly identifying and acknowledging the sources employed in the visualizations and reporting of data"
+    },
+    {
+     "term": "digital divide",
+     "definition": "gap between those who have access to digital technologies, such as the internet and computers, and those who do not"
+    },
+    {
+     "term": "universal design principles",
+     "definition": "set of guidelines aimed at creating products, environments, and systems that are accessible and usable by all people regardless of age, ability, or disability"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Visualizing Data",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bar graph",
+     "definition": "a chart that presents categorical data in a summarized form based on frequency or relative frequency"
+    },
+    {
+     "term": "binomial distribution",
+     "definition": "a probability distribution for discrete random variables where there are only two possible outcomes of an experiment"
+    },
+    {
+     "term": "bin",
+     "definition": "an interval or range into which data points are grouped; often used to create histograms"
+    },
+    {
+     "term": "bivariate data",
+     "definition": "paired data in which each value of one variable is paired with a value of a second variable"
+    },
+    {
+     "term": "boxplot (“box-and-whisker plot”)",
+     "definition": "a graphical display showing the five-number summary for a dataset: the min, first quartile, median, third quartile, and the max"
+    },
+    {
+     "term": "data visualization",
+     "definition": "the use of graphical displays, such as bar charts, histograms, and scatterplots, to help interpret patterns and trends in a dataset"
+    },
+    {
+     "term": "five-number summary",
+     "definition": "a summary of a dataset that includes the minimum, first quartile, median, third quartile, and maximum"
+    },
+    {
+     "term": "histogram",
+     "definition": "a graphical display of continuous data showing class intervals on the horizontal axis and frequency or relative frequency on the vertical axis"
+    },
+    {
+     "term": "interquartile range (IQR)",
+     "definition": "a number that indicates the spread of the middle half, or middle 50%, of the data; the difference between the third quartile (Q₃) and the first quartile (Q₁)"
+    },
+    {
+     "term": "line chart",
+     "definition": "a type of graph that uses lines to connect (x, y) data points"
+    },
+    {
+     "term": "median",
+     "definition": "the middle value in an ordered dataset"
+    },
+    {
+     "term": "normal distribution",
+     "definition": "a bell-shaped distribution curve that is used to model many measurements, including IQ scores, salaries, heights, weights, blood pressures, etc."
+    },
+    {
+     "term": "outliers",
+     "definition": "data values that are significantly different from the other data values in a dataset"
+    },
+    {
+     "term": "Pareto chart",
+     "definition": "a type of bar chart where the bars are arranged in order of decreasing height"
+    },
+    {
+     "term": "quartiles",
+     "definition": "numbers that divide an ordered dataset into quarters; the second quartile is the same as the median"
+    },
+    {
+     "term": "univariate data",
+     "definition": "observations recorded for a single characteristic or attribute"
+    },
+    {
+     "term": "discrete random variable",
+     "definition": "a random variable where there is only a finite number of values that the variable can take on"
+    },
+    {
+     "term": "grid heatmap",
+     "definition": "a graphical representation of data where values are depicted as colors within a grid such as an (x, y) mapping; a grid heatmap is typically used to show correlations between two quantities"
+    },
+    {
+     "term": "Poisson distribution",
+     "definition": "a probability distribution for discrete random variables used to calculate probabilities for a certain number of successes in a specific interval"
+    },
+    {
+     "term": "choropleth graph",
+     "definition": "a graphical display where areas are shaded in proportion to the value of a variable being represented; choropleth maps are typically used to present spatial patterns in geographic regions"
+    },
+    {
+     "term": "geospatial data",
+     "definition": "data that describes the geographic location, shape, size, and other attributes relative to a location on the Earth's surface"
+    },
+    {
+     "term": "Geospatial Information System (GIS) mapping",
+     "definition": "a tool for visualizing, analyzing, and interpreting spatial data that makes use of various types of geographical data, such as maps and satellite images"
+    },
+    {
+     "term": "spatial heatmap",
+     "definition": "a data visualization method used to represent the density or intensity of data points within a geographical area using coloring and shading to represent densities of various attributes"
+    },
+    {
+     "term": "3D visualization",
+     "definition": "a graph or display that shows information plotted along three dimensions, typically referred to as the x-axis, y-axis, and z-axis"
+    },
+    {
+     "term": "correlation heatmap",
+     "definition": "a visual representation of the correlation matrix that implements color coding to visualize those variables with stronger correlations and those variables with weaker correlations."
+    },
+    {
+     "term": "scatterplot (or scatter diagram)",
+     "definition": "a graphical display that shows the relationship between a dependent variable and an independent variable"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Reporting Results",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alt text",
+     "definition": "brief descriptions of images that accompany the image or may be embedded within the image data, meant to aid readers who are not able to view the images and graphics due to disability or other limitations"
+    },
+    {
+     "term": "audience",
+     "definition": "the person or group that will be reading the report"
+    },
+    {
+     "term": "codebook",
+     "definition": "data dictionary to detail the variables, their units, values, and labels within the dataset used in the project"
+    },
+    {
+     "term": "executive (or data) dashboard",
+     "definition": "a visual representation tool designed to provide a quick, real-time overview of an organization's key performance indicators (KPIs) and metrics to senior management, often updated in real time or at regular intervals"
+    },
+    {
+     "term": "executives",
+     "definition": "decision-makers such as managers, CEOs, or others who may not have detailed technical knowledge but need an understanding of the implications of the information for strategic decision-making"
+    },
+    {
+     "term": "experts",
+     "definition": "individuals with an advanced understanding of the subject matter, often with specialized knowledge or education in the topic at hand"
+    },
+    {
+     "term": "jargon",
+     "definition": "specialized and/or technical terms in a given field"
+    },
+    {
+     "term": "key performance indicators (KPIs)",
+     "definition": "quantifiable metrics used to evaluate the success of an organization, employee, or process in achieving specific objectives and goals"
+    },
+    {
+     "term": "layered approach",
+     "definition": "writing strategy in which a report is organized into sections or appendices that provide different levels of detail and complexity for different audiences"
+    },
+    {
+     "term": "neurodiversity",
+     "definition": "normal variation of individual cognitive abilities, especially in realms of communication and processing in formation"
+    },
+    {
+     "term": "nonspecialists",
+     "definition": "nonexpert audience without specialized knowledge of the subject but with some need to understand the basics of a data science report for a particular reason"
+    },
+    {
+     "term": "technicians",
+     "definition": "practical users of information in a data science report who may apply the knowledge in a hands-on manner"
+    },
+    {
+     "term": "version control system",
+     "definition": "a software tool that helps keep track of changes to files, code, or any type of digital content over time"
+    },
+    {
+     "term": "assumption",
+     "definition": "statement that is thought to be true without being verified or proven; foundational hypotheses or beliefs about the structure, relationships, or distribution of data that guide the analytical approach and model selection for a project"
+    },
+    {
+     "term": "bootstrap samples",
+     "definition": "multiple samples taken from a dataset with duplicates permitted"
+    },
+    {
+     "term": "constraint",
+     "definition": "limitation or restriction that is imposed on a project or its solution"
+    },
+    {
+     "term": "cross-validation",
+     "definition": "validation method that divides the training set into multiple subsets and iteratively trains and evaluates the model on different combinations of these subsets"
+    },
+    {
+     "term": "fold",
+     "definition": "one of a set of equally sized subsets used in k-fold cross-validation"
+    },
+    {
+     "term": "hyperparameter tuning",
+     "definition": "fine-tuning of certain constants that affect the performance of a model"
+    },
+    {
+     "term": "k-fold cross-validation",
+     "definition": "cross-validation strategy that works by dividing the dataset into k equally sized subsets or folds, where the model is trained on k − 1 of the folds and tested on the remaining fold, a process that is repeated k times with each fold serving as the test set once"
+    },
+    {
+     "term": "leave-one-out cross-validation (LOOCV)",
+     "definition": "special case of k-fold cross-validation where k is set to the number of data points in the dataset so that the model is trained on all data points except one, which is used as the validation set, and this process is repeated for each data point in the dataset"
+    },
+    {
+     "term": "mean percentage error (MPE)",
+     "definition": "average of the percentage errors between predicted \\(({\\widehat{y}}_{i})\\) and actual (yᵢ) value: \\(\\text{MPE}\\;=\\frac{1}{n}\\sum\\limits_{i=1}^{n}\\frac{y_{i}-{\\widehat{y}}_{i}}{y_{i}}\\)"
+    },
+    {
+     "term": "Monte Carlo simulation",
+     "definition": "random sampling and statistical modeling to estimate the probability of different outcomes under uncertainty"
+    },
+    {
+     "term": "multi-way sensitivity analysis",
+     "definition": "explores the effects of simultaneous changes in multiple input parameters on the outcome"
+    },
+    {
+     "term": "one-way sensitivity analysis",
+     "definition": "examines how changes in one input parameter at a time affect the outcome of a model"
+    },
+    {
+     "term": "scenario analysis",
+     "definition": "evaluates the outcomes under different predefined sets of input parameters, representing possible future states or scenarios"
+    },
+    {
+     "term": "sensitivity analysis",
+     "definition": "technique used to determine how different values of an independent variable affect a particular dependent variable under a given set of assumptions"
+    },
+    {
+     "term": "validation",
+     "definition": "evaluation of multiple predictive models and/or hyperparameter tuning"
+    },
+    {
+     "term": "actionable advice",
+     "definition": "recommendations or guidance in a report, particularly in an executive summary, providing practical ways to apply the report's findings or insights"
+    },
+    {
+     "term": "executive summary",
+     "definition": "concise, standalone document that encapsulates the essence of a data science report"
+    }
+   ]
+  }
+ ]
+}

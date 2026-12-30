@@ -1,0 +1,1436 @@
+{
+ "slug": "university-physics-volume-1",
+ "title": "University Physics Volume 1",
+ "authors": [
+  "Stephen D. Druger",
+  "William Moebs",
+  "Samuel J. Ling",
+  "Jeff Sanny",
+  "David Anderson",
+  "Daniel Bowman",
+  "Gerald Friedman",
+  "Edw. S. Ginsberg",
+  "Kenneth Podolak",
+  "Takashi Sato",
+  "David Smith",
+  "Joseph Trout",
+  "Kevin Wheelock",
+  "Dedra Demaree",
+  "Richard Ludlow",
+  "Patrick Motl",
+  "Lev Gasparov",
+  "Lee LaRue",
+  "Mark Lattery",
+  "Tao Pang",
+  "Alice Kolakowska"
+ ],
+ "subject": "science",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
+ "attribution": "University Physics Volume 1 by Stephen D. Druger, William Moebs, Samuel J. Ling, Jeff Sanny, David Anderson, Daniel Bowman, Gerald Friedman, Edw. S. Ginsberg, Kenneth Podolak, Takashi Sato, David Smith, Joseph Trout, Kevin Wheelock, Dedra Demaree, Richard Ludlow, Patrick Motl, Lev Gasparov, Lee LaRue, Mark Lattery, Tao Pang, Alice Kolakowska, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Units and Measurement",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "law",
+     "definition": "description, using concise language or a mathematical formula, of a generalized pattern in nature supported by scientific evidence and repeated experiments"
+    },
+    {
+     "term": "model",
+     "definition": "representation of something often too difficult (or impossible) to display directly"
+    },
+    {
+     "term": "order of magnitude",
+     "definition": "the size of a quantity as it relates to a power of 10"
+    },
+    {
+     "term": "physics",
+     "definition": "science concerned with describing the interactions of energy, matter, space, and time; especially interested in what fundamental mechanisms underlie every phenomenon"
+    },
+    {
+     "term": "theory",
+     "definition": "testable explanation for patterns in nature supported by scientific evidence and verified multiple times by various groups of researchers"
+    },
+    {
+     "term": "base quantity",
+     "definition": "physical quantity chosen by convention and practical considerations such that all other physical quantities can be expressed as algebraic combinations of them"
+    },
+    {
+     "term": "base unit",
+     "definition": "standard for expressing the measurement of a base quantity within a particular system of units; defined by a particular procedure used to measure the corresponding base quantity"
+    },
+    {
+     "term": "derived quantity",
+     "definition": "physical quantity defined using algebraic combinations of base quantities"
+    },
+    {
+     "term": "derived units",
+     "definition": "units that can be calculated using algebraic combinations of the fundamental units"
+    },
+    {
+     "term": "English units",
+     "definition": "system of measurement used in the United States; includes units of measure such as feet, gallons, and pounds"
+    },
+    {
+     "term": "kilogram",
+     "definition": "SI unit for mass, abbreviated kg"
+    },
+    {
+     "term": "meter",
+     "definition": "SI unit for length, abbreviated m"
+    },
+    {
+     "term": "metric system",
+     "definition": "system in which values can be calculated in factors of 10"
+    },
+    {
+     "term": "physical quantity",
+     "definition": "characteristic or property of an object that can be measured or calculated from other measurements"
+    },
+    {
+     "term": "second",
+     "definition": "the SI unit for time, abbreviated s"
+    },
+    {
+     "term": "SI units",
+     "definition": "the international system of units that scientists in most countries have agreed to use; includes units such as meters, liters, and grams"
+    },
+    {
+     "term": "units",
+     "definition": "standards used for expressing and comparing measurements"
+    },
+    {
+     "term": "conversion factor",
+     "definition": "a ratio that expresses how many of one unit are equal to another unit"
+    },
+    {
+     "term": "dimension",
+     "definition": "expression of the dependence of a physical quantity on the base quantities as a product of powers of symbols representing the base quantities; in general, the dimension of a quantity has the form LᵃMᵇTᶜIᵈΘᵉNᶠJᵍ for some powers a, b, c, d, e, f, and g."
+    },
+    {
+     "term": "dimensionally consistent",
+     "definition": "equation in which every term has the same dimensions and the arguments of any mathematical functions appearing in the equation are dimensionless"
+    },
+    {
+     "term": "dimensionless",
+     "definition": "quantity with a dimension of L⁰M⁰T⁰I⁰Θ⁰N⁰J⁰ = 1; also called quantity of dimension 1 or a pure number"
+    },
+    {
+     "term": "estimation",
+     "definition": "using prior experience and sound physical reasoning to arrive at a rough idea of a quantity’s value; sometimes called an “order-of-magnitude approximation,” a “guesstimate,” a “back-of-the-envelope calculation”, or a “Fermi calculation”"
+    },
+    {
+     "term": "accuracy",
+     "definition": "the degree to which a measured value agrees with an accepted reference value for that measurement"
+    },
+    {
+     "term": "discrepancy",
+     "definition": "the difference between the measured value and a given standard or expected value"
+    },
+    {
+     "term": "method of adding percents",
+     "definition": "the percent uncertainty in a quantity calculated by multiplication or division is the sum of the percent uncertainties in the items used to make the calculation."
+    },
+    {
+     "term": "percent uncertainty",
+     "definition": "the ratio of the uncertainty of a measurement to the measured value, expressed as a percentage"
+    },
+    {
+     "term": "precision",
+     "definition": "the degree to which repeated measurements agree with each other"
+    },
+    {
+     "term": "significant figures",
+     "definition": "used to express the precision of a measuring tool used to measure a value"
+    },
+    {
+     "term": "uncertainty",
+     "definition": "a quantitative measure of how much measured values deviate from one another"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Vectors",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antiparallel vectors",
+     "definition": "two vectors with directions that differ by 180°"
+    },
+    {
+     "term": "associative",
+     "definition": "terms can be grouped in any fashion"
+    },
+    {
+     "term": "commutative",
+     "definition": "operations can be performed in any order"
+    },
+    {
+     "term": "difference of two vectors",
+     "definition": "vector sum of the first vector with the vector antiparallel to the second"
+    },
+    {
+     "term": "displacement",
+     "definition": "change in position"
+    },
+    {
+     "term": "distributive",
+     "definition": "multiplication can be distributed over terms in summation"
+    },
+    {
+     "term": "magnitude",
+     "definition": "length of a vector"
+    },
+    {
+     "term": "orthogonal vectors",
+     "definition": "two vectors with directions that differ by exactly 90°, synonymous with perpendicular vectors"
+    },
+    {
+     "term": "parallelogram rule",
+     "definition": "geometric construction of the vector sum in a plane"
+    },
+    {
+     "term": "parallel vectors",
+     "definition": "two vectors with exactly the same direction angles"
+    },
+    {
+     "term": "resultant vector",
+     "definition": "vector sum of two (or more) vectors"
+    },
+    {
+     "term": "scalar",
+     "definition": "a number, synonymous with a scalar quantity in physics"
+    },
+    {
+     "term": "scalar equation",
+     "definition": "equation in which the left-hand and right-hand sides are numbers"
+    },
+    {
+     "term": "scalar quantity",
+     "definition": "quantity that can be specified completely by a single number with an appropriate physical unit"
+    },
+    {
+     "term": "tail-to-head geometric construction",
+     "definition": "geometric construction for drawing the resultant vector of many vectors"
+    },
+    {
+     "term": "unit vector",
+     "definition": "vector of a unit magnitude that specifies direction; has no physical unit"
+    },
+    {
+     "term": "vector",
+     "definition": "mathematical object with magnitude and direction"
+    },
+    {
+     "term": "vector equation",
+     "definition": "equation in which the left-hand and right-hand sides are vectors"
+    },
+    {
+     "term": "vector quantity",
+     "definition": "physical quantity described by a mathematical vector—that is, by specifying both its magnitude and its direction; synonymous with a vector in physics"
+    },
+    {
+     "term": "vector sum",
+     "definition": "resultant of the combination of two (or more) vectors"
+    },
+    {
+     "term": "component form of a vector",
+     "definition": "a vector written as the vector sum of its components in terms of unit vectors"
+    },
+    {
+     "term": "direction angle",
+     "definition": "in a plane, an angle between the positive direction of the x-axis and the vector, measured counterclockwise from the axis to the vector"
+    },
+    {
+     "term": "polar coordinate system",
+     "definition": "an orthogonal coordinate system where location in a plane is given by polar coordinates"
+    },
+    {
+     "term": "polar coordinates",
+     "definition": "a radial coordinate and an angle"
+    },
+    {
+     "term": "radial coordinate",
+     "definition": "distance to the origin in a polar coordinate system"
+    },
+    {
+     "term": "scalar component",
+     "definition": "a number that multiplies a unit vector in a vector component of a vector"
+    },
+    {
+     "term": "unit vectors of the axes",
+     "definition": "unit vectors that define orthogonal directions in a plane or in space"
+    },
+    {
+     "term": "vector components",
+     "definition": "orthogonal components of a vector; a vector is the vector sum of its vector components."
+    },
+    {
+     "term": "equal vectors",
+     "definition": "two vectors are equal if and only if all their corresponding components are equal; alternately, two parallel vectors of equal magnitudes"
+    },
+    {
+     "term": "null vector",
+     "definition": "a vector with all its components equal to zero"
+    },
+    {
+     "term": "anticommutative property",
+     "definition": "change in the order of operation introduces the minus sign"
+    },
+    {
+     "term": "corkscrew right-hand rule",
+     "definition": "a rule used to determine the direction of the vector product"
+    },
+    {
+     "term": "cross product",
+     "definition": "the result of the vector multiplication of vectors is a vector called a cross product; also called a vector product"
+    },
+    {
+     "term": "dot product",
+     "definition": "the result of the scalar multiplication of two vectors is a scalar called a dot product; also called a scalar product"
+    },
+    {
+     "term": "scalar product",
+     "definition": "the result of the scalar multiplication of two vectors is a scalar called a scalar product; also called a dot product"
+    },
+    {
+     "term": "vector product",
+     "definition": "the result of the vector multiplication of vectors is a vector called a vector product; also called a cross product"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Motion Along a Straight Line",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "average velocity",
+     "definition": "the displacement divided by the time over which displacement occurs under constant acceleration"
+    },
+    {
+     "term": "displacement",
+     "definition": "the change in position of an object"
+    },
+    {
+     "term": "distance traveled",
+     "definition": "the total length of the path traveled between two positions"
+    },
+    {
+     "term": "elapsed time",
+     "definition": "the difference between the ending time and the beginning time"
+    },
+    {
+     "term": "kinematics",
+     "definition": "the description of motion through properties such as position, time, velocity, and acceleration"
+    },
+    {
+     "term": "position",
+     "definition": "the location of an object at a particular time"
+    },
+    {
+     "term": "total displacement",
+     "definition": "the sum of individual displacements over a given time period"
+    },
+    {
+     "term": "instantaneous velocity",
+     "definition": "the velocity at a specific instant or time point"
+    },
+    {
+     "term": "instantaneous speed",
+     "definition": "the absolute value of the instantaneous velocity"
+    },
+    {
+     "term": "average speed",
+     "definition": "the total distance traveled divided by elapsed time"
+    },
+    {
+     "term": "average acceleration",
+     "definition": "the rate of change in velocity; the change in velocity over time"
+    },
+    {
+     "term": "instantaneous acceleration",
+     "definition": "acceleration at a specific point in time"
+    },
+    {
+     "term": "two-body pursuit problem",
+     "definition": "a kinematics problem in which the unknowns are calculated by solving the kinematic equations simultaneously for two moving objects"
+    },
+    {
+     "term": "acceleration due to gravity",
+     "definition": "acceleration of an object as a result of gravity"
+    },
+    {
+     "term": "free fall",
+     "definition": "the state of movement that results from gravitational force only"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Motion in Two and Three Dimensions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "displacement vector",
+     "definition": "vector from the initial position to a final position on a trajectory of a particle"
+    },
+    {
+     "term": "position vector",
+     "definition": "vector from the origin of a chosen coordinate system to the position of a particle in two- or three-dimensional space"
+    },
+    {
+     "term": "velocity vector",
+     "definition": "vector that gives the instantaneous speed and direction of a particle; tangent to the trajectory"
+    },
+    {
+     "term": "acceleration vector",
+     "definition": "instantaneous acceleration found by taking the derivative of the velocity function with respect to time in unit vector notation"
+    },
+    {
+     "term": "projectile motion",
+     "definition": "motion of an object subject only to the acceleration of gravity"
+    },
+    {
+     "term": "range",
+     "definition": "maximum horizontal distance a projectile travels"
+    },
+    {
+     "term": "time of flight",
+     "definition": "elapsed time a projectile is in the air"
+    },
+    {
+     "term": "trajectory",
+     "definition": "path of a projectile through the air"
+    },
+    {
+     "term": "angular frequency",
+     "definition": "ω, rate of change of an angle with which an object that is moving on a circular path"
+    },
+    {
+     "term": "centripetal acceleration",
+     "definition": "component of acceleration of an object moving in a circle that is directed radially inward toward the center of the circle"
+    },
+    {
+     "term": "tangential acceleration",
+     "definition": "magnitude of which is the time rate of change of speed. Its direction is tangent to the circle."
+    },
+    {
+     "term": "total acceleration",
+     "definition": "vector sum of centripetal and tangential accelerations"
+    },
+    {
+     "term": "reference frame",
+     "definition": "coordinate system in which the position, velocity, and acceleration of an object at rest or moving is measured"
+    },
+    {
+     "term": "relative velocity",
+     "definition": "velocity of an object as observed from a particular reference frame, or the velocity of one reference frame with respect to another reference frame"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Newton's Laws of Motion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "dynamics",
+     "definition": "study of how forces affect the motion of objects and systems"
+    },
+    {
+     "term": "external force",
+     "definition": "force acting on an object or system that originates outside of the object or system"
+    },
+    {
+     "term": "force",
+     "definition": "push or pull on an object with a specific magnitude and direction; can be represented by vectors or expressed as a multiple of a standard force"
+    },
+    {
+     "term": "free-body diagram",
+     "definition": "sketch showing all external forces acting on an object or system; the system is represented by a single isolated point, and the forces are represented by vectors extending outward from that point"
+    },
+    {
+     "term": "net external force",
+     "definition": "vector sum of all external forces acting on an object or system; causes a mass to accelerate"
+    },
+    {
+     "term": "newton",
+     "definition": "SI unit of force; 1 N is the force needed to accelerate an object with a mass of 1 kg at a rate of 1 m/s²"
+    },
+    {
+     "term": "inertia",
+     "definition": "ability of an object to resist changes in its motion"
+    },
+    {
+     "term": "inertial reference frame",
+     "definition": "reference frame moving at constant velocity relative to an inertial frame is also inertial; a reference frame accelerating relative to an inertial frame is not inertial"
+    },
+    {
+     "term": "Newton’s first law of motion",
+     "definition": "body at rest remains at rest or, if in motion, remains in motion at constant velocity unless acted on by a net external force; also known as the law of inertia"
+    },
+    {
+     "term": "Newton’s second law of motion",
+     "definition": "acceleration of a system is directly proportional to and in the same direction as the net external force acting on the system and is inversely proportional to its mass"
+    },
+    {
+     "term": "free fall",
+     "definition": "situation in which the only force acting on an object is gravity"
+    },
+    {
+     "term": "weight",
+     "definition": "force \\(\\mathbf{\\overrightarrow{w}}\\) due to gravity acting on an object of mass m"
+    },
+    {
+     "term": "Newton’s third law of motion",
+     "definition": "whenever one body exerts a force on a second body, the first body experiences a force that is equal in magnitude and opposite in direction to the force that it exerts"
+    },
+    {
+     "term": "thrust",
+     "definition": "reaction force that pushes a body forward in response to a backward force"
+    },
+    {
+     "term": "Hooke’s law",
+     "definition": "in a spring, a restoring force proportional to and in the opposite direction of the imposed displacement"
+    },
+    {
+     "term": "normal force",
+     "definition": "force supporting the weight of an object, or a load, that is perpendicular to the surface of contact between the load and its support; the surface applies this force to an object to support the weight of the object"
+    },
+    {
+     "term": "tension",
+     "definition": "pulling force that acts along a stretched flexible connector, such as a rope or cable"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Applications of Newton's Laws",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "friction",
+     "definition": "force that opposes relative motion or attempts at motion between systems in contact"
+    },
+    {
+     "term": "kinetic friction",
+     "definition": "force that opposes the motion of two systems that are in contact and moving relative to each other"
+    },
+    {
+     "term": "static friction",
+     "definition": "force that opposes the motion of two systems that are in contact and are not moving relative to each other"
+    },
+    {
+     "term": "banked curve",
+     "definition": "curve in a road that is sloping in a manner that helps a vehicle negotiate the curve"
+    },
+    {
+     "term": "centripetal force",
+     "definition": "any net force causing uniform circular motion"
+    },
+    {
+     "term": "Coriolis force",
+     "definition": "inertial force causing the apparent deflection of moving objects when viewed in a rotating frame of reference"
+    },
+    {
+     "term": "ideal banking",
+     "definition": "sloping of a curve in a road, where the angle of the slope allows the vehicle to negotiate the curve at a certain speed without the aid of friction between the tires and the road; the net external force on the vehicle equals the horizontal centripetal force in the absence of friction"
+    },
+    {
+     "term": "inertial force",
+     "definition": "force that has no physical origin"
+    },
+    {
+     "term": "noninertial frame of reference",
+     "definition": "accelerated frame of reference"
+    },
+    {
+     "term": "drag force",
+     "definition": "force that always opposes the motion of an object in a fluid; unlike simple friction, the drag force is proportional to some function of the velocity of the object in that fluid"
+    },
+    {
+     "term": "terminal velocity",
+     "definition": "constant velocity achieved by a falling object, which occurs when the weight of the object is balanced by the upward drag force"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Work and Kinetic Energy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "work",
+     "definition": "done when a force acts on something that undergoes a displacement from one position to another"
+    },
+    {
+     "term": "kinetic energy",
+     "definition": "energy of motion, one-half an object’s mass times the square of its speed"
+    },
+    {
+     "term": "net work",
+     "definition": "work done by all the forces acting on an object"
+    },
+    {
+     "term": "work-energy theorem",
+     "definition": "net work done on a particle is equal to the change in its kinetic energy"
+    },
+    {
+     "term": "average power",
+     "definition": "work done in a time interval divided by the time interval"
+    },
+    {
+     "term": "power",
+     "definition": "(or instantaneous power) rate of doing work"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Potential Energy and Conservation of Energy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "potential energy",
+     "definition": "function of position, energy possessed by an object relative to the system considered"
+    },
+    {
+     "term": "potential energy difference",
+     "definition": "negative of the work done acting between two points in space"
+    },
+    {
+     "term": "conservative force",
+     "definition": "force that does work independent of path"
+    },
+    {
+     "term": "exact differential",
+     "definition": "is the total differential of a function and requires the use of partial derivatives if the function involves more than one dimension"
+    },
+    {
+     "term": "non-conservative force",
+     "definition": "force that does work that depends on path"
+    },
+    {
+     "term": "conserved quantity",
+     "definition": "one that cannot be created or destroyed, but may be transformed between different forms of itself"
+    },
+    {
+     "term": "energy conservation",
+     "definition": "total energy of an isolated system is constant"
+    },
+    {
+     "term": "mechanical energy",
+     "definition": "sum of the kinetic and potential energies"
+    },
+    {
+     "term": "equilibrium point",
+     "definition": "position where the assumed conservative, net force on a particle, given by the slope of its potential energy curve, is zero"
+    },
+    {
+     "term": "potential energy diagram",
+     "definition": "graph of a particle’s potential energy as a function of position"
+    },
+    {
+     "term": "turning point",
+     "definition": "position where the velocity of a particle, in one-dimensional motion, changes sign"
+    },
+    {
+     "term": "non-renewable",
+     "definition": "energy source that is not renewable, but is depleted by human consumption"
+    },
+    {
+     "term": "renewable",
+     "definition": "energy source that is replenished by natural processes, over human time scales"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Linear Momentum and Collisions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "momentum",
+     "definition": "measure of the quantity of motion that an object has; it takes into account both how fast the object is moving, and its mass; specifically, it is the product of mass and velocity; it is a vector quantity"
+    },
+    {
+     "term": "impulse",
+     "definition": "effect of applying a force on a system for a time interval; this time interval is usually small, but does not have to be"
+    },
+    {
+     "term": "impulse-momentum theorem",
+     "definition": "change of momentum of a system is equal to the impulse applied to the system"
+    },
+    {
+     "term": "closed system",
+     "definition": "system for which the mass is constant and the net external force on the system is zero"
+    },
+    {
+     "term": "Law of Conservation of Momentum",
+     "definition": "total momentum of a closed system cannot change"
+    },
+    {
+     "term": "system",
+     "definition": "object or collection of objects whose motion is currently under investigation; however, your system is defined at the start of the problem, you must keep that definition for the entire problem"
+    },
+    {
+     "term": "elastic",
+     "definition": "collision that conserves kinetic energy"
+    },
+    {
+     "term": "explosion",
+     "definition": "single object breaks up into multiple objects; kinetic energy is not conserved in explosions"
+    },
+    {
+     "term": "inelastic",
+     "definition": "collision that does not conserve kinetic energy"
+    },
+    {
+     "term": "perfectly inelastic",
+     "definition": "collision after which all objects are stuck together, moving with the same velocity; momentum is conserved, and the loss of kinetic energy is a maximum"
+    },
+    {
+     "term": "center of mass",
+     "definition": "weighted average position of the mass"
+    },
+    {
+     "term": "external force",
+     "definition": "force applied to an extended object that changes the momentum of the extended object as a whole"
+    },
+    {
+     "term": "internal force",
+     "definition": "force that the simple particles that make up an extended object exert on each other. Internal forces can be attractive or repulsive"
+    },
+    {
+     "term": "linear mass density",
+     "definition": "λ, expressed as the number of kilograms of material per meter"
+    },
+    {
+     "term": "rocket equation",
+     "definition": "derived by the Soviet physicist Konstantin Tsiolkovsky in 1897, it gives us the change of velocity that the rocket obtains from burning a mass of fuel that decreases the total rocket mass from mᵢ down to m"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Fixed-Axis Rotation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angular acceleration",
+     "definition": "time rate of change of angular velocity"
+    },
+    {
+     "term": "angular position",
+     "definition": "angle a body has rotated through in a fixed coordinate system"
+    },
+    {
+     "term": "angular velocity",
+     "definition": "time rate of change of angular position"
+    },
+    {
+     "term": "instantaneous angular acceleration",
+     "definition": "derivative of angular velocity with respect to time"
+    },
+    {
+     "term": "instantaneous angular velocity",
+     "definition": "derivative of angular position with respect to time"
+    },
+    {
+     "term": "kinematics of rotational motion",
+     "definition": "describes the relationships among rotation angle, angular velocity, angular acceleration, and time"
+    },
+    {
+     "term": "total linear acceleration",
+     "definition": "vector sum of the centripetal acceleration vector and the tangential acceleration vector"
+    },
+    {
+     "term": "moment of inertia",
+     "definition": "rotational mass of rigid bodies that relates to how easy or hard it will be to change the angular velocity of the rotating rigid body"
+    },
+    {
+     "term": "rotational kinetic energy",
+     "definition": "kinetic energy due to the rotation of an object; this is part of its total kinetic energy"
+    },
+    {
+     "term": "linear mass density",
+     "definition": "the mass per unit length λ of a one dimensional object"
+    },
+    {
+     "term": "parallel axis",
+     "definition": "axis of rotation that is parallel to an axis about which the moment of inertia of an object is known"
+    },
+    {
+     "term": "parallel-axis theorem",
+     "definition": "if the moment of inertia is known for a given axis, it can be found for any axis parallel to it"
+    },
+    {
+     "term": "surface mass density",
+     "definition": "mass per unit area σ of a two dimensional object"
+    },
+    {
+     "term": "lever arm",
+     "definition": "perpendicular distance from the line that the force vector lies on to a given axis"
+    },
+    {
+     "term": "torque",
+     "definition": "cross product of a force and a lever arm to a given axis"
+    },
+    {
+     "term": "Newton’s second law for rotation",
+     "definition": "sum of the torques on a rotating system equals its moment of inertia times its angular acceleration"
+    },
+    {
+     "term": "rotational dynamics",
+     "definition": "analysis of rotational motion using the net torque and moment of inertia to find the angular acceleration"
+    },
+    {
+     "term": "rotational work",
+     "definition": "work done on a rigid body due to the sum of the torques integrated over the angle through with the body rotates"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Angular Momentum",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "rolling motion",
+     "definition": "combination of rotational and translational motion with or without slipping"
+    },
+    {
+     "term": "angular momentum",
+     "definition": "rotational analog of linear momentum, found by taking the product of moment of inertia and angular velocity"
+    },
+    {
+     "term": "law of conservation of angular momentum",
+     "definition": "angular momentum is conserved, that is, the initial angular momentum is equal to the final angular momentum when no external torque is applied to the system"
+    },
+    {
+     "term": "precession",
+     "definition": "circular motion of the pole of the axis of a spinning object around another axis due to a torque"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Static Equilibrium and Elasticity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "center of gravity",
+     "definition": "point where the weight vector is attached"
+    },
+    {
+     "term": "equilibrium",
+     "definition": "body is in equilibrium when its linear and angular accelerations are both zero relative to an inertial frame of reference"
+    },
+    {
+     "term": "first equilibrium condition",
+     "definition": "expresses translational equilibrium; all external forces acting on the body balance out and their vector sum is zero"
+    },
+    {
+     "term": "gravitational torque",
+     "definition": "torque on the body caused by its weight; it occurs when the center of gravity of the body is not located on the axis of rotation"
+    },
+    {
+     "term": "second equilibrium condition",
+     "definition": "expresses rotational equilibrium; all torques due to external forces acting on the body balance out and their vector sum is zero"
+    },
+    {
+     "term": "static equilibrium",
+     "definition": "body is in static equilibrium when it is at rest in our selected inertial frame of reference"
+    },
+    {
+     "term": "bulk modulus",
+     "definition": "elastic modulus for the bulk stress"
+    },
+    {
+     "term": "bulk strain",
+     "definition": "(or volume strain) strain under the bulk stress, given as fractional change in volume"
+    },
+    {
+     "term": "bulk stress",
+     "definition": "(or volume stress) stress caused by compressive forces, in all directions"
+    },
+    {
+     "term": "compressibility",
+     "definition": "reciprocal of the bulk modulus"
+    },
+    {
+     "term": "compressive strain",
+     "definition": "strain that occurs when forces are contracting an object, causing its shortening"
+    },
+    {
+     "term": "compressive stress",
+     "definition": "stress caused by compressive forces, only in one direction"
+    },
+    {
+     "term": "elastic modulus",
+     "definition": "proportionality constant in linear relation between stress and strain, in SI pascals"
+    },
+    {
+     "term": "normal pressure",
+     "definition": "pressure of one atmosphere, serves as a reference level for pressure"
+    },
+    {
+     "term": "pascal (Pa)",
+     "definition": "SI unit of stress, SI unit of pressure"
+    },
+    {
+     "term": "pressure",
+     "definition": "force pressing in normal direction on a surface per the surface area, the bulk stress in fluids"
+    },
+    {
+     "term": "shear modulus",
+     "definition": "elastic modulus for shear stress"
+    },
+    {
+     "term": "shear strain",
+     "definition": "strain caused by shear stress"
+    },
+    {
+     "term": "shear stress",
+     "definition": "stress caused by shearing forces"
+    },
+    {
+     "term": "strain",
+     "definition": "dimensionless quantity that gives the amount of deformation of an object or medium under stress"
+    },
+    {
+     "term": "stress",
+     "definition": "quantity that contains information about the magnitude of force causing deformation, defined as force per unit area"
+    },
+    {
+     "term": "tensile strain",
+     "definition": "strain under tensile stress, given as fractional change in length, which occurs when forces are stretching an object, causing its elongation"
+    },
+    {
+     "term": "tensile stress",
+     "definition": "stress caused by tensile forces, only in one direction, which occurs when forces are stretching an object, causing its elongation"
+    },
+    {
+     "term": "Young’s modulus",
+     "definition": "elastic modulus for tensile or compressive stress"
+    },
+    {
+     "term": "breaking stress (ultimate stress)",
+     "definition": "value of stress at the fracture point"
+    },
+    {
+     "term": "elastic",
+     "definition": "object that comes back to its original size and shape when the load is no longer present"
+    },
+    {
+     "term": "elastic limit",
+     "definition": "stress value beyond which material no longer behaves elastically and becomes permanently deformed"
+    },
+    {
+     "term": "linearity limit (proportionality limit)",
+     "definition": "largest stress value beyond which stress is no longer proportional to strain"
+    },
+    {
+     "term": "plastic behavior",
+     "definition": "material deforms irreversibly, does not go back to its original shape and size when load is removed and stress vanishes"
+    },
+    {
+     "term": "stress-strain diagram",
+     "definition": "graph showing the relationship between stress and strain, characteristic of a material"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Gravitation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Newton’s law of gravitation",
+     "definition": "every mass attracts every other mass with a force proportional to the product of their masses, inversely proportional to the square of the distance between them, and with direction along the line connecting the center of mass of each"
+    },
+    {
+     "term": "universal gravitational constant",
+     "definition": "constant representing the strength of the gravitational force, that is believed to be the same throughout the universe"
+    },
+    {
+     "term": "apparent weight",
+     "definition": "reading of the weight of an object on a scale that does not account for acceleration"
+    },
+    {
+     "term": "gravitational field",
+     "definition": "vector field that surrounds the mass creating the field; the field is represented by field lines, in which the direction of the field is tangent to the lines, and the magnitude (or field strength) is inversely proportional to the spacing of the lines; other masses respond to this field"
+    },
+    {
+     "term": "escape velocity",
+     "definition": "initial velocity an object needs to escape the gravitational pull of another; it is more accurately defined as the velocity of an object with zero total mechanical energy"
+    },
+    {
+     "term": "gravitationally bound",
+     "definition": "two object are gravitationally bound if their orbits are closed; gravitationally bound systems have a negative total mechanical energy"
+    },
+    {
+     "term": "orbital period",
+     "definition": "time required for a satellite to complete one orbit"
+    },
+    {
+     "term": "orbital speed",
+     "definition": "speed of a satellite in a circular orbit; it can be also be used for the instantaneous speed for noncircular orbits in which the speed is not constant"
+    },
+    {
+     "term": "aphelion",
+     "definition": "farthest point from the Sun of an orbiting body; the corresponding term for the Moon’s farthest point from Earth is the apogee"
+    },
+    {
+     "term": "Kepler’s first law",
+     "definition": "law stating that every planet moves along an ellipse, with the Sun located at a focus of the ellipse"
+    },
+    {
+     "term": "Kepler’s second law",
+     "definition": "law stating that a planet sweeps out equal areas in equal times, meaning it has a constant areal velocity"
+    },
+    {
+     "term": "Kepler’s third law",
+     "definition": "law stating that the square of the period is proportional to the cube of the semi-major axis of the orbit"
+    },
+    {
+     "term": "perihelion",
+     "definition": "point of closest approach to the Sun of an orbiting body; the corresponding term for the Moon’s closest approach to Earth is the perigee"
+    },
+    {
+     "term": "neap tide",
+     "definition": "low tide created when the Moon and the Sun form a right triangle with Earth"
+    },
+    {
+     "term": "spring tide",
+     "definition": "high tide created when the Moon, the Sun, and Earth are along one line"
+    },
+    {
+     "term": "tidal force",
+     "definition": "difference between the gravitational force at the center of a body and that at any other location on the body; the tidal force stretches the body"
+    },
+    {
+     "term": "action-at-a-distance force",
+     "definition": "type of force exerted without physical contact"
+    },
+    {
+     "term": "black hole",
+     "definition": "mass that becomes so dense, that it collapses in on itself, creating a singularity at the center surround by an event horizon"
+    },
+    {
+     "term": "event horizon",
+     "definition": "location of the Schwarzschild radius and is the location near a black hole from within which no object, even light, can escape"
+    },
+    {
+     "term": "neutron star",
+     "definition": "most compact object known—outside of a black hole itself"
+    },
+    {
+     "term": "non-Euclidean geometry",
+     "definition": "geometry of curved space, describing the relationships among angles and lines on the surface of a sphere, hyperboloid, etc."
+    },
+    {
+     "term": "principle of equivalence",
+     "definition": "part of the general theory of relativity, it states that there no difference between free fall and being weightless, or a uniform gravitational field and uniform acceleration"
+    },
+    {
+     "term": "Schwarzschild radius",
+     "definition": "critical radius (\\(R_{\\text{S}}\\)) such that if a mass were compressed to the extent that its radius becomes less than the Schwarzschild radius, then the mass will collapse to a singularity, and anything that passes inside that radius cannot escape"
+    },
+    {
+     "term": "space-time",
+     "definition": "concept of space-time is that time is essentially another coordinate that is treated the same way as any individual spatial coordinate; in the equations that represent both special and general relativity, time appears in the same context as do the spatial coordinates"
+    },
+    {
+     "term": "theory of general relativity",
+     "definition": "Einstein’s theory for gravitation and accelerated reference frames; in this theory, gravitation is the result of mass and energy distorting the space-time around it; it is also often referred to as Einstein’s theory of gravity"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Fluid Mechanics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "density",
+     "definition": "mass per unit volume of a substance or object"
+    },
+    {
+     "term": "fluids",
+     "definition": "liquids and gases; a fluid is a state of matter that yields to shearing forces"
+    },
+    {
+     "term": "pressure",
+     "definition": "force per unit area exerted perpendicular to the area over which the force acts"
+    },
+    {
+     "term": "specific gravity",
+     "definition": "ratio of the density of an object to a fluid (usually water)"
+    },
+    {
+     "term": "absolute pressure",
+     "definition": "sum of gauge pressure and atmospheric pressure"
+    },
+    {
+     "term": "gauge pressure",
+     "definition": "pressure relative to atmospheric pressure"
+    },
+    {
+     "term": "hydraulic jack",
+     "definition": "simple machine that uses cylinders of different diameters to distribute force"
+    },
+    {
+     "term": "hydrostatic equilibrium",
+     "definition": "state at which water is not flowing, or is static"
+    },
+    {
+     "term": "Pascal’s principle",
+     "definition": "change in pressure applied to an enclosed fluid is transmitted undiminished to all portions of the fluid and to the walls of its container"
+    },
+    {
+     "term": "Archimedes’ principle",
+     "definition": "buoyant force on an object equals the weight of the fluid it displaces"
+    },
+    {
+     "term": "buoyant force",
+     "definition": "net upward force on any object in any fluid due to the pressure difference at different depths"
+    },
+    {
+     "term": "flow rate",
+     "definition": "abbreviated Q, it is the volume V that flows past a particular point during a time t, or Q = dV/dt"
+    },
+    {
+     "term": "ideal fluid",
+     "definition": "fluid with negligible viscosity"
+    },
+    {
+     "term": "laminar flow",
+     "definition": "type of fluid flow in which layers do not mix"
+    },
+    {
+     "term": "turbulent flow",
+     "definition": "type of fluid flow in which layers mix together via eddies and swirls"
+    },
+    {
+     "term": "viscosity",
+     "definition": "measure of the internal friction in a fluid"
+    },
+    {
+     "term": "Bernoulli’s equation",
+     "definition": "equation resulting from applying conservation of energy to an incompressible frictionless fluid: \\(p+\\frac{1}{2}ρv^{2}+ρgh=\\text{constant},\\) throughout the fluid"
+    },
+    {
+     "term": "Bernoulli’s principle",
+     "definition": "Bernoulli’s equation applied at constant depth: \\(p_{1}+\\frac{1}{2}ρv_1^{2}=p_{2}+\\frac{1}{2}ρv_2^{2}\\)"
+    },
+    {
+     "term": "Poiseuille’s law",
+     "definition": "rate of laminar flow of an incompressible fluid in a tube: \\(Q=\\frac{(p_{2}-p_{1})πr^{4}}{8ηl}.\\)"
+    },
+    {
+     "term": "Poiseuille’s law for resistance",
+     "definition": "resistance to laminar flow of an incompressible fluid in a tube: \\(R=\\frac{8ηl}{πr^{4}}\\)"
+    },
+    {
+     "term": "Reynolds number",
+     "definition": "dimensionless parameter that can reveal whether a particular flow is laminar or turbulent"
+    },
+    {
+     "term": "turbulence",
+     "definition": "fluid flow in which layers mix together via eddies and swirls"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Oscillations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amplitude (A)",
+     "definition": "maximum displacement from the equilibrium position of an object oscillating around the equilibrium position"
+    },
+    {
+     "term": "equilibrium position",
+     "definition": "position where the spring is neither stretched nor compressed"
+    },
+    {
+     "term": "force constant (k)",
+     "definition": "characteristic of a spring which is defined as the ratio of the force applied to the spring to the displacement caused by the force"
+    },
+    {
+     "term": "frequency (f)",
+     "definition": "number of events per unit of time"
+    },
+    {
+     "term": "oscillation",
+     "definition": "single fluctuation of a quantity, or repeated and regular fluctuations of a quantity, between two extreme values around an equilibrium or average value"
+    },
+    {
+     "term": "periodic motion",
+     "definition": "motion that repeats itself at regular time intervals"
+    },
+    {
+     "term": "period (T)",
+     "definition": "time taken to complete one oscillation"
+    },
+    {
+     "term": "phase shift",
+     "definition": "angle, in radians, that is used in a cosine or sine function to shift the function left or right, used to match up the function with the initial conditions of data"
+    },
+    {
+     "term": "simple harmonic motion (SHM)",
+     "definition": "oscillatory motion in a system where the restoring force is proportional to the displacement, which acts in the direction opposite to the displacement"
+    },
+    {
+     "term": "simple harmonic oscillator",
+     "definition": "a device that oscillates in SHM where the restoring force is proportional to the displacement and acts in the direction opposite to the displacement"
+    },
+    {
+     "term": "elastic potential energy",
+     "definition": "potential energy stored as a result of deformation of an elastic object, such as the stretching of a spring"
+    },
+    {
+     "term": "restoring force",
+     "definition": "force acting in opposition to the force caused by a deformation"
+    },
+    {
+     "term": "stable equilibrium point",
+     "definition": "point where the net force on a system is zero, but a small displacement of the mass will cause a restoring force that points toward the equilibrium point"
+    },
+    {
+     "term": "physical pendulum",
+     "definition": "any extended object that swings like a pendulum"
+    },
+    {
+     "term": "simple pendulum",
+     "definition": "point mass, called a pendulum bob, attached to a near massless string"
+    },
+    {
+     "term": "torsional pendulum",
+     "definition": "any suspended object that oscillates by twisting its suspension"
+    },
+    {
+     "term": "critically damped",
+     "definition": "condition in which the damping of an oscillator causes it to return as quickly as possible to its equilibrium position without oscillating back and forth about this position"
+    },
+    {
+     "term": "natural angular frequency",
+     "definition": "angular frequency of a system oscillating in SHM"
+    },
+    {
+     "term": "overdamped",
+     "definition": "condition in which damping of an oscillator causes it to return to equilibrium without oscillating; oscillator moves more slowly toward equilibrium than in the critically damped system"
+    },
+    {
+     "term": "underdamped",
+     "definition": "condition in which damping of an oscillator causes the amplitude of oscillations of a damped harmonic oscillator to decrease over time, eventually approaching zero"
+    },
+    {
+     "term": "resonance",
+     "definition": "large amplitude oscillations in a system produced by a small amplitude driving force, which has a frequency equal to the natural frequency"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Waves",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "longitudinal wave",
+     "definition": "wave in which the disturbance is parallel to the direction of propagation"
+    },
+    {
+     "term": "mechanical wave",
+     "definition": "wave that is governed by Newton’s laws and requires a medium"
+    },
+    {
+     "term": "transverse wave",
+     "definition": "wave in which the disturbance is perpendicular to the direction of propagation"
+    },
+    {
+     "term": "wave",
+     "definition": "disturbance that moves from its source and carries energy"
+    },
+    {
+     "term": "wave velocity",
+     "definition": "velocity at which the disturbance moves; also called the propagation velocity"
+    },
+    {
+     "term": "wave speed",
+     "definition": "magnitude of the wave velocity"
+    },
+    {
+     "term": "wavelength",
+     "definition": "distance between adjacent identical parts of a wave"
+    },
+    {
+     "term": "linear wave equation",
+     "definition": "equation describing waves that result from a linear restoring force of the medium; any function that is a solution to the wave equation describes a wave moving in the positive x-direction or the negative x-direction with a constant wave speed v"
+    },
+    {
+     "term": "pulse",
+     "definition": "single disturbance that moves through a medium, transferring energy but not mass"
+    },
+    {
+     "term": "wave function",
+     "definition": "mathematical model of the position of particles of the medium"
+    },
+    {
+     "term": "wave number",
+     "definition": "\\(\\frac{2π}{λ}\\)"
+    },
+    {
+     "term": "intensity (I)",
+     "definition": "power per unit area"
+    },
+    {
+     "term": "constructive interference",
+     "definition": "when two waves arrive at the same point exactly in phase; that is, the crests of the two waves are precisely aligned, as are the troughs"
+    },
+    {
+     "term": "destructive interference",
+     "definition": "when two identical waves arrive at the same point exactly out of phase; that is, precisely aligned crest to trough"
+    },
+    {
+     "term": "fixed boundary condition",
+     "definition": "when the medium at a boundary is fixed in place so it cannot move"
+    },
+    {
+     "term": "free boundary condition",
+     "definition": "exists when the medium at the boundary is free to move"
+    },
+    {
+     "term": "interference",
+     "definition": "overlap of two or more waves at the same point and time"
+    },
+    {
+     "term": "superposition",
+     "definition": "phenomenon that occurs when two or more waves arrive at the same point"
+    },
+    {
+     "term": "antinode",
+     "definition": "location of maximum amplitude in standing waves"
+    },
+    {
+     "term": "fundamental frequency",
+     "definition": "lowest frequency that will produce a standing wave"
+    },
+    {
+     "term": "node",
+     "definition": "point where the string does not move; more generally, nodes are where the wave disturbance is zero in a standing wave"
+    },
+    {
+     "term": "normal mode",
+     "definition": "possible standing wave pattern for a standing wave on a string"
+    },
+    {
+     "term": "overtone",
+     "definition": "frequency that produces standing waves and is higher than the fundamental frequency"
+    },
+    {
+     "term": "standing wave",
+     "definition": "wave that can bounce back and forth through a particular region, effectively becoming stationary"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Sound",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "hearing",
+     "definition": "perception of sound"
+    },
+    {
+     "term": "sound",
+     "definition": "traveling pressure wave that may be periodic; the wave can be modeled as a pressure wave or as an oscillation of molecules"
+    },
+    {
+     "term": "loudness",
+     "definition": "perception of sound intensity"
+    },
+    {
+     "term": "notes",
+     "definition": "basic unit of music with specific names, combined to generate tunes"
+    },
+    {
+     "term": "phon",
+     "definition": "numerical unit of loudness"
+    },
+    {
+     "term": "pitch",
+     "definition": "perception of the frequency of a sound"
+    },
+    {
+     "term": "sound intensity level",
+     "definition": "unitless quantity telling you the level of the sound relative to a fixed standard"
+    },
+    {
+     "term": "sound pressure level",
+     "definition": "ratio of the pressure amplitude to a reference pressure"
+    },
+    {
+     "term": "timbre",
+     "definition": "number and relative intensity of multiple sound frequencies"
+    },
+    {
+     "term": "transducer",
+     "definition": "device that converts energy of a signal into measurable energy form, for example, a microphone converts sound waves into an electrical signal"
+    },
+    {
+     "term": "fundamental",
+     "definition": "the lowest-frequency resonance"
+    },
+    {
+     "term": "harmonics",
+     "definition": "the term used to refer collectively to the fundamental and its overtones"
+    },
+    {
+     "term": "overtones",
+     "definition": "all resonant frequencies higher than the fundamental"
+    },
+    {
+     "term": "beat frequency",
+     "definition": "frequency of beats produced by sound waves that differ in frequency"
+    },
+    {
+     "term": "beats",
+     "definition": "constructive and destructive interference of two or more frequencies of sound"
+    },
+    {
+     "term": "Doppler effect",
+     "definition": "alteration in the observed frequency of a sound due to motion of either the source or the observer"
+    },
+    {
+     "term": "Doppler shift",
+     "definition": "actual change in frequency due to relative motion of source and observer"
+    },
+    {
+     "term": "bow wake",
+     "definition": "v-shaped disturbance created when the wave source moves faster than the wave propagation speed"
+    },
+    {
+     "term": "shock wave",
+     "definition": "wave front that is produced when a sound source moves faster than the speed of sound"
+    },
+    {
+     "term": "sonic boom",
+     "definition": "loud noise that occurs as a shock wave as it sweeps along the ground"
+    }
+   ]
+  }
+ ]
+}

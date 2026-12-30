@@ -37,7 +37,7 @@ jobs:
         run: bun run build
       - name: Open a pull request
         run: |
-          git add v1
+          git add v1 v2
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0

@@ -13,7 +13,7 @@ const module = (definitions: string) => `<?xml version="1.0"?>
 const definition = (term: string, ...meanings: string[]) =>
     `<definition><term>${term}</term>${meanings.map((m) => `<meaning>${m}</meaning>`).join('\n')}</definition>`;
 const read = (...args: Parameters<typeof definition>) =>
-    readModuleGlossary(module(definition(...args)));
+    readModuleGlossary(module(definition(...args))).v1;
 
 describe('source glossary', () => {
     test('reads plain cards on one line', () => {
@@ -64,7 +64,7 @@ describe('source glossary', () => {
                 '<definition><term>alone</term></definition>',
             ].join('')
         );
-        const { cards, skipped } = readModuleGlossary(glossary);
+        const { cards, skipped } = readModuleGlossary(glossary).v1;
         expect(cards.map(({ term }) => term)).toEqual(['zorb', 'see-saw']);
         expect(skipped).toBe(0);
     });
@@ -87,10 +87,10 @@ describe('source book', () => {
             module(definition(id, 'text') + definition('both', 'same'))
         );
         expect(
-            chapters.map(({ number, title, cards }) => [
+            chapters.map(({ number, title, v1 }) => [
                 number,
                 title,
-                cards.map(({ term }) => term),
+                v1.cards.map(({ term }) => term),
             ])
         ).toEqual([
             [1, 'One', ['a', 'both', 'b']],
@@ -142,7 +142,7 @@ describe('website', () => {
         expect(
             readPageGlossary(
                 '<dl><dt>zorb</dt><dd>so <math><semantics><mrow><mi>z</mi><mspace width="0.2em"/><mo>=</mo><mn>2</mn></mrow><annotation-xml><mi>z</mi></annotation-xml></semantics></math></dd></dl>'
-            ).cards
+            ).v1.cards
         ).toEqual([{ term: 'zorb', definition: 'so z = 2' }]);
     });
 
@@ -153,8 +153,17 @@ describe('website', () => {
                  <dl><dt>zed</dt><dd><math><msqrt><mi>z</mi></msqrt></math></dd></dl>`
             )
         ).toEqual({
-            cards: [{ term: 'zorb', definition: 'round; hollow' }],
-            skipped: 1,
+            v1: {
+                cards: [{ term: 'zorb', definition: 'round; hollow' }],
+                skipped: 1,
+            },
+            v2: {
+                cards: [
+                    { term: 'zorb', definition: 'round; hollow' },
+                    { term: 'zed', definition: '\\(\\sqrt{z}\\)' },
+                ],
+                skipped: 0,
+            },
         });
     });
 });

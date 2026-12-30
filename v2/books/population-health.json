@@ -1,0 +1,2993 @@
+{
+ "slug": "population-health",
+ "title": "Population Health for Nurses",
+ "authors": [
+  "Jessica Ochs",
+  "Sherry L. Roper",
+  "Susan M. Schwartz",
+  "Emily Berkowitz",
+  "Paul Thomas Clements",
+  "Donna S. Guerra",
+  "Linda A. Havey",
+  "Millie Hepburn",
+  "Jamie Hunsicker",
+  "Michael L. Jones",
+  "L. Michelle McClave",
+  "Heather Moore",
+  "Brenna Morse",
+  "Amy M. Richards",
+  "Angelina Silko",
+  "Susan Solecki"
+ ],
+ "subject": "medicine-health",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/population-health/pages/1-introduction",
+ "attribution": "Population Health for Nurses by Jessica Ochs, Sherry L. Roper, Susan M. Schwartz, Emily Berkowitz, Paul Thomas Clements, Donna S. Guerra, Linda A. Havey, Millie Hepburn, Jamie Hunsicker, Michael L. Jones, L. Michelle McClave, Heather Moore, Brenna Morse, Amy M. Richards, Angelina Silko, Susan Solecki, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/population-health/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "What Is Population Health?",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "determinants",
+     "definition": "factors that influence health; can include events, characteristics, or other entities that change a health condition or the level of a health problem"
+    },
+    {
+     "term": "disparities",
+     "definition": "inequalities or differences"
+    },
+    {
+     "term": "downstream",
+     "definition": "describes interventions that focus on the behavior of individuals to modify the risk of disease, prevent illness, or manage chronic conditions"
+    },
+    {
+     "term": "global nursing",
+     "definition": "the use of evidence-based nursing processes to promote sustainable planetary health and equity for all people"
+    },
+    {
+     "term": "health care continuum",
+     "definition": "the spectrum of health care services delivered in public health, acute care, ambulatory care, and long-term care settings"
+    },
+    {
+     "term": "health inequities",
+     "definition": "avoidable inequalities related to health that stem from a form of injustice"
+    },
+    {
+     "term": "midstream",
+     "definition": "describes interventions that occur within a specific organization"
+    },
+    {
+     "term": "outcomes",
+     "definition": "in a population health context, all possible results that may come from exposure to interventions aiming to prevent or treat a condition"
+    },
+    {
+     "term": "population",
+     "definition": "a group of people that may receive care in various settings at the local, regional, national, and global levels"
+    },
+    {
+     "term": "population health",
+     "definition": "an approach to supporting the health of people through research, data analysis, and health programming that considers the impact of public policy and environmental, social, behavioral, and other factors that might facilitate or hinder health for all"
+    },
+    {
+     "term": "risk factors",
+     "definition": "aspects of personal behaviors, lifestyle choices, exposures, or attributes that generally increase the likelihood or severity of acquiring a health condition"
+    },
+    {
+     "term": "social determinants of health",
+     "definition": "conditions and social factors that affect outcomes and risk related to health, functioning, and quality of life"
+    },
+    {
+     "term": "upstream",
+     "definition": "describes interventions that involve enacting policies that change regulations, increase access, or provide economic incentives to impact health across a population"
+    },
+    {
+     "term": "disability-adjusted life years (DALYs)",
+     "definition": "estimates the number of healthy years lost across the population due to premature death and disability from a select condition"
+    },
+    {
+     "term": "general mortality",
+     "definition": "the number of deaths across a large population, such as a geographic region or country, reports of which include information about leading causes of death across the population and estimates of years of potential life lost when people die prematurely"
+    },
+    {
+     "term": "health care utilization",
+     "definition": "the extent to which a population accesses and uses different health care services"
+    },
+    {
+     "term": "infant mortality",
+     "definition": "the rate of infants who die before their first birthday"
+    },
+    {
+     "term": "life expectancy",
+     "definition": "the average number of years a newborn is expected to live if current death rates remain constant"
+    },
+    {
+     "term": "morbidity rate",
+     "definition": "the prevalence or incidence of a specific health condition, disease, or diagnosis within the population"
+    },
+    {
+     "term": "quality of life",
+     "definition": "indication of enjoyment and satisfaction people have, given their multidimensional experiences in health, relationships, activities, and life circumstances"
+    },
+    {
+     "term": "transitional care",
+     "definition": "efforts aimed at coordinating health care as clients receive services in various areas of the health care continuum"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Foundations of Public/Community Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "community health",
+     "definition": "a specialty area of nursing and health practice focused on the health and risks of a specific locality or community of people"
+    },
+    {
+     "term": "public health",
+     "definition": "a specialty area of nursing and health practice focused on supporting the well-being of society through organized efforts to ensure health is attainable for all"
+    },
+    {
+     "term": "colonialism",
+     "definition": "the practice of powerful nations asserting control and exploiting other nations for political or economic purposes"
+    },
+    {
+     "term": "paternalism",
+     "definition": "authority figures making decisions for others in a manner that suppresses their identity and autonomy"
+    },
+    {
+     "term": "public health emergencies",
+     "definition": "illnesses or health conditions that pose a significant risk to communities that are either occurring or may imminently occur; the risk may be a substantial number of fatalities or disability"
+    },
+    {
+     "term": "notifiable infectious diseases",
+     "definition": "diseases that, when identified, require health care providers to report the occurrence to public health officials"
+    },
+    {
+     "term": "public health system",
+     "definition": "a network of institutions, agencies, organizations, and resources that collaborate to promote, protect, and improve the health of populations and communities"
+    },
+    {
+     "term": "primary prevention",
+     "definition": "initiatives that aim to prevent an adverse health event from occurring, such as immunizations and health promotion education"
+    },
+    {
+     "term": "primordial prevention",
+     "definition": "initiatives that aim to reduce risk for a disease or condition across an entire population, such as social change and national policy"
+    },
+    {
+     "term": "quaternary prevention",
+     "definition": "actions and decisions that protect overmedicalization of clients; protecting clients from interventions that might cause more harm than good"
+    },
+    {
+     "term": "secondary prevention",
+     "definition": "initiatives implemented to detect diseases or health conditions early on in their course so they can be diagnosed early and promptly treated to stop or slow progression and minimize impact; screening is the primary activity in secondary prevention"
+    },
+    {
+     "term": "tertiary prevention",
+     "definition": "initiatives that aim to lessen the negative impact of a health condition and prevent complications"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Public/Community Health in Practice",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "community",
+     "definition": "a group of people with at least one characteristic in common"
+    },
+    {
+     "term": "community health",
+     "definition": "the physical, mental, and social well-being of a community; involves health promotion, risk reduction, and disease prevention"
+    },
+    {
+     "term": "contact tracing",
+     "definition": "identification of people who may have been exposed to a specific disease and are at risk for disease acquisition or spread"
+    },
+    {
+     "term": "disease surveillance",
+     "definition": "data-collection activities that aim to inform a disease response plan"
+    },
+    {
+     "term": "vaccine uptake",
+     "definition": "the proportion of the population receiving a vaccination"
+    },
+    {
+     "term": "community/public health nursing",
+     "definition": "specialty focused on improving the health of communities and populations through health promotion, disease prevention, risk reduction, community education, management of outbreaks and epidemics, and other initiatives"
+    },
+    {
+     "term": "competencies",
+     "definition": "foundational knowledge, skills, and attitudes that enable nurses to meet client needs"
+    },
+    {
+     "term": "scope of practice",
+     "definition": "professional activities involved in a particular role; supports nurses working to their level of qualification, expertise, and competence"
+    },
+    {
+     "term": "standards of practice",
+     "definition": "rules of conduct to which professionals are expected to adhere; support nurses’ decision making and delivery of care"
+    },
+    {
+     "term": "social prescribing",
+     "definition": "referrals to community resources outside of traditional health care settings"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Health of the Population",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health",
+     "definition": "a state of complete physical, mental, and social well-being and not merely the absence of disease or infirmity"
+    },
+    {
+     "term": "health outcome",
+     "definition": "a change in the health status of an individual, group, or population that is attributable to a planned intervention or series of interventions, regardless of whether such an intervention was intended to change health status"
+    },
+    {
+     "term": "health-related quality of life (HRQL)",
+     "definition": "the perceived physical and mental well-being of an individual or group"
+    },
+    {
+     "term": "mortality rate",
+     "definition": "the number of deaths in a specified time frame"
+    },
+    {
+     "term": "population health outcomes",
+     "definition": "broad topics related to a larger group or target population, such as mortality rates, life expectancy rates, prevalence of chronic conditions, or quality of life"
+    },
+    {
+     "term": "social determinants of health (SDOH)",
+     "definition": "non-health factors such as socioeconomic status, education, or environment that affect health"
+    },
+    {
+     "term": "well-being",
+     "definition": "the subjective perception that life is going well; is important from a public health perspective, as it is an outcome"
+    },
+    {
+     "term": "burden of disease",
+     "definition": "the impact of a health problem based on population health metrics, or indicators, that refer to valid, reliable, and comparable measures of health status"
+    },
+    {
+     "term": "disability-adjusted life years (DALYs)",
+     "definition": "the sum of years lost to a disease or health condition (the YLLs and YLDs), with each DALY representing the loss of one year of full health"
+    },
+    {
+     "term": "health indicators",
+     "definition": "health-related measures of data that are used to quantify and track an individual’s health status"
+    },
+    {
+     "term": "incidence",
+     "definition": "the number of new cases of a disease over a given time frame"
+    },
+    {
+     "term": "morbidity",
+     "definition": "the state of being symptomatic or unhealthy due to a disease or condition; usually represented or estimated using prevalence or incidence"
+    },
+    {
+     "term": "prevalence",
+     "definition": "the proportion of a population with a disease or condition over a given timeframe"
+    },
+    {
+     "term": "quality-adjusted life years (QALYs)",
+     "definition": "the months or years of reasonable quality that an individual may gain following medical treatment for a condition"
+    },
+    {
+     "term": "years of healthy life lost due to disability (YLD)",
+     "definition": "the number of healthy years one might lose from their life due to disability or sickness"
+    },
+    {
+     "term": "years of life lost (YLL)",
+     "definition": "a measure of premature mortality that considers both the frequency of death and the age at which it occurs, calculated by multiplying number of deaths by a standard life expectancy"
+    },
+    {
+     "term": "health disparities",
+     "definition": "preventable differences in experiencing diseases, injuries, or opportunities"
+    },
+    {
+     "term": "health equity",
+     "definition": "the expectation that everyone has a fair opportunity to attain their highest level of health"
+    },
+    {
+     "term": "Healthy People 2030",
+     "definition": "an initiative of the U.S. Department of Health and Human Services to improve the health and well-being of all people in the United States that has produced a list of high-priority health issues and challenges focused on the year 2030"
+    },
+    {
+     "term": "leading health indicators (LHIs)",
+     "definition": "high-priority, modifiable issues addressing social determinants of health, health disparities, and health equity that have a significant effect on health outcomes"
+    },
+    {
+     "term": "Global Burden of Disease",
+     "definition": "a study conducted by the Institute for Health Metrics and Evaluation (IHME) that reflects the current health care needs and challenges worldwide"
+    },
+    {
+     "term": "sustainable development goals (SDGs)",
+     "definition": "a call to action to address global challenges such as poverty, inequality, climate change, peace, and justice; aimed at all countries, including those that are developed and those that are developing"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Demographic Trends and Societal Changes",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chronic disease",
+     "definition": "conditions such as hypertension, diabetes, kidney disease, heart disease, and cancer that individuals live with for a year or more and that require ongoing medical attention, limit the activities of daily living, or both"
+    },
+    {
+     "term": "demographics",
+     "definition": "statistical data relating to particular groups within a population"
+    },
+    {
+     "term": "ethnic minorities",
+     "definition": "population groups with a shared culture, tradition, religion, language, history, or other factor who live in communities or areas where most people are from a different ethnic group"
+    },
+    {
+     "term": "health disparities",
+     "definition": "preventable differences in the burden of disease, injury, violence, or opportunities to achieve optimal health that are experienced by socially disadvantaged populations"
+    },
+    {
+     "term": "health equity",
+     "definition": "state in which everyone has a fair and just opportunity to attain their highest level of health"
+    },
+    {
+     "term": "underrepresented populations",
+     "definition": "subgroups within a population—often identified by race, ethnicity, age, sex, gender, sexual orientation, or socioeconomic status—whose representation in society is disproportionately low relative to their numbers"
+    },
+    {
+     "term": "vulnerable populations",
+     "definition": "groups and communities at a higher risk for poor health as a result of the barriers they experience to social, economic, political, and environmental resources, as well as limitations due to illness or disability"
+    },
+    {
+     "term": "health care consumer",
+     "definition": "recipient of health services, whether those services are paid for or provided at no cost"
+    },
+    {
+     "term": "mental health",
+     "definition": "emotional, psychological, and social well-being; affects how an individual thinks, feels, acts, handles stress, relates to others, and makes choices"
+    },
+    {
+     "term": "stigma",
+     "definition": "shaming attached to an individual’s circumstance, background, personal traits, or associations that can lead to discrimination; often the result of ignorance or fear"
+    },
+    {
+     "term": "electronic health record (EHR)",
+     "definition": "electronic version of a client’s medical history that is maintained by the provider over time and may include all key administrative clinical data relevant to that person’s care under a particular provider (e.g., demographics, progress notes, problems, medications, vital signs, past medical history, immunizations, laboratory data, and radiology reports)"
+    },
+    {
+     "term": "electronic medical record (EMR)",
+     "definition": "software that performs specific clinical functions, such as checking for drug interactions and allergies, and handles documentation of client encounters (i.e., the interaction between the client and the health care provider)"
+    },
+    {
+     "term": "home monitoring",
+     "definition": "use of devices such as digitized scales, blood pressure monitoring devices, and glucometers (blood glucose monitor) that are linked to the EHR or EMR in the physician’s office"
+    },
+    {
+     "term": "quality of health care",
+     "definition": "degree to which health care services for individuals and populations increase the likelihood of desired health outcomes and are consistent with current professional knowledge"
+    },
+    {
+     "term": "telehealth",
+     "definition": "use of digital information and communication technologies to access health care services remotely and manage health care"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Structural Racism and Systemic Inequities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health equity",
+     "definition": "a condition in which everyone has a fair opportunity to attain their highest level of health"
+    },
+    {
+     "term": "eugenics",
+     "definition": "the erroneous theory that humans can be improved through selective breeding of populations"
+    },
+    {
+     "term": "internalized racism",
+     "definition": "when members of a stigmatized race accept negative messages about their abilities and overall worth with self-devaluation, resignation, and hopelessness"
+    },
+    {
+     "term": "personally mediated racism",
+     "definition": "prejudice and discrimination where individuals or communities make assumptions about other individuals or communities based solely on race"
+    },
+    {
+     "term": "racism",
+     "definition": "the unfair treatment of individuals based on race"
+    },
+    {
+     "term": "scientific racism",
+     "definition": "belief that White Europeans are superior to non-White people"
+    },
+    {
+     "term": "structural racism",
+     "definition": "a process resulting in a gap in access to societal opportunities based on race that results in institutional policies, systems, laws, and practices that limit opportunities, resources, and power"
+    },
+    {
+     "term": "Jim Crow era",
+     "definition": "a period during which laws perpetuating institutional racism and the denial of Black Americans’ constitutional rights were enforced across the southern United States, lasted from 1877 to about 1965"
+    },
+    {
+     "term": "mass incarceration",
+     "definition": "extreme rates of incarceration, particularly affecting large numbers of young Black men, in the U.S. prison system"
+    },
+    {
+     "term": "racial profiling",
+     "definition": "assuming or suspecting a person of criminal behavior based on race alone"
+    },
+    {
+     "term": "redlining",
+     "definition": "the system of denying borrowers access to mortgage loans based on the location of properties in disadvantaged neighborhoods that were often comprised of minority populations"
+    },
+    {
+     "term": "residential racial segregation",
+     "definition": "the practice of keeping racial communities separate based on where people live"
+    },
+    {
+     "term": "restrictive racial covenants",
+     "definition": "racist restrictions that prevented Black individuals from homeownership through a legal agreement initiated by prior homeowners"
+    },
+    {
+     "term": "white flight",
+     "definition": "the White American exodus from the cities to the suburbs, leaving BIPOC individuals behind, that occurred during the 1950s"
+    },
+    {
+     "term": "allostatic load (AL)",
+     "definition": "the body’s physiologic “wear and tear” due to an individual’s exposure to stressors that accumulate throughout the lifespan"
+    },
+    {
+     "term": "occupational segregation",
+     "definition": "the practice of separating workers by race into certain industries, resulting in a disproportionate representation of one race in a sector of the workforce"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Policies and Regulatory Conditions Impacting Health Outcomes",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health outcomes",
+     "definition": "the results of a health intervention"
+    },
+    {
+     "term": "public health policy",
+     "definition": "laws, regulations, programs, behaviors, and decisions implemented in a society to promote public health"
+    },
+    {
+     "term": "accountable care organizations (ACOs)",
+     "definition": "payment model in large health systems where individual physician practices or a collection of physician practices contract with a payer, typically under a fee-for-service payment model, to provide care to a population"
+    },
+    {
+     "term": "bundled payments",
+     "definition": "payment model in which physician practices receive payment based on episodes of client care according to a defined set of diagnoses and services provided to the client over a specific period; also known as episode-based payments"
+    },
+    {
+     "term": "capitation",
+     "definition": "payment model in which physician practices receive payment per client per period, which is usually 1 month; health plan rules govern which clients are included in the physician practice"
+    },
+    {
+     "term": "care delivery models",
+     "definition": "delivery strategies that prescribe the specific ways in which professionals work together to provide health care services"
+    },
+    {
+     "term": "care deserts",
+     "definition": "areas in the United States where individuals have limited access to health care services such as hospitals or health clinics; also called medical deserts"
+    },
+    {
+     "term": "episode-based payments",
+     "definition": "payment model in which physician practices receive payment based on episodes of client care according to a defined set of diagnoses and services provided to the client over a specific period; also known as bundled payments"
+    },
+    {
+     "term": "fee-for-service",
+     "definition": "payment model in which physician practices are paid a flat rate for each client visit, test, or procedure performed; through this model, practices can achieve higher revenue with more clients and procedures each day"
+    },
+    {
+     "term": "integrated service lines",
+     "definition": "hospitals and health systems organize around specific disease states such as cancer, heart disease, and diabetes throughout the continuum of client care"
+    },
+    {
+     "term": "maternal care deserts",
+     "definition": "areas within the United States where individuals have limited to no access to maternal care services"
+    },
+    {
+     "term": "medical deserts",
+     "definition": "areas within the United States where individuals have limited access to health care services such as hospitals or health clinics; also called care deserts"
+    },
+    {
+     "term": "medical homes",
+     "definition": "care delivery model in which an integrated team of health care providers such as nurses, physicians, and care managers provides care that addresses the “whole person”"
+    },
+    {
+     "term": "pay for performance",
+     "definition": "payment model in which physicians are paid according to prescribed practice performance on defined metrics, which are based upon the quality of care and/or utilization of care services"
+    },
+    {
+     "term": "payment models",
+     "definition": "mechanism by which health care services are established and paid for"
+    },
+    {
+     "term": "pharmacy deserts",
+     "definition": "areas in the United States where individuals have limited to no access to pharmacy services"
+    },
+    {
+     "term": "provider-sponsored health plans",
+     "definition": "health plans that are either sponsored or acquired by hospitals, physician groups, or health systems that assume responsibility for the total cost of care for clients enrolled in the health plan"
+    },
+    {
+     "term": "retainer-based payment",
+     "definition": "payment model in which physician practices or other organizations receive capitation payments from the client; also known as “concierge” payments"
+    },
+    {
+     "term": "shared savings programs",
+     "definition": "payment model in which physicians or health care practices receive payment throughout the contract year; total costs of care for a specific client population are compared with a cost target at the end of year, which can lead to a lump-sum payment incentive or penalty for not meeting prescribed goals"
+    },
+    {
+     "term": "telehealth",
+     "definition": "the provision of health care using technology, including the internet, computers, tablets, and smartphones"
+    },
+    {
+     "term": "universal health care system",
+     "definition": "a system in which all people have access to the full range of quality health services they need, when and where they need them, without financial hardship"
+    },
+    {
+     "term": "health disparities",
+     "definition": "systematic differences in health that exist between socioeconomic positions, social classes, genders, ethnicities, sexual orientations, or other social groups with differentiated access to material and non-material resources"
+    },
+    {
+     "term": "marginalized communities",
+     "definition": "communities excluded from the dominant group’s cultural, economic, educational, or social life"
+    },
+    {
+     "term": "health literacy",
+     "definition": "the degree to which individuals have the capacity to obtain, process, and understand basic health information and services needed to make appropriate health decisions"
+    },
+    {
+     "term": "Healthy People",
+     "definition": "a 10-year HHS plan that establishes public health priorities and data-driven objectives to improve public health and well-being over a decade"
+    },
+    {
+     "term": "leading health indicators (LHIs)",
+     "definition": "small subset of high-priority Healthy People 2030 objectives selected to drive action toward improving health and well-being"
+    },
+    {
+     "term": "Quintuple Aim",
+     "definition": "a proposed update to the Institute for Healthcare Improvement’s Triple Aim"
+    },
+    {
+     "term": "Triple Aim",
+     "definition": "a framework developed by the Institute for Healthcare Improvement that describes an approach to optimizing health system performance"
+    },
+    {
+     "term": "supply chain",
+     "definition": "participants at each step in the process that takes a product from raw materials to a finished good that is sold to customers"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Social Determinants Affecting Health Outcomes",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health disparities",
+     "definition": "preventable differences in health between groups of individuals, usually resulting from social or economic factors, geographic location, and environment"
+    },
+    {
+     "term": "health equity",
+     "definition": "a state in which everyone has a fair and just opportunity to attain their highest level of health"
+    },
+    {
+     "term": "social determinants of health (SDOH)",
+     "definition": "the conditions in the environments where people are born, live, learn, work, play, worship, and age that affect a wide range of health, functioning, and quality-of-life outcomes and risks"
+    },
+    {
+     "term": "social justice",
+     "definition": "the view that everyone deserves equal rights and opportunities; also refers to overhauling social systems with the goal of sustainable equitable access into the future"
+    },
+    {
+     "term": "cost burdened",
+     "definition": "describes households in which more than 30 percent of income is spent on housing"
+    },
+    {
+     "term": "economic insecurity",
+     "definition": "a situation linked to poverty where an individual or family is unable to consistently afford housing, food, clothing, transportation, child care, or health care"
+    },
+    {
+     "term": "economic stability",
+     "definition": "a situation where the individual has a steady source of income and consistent access to resources essential for a healthy life"
+    },
+    {
+     "term": "generational poverty",
+     "definition": "a persistent lack of a socially acceptable amount of money or possessions and disadvantage where children who grow up poor are more likely to be poor as adults"
+    },
+    {
+     "term": "housing instability",
+     "definition": "a situation where individuals and families have difficulty paying rent, live in overcrowded residences, move frequently, or spend a large part of their household income on housing"
+    },
+    {
+     "term": "living wage",
+     "definition": "payment for employment that affords a modest standard of living for the individual and family"
+    },
+    {
+     "term": "poverty",
+     "definition": "a state in which an individual lacks a socially acceptable amount of money or possessions"
+    },
+    {
+     "term": "socioeconomic gradient",
+     "definition": "the association between low socioeconomic position (SEP) and increased disease risk and premature death"
+    },
+    {
+     "term": "socioeconomic position (SEP)",
+     "definition": "one’s position in society based on social and economic factors of income, education, and employment"
+    },
+    {
+     "term": "adverse childhood experience (ACE)",
+     "definition": "a traumatic incident such as experiencing violence or abuse, witnessing violence at home or in the community, having a family member attempt suicide, or any event or environment that undermines a child’s sense of safety, security, and bonding"
+    },
+    {
+     "term": "built environment",
+     "definition": "includes transportation access and roadways, the availability of green space, locations for community gathering, and the buildings or other physical structures within the neighborhood"
+    },
+    {
+     "term": "food deserts",
+     "definition": "areas where residents have limited or absent options for affordable and healthy foods"
+    },
+    {
+     "term": "food insecurity",
+     "definition": "a condition in which individuals or families have limited access to adequate amounts of food"
+    },
+    {
+     "term": "civic participation",
+     "definition": "a range of activities that individuals can participate in that benefit the community as well as participant health"
+    },
+    {
+     "term": "collective efficacy",
+     "definition": "a community’s ability to create change and influence behavior through social norms"
+    },
+    {
+     "term": "discrimination",
+     "definition": "unfair treatment of individuals and groups based on characteristics such as race, gender, age, sexual orientation, and ability"
+    },
+    {
+     "term": "social capital",
+     "definition": "value gained from having positive interactions and connections between people that enables the community to function effectively and collaboratively in problem-solving efforts"
+    },
+    {
+     "term": "social cohesion",
+     "definition": "the strengths of relationships within a community; an indicator is the amount of social capital, or shared group resources, within a community"
+    },
+    {
+     "term": "structural discrimination",
+     "definition": "deeply rooted institutional policies, systems, laws, and practices that limit opportunities, resources, and power of individuals and populations based on race, ethnicity, gender, ability, SES, and religion"
+    },
+    {
+     "term": "equality",
+     "definition": "a situation where each individual is given the same resources or opportunities"
+    },
+    {
+     "term": "equity",
+     "definition": "the distribution of the resources or opportunities each individual needs to reach an equal outcome among individuals"
+    },
+    {
+     "term": "health inequities",
+     "definition": "differences in health status or health resources between population groups arising from social conditions"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Health Disparities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health care disparities",
+     "definition": "differences among groups related to access and use of health care"
+    },
+    {
+     "term": "health disparities",
+     "definition": "health differences linked to social, economic, and/or environmental disadvantages"
+    },
+    {
+     "term": "health equity",
+     "definition": "the state in which everyone has a fair and just opportunity to attain their highest level of health"
+    },
+    {
+     "term": "socially disadvantaged",
+     "definition": "those who have experienced prejudice or bias because of their identities as members of racial, ethnic, or cultural groups, without regard for their individual qualities and stemming from circumstances beyond their control"
+    },
+    {
+     "term": "minority health",
+     "definition": "distinctive health characteristics and attributes of racial or ethnic minority populations who are socially disadvantaged due in part to being subject to racist or discriminatory acts and are underserved in health care"
+    },
+    {
+     "term": "gender",
+     "definition": "male and female characteristics that are socially constructed"
+    },
+    {
+     "term": "gender identity",
+     "definition": "a person’s internal experience and belief of gender, which may or may not correspond to their physiology or designated sex at birth"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "intersecting disadvantages related to the inequities, injustices, oppressions, and privileges perpetuated by structures including racism, classism, colonialism, sexism, heterosexism, ableism, and others"
+    },
+    {
+     "term": "sex",
+     "definition": "the physiological and biological characteristics of males and females"
+    },
+    {
+     "term": "geographical disparities",
+     "definition": "differences in health care access and outcomes based on where an individual lives"
+    },
+    {
+     "term": "geography",
+     "definition": "a science that deals with the description, distribution, and interaction of the diverse physical, biological, and cultural features of the earth’s surface"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Socio-Ecological Perspectives and Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "theories",
+     "definition": "used to explain phenomena in a systematic way and to guide thoughts and decision-making processes"
+    },
+    {
+     "term": "behavior",
+     "definition": "the way a person acts, the mannerisms they display, and the conduct they employ"
+    },
+    {
+     "term": "genetics",
+     "definition": "the study of how genes, traits, and diseases are passed from one generation to the next"
+    },
+    {
+     "term": "health behavior",
+     "definition": "the actions, habits, activities, policies, and procedures of individual clients, communities, organizations, and governments that can either support or undermine health"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "a concept that considers how disadvantages interact for clients at both an individual level and systems level to identify and describe the inequities, injustices, oppressions, and privileges perpetuated by structures including racism, classism, colonialism, sexism, heterosexism, ableism, and others"
+    },
+    {
+     "term": "medical care",
+     "definition": "services rendered by a health care clinician during visits to clinics, offices, hospitals, surgical centers, schools, laboratories, and other places"
+    },
+    {
+     "term": "socio-ecological model (SEM)",
+     "definition": "a model that facilitates the study and organization of how client and community health behaviors and outcomes are affected by personal, situational, community, societal, political, and other contexts"
+    },
+    {
+     "term": "federally qualified community health center (FQHC)",
+     "definition": "clinics providing primary care services to all clients regardless of their ability to pay"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Evidence-Based Decision-Making",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adapt",
+     "definition": "a part of the EBDM process that determines if synthesized information can apply to the client (which may be a single person or a community) in discussion"
+    },
+    {
+     "term": "appraise",
+     "definition": "a part of the EBDM process that involves critically assessing each study for relevance and credibility to ensure the information provided is meaningful, trustworthy, and relevant"
+    },
+    {
+     "term": "define",
+     "definition": "a part of the EBDM process that clearly identifies the problem or question to be addressed"
+    },
+    {
+     "term": "evaluation",
+     "definition": "a part of the EBDM process that determines the effectiveness of the implemented plan by deciding if it accomplished what was intended and, if not, what may need to be changed"
+    },
+    {
+     "term": "evidence-based decision-making (EBDM)",
+     "definition": "the process of using the most recent research and clinical practice experience to make optimal decisions regarding a policy, practice, and/or program"
+    },
+    {
+     "term": "evidence-based practice (EBP)",
+     "definition": "using the best available research, clinical experience, and client preferences to inform patient-care interventions and evaluation"
+    },
+    {
+     "term": "focus groups",
+     "definition": "interviews conducted with small groups of participants who have similar traits or interests; informs the current problem or issue in discussion"
+    },
+    {
+     "term": "implementation",
+     "definition": "a part of the EBDM process that involves acting on research information to carry out the determined plan"
+    },
+    {
+     "term": "needs assessment",
+     "definition": "an appraisal that identifies strengths and resources from the community and gives reviewers a quick overview of existing systems and policies and areas that need improvement or additional resources"
+    },
+    {
+     "term": "PICOT question",
+     "definition": "as part of the EBDM process, involves the problem or concern being formatted to address the population, intervention, comparison, outcome, and time frame in the form of an answerable question"
+    },
+    {
+     "term": "qualitative research",
+     "definition": "deals with nonnumerical data such as experiences, attitudes, and behaviors; expressed in word form, cannot be quantified, and describes perspectives of individuals and populations"
+    },
+    {
+     "term": "quantitative research",
+     "definition": "contains numbers and objective data to evaluate outcomes and determine results; expressed by amount in numerical terms"
+    },
+    {
+     "term": "search",
+     "definition": "a part of the EBDM process that involves reviewing the literature to examine what research is available to address a concern"
+    },
+    {
+     "term": "synthesize",
+     "definition": "a part of the EBDM process that involves compiling information, looking for specific trends in data to determine what the research says about the concern or issue"
+    },
+    {
+     "term": "database",
+     "definition": "collection of information organized in a systematic method that is helpful when searching for sources of existing literature related to the topic of inquiry"
+    },
+    {
+     "term": "registries",
+     "definition": "collections of information regarding people, typically outlining a specific condition or diagnosis"
+    },
+    {
+     "term": "research ethics",
+     "definition": "fundamental principles guiding the design and implementation of research centering on respect for society and participants, resources, and regulation of research to prevent misconduct"
+    },
+    {
+     "term": "applicability",
+     "definition": "when evaluating the evidence, assesses how well the study’s results and data pertain to broad or specific populations"
+    },
+    {
+     "term": "evidence appraisal",
+     "definition": "systematic critique of acquired information to review its purpose, intended audience, relevance, validity, and applicability to the specific question being asked"
+    },
+    {
+     "term": "intended audience",
+     "definition": "demographic that a writer or writers expect to read and interact with an article"
+    },
+    {
+     "term": "purpose",
+     "definition": "component of a research study or article that identifies the reason it was conducted; often identified as a purpose statement"
+    },
+    {
+     "term": "relevance",
+     "definition": "how closely source elements match the current question and whether the results can be applied to the population in question"
+    },
+    {
+     "term": "reliability",
+     "definition": "the extent to which results can be reproduced if research is completed again under the same conditions"
+    },
+    {
+     "term": "validity",
+     "definition": "how factual the information within the article is; sometimes referred to as accuracy or credibility in research articles"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Epidemiology for Informing Population/Community Health Decisions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "epidemiology",
+     "definition": "scientific study of the distribution and determinants of diseases and health outcomes in populations"
+    },
+    {
+     "term": "health events",
+     "definition": "disease, injury, or death"
+    },
+    {
+     "term": "spot map",
+     "definition": "a type of epidemiological map that shows the geographic distribution of cases of illness or disease by marking each case with a dot on a map"
+    },
+    {
+     "term": "agent",
+     "definition": "something physical, chemical, nutritional, psychosocial, or biologic that can cause a health issue; must be present for a disease to occur"
+    },
+    {
+     "term": "airborne transmission",
+     "definition": "occurs when infectious agents are capable of remaining suspended in air over long distances and long periods of time, in contrast to droplets that fall to the ground within a few feet"
+    },
+    {
+     "term": "carriers",
+     "definition": "individuals with incubating disease or preclinical infection but without overt symptoms who are still capable of transmitting disease"
+    },
+    {
+     "term": "chain of infection",
+     "definition": "an epidemiological model that allows for a complex and nuanced interplay between the host, agent, and environment of the epidemiological triad"
+    },
+    {
+     "term": "clinical disease stage",
+     "definition": "stage within the natural history of disease during which signs of the disease develop and diagnosis may occur"
+    },
+    {
+     "term": "direct transmission",
+     "definition": "transmission of an infectious agent from a reservoir to a host by direct contact or droplet spread of infected material"
+    },
+    {
+     "term": "droplet spread",
+     "definition": "infected material transmitted by direct spray of relatively large, short-range aerosols of the pathogen over a few feet prior to the droplets falling to the ground"
+    },
+    {
+     "term": "environmental factors",
+     "definition": "in the epidemiologic triad, the biologic environment of plants, animals, and toxins, including vectors that carry infectious agents and the reservoirs where infectious agents are normally found"
+    },
+    {
+     "term": "epidemiological triad",
+     "definition": "a model of disease causation; classically describes disease as a result of the relationship between a susceptible host, an external agent, and an environment bringing the host and agent together"
+    },
+    {
+     "term": "host",
+     "definition": "an individual, a family, a group of high-risk individuals, or a community within the context of the epidemiological triad"
+    },
+    {
+     "term": "indirect transmission",
+     "definition": "transmission that occurs when an infectious agent is transmitted from a reservoir to a host by suspended air particles, inanimate objects also known as vehicles, or vector intermediaries"
+    },
+    {
+     "term": "natural history of disease",
+     "definition": "events that occur before development of a disease, during the course of the disease, and at the conclusion of the disease"
+    },
+    {
+     "term": "pathogenicity",
+     "definition": "the ability of an agent to cause disease, influencing disease onset"
+    },
+    {
+     "term": "portal of entry",
+     "definition": "how an agent infects a susceptible host"
+    },
+    {
+     "term": "portal of exit",
+     "definition": "how an agent leaves its home base in the chain of causation/infection"
+    },
+    {
+     "term": "reservoir",
+     "definition": "where the causal agent normally lives and reproduces in the chain of causation"
+    },
+    {
+     "term": "subclinical disease stage",
+     "definition": "the natural history of disease stage after exposure but prior to clinical disease in which individuals have pathologic change but no overt symptoms"
+    },
+    {
+     "term": "susceptibility stage",
+     "definition": "the initial interactions between the agent, host, and environment during the pre-pathogenesis period, during which time primary prevention measures could be implemented to prevent disease onset"
+    },
+    {
+     "term": "analytic epidemiology",
+     "definition": "the study of the causes and effects of diseases or other health events, looking for the why and the how, attempting to quantify a relationship between two variables"
+    },
+    {
+     "term": "case-control study",
+     "definition": "a study design in which investigators enroll a group of individuals with a disease and a group of individuals without the disease and compare previous exposures between the groups"
+    },
+    {
+     "term": "causality",
+     "definition": "the relationship between cause and effect"
+    },
+    {
+     "term": "cohort study",
+     "definition": "a study in which the investigator documents whether or not study participants were exposed to what is being studied"
+    },
+    {
+     "term": "cross-sectional study",
+     "definition": "a study in which a sample of individuals from a specified population is enrolled and the exposure and disease outcome are measured simultaneously for each participant; provides a snapshot of any specified population at a given point in time"
+    },
+    {
+     "term": "descriptive epidemiology",
+     "definition": "the frequency and pattern of health events within a population according to the characteristics of person, place, and time"
+    },
+    {
+     "term": "experimental studies",
+     "definition": "in epidemiology, studies in which the investigator controls or changes the factors thought to cause a health event and then observes what happens to the health state"
+    },
+    {
+     "term": "observational studies",
+     "definition": "epidemiological studies based on investigator observations of exposure and disease status"
+    },
+    {
+     "term": "alpha",
+     "definition": "the p value or the significance level for the results of a study to be deemed statistically significant"
+    },
+    {
+     "term": "attack rate",
+     "definition": "the proportion of a population that develops an illness during an outbreak (synonym of incidence proportion)"
+    },
+    {
+     "term": "attributable risk (AR)",
+     "definition": "a measurement of the amount of disease among exposed individuals that is attributed to the exposure"
+    },
+    {
+     "term": "bias",
+     "definition": "a systematic error that underestimates or overestimates the value of a parameter; a source of error in a study’s outcome arising in the design or conduct of the study, data collection, or data analysis"
+    },
+    {
+     "term": "case-fatality rate",
+     "definition": "the proportion of individuals with a disease who die from it"
+    },
+    {
+     "term": "chance",
+     "definition": "a random error in a study"
+    },
+    {
+     "term": "confounding",
+     "definition": "a type of error that may result in an incorrect causation or conclusion"
+    },
+    {
+     "term": "confidence intervals",
+     "definition": "the relative risk (or other risk measure) found in the study and an interval within which the risk would most likely fall if the study were repeated multiple times"
+    },
+    {
+     "term": "death-to-case ratio",
+     "definition": "the number of deaths attributed to a disease during a specific period of time divided by the number of new cases of that disease during the same period"
+    },
+    {
+     "term": "endemic",
+     "definition": "the continual and constant presence of a disease within a given geographic area"
+    },
+    {
+     "term": "epidemic",
+     "definition": "when the level of disease in a defined area rises above endemic levels"
+    },
+    {
+     "term": "hyperendemic",
+     "definition": "persistent high levels of disease in a defined area"
+    },
+    {
+     "term": "incidence proportion",
+     "definition": "the proportion of a population that develops an illness during an outbreak (synonym of attack rate)"
+    },
+    {
+     "term": "incidence rate",
+     "definition": "during a given time period, all new cases of a disease or health condition divided by the population at risk"
+    },
+    {
+     "term": "morbidity",
+     "definition": "having a disease, illness, or medical condition; includes disease, injury, and disability"
+    },
+    {
+     "term": "mortality rate",
+     "definition": "the frequency of death in a defined population during a specific time interval"
+    },
+    {
+     "term": "odds ratio (OR)",
+     "definition": "odds a case was exposed divided by the odds a control was exposed; quantitatively expresses the association between an exposure and a disease or health outcome; most often used to estimate the relative risk in case-control studies when the disease being investigated is rare"
+    },
+    {
+     "term": "outbreak",
+     "definition": "an epidemic affecting a limited geographic area"
+    },
+    {
+     "term": "prevalence rate",
+     "definition": "proportion of a population that has a health condition at a certain point in time or over a time interval"
+    },
+    {
+     "term": "proportion",
+     "definition": "a form of a ratio in which the numerator represents a subset of the denominator"
+    },
+    {
+     "term": "p value",
+     "definition": "the probability that an observed association could be the result of random error"
+    },
+    {
+     "term": "rate ratio",
+     "definition": "compares the incidence rates or mortality rates of two groups"
+    },
+    {
+     "term": "ratio",
+     "definition": "a comparison of any two values, calculated by dividing one interval by the other"
+    },
+    {
+     "term": "relative risk (RR)",
+     "definition": "the ratio of the incidence proportion of the health event in exposed individuals (or the group of primary interest) to the incidence proportion in unexposed individuals (or the comparison group); compares the risk of a health event among one group with the risk among another group; see also risk ratio"
+    },
+    {
+     "term": "risk ratio",
+     "definition": "synonym of relative risk"
+    },
+    {
+     "term": "sample size",
+     "definition": "the number of participants in a study"
+    },
+    {
+     "term": "sporadic",
+     "definition": "diseases that occur at irregular intervals"
+    },
+    {
+     "term": "statistical significance",
+     "definition": "an assessment for random error in a study"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Pandemics and Infectious Disease Outbreaks",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "pandemic",
+     "definition": "an epidemic that spreads worldwide"
+    },
+    {
+     "term": "antigenic drift",
+     "definition": "when viruses undergo minor mutations each year, such as the influenza A viruses"
+    },
+    {
+     "term": "antigenic shift",
+     "definition": "when viruses undergo a major mutation; has occurred with flu viruses four times over the past 100 years"
+    },
+    {
+     "term": "emerging infectious diseases (EIDs)",
+     "definition": "diseases that are newly affecting populations or diseases that have existed previously but only caused isolated disease that are now increasing in incidence and geographic range"
+    },
+    {
+     "term": "erythema migrans (EM)",
+     "definition": "also known as the “bull’s eye” rash of Lyme disease; is erythematous, annular, and homogenous at the site of the actual tick bite and expands over several days to sizes greater than 5 centimeters in diameter with a central clearing as the rash expands"
+    },
+    {
+     "term": "infectious",
+     "definition": "easily transmitted between individuals"
+    },
+    {
+     "term": "infectious disease",
+     "definition": "disease caused by pathogenic microorganisms such as bacteria, viruses, parasites, or fungi; enters a human host, multiplies, and causes infection that can spread to others"
+    },
+    {
+     "term": "microcephaly",
+     "definition": "condition where a baby’s head is smaller than expected, impacting brain development"
+    },
+    {
+     "term": "nationally notifiable condition",
+     "definition": "a disease required by law to be reported to government authorities, allowing for case surveillance to assess transmission patterns and determine interventions to control outbreaks"
+    },
+    {
+     "term": "pathogenicity",
+     "definition": "the potential ability to cause disease; the more pathogenic an agent is, the greater the ability it has to cause disease in a susceptible host"
+    },
+    {
+     "term": "vectors",
+     "definition": "living organisms, such as ticks and mosquitoes, that can transmit infectious pathogens to humans"
+    },
+    {
+     "term": "case definition",
+     "definition": "a set of criteria used to define a disease for the purpose of public health surveillance"
+    },
+    {
+     "term": "case surveillance",
+     "definition": "when public health agencies collect information about an individual diagnosed with a health condition that could potentially pose a health threat to others"
+    },
+    {
+     "term": "public health surveillance",
+     "definition": "the ongoing, systematic collection, analysis, and interpretation of health-related data essential to planning, implementation, and evaluation of public health practice"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Environmental Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "environmental health",
+     "definition": "the branch of public health that aims to prevent illness, death, and disability by reducing exposure to harmful environmental conditions and promoting behavior change"
+    },
+    {
+     "term": "particulate matter",
+     "definition": "a mixture of solid particles and liquid droplets; can penetrate the respiratory system, irritating the lungs and exacerbating health conditions such as asthma and bronchitis; long-term exposure to particulate matter has been associated with an increased risk of cardiovascular diseases, respiratory illnesses, and even premature death"
+    },
+    {
+     "term": "bioaccumulation",
+     "definition": "the gradual accumulation of contaminants, such as heavy metals like mercury and lead, within the tissues of living organisms."
+    },
+    {
+     "term": "biomonitoring",
+     "definition": "process of measuring and assessing the concentration of specific biological markers, such as chemicals, toxins, or pollutants, in biological samples like blood, urine, or tissue to evaluate the extent of exposure to these substances"
+    },
+    {
+     "term": "cumulative impacts",
+     "definition": "the total harm to humans resulting from the combination and interaction of multiple factors such as pollution, socioeconomics, and preexisting conditions"
+    },
+    {
+     "term": "environmental burden",
+     "definition": "the harm caused by environmental factors on human health and well-being, which includes damage, destruction, or impairment of natural resources"
+    },
+    {
+     "term": "environmental epidemiology",
+     "definition": "focuses on the links between environmental exposures and human health outcomes; environmental epidemiologists identify potential environmental health hazards, quantify risk, and explore how different environmental factors, such as air and water pollution, chemicals, radiation, and climate change, impact health"
+    },
+    {
+     "term": "environmental justice",
+     "definition": "the fair and equitable treatment and meaningful engagement of every individual, irrespective of race, color, national origin, or socioeconomic status, in the development, execution, and enforcement of environmental laws and policies"
+    },
+    {
+     "term": "Environmental Theory",
+     "definition": "a theory developed by Florence Nightingale that focuses on the impact of the environment on nursing care; involves utilizing the client’s environment to facilitate their recovery and recognizing the influence of external factors on health and well-being"
+    },
+    {
+     "term": "exposure assessment",
+     "definition": "the process of estimating, measuring, characterizing, and modeling the frequency, magnitude, and duration of contact between individuals or populations and potentially harmful agents or substances in the environment"
+    },
+    {
+     "term": "toxicology",
+     "definition": "a scientific discipline that examines how artificial or natural hazards can cause undesirable effects in living organisms"
+    },
+    {
+     "term": "biological agents",
+     "definition": "significant environmental health hazards that include molds, dust mites, cockroaches, pollen, bacteria, viruses, protozoa, parasitic worms, and pet dander, saliva, and waste"
+    },
+    {
+     "term": "built environment",
+     "definition": "the human-made surroundings where people live, work, and engage in recreation, including buildings, infrastructure, transportation systems, parks, and all other physical elements created by human design and construction"
+    },
+    {
+     "term": "carcinogens",
+     "definition": "cancer-causing agents"
+    },
+    {
+     "term": "chemical agents",
+     "definition": "chemicals like heavy metals, pesticides, polychlorinated biphenyls (PCBs), chlorofluorocarbons (CFCs), endocrine-disrupting chemicals (EDCs), and sulfur dioxide (SO₂) used in agriculture, industry, and the burning of fossil fuels for transportation and electricity"
+    },
+    {
+     "term": "environmental agents",
+     "definition": "substances or elements present in the environment that can impact human health; can include infectious organisms, chemicals, radiation, noise, and diet"
+    },
+    {
+     "term": "environmental health hazards",
+     "definition": "conditions or factors in the environment that pose a risk to human health; can be categorized into biological, chemical, and physical agents"
+    },
+    {
+     "term": "mutagens",
+     "definition": "radioactive substances found in nuclear waste and radon that alter a person’s DNA"
+    },
+    {
+     "term": "neurotoxins",
+     "definition": "substances that can lead to adverse effects on the nervous system"
+    },
+    {
+     "term": "physical agents",
+     "definition": "environmental conditions such as noise, temperature, vibrations, and lighting that can have an adverse impact on the quality of the environment and affect work performance"
+    },
+    {
+     "term": "teratogens",
+     "definition": "substances that can cause defects in a developing embryo"
+    },
+    {
+     "term": "precautionary principle",
+     "definition": "directs decision makers to be proactive in safeguarding the environment and public health rather than waiting for conclusive evidence of harm; shifts the burden of proof, or responsibility, to those advocating for a particular action, such as building a new power plant, to demonstrate that it will not cause harm to the environment or community"
+    },
+    {
+     "term": "toxicodynamics",
+     "definition": "examines the impact of chemicals on the body and health"
+    },
+    {
+     "term": "toxicokinetics",
+     "definition": "the study of how chemicals are absorbed, metabolized, and eliminated"
+    },
+    {
+     "term": "adaptation",
+     "definition": "the process of adjusting or changing practices, infrastructure, and behaviors to minimize the negative effects of climate change by reducing vulnerabilities and enhancing resilience strategies to prepare for and cope with the projected impacts of climate change"
+    },
+    {
+     "term": "Anthropocene",
+     "definition": "current geological period representing the profound impact of human activities on Earth’s ecosystems, driven by factors like industrialization, urbanization, deforestation, and fossil fuel consumption"
+    },
+    {
+     "term": "climate anxiety",
+     "definition": "anxiety associated with climate change and its effects on the planet’s health, the ecosystem, and human life"
+    },
+    {
+     "term": "climate change",
+     "definition": "profound and lasting shifts in Earth’s climate patterns and conditions; while natural processes have historically shaped the planet’s climate, the term climate change refers to the significant and rapid alterations occurring since the mid-20th century and largely attributed to human activities"
+    },
+    {
+     "term": "climate despair",
+     "definition": "a response to the overwhelming and seemingly insurmountable challenges posed by climate change manifested by a deep sense of hopelessness and resignation"
+    },
+    {
+     "term": "climate justice",
+     "definition": "the fair and equitable treatment of all individuals and communities, particularly those disproportionately affected by the consequences of climate change and environmental degradation; involves addressing climate-related issues with a focus on ensuring that the burdens and benefits of climate action are distributed equitably"
+    },
+    {
+     "term": "ecological grief",
+     "definition": "the emotions of loss experienced by individuals or communities due to profound changes in the ecosystem caused by climate change"
+    },
+    {
+     "term": "mitigation",
+     "definition": "strategies to reduce greenhouse gas emissions and pollutants to slow the rate of change; aims to prevent the planet from warming beyond critical thresholds"
+    },
+    {
+     "term": "solastalgia",
+     "definition": "psychological distress and sadness experienced by individuals when they witness the negative transformation of their home environment due to environmental changes such as climate change, deforestation, or industrial development; a nostalgia for the loss of traditional lifeways or those of one’s childhood"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Health Promotion and Disease Prevention Strategies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "disease prevention",
+     "definition": "specific interventions geared toward decreasing the burden of both communicable and noncommunicable diseases and their associated risk factors"
+    },
+    {
+     "term": "health promotion",
+     "definition": "the process of enabling people to increase control over and to improve their health"
+    },
+    {
+     "term": "intersectoral",
+     "definition": "involving several sectors of society, such as health, education, housing, any level of government, and nongovernmental organizations"
+    },
+    {
+     "term": "intrapersonal-level",
+     "definition": "individual-level"
+    },
+    {
+     "term": "predisposing factor",
+     "definition": "intellectual and emotional “givens” that tend to make individuals or populations more or less likely to adopt a healthy or risky behavior or lifestyle or to approve of or accept particular environmental conditions"
+    },
+    {
+     "term": "preventive care",
+     "definition": "routine health care including screenings, check-ups, and counseling to prevent illness, disease, or health-related problems"
+    },
+    {
+     "term": "reinforcing factors",
+     "definition": "the people and community attitudes that support adopting healthy behaviors or fostering healthy environmental conditions"
+    },
+    {
+     "term": "secondary prevention",
+     "definition": "actions that emphasize early disease detection and target healthy-appearing individuals with subclinical forms of disease"
+    },
+    {
+     "term": "high-risk approach",
+     "definition": "an approach to prevention that targets prevention only to those who are identified to be at high risk for disease"
+    },
+    {
+     "term": "natural history of disease",
+     "definition": "the progression of a disease process in an individual over time"
+    },
+    {
+     "term": "Ottawa Charter for Health Promotion",
+     "definition": "provided a common, socio-ecologic definition of health promotion in 1986"
+    },
+    {
+     "term": "population approach",
+     "definition": "an approach to prevention that implements strategies across an entire population, regardless of individuals' risk levels"
+    },
+    {
+     "term": "primary prevention",
+     "definition": "actions aimed at avoiding the effects of disease"
+    },
+    {
+     "term": "primordial prevention",
+     "definition": "actions aimed at preventing the development of risk factors for disease"
+    },
+    {
+     "term": "tertiary prevention",
+     "definition": "targets both the clinical and outcomes stages of disease; actions are implemented in symptomatic individuals with the aim to reduce the severity of disease and any associated sequelae"
+    },
+    {
+     "term": "cognitive-behavioral theories",
+     "definition": "theories at the intrapersonal and interpersonal level that share three common concepts: behavior is mediated by cognition, knowledge is necessary for behavior change, and perceptions, motivations, skill, and the social environment influence behavior"
+    },
+    {
+     "term": "Diffusion of Innovations Theory",
+     "definition": "a model for behavior change that addresses how new ideas, products, and social practices spread within an organization, community, or society or from one society to another"
+    },
+    {
+     "term": "social cognitive theory",
+     "definition": "an interpersonal model for behavior change that describes the influence of experiences, actions of others, and environmental factors on the health behaviors of an individual"
+    },
+    {
+     "term": "enabling factors",
+     "definition": "internal and external conditions that help individuals or populations adopt and maintain healthy or unhealthy behaviors or lifestyle, or embrace or reject particular environmental conditions"
+    },
+    {
+     "term": "health promotion setting",
+     "definition": "the place or social context in which people engage in daily activities, in which environmental, organizational, and personal factors interact to affect health and well-being"
+    },
+    {
+     "term": "infodemic",
+     "definition": "an overabundance of information, including misinformation, that surges during a health emergency"
+    },
+    {
+     "term": "social listening",
+     "definition": "the process of gathering information about people’s questions and concerns and circulating narratives and misinformation about health from online and offline data sources"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Creating a Healthy Community",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advocacy",
+     "definition": "support for a specific health cause or recommendations for community or policy change"
+    },
+    {
+     "term": "community",
+     "definition": "a group of people with at least one characteristic in common"
+    },
+    {
+     "term": "decolonization",
+     "definition": "processes that systematically dismantle colonial ideologies of superiority, thought, approaches, and privilege"
+    },
+    {
+     "term": "dimensions of community health",
+     "definition": "the people (also known as status), structures, and processes that may be assessed and measured to determine the care delivery and health outcomes of a community"
+    },
+    {
+     "term": "windshield survey",
+     "definition": "a method of direct observation in which the nurse views the community or neighborhood while driving around and looking through the windows of the vehicle"
+    },
+    {
+     "term": "nursing process",
+     "definition": "a guiding framework for nurses to deliver care in a systematic and personalized way to individuals and communities through scientific reasoning, problem-solving, and critical thinking; involves five stages: assessment, diagnosis, planning, implementation, and evaluation"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Assessment, Analysis, and Diagnosis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "benchmark",
+     "definition": "a point of reference or standard against which measurements can be compared"
+    },
+    {
+     "term": "coalition",
+     "definition": "a group of people and organizations who work to address community needs and solve community problems"
+    },
+    {
+     "term": "community engagement",
+     "definition": "the process of working collaboratively with and through groups of people to identify the health needs of community residents and strategies to address those needs"
+    },
+    {
+     "term": "community health assessment (CHA)",
+     "definition": "provides a comprehensive picture of a community’s current health status, factors that contribute to higher health risks or poorer health outcomes, and available community resources to improve health; purpose of CHA and subsequent community health improvement plan is to identify key health needs of a community and to address those needs through strategic intervention"
+    },
+    {
+     "term": "community partners",
+     "definition": "all persons, agencies, and organizations who have an investment in the community’s health and in the local public health system"
+    },
+    {
+     "term": "geographic information systems (GIS)",
+     "definition": "software and technology that can store, visualize, analyze, and interpret spatial data"
+    },
+    {
+     "term": "health indicators",
+     "definition": "numerical measures of health outcomes, such as morbidity and mortality, that have been analyzed and are used to compare rates or trends of priority community health outcomes and determinants of health"
+    },
+    {
+     "term": "partnership",
+     "definition": "relationship characterized by mutual cooperation and responsibilities among individuals and groups"
+    },
+    {
+     "term": "primary data",
+     "definition": "data collected by the assessor directly from community members; PHAB considers primary data to be data for which collection is conducted, contracted, or overseen by the health department"
+    },
+    {
+     "term": "qualitative data",
+     "definition": "data expressed in word form that cannot be quantified; describe perspectives of individuals and populations"
+    },
+    {
+     "term": "quantitative data",
+     "definition": "data expressed by amount in numerical terms"
+    },
+    {
+     "term": "secondary data",
+     "definition": "data obtained through existing reports on the community that were collected by another entity or for a purpose other than community health assessment"
+    },
+    {
+     "term": "spatial data",
+     "definition": "data that identify the geographic location of phenomena, provide an overview of the community in map form, and can be used to compare one part of the community to another"
+    },
+    {
+     "term": "vital statistics",
+     "definition": "population data about births, deaths, marriages, and divorces in the United States"
+    },
+    {
+     "term": "aggregate",
+     "definition": "a specific subgroup of a community or population"
+    },
+    {
+     "term": "education",
+     "definition": "the establishment and arrangement of events to facilitate learning and skill development"
+    },
+    {
+     "term": "learning",
+     "definition": "the process of gaining knowledge and skills that lead to behavioral changes"
+    },
+    {
+     "term": "organizational health literacy",
+     "definition": "the degree to which organizations equitably enable individuals to find, understand, and use information and services to inform health-related decisions and actions for themselves and others"
+    },
+    {
+     "term": "personal health literacy",
+     "definition": "the degree to which individuals have the ability to find, understand, and use information and services to inform health-related decisions and actions for themselves and others"
+    },
+    {
+     "term": "community health improvement plan (CHIP)",
+     "definition": "a long-term systematic plan to address issues identified in the community health assessment that describes how the health department and the community will work together to improve population health"
+    },
+    {
+     "term": "gap analysis",
+     "definition": "analysis that is performed to identify and address the disparity between what is desired and real-world conditions"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Planning Health Promotion and Disease Prevention Interventions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "capacity",
+     "definition": "the resources and relationships required to implement the program"
+    },
+    {
+     "term": "logic model",
+     "definition": "a tool to visually present the relationships among resources that are used to implement a program, the activities planned, and the intended results of the program"
+    },
+    {
+     "term": "program",
+     "definition": "an organized public health action or set of related activities undertaken to achieve an intended outcome"
+    },
+    {
+     "term": "program planning",
+     "definition": "selecting and implementing a set of activities to achieve desired health outcomes; serves as a blueprint for the coordination of resources to carry out planned activities"
+    },
+    {
+     "term": "coalition",
+     "definition": "a group of people and organizations that work to address community needs and solve community problems"
+    },
+    {
+     "term": "community engagement",
+     "definition": "the process of working collaboratively with and through groups of people to identify the health needs of community residents and strategies to address those needs"
+    },
+    {
+     "term": "incentives",
+     "definition": "rewards used to motivate program participants to do something"
+    },
+    {
+     "term": "social networks",
+     "definition": "linkages among individuals, groups, and organizations that arise out of geographical location, work relationships, school relationships, or recreational activities"
+    },
+    {
+     "term": "team dynamics",
+     "definition": "relationships, interactions, attitudes, and behaviors that arise when a group of individuals work together"
+    },
+    {
+     "term": "values",
+     "definition": "core principles and beliefs that direct a team"
+    },
+    {
+     "term": "vision",
+     "definition": "a statement that articulates the desired goals that a planning team aspires to achieve"
+    },
+    {
+     "term": "action plan",
+     "definition": "provides concrete steps of strategy implementation to achieve program goals and objectives"
+    },
+    {
+     "term": "goals",
+     "definition": "statements that explain the purpose of a program and what the program plans to accomplish"
+    },
+    {
+     "term": "objectives",
+     "definition": "statements of specific actions or behaviors that lead to the accomplishment of program goals"
+    },
+    {
+     "term": "outcome objectives",
+     "definition": "the stated intended results of activities or a program, focusing on changes in knowledge, skills, and attitudes of participants and community members or changes in policies, systems, or environments"
+    },
+    {
+     "term": "process objectives",
+     "definition": "direct activities to be completed in a specific time frame and describe participants, interactions, and activities"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Planning Community Health Education",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "community health education",
+     "definition": "the process of providing information regarding optimal health and wellness at the community level"
+    },
+    {
+     "term": "community health needs assessment (CHNA)",
+     "definition": "identifies strengths, resources, and current needs of a community"
+    },
+    {
+     "term": "active listening",
+     "definition": "preparing to hear what another person is saying, receiving the sent message, and responding thoughtfully"
+    },
+    {
+     "term": "cultural sensitivity",
+     "definition": "an awareness of similarities and differences between cultures without making value judgments about those similarities and differences"
+    },
+    {
+     "term": "national campaigns",
+     "definition": "a series of planned activities or marketing offerings intended to communicate information to the public on a national scale"
+    },
+    {
+     "term": "public service announcement (PSA)",
+     "definition": "a message, video, or broadcast authorized by a government agency or nonprofit organization to provide information about an issue to the public"
+    },
+    {
+     "term": "coalitions",
+     "definition": "formalized groups of various team members who actively work together toward a common goal"
+    },
+    {
+     "term": "communication barriers",
+     "definition": "circumstances that may impede the overall outcome or block progression of a plan"
+    },
+    {
+     "term": "TeamSTEPPS®",
+     "definition": "an evidence-based set of teamwork tools aimed at optimizing client outcomes by improving communication and teamwork skills among health care professionals"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Implementation and Evaluation Considerations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "facilitator",
+     "definition": "person or thing that makes implementation of program interventions and activities easier"
+    },
+    {
+     "term": "recruitment",
+     "definition": "finding community members from the target population to participate in a community health program"
+    },
+    {
+     "term": "retention",
+     "definition": "continued participation in a community health program until completion"
+    },
+    {
+     "term": "accuracy standards",
+     "definition": "benchmarks that substantiate that program evaluation methods, data, and documentation are appropriate and contain accurate information"
+    },
+    {
+     "term": "effectiveness",
+     "definition": "ability of a community program to achieve the desired outcome in real-life settings"
+    },
+    {
+     "term": "efficacy",
+     "definition": "maximum potential effect under ideal conditions"
+    },
+    {
+     "term": "efficiency",
+     "definition": "occurs when the effect of program interventions, or outputs, are greater than the resources, or inputs, used to provide the interventions"
+    },
+    {
+     "term": "feasibility standards",
+     "definition": "benchmarks involving the consideration of resources, which include money, time, and effort, that are available to conduct program evaluation"
+    },
+    {
+     "term": "formative evaluation",
+     "definition": "an assessment that occurs during program development to confirm that program interventions are feasible and appropriate"
+    },
+    {
+     "term": "impact evaluation",
+     "definition": "an assessment to determine the degree to which the community health program has achieved its primary goal"
+    },
+    {
+     "term": "outcome evaluation",
+     "definition": "an assessment of the extent to which the program achieves its objectives within the target population and the effect the program has on the target populations’ knowledge, attitudes, and behaviors"
+    },
+    {
+     "term": "utility standards",
+     "definition": "specifications for determining who needs evaluation information, what information is needed, the purpose of evaluation, and how the information will be used"
+    },
+    {
+     "term": "process evaluation",
+     "definition": "an assessment focused on program implementation processes in order to determine if the program has been implemented as planned and in the most efficient way"
+    },
+    {
+     "term": "program evaluation",
+     "definition": "ongoing, systematic collection, analysis, and use of data to examine program efficacy, effectiveness, and efficiency to make decisions about current and future health programs"
+    },
+    {
+     "term": "propriety standards",
+     "definition": "criteria used to confirm that program evaluation is fair and ethical"
+    },
+    {
+     "term": "plain language",
+     "definition": "communication that is visually appealing, logically organized, appropriate for the intended audience, and understandable at the first reading"
+    },
+    {
+     "term": "sustainability",
+     "definition": "continuation of community health programs by decreasing dependence on one source of funding and shifting to a new funding stream because the program is valued, cost and resource efficient, effective, and supported by the community"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Cultural Influences on Health Beliefs and Practices",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cultural pluralism",
+     "definition": "a state of having one dominant culture in which all minority groups participate fully"
+    },
+    {
+     "term": "culture",
+     "definition": "a historically transmitted pattern of meaning based upon learned and shared values, beliefs, attitudes, and customs that involves patterned responses to behavior and distinguishes the members of one group of people from others"
+    },
+    {
+     "term": "diversity",
+     "definition": "the representation and relative size of different groups, such as racial and ethnic groups, in a population"
+    },
+    {
+     "term": "ethnicity",
+     "definition": "inherited affiliation with a group that is defined by shared cultural traits, such as language, religion, nationality, history, or other cultural factors"
+    },
+    {
+     "term": "heterogeneous society",
+     "definition": "a society that is made up of multiple cultures"
+    },
+    {
+     "term": "homogeneous society",
+     "definition": "a society that is primarily made up of only one dominant culture"
+    },
+    {
+     "term": "multiculturalism",
+     "definition": "the coexistence of diverse religious, ethnic, or cultural groups in a society while adhering to the same rules, with no single culture holding more importance than the others"
+    },
+    {
+     "term": "nationality",
+     "definition": "an individual’s county of citizenship"
+    },
+    {
+     "term": "cultural group",
+     "definition": "a group formed through the unification of shared activities and values"
+    },
+    {
+     "term": "enculturation",
+     "definition": "the social acquisition of cultural patterns of behavior"
+    },
+    {
+     "term": "race",
+     "definition": "a societal construct commonly defined by physical characteristics, such as bone structure, skin, hair, or eye color, as well as social factors and cultural backgrounds; not biologically predetermined"
+    },
+    {
+     "term": "subculture",
+     "definition": "a smaller group in a cultural group that shares distinguishing characteristics that may identify with aspects of its larger parent culture"
+    },
+    {
+     "term": "cultural environment",
+     "definition": "the social, economic, political, and historical factors that shape an individual’s experiences and beliefs in a particular culture"
+    },
+    {
+     "term": "environmental control",
+     "definition": "an individual’s control over nature and environmental factors, views of which affect illness and health-seeking behaviors"
+    },
+    {
+     "term": "natural events",
+     "definition": "events that are considered an inherent aspect of the world and are perceived to have some degree of predictability and be subject to some element of control"
+    },
+    {
+     "term": "nonverbal communication",
+     "definition": "the conveying of messages without words"
+    },
+    {
+     "term": "personal dimension",
+     "definition": "the “friend zone,” in which communication with less intimate but still familiar companions occurs"
+    },
+    {
+     "term": "space",
+     "definition": "the setting where communication takes place; includes the space surrounding a person’s body and the objects in that space"
+    },
+    {
+     "term": "social dimension",
+     "definition": "the impersonal business zone, associated with people who are working together"
+    },
+    {
+     "term": "unnatural events",
+     "definition": "viewed as the consequence of disharmony in nature and are often associated with forces of evil; not predictable and beyond human control"
+    },
+    {
+     "term": "verbal communication",
+     "definition": "the conveying of messages through the use of words"
+    },
+    {
+     "term": "intersectionality",
+     "definition": "the interconnectedness of social identities, such as race, gender, sexual orientation, and socioeconomic status, and how they overlap and intersect to create unique experiences of privilege or oppression"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Transcultural Nursing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "transcultural nursing",
+     "definition": "a framework that seeks to provide culturally sensitive and competent care to individuals from diverse cultural backgrounds, recognizing that culture significantly shapes an individual’s health beliefs, behaviors, and practices and emphasizing the importance of understanding and respecting cultural differences in health care delivery"
+    },
+    {
+     "term": "culturally sensitive care",
+     "definition": "health care that respects and incorporates clients’ cultural beliefs, practices, and values"
+    },
+    {
+     "term": "intercultural interactions",
+     "definition": "interactions between individuals from different cultural backgrounds"
+    },
+    {
+     "term": "cultural awareness",
+     "definition": "having an understanding of and sensitivity to the values, beliefs, and customs of different cultures"
+    },
+    {
+     "term": "cultural care accommodation",
+     "definition": "the process of adjusting nursing care to meet the specific cultural needs and preferences of the client"
+    },
+    {
+     "term": "cultural care negotiation",
+     "definition": "the process of finding a mutually acceptable way to provide nursing care that is congruent with the client’s cultural beliefs and practices"
+    },
+    {
+     "term": "cultural competemility",
+     "definition": "the synergistic relationship between cultural competence and cultural humility"
+    },
+    {
+     "term": "cultural desire",
+     "definition": "a nurse’s motivation to become culturally competent"
+    },
+    {
+     "term": "cultural encounters",
+     "definition": "a nurse’s direct engagement with clients from different cultures"
+    },
+    {
+     "term": "cultural essentialism",
+     "definition": "the belief that there are inherent, unchanging qualities that define a particular culture"
+    },
+    {
+     "term": "cultural imposition",
+     "definition": "the act of imposing one’s own cultural values and beliefs onto others, without regard for their own cultural background"
+    },
+    {
+     "term": "cultural knowledge",
+     "definition": "an understanding of the beliefs, values, and practices of different cultures"
+    },
+    {
+     "term": "cultural skill",
+     "definition": "a nurse’s ability to adapt their skills to meet the needs of clients from different cultures"
+    },
+    {
+     "term": "culture shock",
+     "definition": "the disorientation and discomfort that can result from being in an unfamiliar cultural environment"
+    },
+    {
+     "term": "ethnocentrism",
+     "definition": "the belief that one’s own cultural group is superior to others"
+    },
+    {
+     "term": "transcultural nursing models",
+     "definition": "models of nursing care that are designed to be effective across different cultural backgrounds and settings"
+    },
+    {
+     "term": "cultural bridging",
+     "definition": "the act of building connections between individuals or groups from different cultures to promote understanding and collaboration"
+    },
+    {
+     "term": "cultural nursing assessment",
+     "definition": "the process of assessing a client’s cultural background and its potential impact on their health and health care needs"
+    },
+    {
+     "term": "culturally sensitive environment",
+     "definition": "a health care environment that is designed to be welcoming and respectful of diverse cultural backgrounds"
+    },
+    {
+     "term": "empathy",
+     "definition": "the ability to understand and share the feelings, perspectives, and experiences of others"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Culturally and Linguistically Responsive Nursing Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cultural awareness",
+     "definition": "the state of examining and exploring one’s cultural background, beliefs, and biases and consciously avoiding these biases when interacting with clients from other cultures"
+    },
+    {
+     "term": "cultural competence",
+     "definition": "the attitudes, knowledge, and skills necessary for providing quality care to diverse populations (American Association of Colleges of Nursing, 2008)"
+    },
+    {
+     "term": "cultural humility",
+     "definition": "acknowledging, respecting, and valuing cultural differences by taking responsibility for one’s own perceptions and ideas; cultivating a deep respect for all cultures represented; and striving to learn more about and understand different people’s perspectives"
+    },
+    {
+     "term": "cultural identity",
+     "definition": "the unique combination of beliefs, values, attitudes, behaviors, customs, practices, experiences, and language that make up an individual’s sense of belonging to a particular group or culture"
+    },
+    {
+     "term": "culturally congruent care",
+     "definition": "care that is meaningful to, and aligns with, a client’s or population’s health beliefs and behaviors (Leininger, 1991, 1999)"
+    },
+    {
+     "term": "culturally responsive care",
+     "definition": "the process of providing care to individuals or populations while fully considering their cultural backgrounds, values, and preferences; involves actively making sure that all aspects of health care are tailored to the needs and beliefs of the specific population"
+    },
+    {
+     "term": "biases",
+     "definition": "prejudicial attitudes or preconceptions that act as filters to the way one perceives, interprets, and reacts to the world"
+    },
+    {
+     "term": "explicit bias",
+     "definition": "overt prejudicial attitudes or preconceptions that exist at a conscious, intentional level and are often expressed verbally"
+    },
+    {
+     "term": "implicit bias",
+     "definition": "a type of prejudice that unconsciously affects a person’s behavior, decisions, and attitudes, even if it contradicts their expressed beliefs and values"
+    },
+    {
+     "term": "othering",
+     "definition": "the process of excluding, marginalizing, or differentiating individuals or groups based on their perceived differences from the dominant group in a society"
+    },
+    {
+     "term": "self-awareness",
+     "definition": "a process that involves understanding one’s own values and beliefs, how they are influenced by one’s cultural background, and how they influence one’s perceptions and behaviors"
+    },
+    {
+     "term": "stereotyping",
+     "definition": "the act of ascribing certain characteristics or behaviors to a person based on their membership in a particular group"
+    },
+    {
+     "term": "cultural competemility",
+     "definition": "the combination of cultural competence and cultural humility in a synergistic process that infuses cultural humility into the five components of the Campinha-Bacote process of cultural competence model, encouraging health care professionals to be culturally humble in the delivery of health care services (Campinha-Bacote, 2018)"
+    },
+    {
+     "term": "cultural desire",
+     "definition": "in the Campinha-Bacote process of cultural competence model, the motivation to engage in the process of becoming culturally competent and the commitment to providing culturally responsive care"
+    },
+    {
+     "term": "cultural encounters",
+     "definition": "in the Campinha-Bacote process of cultural competence model, deliberate interactions with clients from different cultural backgrounds intended to modify or refine one’s existing beliefs about one’s own culture and help prevent stereotyping"
+    },
+    {
+     "term": "cultural knowledge",
+     "definition": "in the Campinha-Bacote process of cultural competence model, the foundation for understanding the diversity of cultural groups"
+    },
+    {
+     "term": "cultural skill",
+     "definition": "in the Campinha-Bacote process of cultural competence model, the ability to collect relevant cultural data in a culturally appropriate manner, perform culturally sensitive assessments, and understand how biological and physiologic variations can influence the accuracy of the data"
+    },
+    {
+     "term": "Inventory for Assessing the Process of Cultural Competence Among Healthcare Professionals Revised (IAPCC-R)",
+     "definition": "a tool used to assess the cultural competence of health care professionals according to the five constructs of Campinha-Bacote’s model"
+    },
+    {
+     "term": "Transcultural Self-Efficacy Tool (TSET)",
+     "definition": "a scale consisting of 83 items in the cognitive, practical, and affective categories that is designed to measure the confidence of nurses and nursing students in providing transcultural nursing care (Jeffreys & Dogan, 2010)"
+    },
+    {
+     "term": "culturally and linguistically appropriate services (CLAS)",
+     "definition": "services that emphasize the importance of tailoring health care to an individual’s cultural and language preferences, respecting and responding to the health needs and preferences of all individuals to achieve health equity, and ensuring that everyone has access to high-quality care"
+    },
+    {
+     "term": "high-context culture",
+     "definition": "a communication style that relies more on nonverbal cues, context, and relationships between people than on verbal language, meaning that words alone may not convey the full meaning of a message"
+    },
+    {
+     "term": "linguistic competence",
+     "definition": "the knowledge, attitudes, and skills that enable nurses to care and advocate for clients who communicate in a language other than the one most commonly spoken or understood in the service setting"
+    },
+    {
+     "term": "low literacy",
+     "definition": "the inability to read, write, and comprehend basic information"
+    },
+    {
+     "term": "low-context culture",
+     "definition": "a direct communication style that uses clear and explicit language"
+    },
+    {
+     "term": "interpretation",
+     "definition": "a process that occurs during oral communication in which the words spoken in one language are rendered into another spoken language in real time"
+    },
+    {
+     "term": "translation",
+     "definition": "a process in which written text in one language is converted to written text in another language"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Designing Culturally and Linguistically Appropriate Programs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "community engagement",
+     "definition": "collaborating with community organizations and partners to develop culturally appropriate services and programs"
+    },
+    {
+     "term": "cultural safety",
+     "definition": "an environment that is spiritually, socially, and emotionally safe, as well as physically safe for people where there is no assault, challenge, or denial of their identity, of who they are and what they need"
+    },
+    {
+     "term": "limited English proficiency (LEP)",
+     "definition": "individuals who do not speak English as their primary language and who have a limited ability to read, speak, write, or understand the English language"
+    },
+    {
+     "term": "professional medical interpreter",
+     "definition": "an individual who has passed a certification examination to demonstrate they have met nationally set standards to ensure client safety and compliance with federal guidelines and requirements"
+    },
+    {
+     "term": "qualified bilingual staff member",
+     "definition": "a staff member who has completed an assessment of their ability to communicate in a medical setting directly with clients who speak a target language"
+    },
+    {
+     "term": "workforce diversity",
+     "definition": "when the workforce of an organization resembles the population at large"
+    },
+    {
+     "term": "cultural brokers",
+     "definition": "individuals who act as intermediaries or go-betweens among different cultures, using their knowledge and understanding of different cultures to help facilitate communication, understanding, and advocacy on behalf of an individual or group"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Managing the Dynamics of Difference",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conscious impermeability",
+     "definition": "when the nurse recognizes cultural humility’s importance but struggles to demonstrate it in practice"
+    },
+    {
+     "term": "conscious permeability",
+     "definition": "the mindful act of learning to become culturally humble and use a cultural lens throughout the entire encounter with the client"
+    },
+    {
+     "term": "cultural sensitivity",
+     "definition": "the awareness, understanding, and consideration of clients and their families’ diverse cultural backgrounds, beliefs, practices, and preferences"
+    },
+    {
+     "term": "unconscious impermeability",
+     "definition": "a lack of recognition that cultural humility is necessary to become culturally competent"
+    },
+    {
+     "term": "unconscious permeability",
+     "definition": "spontaneously operating from a place of cultural humility"
+    },
+    {
+     "term": "agent group",
+     "definition": "those with dominant social status either by birth or acquisition who may knowingly or unknowingly take advantage of their position over the target group"
+    },
+    {
+     "term": "confirmation bias",
+     "definition": "a tendency to notice and remember information confirming one’s existing beliefs; can reinforce and strengthen those beliefs over time"
+    },
+    {
+     "term": "cultural autobiography",
+     "definition": "a written account of an individual’s cultural experiences, upbringing, and identity development"
+    },
+    {
+     "term": "cultural genogram",
+     "definition": "a genogram depicting family members’ cultural identities, traditions, and migration histories"
+    },
+    {
+     "term": "decolonization",
+     "definition": "a process of critically examining and deconstructing the Eurocentric and colonial ideologies that have influenced nursing"
+    },
+    {
+     "term": "in-group bias",
+     "definition": "a psychological phenomenon referring to people’s tendency to favor members of their own social or cultural in-group"
+    },
+    {
+     "term": "privilege",
+     "definition": "the advantages, entitlements, or prospects bestowed upon individuals based on their social identities, such as race, gender, and economic status, among other factors"
+    },
+    {
+     "term": "systemic oppression",
+     "definition": "the dominant group’s ability to impose their version of reality and dictate what is considered normal, true, and right"
+    },
+    {
+     "term": "target group",
+     "definition": "individuals belonging to social identity groups who experience discrimination, marginalization, oppression, or exploitation at the hands of the agent and the institutionalized system that they represent"
+    },
+    {
+     "term": "blind spots",
+     "definition": "unconscious or implicit biases that individuals are unaware of"
+    },
+    {
+     "term": "counter-stereotypic imaging",
+     "definition": "the deliberate representation of individuals or groups that challenges or counters traditional stereotypes associated with them"
+    },
+    {
+     "term": "cultural adaptability",
+     "definition": "adapting one’s behaviors, communication styles, and approaches to fit different cultural environments"
+    },
+    {
+     "term": "cultural immersion",
+     "definition": "proactively engaging with people from diverse racial, ethnic, gender, and sexual orientation groups"
+    },
+    {
+     "term": "cultural intelligence (CQ)",
+     "definition": "an individual’s ability to understand, appreciate, and adapt to different cultural contexts"
+    },
+    {
+     "term": "cultural knowledge",
+     "definition": "understanding different cultural norms, values, beliefs, practices, and historical contexts"
+    },
+    {
+     "term": "cultural skills",
+     "definition": "the possession of interpersonal and communication skills to effectively interact and communicate across cultures"
+    },
+    {
+     "term": "cultural understanding",
+     "definition": "the recognition and appreciation of cultural differences and similarities without judgment or bias"
+    },
+    {
+     "term": "emotional intelligence (EI)",
+     "definition": "the ability to recognize, understand, and manage one’s emotions and effectively interact with the emotions of others; involves self-awareness, self-regulation, empathy, and social skills"
+    },
+    {
+     "term": "empathy",
+     "definition": "the capability to understand and share the feelings and perspectives of others, demonstrating sensitivity and compassion"
+    },
+    {
+     "term": "evaluative conditioning",
+     "definition": "a psychological concept that explains how repeated pairing with positive or negative stimuli can influence or modify people’s attitudes or evaluations toward a particular stimulus"
+    },
+    {
+     "term": "individuation",
+     "definition": "the process of seeing individuals as unique and distinct, rather than lumping them into broad categories or stereotypes"
+    },
+    {
+     "term": "mindful awareness",
+     "definition": "being present in the moment and observing thoughts, emotions, and sensations without judgment"
+    },
+    {
+     "term": "motivation",
+     "definition": "harnessing emotions to set and achieve goals"
+    },
+    {
+     "term": "perspective taking",
+     "definition": "empathizing with others by putting oneself in their shoes and trying to comprehend their thoughts, emotions, and experiences"
+    },
+    {
+     "term": "power imbalances",
+     "definition": "imbalances in the nurse-client relationship within the health care setting that stem from the differing roles, knowledge, and authority that nurses and clients hold"
+    },
+    {
+     "term": "self-awareness",
+     "definition": "the ability to recognize and understand one’s emotions, strengths, weaknesses, and values"
+    },
+    {
+     "term": "self-management",
+     "definition": "the capacity to manage and regulate one’s emotions, impulses, and behaviors in various situations"
+    },
+    {
+     "term": "social skills",
+     "definition": "proficiency in building and maintaining positive relationships, effective communication, conflict resolution, and teamwork"
+    },
+    {
+     "term": "stereotype replacement",
+     "definition": "consciously challenging and replacing stereotypical beliefs and assumptions with more accurate and nuanced understandings"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Health Promotion and Maintenance Across the Lifespan",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alcohol-related birth defects (ARBD)",
+     "definition": "congenital disorders due to FASD in which the infant may have problems with the heart, kidneys, bones, and/or hearing"
+    },
+    {
+     "term": "alcohol-related neurodevelopmental disorder (ARND)",
+     "definition": "an FASD in which the infant may experience intellectual disabilities and/or problems with behavior and learning; may have difficulties in school, particularly with math, memory, attention, and judgment, as well as poor impulse control"
+    },
+    {
+     "term": "fetal alcohol spectrum disorders (FASDs)",
+     "definition": "a group of conditions that can occur in a person who was exposed to alcohol before birth"
+    },
+    {
+     "term": "fetal alcohol syndrome (FAS)",
+     "definition": "an FASD in which the infant exhibits central nervous system (CNS) problems, minor facial features, growth problems, or problems with learning, memory, attention span, communication, vision, and/or hearing; may have difficulties in school and trouble getting along with others"
+    },
+    {
+     "term": "gestational diabetes",
+     "definition": "diabetes that can develop during pregnancy; caused when the body cannot make enough insulin to meet its needs during pregnancy"
+    },
+    {
+     "term": "infant mortality rate",
+     "definition": "the number of children dying under 1 year of age divided by the number of live births that year"
+    },
+    {
+     "term": "low birth weight (LBW)",
+     "definition": "a newborn weighing less than 2,500 grams at birth"
+    },
+    {
+     "term": "multiple gestation",
+     "definition": "the term for pregnancy with twins, triplets, or more fetuses"
+    },
+    {
+     "term": "neonatal abstinence syndrome (NAS)",
+     "definition": "a treatable condition that occurs in newborns exposed to certain drugs, particularly opioids, in utero"
+    },
+    {
+     "term": "neonatal opioid withdrawal syndrome (NOWS)",
+     "definition": "a term used specifically to describe the symptoms experienced by infants exposed to opioids in utero"
+    },
+    {
+     "term": "neurobehavioral disorder associated with prenatal alcohol exposure (ND-PAE)",
+     "definition": "an FASD in which the delivering client must have consumed more than 13 alcoholic drinks per month of pregnancy (that is, any 30-day period of pregnancy) or more than two alcoholic drinks in one setting, and the child must have problems in three defined areas"
+    },
+    {
+     "term": "obesity",
+     "definition": "adult body mass index (BMI) of 30 or higher"
+    },
+    {
+     "term": "preeclampsia",
+     "definition": "a sudden spike in a pregnant client’s high blood pressure"
+    },
+    {
+     "term": "preterm birth",
+     "definition": "when a baby is born before 37 weeks of pregnancy"
+    },
+    {
+     "term": "abusive head trauma (AHT)",
+     "definition": "a preventable, severe form of physical child abuse that results in injury to the brain of an infant or child; includes shaken baby syndrome"
+    },
+    {
+     "term": "code-switching",
+     "definition": "the mixing of two languages during a conversation that often occurs in dual language learners"
+    },
+    {
+     "term": "developmental disabilities",
+     "definition": "a group of conditions due to an impairment in physical, learning, language, or behavior areas, which begin during the developmental period, may impact day-to-day functioning, and usually last throughout the lifetime"
+    },
+    {
+     "term": "dual language learners (DLLs)",
+     "definition": "children who are learning two or more languages simultaneously or learning a second language while still learning their first language"
+    },
+    {
+     "term": "family engagement",
+     "definition": "the process used to build genuine relationships with families to promote strong parent-child relationships, family well-being, and better outcomes for children and families"
+    },
+    {
+     "term": "sudden infant death syndrome (SIDS)",
+     "definition": "the sudden, unexpected death of a baby less than 1 year old that does not have a known cause even after full investigation"
+    },
+    {
+     "term": "sudden unexpected infant death (SUID)",
+     "definition": "umbrella category for all sudden, unexpected infant deaths from known causes, such as injury or accident, and those from unknown causes"
+    },
+    {
+     "term": "concussion",
+     "definition": "a traumatic brain injury caused by a bump, blow, or jolt to the head or body, which causes the person to experience any of a defined set of signs or symptoms"
+    },
+    {
+     "term": "sexual risk behavior",
+     "definition": "any sexual behavior (typically condom-unprotected oral, vaginal, or anal intercourse) that puts one at risk for one or more defined adverse health outcomes"
+    },
+    {
+     "term": "ageism",
+     "definition": "discrimination against older people because of negative and inaccurate stereotyping"
+    },
+    {
+     "term": "elder abuse",
+     "definition": "an intentional act or failure to act that causes or creates a risk of harm to an older adult"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Caring for Vulnerable Populations and Communities",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "domestic violence",
+     "definition": "violent or aggressive behavior within the home, usually involving abuse of a spouse or partner"
+    },
+    {
+     "term": "homelessness",
+     "definition": "a condition where individuals or families lack a regular, fixed, and adequate nighttime residence; includes individuals or families living in shelters or living in public or private locations not designed for regular sleeping such as in cars, parks, abandoned buildings, transportation stations, and campgrounds"
+    },
+    {
+     "term": "housing wage",
+     "definition": "the required hourly wage needed to afford a modest two-bedroom rental home without spending more than 30 percent of income on rent"
+    },
+    {
+     "term": "point-in-time counts",
+     "definition": "counts of the number of homeless individuals, both sheltered and unsheltered, on a given night"
+    },
+    {
+     "term": "poverty",
+     "definition": "a state in which an individual lacks a socially acceptable amount of money or possessions"
+    },
+    {
+     "term": "military sexual trauma (MST)",
+     "definition": "sexual assault or harassment that occurs during military service"
+    },
+    {
+     "term": "veteran",
+     "definition": "an individual who is serving or has served in the active military, naval, or air service and if they are no longer in the active military, they were discharged under conditions other than dishonorable"
+    },
+    {
+     "term": "Veterans Health Administration (VHA)",
+     "definition": "an integrated health care system providing care to veterans"
+    },
+    {
+     "term": "explicit bias",
+     "definition": "a conscious negative attitude or belief against a specific individual or group based on certain characteristics, such as sexual orientation or gender identity"
+    },
+    {
+     "term": "heteronormative",
+     "definition": "a belief that heterosexuality is the normal, better, or only sexual orientation"
+    },
+    {
+     "term": "implicit discrimination",
+     "definition": "a form of implicit bias or unconscious bias; a negative attitude against a specific individual or group based on certain characteristics such as sexual orientation or gender identity"
+    },
+    {
+     "term": "minority stress",
+     "definition": "stigma, prejudice, and discrimination experienced by individuals and groups due to marginalized or vulnerable identities"
+    },
+    {
+     "term": "sexual minority youth (SMY)",
+     "definition": "young individuals who identify as lesbian, gay, or bisexual; who are not sure of their sexual identity; or who have had same-sex partners"
+    },
+    {
+     "term": "migrant farmworker",
+     "definition": "an individual who is required to be absent from a permanent residence to seek paid employment in agricultural work"
+    },
+    {
+     "term": "migrant workers",
+     "definition": "workers that are mobile, moving frequently to locations that offer work, most often in a seasonal pattern"
+    },
+    {
+     "term": "migratory seasonal agricultural worker",
+     "definition": "another term for a migrant farmworker; this term does not specify that the farmworker has to be absent from a permanent residence"
+    },
+    {
+     "term": "person-first language",
+     "definition": "referring to people first as a means to separate the person from a diagnosis or impairment"
+    },
+    {
+     "term": "trauma-informed care",
+     "definition": "an approach to providing clinical care that encourages a culture of safety, empowerment, and healing for clients"
+    },
+    {
+     "term": "victimization",
+     "definition": "violence and abuse that is perpetrated purposely"
+    },
+    {
+     "term": "ableism",
+     "definition": "the intentional or unintentional discrimination against individuals with disabilities"
+    },
+    {
+     "term": "disability",
+     "definition": "an impairment in the body or mind that results in difficulty doing certain activities and interacting with the environment"
+    },
+    {
+     "term": "toxic stress",
+     "definition": "type of stress that occurs when a child experiences frequent and prolonged adversity such as abuse, neglect, caregiver mental illness, or the accrued burden of economic hardship without adequate caregiver support"
+    },
+    {
+     "term": "adverse childhood experience (ACE)",
+     "definition": "traumatic event occurring in childhood that can have a lifelong negative impact on health"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Caring for Families",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Duvall’s Family Development Theory",
+     "definition": "a theory of family development that asserts that families must move through certain stages, in order, and in each stage attain certain developmental tasks"
+    },
+    {
+     "term": "family",
+     "definition": "a group of two or more people (one of whom is the householder) related by birth, marriage, or adoption and residing together (including related subfamily members)"
+    },
+    {
+     "term": "family group",
+     "definition": "any two or more people (not necessarily including a householder) residing together and related by birth, marriage, or adoption"
+    },
+    {
+     "term": "family household",
+     "definition": "a group of two or more people (one of whom is the householder) related by birth, marriage, or adoption, including any unrelated people (unrelated subfamily members and/or secondary individuals) who may reside with them"
+    },
+    {
+     "term": "family unit",
+     "definition": "a household maintained by a householder who is in a family; includes any unrelated people (unrelated subfamily members and/or secondary individuals) who may reside together"
+    },
+    {
+     "term": "Calgary Family Assessment Model (CFAM)",
+     "definition": "model used to assess a family’s strengths, resources, problems, and illness suffering by studying the family’s structure, development, and function"
+    },
+    {
+     "term": "Calgary Family Intervention Model",
+     "definition": "model based on CFAM; provides a framework for nurses to use to have therapeutic conversations that target the family’s functioning as a system using three domains of family function: cognitive, behavioral, and affective"
+    },
+    {
+     "term": "general systems theory",
+     "definition": "an interdisciplinary conceptual framework focusing on wholeness, patterns, relationship, hierarchical order, integration, and organization of phenomena"
+    },
+    {
+     "term": "transactional model",
+     "definition": "a family nursing model that looks at family processes and the family’s relationships or its transactions with other institutions"
+    },
+    {
+     "term": "family nursing",
+     "definition": "a nursing discipline that involves caring for the family as one unit or group of people"
+    },
+    {
+     "term": "ecomap",
+     "definition": "visual assessment tool that illustrates the relationships between a family and its social network"
+    },
+    {
+     "term": "family health assessment",
+     "definition": "a process of collecting data from family members and organizing this data"
+    },
+    {
+     "term": "genogram",
+     "definition": "a diagram that depicts family ties through birth and marriage"
+    },
+    {
+     "term": "abuse",
+     "definition": "physical, sexual, or emotional harm inflicted on others"
+    },
+    {
+     "term": "developmental crisis",
+     "definition": "a crisis resulting from predictable change due to normal growth and development"
+    },
+    {
+     "term": "emotional abuse",
+     "definition": "a behavior that harms a person’s self-worth or emotional well-being"
+    },
+    {
+     "term": "intimate partner violence (IVP)",
+     "definition": "abuse that is caused by someone who is or has been romantically involved with the victim"
+    },
+    {
+     "term": "neglect",
+     "definition": "the failure to meet the basic physiological and emotional needs of children and vulnerable adults"
+    },
+    {
+     "term": "physical abuse",
+     "definition": "the use of physical force to cause physical injury"
+    },
+    {
+     "term": "sexual abuse",
+     "definition": "pressuring or forcing a person to engage in sexual acts"
+    },
+    {
+     "term": "situational crisis",
+     "definition": "a crisis that can either be predictable, such as a divorce, or unpredictable, such as a natural disaster or family death"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "title": "Caring Across Practice Settings",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Total Worker Health® (TWH)",
+     "definition": "policies, programs, and practices that focus on work-related safety and protection"
+    },
+    {
+     "term": "standard",
+     "definition": "a regulatory requirement established by the agency that serves as criteria for evaluating whether employers are following OSHA laws (a.k.a. regulation)"
+    },
+    {
+     "term": "ergonomics",
+     "definition": "a set of practices, such as adjustable desk heights and keyboards that more naturally fit the wrist’s contours, in workplaces that increase worker efficiency and productivity while reducing injuries and discomfort"
+    },
+    {
+     "term": "industrial health nursing",
+     "definition": "the term used for occupational health nursing in the late 1800s and early 1900s"
+    },
+    {
+     "term": "occupational and environmental health nursing",
+     "definition": "a specialty practice focused on providing preventive health care, health promotion, and health restoration within the setting of a safe and healthy environment"
+    },
+    {
+     "term": "root cause analysis (RCA)",
+     "definition": "a component of an incident investigation that is used to identify, evaluate, and correct the causes of accidents"
+    },
+    {
+     "term": "individual health plan (IHP)",
+     "definition": "a plan used by schools that outlines what to do if a student has a medical event while at school; serves as an agreement between the school and the student, outlining the student’s needs and the plan to address them"
+    },
+    {
+     "term": "Nurse Practice Act",
+     "definition": "the state’s governing law that determines the scope of practice of nursing that school nurses must follow"
+    },
+    {
+     "term": "school nursing",
+     "definition": "a nursing specialty with a focus on protecting and promoting student health by facilitating optimal development and promoting academic success"
+    },
+    {
+     "term": "correctional nursing",
+     "definition": "providing nursing care to clients within the criminal justice system, jails, prisons, juvenile detention centers, and substance-misuse treatment centers"
+    },
+    {
+     "term": "justice-involved",
+     "definition": "individuals who are involved with the criminal justice system in jails, prisons, juvenile detention centers, and substance misuse treatment centers"
+    },
+    {
+     "term": "restricted housing",
+     "definition": "a type of detention that includes voluntary or involuntary removal from the general incarcerated population with placement into a locked cell or room for an extended period of time"
+    },
+    {
+     "term": "public health nursing",
+     "definition": "the discipline of promoting and protecting a population’s health by synthesizing knowledge from nursing, social sciences, and public health sciences and applying it for social betterment"
+    },
+    {
+     "term": "social betterment",
+     "definition": "the role of public health nursing in addressing the upstream determinants of health—the places where people live, work, learn, play, and worship"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Care Transition and Coordination Across the Community",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "care coordination",
+     "definition": "the deliberate organization and integration of health care services across different providers and settings to facilitate the delivery of holistic and continuous care to individuals and populations"
+    },
+    {
+     "term": "transition of care",
+     "definition": "the movement of clients from one health care setting to another or from one level of care to another"
+    },
+    {
+     "term": "care fragmentation",
+     "definition": "the division and disconnection of health care services and providers, leading to disjointed and uncoordinated client care"
+    },
+    {
+     "term": "care transitions",
+     "definition": "critical junctures in health care where individuals move from one health care setting to another or experience changes in their care needs"
+    },
+    {
+     "term": "medication reconciliation",
+     "definition": "the process of comparing a client’s medication orders to all the medications that the client has been taking"
+    },
+    {
+     "term": "teach-back",
+     "definition": "teaching technique that involves asking the client or family to explain in their own words what they need to know or do about the client’s health to ensure the client and their family understand the information"
+    },
+    {
+     "term": "transitional care",
+     "definition": "a comprehensive and coordinated set of actions designed to ensure the safe and smooth transfer of clients, encompassing a range of services and interventions aimed at supporting individuals as they move from one health care provider or facility to another or from one stage of care to another, such as from hospital to home or from acute care to rehabilitation"
+    },
+    {
+     "term": "care transition models",
+     "definition": "strategic frameworks designed to improve the coordination and continuity of health care as clients transfer between different locations or different levels of care"
+    },
+    {
+     "term": "discharge planning",
+     "definition": "a transitional care process that aims to ensure a smooth transition for a client from a hospital or other health care setting to their home or another facility (such as a rehabilitation center, nursing home, or hospice)"
+    },
+    {
+     "term": "polypharmacy",
+     "definition": "taking many medications to treat ailments and additional medications to treat medication side effects"
+    },
+    {
+     "term": "universal transfer tool",
+     "definition": "tool or form that helps ensure that essential information, such as client medical history, current medications, diagnoses, and care instructions, is accurately and comprehensively communicated between different health care settings and providers"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "title": "Caring for Populations and Communities in Crisis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "trauma-informed care (TIC)",
+     "definition": "a therapeutic approach that acknowledges trauma’s long-lasting emotional, neurological, psychological, social, and biological effects on a person’s present and future health"
+    },
+    {
+     "term": "discrimination",
+     "definition": "treating someone unfairly based on characteristics that ought to be irrelevant"
+    },
+    {
+     "term": "institutional stigma",
+     "definition": "government and private policies that intentionally or unintentionally limit opportunities for people with mental illness"
+    },
+    {
+     "term": "mental health crisis",
+     "definition": "describes the current state of the U.S. health care system as it continues to be overburdened by the rise in mental health issues, as available mental health services are insufficient to meet clients’ needs"
+    },
+    {
+     "term": "prejudice",
+     "definition": "a preconceived negative opinion of someone that is not based in facts; may predispose people to dislike and/or disrespect people with a specific diagnosis, such as schizophrenia or depression"
+    },
+    {
+     "term": "public stigma",
+     "definition": "involves the negative or discriminatory attitudes that others have about mental illness"
+    },
+    {
+     "term": "self-stigma",
+     "definition": "refers to the negative attitudes, including internalized shame, that people with mental illness have about their own condition"
+    },
+    {
+     "term": "opioid naive",
+     "definition": "the connotation that an individual is not chronically receiving opioids daily"
+    },
+    {
+     "term": "opioids",
+     "definition": "natural, synthetic, or semisynthetic chemicals that interact with opioid receptors on nerve cells in the body and brain to reduce the intensity of pain; this drug class includes the illegal drug heroin, synthetic opioids such as fentanyl, and pain medications available legally by prescription, such as oxycodone, hydrocodone, codeine, morphine, and many others"
+    },
+    {
+     "term": "substance use disorders (SUDs)",
+     "definition": "chronic, relapsing, potentially deadly conditions that occur when the recurrent problematic use of substances leads to significant impairments of an individual’s health and function to meet major vocational, academic, social, or personal responsibilities"
+    },
+    {
+     "term": "CEO pimps",
+     "definition": "pimps who promise victims lucrative careers and legitimate income"
+    },
+    {
+     "term": "gorilla pimp",
+     "definition": "a pimp who controls their victims almost entirely through physical violence and force"
+    },
+    {
+     "term": "grooming",
+     "definition": "a process in which a trafficker works to gain the trust of their identified victim by posing as a good listener who cares deeply as they learn more about what they can do to insinuate themselves in the victim’s life; once a trafficker has gained the trust of their victim and better understands the victim’s needs, the trafficker offers a solution to meet those needs"
+    },
+    {
+     "term": "human trafficking (HT)",
+     "definition": "also known as trafficking in persons, a crime that involves compelling or coercing a person to provide labor or services or to engage in commercial sex acts"
+    },
+    {
+     "term": "labor trafficking",
+     "definition": "a form of slavery in which individuals perform labor or services through the use of force, fraud, or coercion; includes situations of debt bondage, forced labor, and involuntary child labor"
+    },
+    {
+     "term": "Romeo pimps",
+     "definition": "human traffickers who usually operate by trying to make young people fall in love with them or who manipulate young people in other ways; once they have victims under their influence, they exploit them"
+    },
+    {
+     "term": "sex trafficking",
+     "definition": "the recruitment, harboring, transportation, provision, or obtaining of a person for the purposes of a commercial sex act in which the commercial sex act is induced by force, fraud, or coercion or in which the person induced is under age 18"
+    },
+    {
+     "term": "asylum",
+     "definition": "a form of legal protection that prevents individuals from being deported to a country where they might experience harm"
+    },
+    {
+     "term": "asylum seeker",
+     "definition": "a person who has left their country and is seeking protection from persecution and serious human rights violations in another country but who has not yet been legally recognized as a refugee and is waiting to receive a decision on their asylum claim"
+    },
+    {
+     "term": "forcibly displaced",
+     "definition": "forced to leave one’s home because of conflict caused by humans (war, religious or political persecution, etc.) or by natural disasters"
+    },
+    {
+     "term": "refugee",
+     "definition": "a person outside their country of origin for reasons of feared persecution, conflict, generalized violence, or other circumstances that have seriously disturbed public order and, as a result, require international protection"
+    },
+    {
+     "term": "stateless",
+     "definition": "a person who does not enjoy citizenship—the legal bond between a government and an individual—in any country; some stateless people are also refugees, but not all refugees are stateless, and many people who are stateless have never crossed an international border"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "title": "Principles of Disaster Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "disaster",
+     "definition": "any occurrence that causes destruction or human injury or loss that overwhelms the community’s available resources"
+    },
+    {
+     "term": "environmental disaster",
+     "definition": "the devastation of an area’s ecological system that destroys wildlife and poses a significant threat to humans"
+    },
+    {
+     "term": "flash flood",
+     "definition": "caused by heavy or excessive rain falling over a short time span, often less than 6 hours"
+    },
+    {
+     "term": "human-made disaster",
+     "definition": "directly caused by actions of people that inflict devastation and destruction of human life"
+    },
+    {
+     "term": "NA-TECH",
+     "definition": "Natural Hazards Triggering Technological Accidents; human-made disaster resulting from technological accidents that are triggered by natural events"
+    },
+    {
+     "term": "natural disaster",
+     "definition": "disasters that arise from forces of nature, such as weather events (hurricanes, tornadoes, snowstorms, heat waves, and droughts), geological events (mudslides, floods, landslides, and avalanches), underground events (tsunamis, earthquakes, and volcanic eruptions), or epidemiological events (communicable disease outbreaks or swarms)"
+    },
+    {
+     "term": "river flood",
+     "definition": "caused when excessive rainfall or snowmelt forces a river to exceed capacity"
+    },
+    {
+     "term": "social disasters",
+     "definition": "human-made disasters that occur due to warfare, genocide, civil unrest, and terrorism"
+    },
+    {
+     "term": "storm surge",
+     "definition": "abnormal rise of water generated by a storm, over and above the predicted astronomical tide"
+    },
+    {
+     "term": "technological disaster",
+     "definition": "human-made disaster resulting from technological accidents that are triggered by natural events"
+    },
+    {
+     "term": "biological contamination",
+     "definition": "occurs when infectious agents come into contact with a body surface, inanimate objects, or food or water supplies"
+    },
+    {
+     "term": "biological decontamination",
+     "definition": "mechanical, chemical, and physical methods used to reduce the number of microorganisms to a safe level following biological decontamination"
+    },
+    {
+     "term": "biological terrorism",
+     "definition": "the intentional release of biological agents into the atmosphere or environment to threaten a civilian population"
+    },
+    {
+     "term": "disaster simulation",
+     "definition": "key individuals who would respond to a specific emergency simulate the disaster and respond as if the situation were real"
+    },
+    {
+     "term": "medical countermeasures (MCM)",
+     "definition": "biologic products, drugs, and devices used to diagnose, prevent, protect from, or treat conditions associated with biological agents"
+    },
+    {
+     "term": "Strategic National Stockpile (SNS)",
+     "definition": "supplies, medicines, and devices for lifesaving care that can be used in the short-term when the immediate supply of critical medical assets is unavailable or insufficient to meet the community’s needs; part of the federal medical response infrastructure"
+    },
+    {
+     "term": "tabletop exercise",
+     "definition": "sessions where key individuals who would respond to a disaster discuss their role and response in specific emergency situations"
+    },
+    {
+     "term": "active shooter",
+     "definition": "an individual (or individuals) who is killing or attempting to kill people with a firearm within an area"
+    },
+    {
+     "term": "mass casualty incidents (MCIs)",
+     "definition": "human-made or natural disasters that overwhelm the resources of local management agencies and the health care system"
+    },
+    {
+     "term": "mass violence",
+     "definition": "refers to incidents of intentional criminal acts targeted at defenseless citizens with the intent to harm or kill large numbers of victims"
+    },
+    {
+     "term": "disaster management cycle",
+     "definition": "phases before and during an event designed to promote optimal health outcomes of the people; the four phases include mitigation, preparedness, response, and recovery"
+    },
+    {
+     "term": "mitigation",
+     "definition": "an action to prevent or reduce the cause, impact, or consequences of a disaster"
+    },
+    {
+     "term": "triage tag",
+     "definition": "standardized method used to sort victims quickly, indicate the level of treatment needed using tag colors that are universally recognized and correspond to a predetermined set of physical assessment findings"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "title": "Advocating for Population Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advocacy",
+     "definition": "an act of support on behalf of another for a cause that improves health for persons and/or populations"
+    },
+    {
+     "term": "advocate",
+     "definition": "a person who champions causes, such as disease awareness or other health issues"
+    },
+    {
+     "term": "Title VIII Nursing Workforce Reauthorization Act",
+     "definition": "the bill that reauthorizes loan repayment and scholarships for nurses, loans for nursing faculty development, advanced education nursing grants, grants for increasing nursing workforce diversity and nurse education, practice, quality, and retention grants"
+    },
+    {
+     "term": "International Council of Nurses (ICN)",
+     "definition": "a federation of more than 130 national nurses’ associations that works to ensure quality nursing care for all, sound health policies globally, the advancement of nursing knowledge, and the presence worldwide of a respected nursing profession and a competent and satisfied nursing workforce"
+    },
+    {
+     "term": "National Academy of Medicine (NAM)",
+     "definition": "an independent scientific advisory organization formed in 1970 that aims to improve health for all by advancing science and health equity and providing independent, authoritative, and trusted advice on a national and global platform"
+    },
+    {
+     "term": "political action committee (PAC)",
+     "definition": "a political committee organized for the purpose of raising and spending money to elect and defeat candidates"
+    },
+    {
+     "term": "social justice",
+     "definition": "a view that each person deserves equal economic opportunities as well as political and social rights"
+    },
+    {
+     "term": "vaccine hesitancy",
+     "definition": "a delay in acceptance of or refusal of vaccines despite the availability of vaccine services"
+    },
+    {
+     "term": "Campaign for Action",
+     "definition": "a coalition of nurses dedicated to transforming health and health care by nurses in collaboration with consumers, educators, and businesses in the United States"
+    },
+    {
+     "term": "coalition",
+     "definition": "a group of people with shared vision or concerns such as nurses or nursing associations and other groups that join forces to support a cause"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Engagement in the Policy Development Process",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cycle of poverty",
+     "definition": "a series of events that occur between generations; once a person or family becomes impoverished, it is almost impossible to change their economic status, and external intervention is needed to break the cycle"
+    },
+    {
+     "term": "health policy",
+     "definition": "policies that describe a health goal and a way to accomplish it"
+    },
+    {
+     "term": "health policymaking",
+     "definition": "the formulation and establishment of policies and methods of achieving the policies by government bodies or other relevant organizations to address any of the varied aspects of health care, which includes public health and the health care system"
+    },
+    {
+     "term": "institutional policy",
+     "definition": "rules that an organization has developed to govern the activities of anyone employed by or associated with the institution"
+    },
+    {
+     "term": "laws",
+     "definition": "the system of rules by which a country or community regulates the behavior and actions of its members"
+    },
+    {
+     "term": "nursing policy",
+     "definition": "sets goals and boundaries for nursing practice"
+    },
+    {
+     "term": "policy",
+     "definition": "a course or principle of action adopted or proposed by a government, party, business, or individual"
+    },
+    {
+     "term": "preexisting conditions",
+     "definition": "health problems diagnosed before an insurance policy goes into effect and will therefore not be covered under the new insurance policy"
+    },
+    {
+     "term": "public policy",
+     "definition": "local, state, or national laws and regulations"
+    },
+    {
+     "term": "social capital",
+     "definition": "resources accessed through social connections or networking that decrease barriers to health care"
+    },
+    {
+     "term": "social policy",
+     "definition": "policy decisions that promote the general welfare of the public"
+    },
+    {
+     "term": "social support",
+     "definition": "both actual and perceived assistance from one’s friends, acquaintances, coworkers, and family"
+    },
+    {
+     "term": "directly observed therapy (DOT)",
+     "definition": "system in which medication is dispensed at a clinic or pharmacy to a client one dose at a time to ensure compliance for those who are at high risk for noncompliance (such as with clients who lack a permanent address)"
+    },
+    {
+     "term": "four spheres of political action in nursing",
+     "definition": "the four areas in which nurses can effect change: workplace, government, community, and professional organizations"
+    },
+    {
+     "term": "social justice",
+     "definition": "the fair and equal treatment of individuals"
+    },
+    {
+     "term": "agenda setting",
+     "definition": "the identification of an issue or issues that require resolution and bringing these issues to the attention of community partners and concerned parties"
+    },
+    {
+     "term": "cost-benefit analysis",
+     "definition": "analysis that compares the outcomes of the changes to the cost of implementing a policy"
+    },
+    {
+     "term": "health policy process",
+     "definition": "the steps or stages that are followed as a specific issue is identified and a plan of action intended to correct it is made"
+    },
+    {
+     "term": "policy adoption",
+     "definition": "the acceptance or ratification of a policy"
+    },
+    {
+     "term": "policy development process",
+     "definition": "the steps or stages that are followed as a specific problem or concern generates a plan of action intended to correct it"
+    },
+    {
+     "term": "policy evaluation",
+     "definition": "determining how a policy is working and whether the intended outcomes are happening"
+    },
+    {
+     "term": "policy formulation",
+     "definition": "creating a plan to solve a previously identified problem"
+    },
+    {
+     "term": "policy implementation",
+     "definition": "the process of putting a new policy into effect through planning and funding"
+    },
+    {
+     "term": "stage-sequential model",
+     "definition": "a process that uses five steps to create a policy; these include agenda setting, policy formulation, policy adoption, policy implementation, and policy evaluation"
+    },
+    {
+     "term": "evidence-based practice policies",
+     "definition": "policies developed from reliable data and statistics rather than intuition and personal opinion"
+    },
+    {
+     "term": "Health in All Policies (HiAP)",
+     "definition": "a collaborative approach to policy creation that integrates and articulates health considerations into policy development across sectors to improve the health of all communities and people"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "title": "Leading the Way to Improving Population Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "digital divide",
+     "definition": "the gap between those who have ready access to and use digital technologies, such as computers, smartphones, and the internet, and those who do not"
+    },
+    {
+     "term": "workforce shortage",
+     "definition": "arises when the availability of skilled workers is inadequate to meet the target audience’s needs"
+    },
+    {
+     "term": "community-based participatory research (CBPR)",
+     "definition": "collaborative research partnerships between community members, researchers, and public health practitioners"
+    },
+    {
+     "term": "community health workers (CHWs)",
+     "definition": "essential public health workers who link communities, health care systems, and state health departments"
+    },
+    {
+     "term": "Health in All Policies (HiAP)",
+     "definition": "an approach that seeks to incorporate health considerations into policymaking across various sectors and government agencies"
+    },
+    {
+     "term": "internet of medical things (IoMT)",
+     "definition": "integrates medical devices and wearables with internet connectivity for remote monitoring, real-time data collection, and communication between clients and health care providers"
+    }
+   ]
+  }
+ ]
+}

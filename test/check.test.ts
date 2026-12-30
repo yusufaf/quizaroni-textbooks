@@ -17,9 +17,19 @@ const [catalogBook] = readCatalog([
 ]);
 const card = { term: 'zorb', definition: 'round' };
 const book = toBookFile(catalogBook!, [
-    { number: 1, title: 'One', cards: [card], skipped: 2 },
-    { number: 2, title: 'Empty', cards: [], skipped: 1 },
-]);
+    {
+        number: 1,
+        title: 'One',
+        v1: { cards: [card], skipped: 2 },
+        v2: { cards: [card, card], skipped: 1 },
+    },
+    {
+        number: 2,
+        title: 'Empty',
+        v1: { cards: [], skipped: 1 },
+        v2: { cards: [], skipped: 1 },
+    },
+], 'v1');
 
 test('a book carries its license and credit, and only chapters with cards', () => {
     expect(book).toMatchObject({

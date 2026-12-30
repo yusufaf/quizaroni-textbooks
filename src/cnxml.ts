@@ -1,10 +1,10 @@
 import { isTag, type Element, type ParentNode } from 'domhandler';
 import { parseDocument } from 'htmlparser2';
 import {
-    buildGlossary,
+    buildGlossaries,
     mergeGlossaries,
     type Chapter,
-    type Glossary,
+    type Glossaries,
 } from './glossary.ts';
 import { localName, plainText } from './text.ts';
 
@@ -21,8 +21,8 @@ const descendants = (node: ParentNode, name: string): Element[] =>
             ...descendants(child, name),
         ]);
 
-export const readModuleGlossary = (xml: string): Glossary =>
-    buildGlossary(
+export const readModuleGlossary = (xml: string): Glossaries =>
+    buildGlossaries(
         descendants(parseXml(xml), 'glossary')
             .flatMap((glossary) => descendants(glossary, 'definition'))
             .map((definition) => ({

@@ -1,0 +1,2740 @@
+{
+ "slug": "psychiatric-mental-health",
+ "title": "Psychiatric-Mental Health Nursing",
+ "authors": [
+  "Rebecca Puchkors",
+  "Jeanne Saunders",
+  "David Sharp",
+  "Lenore Cortez",
+  "Celeste Dunnington",
+  "Victoria Haynes",
+  "Kimberly Johnson",
+  "Laura Logan",
+  "Stacy Mikel",
+  "Lynn Rew",
+  "Leigh Waldron",
+  "Pamela Herbig Wall"
+ ],
+ "subject": "medicine-health",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/psychiatric-mental-health/pages/1-introduction",
+ "attribution": "Psychiatric-Mental Health Nursing by Rebecca Puchkors, Jeanne Saunders, David Sharp, Lenore Cortez, Celeste Dunnington, Victoria Haynes, Kimberly Johnson, Laura Logan, Stacy Mikel, Lynn Rew, Leigh Waldron, Pamela Herbig Wall, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/psychiatric-mental-health/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Foundations of Psychiatric-Mental Health Nursing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "discrimination",
+     "definition": "actions or behaviors taken against a group of people because of prejudice"
+    },
+    {
+     "term": "dysfunctional relationship",
+     "definition": "relationship in which unhealthy behavior patterns exist among members of a group"
+    },
+    {
+     "term": "empirical research",
+     "definition": "scholarly work from observation and measurement of experience, in contrast to theory"
+    },
+    {
+     "term": "explicit bias",
+     "definition": "attitudes people are aware of, endorse, and communicate"
+    },
+    {
+     "term": "implicit bias",
+     "definition": "prejudice evidenced in attitudes beyond consciousness or control"
+    },
+    {
+     "term": "mental health",
+     "definition": "state of well-being in which individuals realize their own abilities, cope with the normal stresses of life, work productively, and contribute to their community"
+    },
+    {
+     "term": "mental illness",
+     "definition": "health condition involving changes in emotion, thinking, or behavior (or a combination of these) associated with emotional distress and problems functioning in social, work, or family activities"
+    },
+    {
+     "term": "prejudice",
+     "definition": "beliefs, thoughts, feelings, and attitudes someone holds about a group, not based on personal experience"
+    },
+    {
+     "term": "professional intimacy",
+     "definition": "nurse gains an understanding of the client through acceptance, respect, empathy, recognition, and compassion"
+    },
+    {
+     "term": "psychosocial rehabilitation",
+     "definition": "helps individuals develop the social, emotional, and intellectual skills needed to live happily with the smallest amount of professional assistance manageable"
+    },
+    {
+     "term": "quality improvement (QI) process",
+     "definition": "involves looking at a problem; utilizing data, decision-making tools, and testing; and making an improvement"
+    },
+    {
+     "term": "risk factor",
+     "definition": "any number of things that increase the chances of developing a mental illness"
+    },
+    {
+     "term": "stereotyping",
+     "definition": "when someone has a generalized and prejudiced opinion about members of a particular group of people"
+    },
+    {
+     "term": "stigma",
+     "definition": "cluster of negative attitudes and beliefs that motivates the general public to fear, reject, avoid, and discriminate against a group of people"
+    },
+    {
+     "term": "traumatic brain injury (TBI)",
+     "definition": "brain injury that can cause short- or long-term problems with a person being unable able to think, function, move, and communicate normally"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Fundamentals of Theories and Therapies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acceptance and commitment therapy (ACT)",
+     "definition": "relies on positive reinforcement and counterconditioning"
+    },
+    {
+     "term": "behavior therapy",
+     "definition": "method to change the person’s responses to the environment, usually with reward systems"
+    },
+    {
+     "term": "chlorpromazine",
+     "definition": "also known as Thorazine, a strong antipsychotic medication, first generation"
+    },
+    {
+     "term": "cognitive behavioral therapy (CBT)",
+     "definition": "used to change the way a person feels or perceives an experience and therefore behaves"
+    },
+    {
+     "term": "cognitive development",
+     "definition": "dynamic process with primitive awareness and recognition to a more complex manner of thinking"
+    },
+    {
+     "term": "consciousness",
+     "definition": "aware of one’s own existence, sensations, thoughts, surroundings, the part of the mind comprising psychic material of which the individual is aware"
+    },
+    {
+     "term": "countertransference",
+     "definition": "unconscious feeling the health-care worker has toward the client"
+    },
+    {
+     "term": "defense mechanism",
+     "definition": "thought, words, or behavior prompted by the unconscious mind; can reduce anxiety in the short-term; may result in ineffective coping if used longer term"
+    },
+    {
+     "term": "dialectical behavior therapy (DBT)",
+     "definition": "focuses on problem-solving skills and the ability to find and seek acceptance by regulating negative emotions and tolerating stressors"
+    },
+    {
+     "term": "ego",
+     "definition": "part of the psychic apparatus that experiences and reacts to the outside world and thus mediates between the primitive drives of the id and the demands of the social and physical environment"
+    },
+    {
+     "term": "empathy",
+     "definition": "helps nurses to place themselves in the client’s shoes, through compassion, understanding, and identification"
+    },
+    {
+     "term": "family behavioral therapy (FBT)",
+     "definition": "type of group therapy where all the participants of the group are related"
+    },
+    {
+     "term": "group therapy",
+     "definition": "addresses interaction pattern problems while also providing disorder-specific support within a group of strangers who have similar challenges"
+    },
+    {
+     "term": "guided imagery",
+     "definition": "alternate narration the mind can focus on during an unpleasant experience"
+    },
+    {
+     "term": "holistic health",
+     "definition": "clinical approach that considers the client’s physical and emotional well-being, the whole person, and how they interact with their environment"
+    },
+    {
+     "term": "humanistic theory",
+     "definition": "places the person at the center of mental health care where they are supported to identify personal strengths and discover their own perspectives"
+    },
+    {
+     "term": "id",
+     "definition": "part of the mind that is the most primitive, it drives the instincts, reflexes, and needs"
+    },
+    {
+     "term": "interpersonal process",
+     "definition": "where the nurse and client communicate to develop an understanding of their roles and responsibilities in the therapeutic relationship"
+    },
+    {
+     "term": "milieu",
+     "definition": "therapeutic, controlled, and supportive environment that provides safety and structure while one seeks treatment and works on changing negative behavior"
+    },
+    {
+     "term": "mindfulness",
+     "definition": "state of awareness, achieved through personal focus, being present and through meditation"
+    },
+    {
+     "term": "mindfulness-based cognitive therapy (MBCT)",
+     "definition": "behavioral therapy that is combined with meditation"
+    },
+    {
+     "term": "mindfulness-based stress reduction (MBSR)",
+     "definition": "mental training used to alter how pain is processed within the central nervous system, thereby diminishing or reducing one’s perception of pain"
+    },
+    {
+     "term": "moral development",
+     "definition": "provides a framework for understanding the progression through which a child develops in terms of learning right and wrong"
+    },
+    {
+     "term": "nurse-client relationship",
+     "definition": "pre-orientation, orientation, working, and mutual termination phases where the nurse and client move through these phases in an interwoven manner over time"
+    },
+    {
+     "term": "preconscious",
+     "definition": "part of the mind where thoughts and feelings are available to the conscious mind though not currently being applied"
+    },
+    {
+     "term": "psychopharmacology",
+     "definition": "using chemicals to regulate brain chemistry to assist the client with mental health disorders"
+    },
+    {
+     "term": "psychosexual stages of development",
+     "definition": "proposes that childhood experiences shape the adult personality and can underlie mental health problems"
+    },
+    {
+     "term": "psychosurgery",
+     "definition": "neurosurgery intended to alter psychological responses"
+    },
+    {
+     "term": "rapport",
+     "definition": "process where the nurse creates an atmosphere of safety, trust, and understanding"
+    },
+    {
+     "term": "reality testing",
+     "definition": "when thoughts and emotions can be objectively evaluated by the person"
+    },
+    {
+     "term": "self-actualization",
+     "definition": "realization of full potential or inner fulfillment considered as a drive or need present in everyone"
+    },
+    {
+     "term": "significant other",
+     "definition": "main person, or a parent, from which humans have their first interpersonal interaction"
+    },
+    {
+     "term": "social determinants of health (SDOH)",
+     "definition": "conditions of the environments where people live or work, which represent the nonmedical factors that influence health outcomes"
+    },
+    {
+     "term": "superego",
+     "definition": "part of the personality representing the conscience, formed in early life by internalization of the standards of parents and other models of behavior"
+    },
+    {
+     "term": "theory of object relations",
+     "definition": "how a person relates to the world is dependent upon their past relationships, specifically with the significant person"
+    },
+    {
+     "term": "transcranial magnetic stimulation (TMS)",
+     "definition": "brain stimulation therapy targeting specific brain areas"
+    },
+    {
+     "term": "transference",
+     "definition": "unconscious feeling the client has toward another or the health-care worker that is originally based on a past experience with an important person in their life"
+    },
+    {
+     "term": "unconsciousness",
+     "definition": "repressed memories, thoughts, and unacceptable feelings a person may have"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Communication, Perception, and Assessment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "active listening",
+     "definition": "therapeutic technique in which the nurse listens to a client closely, asking questions as needed, to fully understand the content of the message and the depth of the client’s emotion"
+    },
+    {
+     "term": "belief system",
+     "definition": "perceptions that influence behaviors"
+    },
+    {
+     "term": "Clinical Judgment Measurement Model",
+     "definition": "framework for nurses to use to decipher the client’s problem"
+    },
+    {
+     "term": "compliance",
+     "definition": "adhering to treatment recommendations"
+    },
+    {
+     "term": "help-seeking pathway",
+     "definition": "directions that clients take for help with their health problems"
+    },
+    {
+     "term": "nonverbal communication",
+     "definition": "type of communication where those involved are communicating without words"
+    },
+    {
+     "term": "proxemic",
+     "definition": "amount of space people prefer to have when engaging in conversation with others"
+    },
+    {
+     "term": "psychosocial assessment",
+     "definition": "evaluation of a client’s mental health and social well-being; it assesses self-perception and the client’s ability to function in the community"
+    },
+    {
+     "term": "self-awareness",
+     "definition": "where the nurse takes time to focus on self, their own words and actions, and reflects on the effectiveness of these in relation to a client interaction"
+    },
+    {
+     "term": "self-disclosure",
+     "definition": "interactive communication process wherein one person shares information about themselves in an appropriate context, modeling the behavior for others in the therapeutic relationship"
+    },
+    {
+     "term": "therapeutic communication",
+     "definition": "when a nurse supports, draws out information for an assessment, or provokes deeper understanding on what a client is communicating"
+    },
+    {
+     "term": "therapeutic relationship",
+     "definition": "healthy relationship that develops over time, is based on mutual trust and respect, and there is a nurturing of health, hope, wellness, empathy, and therapeutic interventions to help the client through their current encounter"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Neurobiology and Pharmacological Standards",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "A-Beta (Aβ) fibers",
+     "definition": "nociceptive neurons that manage touch and vibration sensations"
+    },
+    {
+     "term": "A-Delta (Aδ) fibers",
+     "definition": "nociceptive neurons that transmit pressure, mechanical deformation, and extreme temperature sensations"
+    },
+    {
+     "term": "acetylcholine",
+     "definition": "neurotransmitter responsible for cognitive functions, work on skeletal muscles, and ganglia"
+    },
+    {
+     "term": "adrenocorticotropic hormone (ACTH)",
+     "definition": "part of the HPA axis, is released and travels to the adrenal glands where it then triggers the release of cortisol"
+    },
+    {
+     "term": "afferent pathway",
+     "definition": "part of the peripheral nervous system that brings sensory information to the brain"
+    },
+    {
+     "term": "amygdala",
+     "definition": "pair of small almond-shaped regions located anterior to the hippocampus and responsible for the formation and encoding of memories, especially those that are highly emotionally charged, such as trauma"
+    },
+    {
+     "term": "astrocytes",
+     "definition": "located in the central nervous system and involved with building new synaptic connections and ensuring an appropriate chemical environment for the neuron"
+    },
+    {
+     "term": "autonomic nervous system",
+     "definition": "regulated by the hypothalamus, manages involuntary homeostatic control over the body’s internal processes, like temperature, inclusive of the sympathetic nervous system and the parasympathetic nervous system"
+    },
+    {
+     "term": "axon",
+     "definition": "long, narrow part of the neuron where impulses are conducted from the axon hillock to the axon terminus"
+    },
+    {
+     "term": "axon terminus",
+     "definition": "end of the axon that contains neurotransmitters"
+    },
+    {
+     "term": "basal ganglia",
+     "definition": "group of subcortical nuclei most often associated with managing motor control, involved with the formation of procedural memories"
+    },
+    {
+     "term": "C fibers",
+     "definition": "nociceptive neurons that transmit burning pain, itch, and dull ache"
+    },
+    {
+     "term": "cauda equina",
+     "definition": "collection of nerves at the terminus of the spinal cord"
+    },
+    {
+     "term": "central nervous system (CNS)",
+     "definition": "comprises the brain and spinal cord"
+    },
+    {
+     "term": "cerebellum",
+     "definition": "in the basal part of the brain between the cerebrum and the brain stem; responsible for balance, walking, standing, and measuring distance and timing"
+    },
+    {
+     "term": "circadian cycle",
+     "definition": "24-hour homeostatic cycle regulated by the hypothalamus determined by light and dark patterns and internal regulatory functions"
+    },
+    {
+     "term": "cortisol",
+     "definition": "released in the wake of adrenocorticotropic hormone, and part of the HPA axis, is responsible for mobilizing glucose for energy, increasing protein metabolism, immune effects, and systemic anti-inflammatory effects"
+    },
+    {
+     "term": "declarative memories",
+     "definition": "inclusive of episodic and semantic memories of personal events, facts, and experiences"
+    },
+    {
+     "term": "dendrites",
+     "definition": "extensions of a neuron from the soma that receive information from other neurons"
+    },
+    {
+     "term": "diencephalon",
+     "definition": "central area of the brain located above the brainstem, including the epithalamus, thalamus, subthalamus, and hypothalamus, responsible for forming recognition-based memories"
+    },
+    {
+     "term": "discontinuation syndrome",
+     "definition": "time-limited syndrome caused by sudden cessation or tapering too quickly of an antidepressant"
+    },
+    {
+     "term": "dopamine",
+     "definition": "monoamine neurotransmitter responsible for the management of mood states, attention and focus, motor control and regulation, sexual gratification, reward and motivation, and lactation"
+    },
+    {
+     "term": "efferent pathway",
+     "definition": "response from the brain to the periphery"
+    },
+    {
+     "term": "electroconvulsive therapy (ECT)",
+     "definition": "use of electrical currents under anesthesia to produce a seizure"
+    },
+    {
+     "term": "endorphins",
+     "definition": "neuropeptides that function as neurotransmitters, neuromodulators, or neurohormones in the CNS"
+    },
+    {
+     "term": "enkephalins",
+     "definition": "neuropeptides that function as neurotransmitters, neuromodulators, or neurohormones in the CNS"
+    },
+    {
+     "term": "esketamine",
+     "definition": "innovative treatment derived from ketamine for treatment-resistant depression and major depressive disorder with suicidality"
+    },
+    {
+     "term": "excitatory effects",
+     "definition": "promotion of an action potential between neurons by neurotransmitters"
+    },
+    {
+     "term": "extrapyramidal side effects (EPS)",
+     "definition": "drug-induced movement disorders"
+    },
+    {
+     "term": "forebrain",
+     "definition": "made up of the cerebrum and diencephalon, responsible for higher-level cognitive function, emotions, and management of sensory information"
+    },
+    {
+     "term": "gamma-aminobutyric acid (GABA)",
+     "definition": "major inhibitory neurotransmitter responsible for sensory transmission and learning and memory, decreasing all sensory impulses, including pain and cognition"
+    },
+    {
+     "term": "glial cells",
+     "definition": "(also, microglia) provide structure, repair, and scaffolding for migration of the nerve cells"
+    },
+    {
+     "term": "glutamate",
+     "definition": "major excitatory neurotransmitter in the brain"
+    },
+    {
+     "term": "growth hormone",
+     "definition": "(also, somatotropin) manages protein synthesis and growth during child development"
+    },
+    {
+     "term": "hindbrain",
+     "definition": "made up of the pons, medulla, and cerebellum, responsible for the management of respiration, blood pressure, heart rate, muscle coordination, posture, and body position"
+    },
+    {
+     "term": "hippocampus",
+     "definition": "part of the limbic system and responsible for encoding memories, learning, and perception of space"
+    },
+    {
+     "term": "histamine",
+     "definition": "monoamine neurotransmitter that is responsible for management of awake states, homeostasis, appetite, and smooth muscle contractions"
+    },
+    {
+     "term": "homeostatic process",
+     "definition": "sleep debt model, modulated by the amount of time that a person is awake or asleep"
+    },
+    {
+     "term": "hormones",
+     "definition": "group of molecules that function to send signals to other cellular organisms in the human body"
+    },
+    {
+     "term": "hypothalamic-pituitary-adrenal (HPA) axis",
+     "definition": "hormonal negative feedback loop that is released in the context of environmental stressors, purpose is to mobilize energy, immune function, and systemic anti-inflammatory responses"
+    },
+    {
+     "term": "inhibitory effects",
+     "definition": "inhibition of an action potential by neurotransmitters"
+    },
+    {
+     "term": "interneurons",
+     "definition": "those that connect neurons primarily within the CNS"
+    },
+    {
+     "term": "long-term potentiation",
+     "definition": "process of synaptic strengthening through signal increases in the neuron"
+    },
+    {
+     "term": "medulla oblongata",
+     "definition": "connection between the brainstem and the spinal cord"
+    },
+    {
+     "term": "melanocyte stimulating hormone",
+     "definition": "secreted from the hypothalamus, responsible for releasing melatonin from the pineal gland"
+    },
+    {
+     "term": "melatonin",
+     "definition": "responsible for initiating sleep during circadian cycles"
+    },
+    {
+     "term": "midbrain",
+     "definition": "made up of the mesencephalon, responsible for the management of vision, hearing, motor control, sleep and wake states, and temperature regulation"
+    },
+    {
+     "term": "motor cortex",
+     "definition": "made up of the primary, premotor, and supplementary motor areas, is responsible for voluntary control over movement"
+    },
+    {
+     "term": "motor neurons",
+     "definition": "those that take information away from the CNS to effector organs or skeletal muscle at neuromuscular junctions"
+    },
+    {
+     "term": "myelin sheath",
+     "definition": "made up of oligodendrocytes in the central nervous system or Schwann cells in the peripheral nervous system, it forms an insulating layer that allows for an action potential to travel successfully"
+    },
+    {
+     "term": "nervous system",
+     "definition": "made up of the central nervous system and the peripheral nervous system"
+    },
+    {
+     "term": "neuromuscular junction",
+     "definition": "where muscle fibers and nerves connect"
+    },
+    {
+     "term": "neuron",
+     "definition": "fundamental cell of the nervous system, responsible for receiving and transmitting electrical signals"
+    },
+    {
+     "term": "neurotransmitter",
+     "definition": "chemical messenger that carries messages from one neuron to another"
+    },
+    {
+     "term": "nociceptors",
+     "definition": "nerve cell endings distributed throughout the body that initiate pain sensation through afferent pathways"
+    },
+    {
+     "term": "nodes of Ranvier",
+     "definition": "gaps in the myelin sheath"
+    },
+    {
+     "term": "non-declarative memories",
+     "definition": "those that individuals cannot explicitly recollect consciously norepinephrine, also known as noradrenaline, is one of the monoamines, responsible for flight or fight response, increase in blood pressure/heart rate/respirations, peripheral vasoconstriction, and focus and concentration"
+    },
+    {
+     "term": "oligodendrocytes",
+     "definition": "type of glial cell that maintains the myelin sheath in the central nervous system"
+    },
+    {
+     "term": "oxytocin",
+     "definition": "when released, is responsible for uterine contraction and the stimulation of milk from mammary glands after pregnancy"
+    },
+    {
+     "term": "pain modulation",
+     "definition": "response to pain"
+    },
+    {
+     "term": "parasympathetic nervous system",
+     "definition": "part of the autonomic nervous system that functions to conserve and store energy"
+    },
+    {
+     "term": "peripheral nervous system (PNS)",
+     "definition": "contains all nerves outside the central nervous system"
+    },
+    {
+     "term": "pharmacodynamics",
+     "definition": "what a drug does to the body"
+    },
+    {
+     "term": "pharmacokinetics",
+     "definition": "what the human body does to a drug"
+    },
+    {
+     "term": "premotor cortex",
+     "definition": "lies rostral to the primary motor cortex and responsible for managing coordinated motor responses"
+    },
+    {
+     "term": "primary motor cortex",
+     "definition": "located along the precentral gyrus and responsible for generating efferent neuronal impulses down the spinal cord to manage movement"
+    },
+    {
+     "term": "prolactin",
+     "definition": "stimulated by the release of prolactin releasing hormone from the hypothalamus, responsible for the stimulation of milk production during pregnancy"
+    },
+    {
+     "term": "pruning",
+     "definition": "automatic brain function that eliminates unused synapses, allowing new growth"
+    },
+    {
+     "term": "saltatory conduction",
+     "definition": "action potential conducted along the axon at the nodes of Ranvier"
+    },
+    {
+     "term": "Schwann cells",
+     "definition": "type of glial cell in the peripheral nervous system that maintains the myelin sheath"
+    },
+    {
+     "term": "serotonin",
+     "definition": "neurotransmitter and a monoamine, responsible for the promotion of mood and sleep regulation, mitigation of pain, aggression and sexual behavior, stimulation of gastric secretion, and other hormonal behaviors"
+    },
+    {
+     "term": "serotonin syndrome",
+     "definition": "potentially life-threatening drug-drug interaction that is caused when high levels of serotonin are built up in the body"
+    },
+    {
+     "term": "side effects",
+     "definition": "undesirable effects of a medical treatment or drug"
+    },
+    {
+     "term": "soma",
+     "definition": "cell body of the neuron that contains a nucleus"
+    },
+    {
+     "term": "somatic nervous system",
+     "definition": "part of the PNS that delivers conscious sensory (afferent) information to the CNS and a voluntary motor response (efferent)"
+    },
+    {
+     "term": "stress diathesis model",
+     "definition": "theory that posits that there are genetic traits combined with certain environmental influences that create the potential for the expression of a mental health disorder"
+    },
+    {
+     "term": "substantia nigra",
+     "definition": "prominent nucleus in the midbrain, contains a dopaminergic nucleus that manages motor control"
+    },
+    {
+     "term": "sympathetic nervous system",
+     "definition": "part of the autonomic nervous system that manages the fight or flight response"
+    },
+    {
+     "term": "synapse",
+     "definition": "small space between neurons where chemical transmission occurs"
+    },
+    {
+     "term": "synaptic growth",
+     "definition": "process by which neurons in the brain connect"
+    },
+    {
+     "term": "telemental health",
+     "definition": "provision of mental health services through telephone or videoconferencing"
+    },
+    {
+     "term": "thyroid stimulating hormone (TSH)",
+     "definition": "released when stimulated by thyrotropin releasing hormone from the hypothalamus, responsible for optimal thyroid functioning, which manages temperature regulation, mood states, and food metabolism"
+    },
+    {
+     "term": "transcranial magnetic stimulation (TMS)",
+     "definition": "noninvasive treatment that consists of an electromagnetic coil being placed against a client’s head (over the prefrontal cortex) and delivering a magnetic pulse to stimulate nerve cells in the brain"
+    },
+    {
+     "term": "vasopressin,",
+     "definition": "also known as antidiuretic hormone, responsible for retaining water and maintaining blood pressure"
+    },
+    {
+     "term": "virtual reality (VR)",
+     "definition": "computer generated two- or three-dimensional environment that contains scenes or objects that allow the user to immerse with a seemingly real surrounding"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Therapeutic Settings",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "authoritative leadership",
+     "definition": "type of group in which the leader is in complete control and dictates rules, goals, and norms"
+    },
+    {
+     "term": "delegative leadership",
+     "definition": "relies on the group members to do the work at hand"
+    },
+    {
+     "term": "family systems therapy",
+     "definition": "therapeutic approach that enhances the growth of each family member as well as that of the family as a whole"
+    },
+    {
+     "term": "least restrictive environment",
+     "definition": "treatment setting that places the fewest restrictions on lives"
+    },
+    {
+     "term": "milieu therapy",
+     "definition": "treatment in a structured, safe environment where participation in day-to-day routines, communities, and relationships is the method of therapy"
+    },
+    {
+     "term": "partial hospitalization",
+     "definition": "structured program of outpatient psychiatric services as an alternative to inpatient psychiatric care, allowing clients to return home at night"
+    },
+    {
+     "term": "participative leadership",
+     "definition": "entails listening to group concerns and allowing members to help with decision-making"
+    },
+    {
+     "term": "patient-centered medical home",
+     "definition": "(or medical home model) community center that provides comprehensive, coordinated, client-centered models of primary care"
+    },
+    {
+     "term": "servant leadership",
+     "definition": "serves the greater good of the members of the group"
+    },
+    {
+     "term": "severe mental illness (SMI)",
+     "definition": "mental illness that interferes with a person’s ability to function in life"
+    },
+    {
+     "term": "substance use rehabilitation",
+     "definition": "treatment of substance use disorder that is provided in a variety of settings"
+    },
+    {
+     "term": "telehealth",
+     "definition": "use of digital technologies to deliver medical and psychiatric care, health education, and public health services by remotely connecting multiple users in separate locations"
+    },
+    {
+     "term": "therapeutic community",
+     "definition": "socially interactive approach to client treatment for mental health challenges and can include all types of programs, ranging from inpatient to outpatient, short- to longer-term"
+    },
+    {
+     "term": "transactional leadership",
+     "definition": "relies on rewards and punishments to achieve goals"
+    },
+    {
+     "term": "transformational leadership",
+     "definition": "views groups members as valuable and change as positive"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Therapeutic Relationships",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "AIDET",
+     "definition": "mnemonic for Acknowledge, Introduce, Duration, Explanation, and Thank You"
+    },
+    {
+     "term": "barrier",
+     "definition": "anything that blocks the ability of an individual to get the care that is appropriate for their needs"
+    },
+    {
+     "term": "boundaries",
+     "definition": "limits set as individuals that define levels of comfort when interacting with others"
+    },
+    {
+     "term": "complex trauma",
+     "definition": "when an individual is exposed over time to multiple recurring traumatic events"
+    },
+    {
+     "term": "differentiation of self",
+     "definition": "when an individual is able to feel autonomous and make decisions that help them function independently within the family group"
+    },
+    {
+     "term": "engagement",
+     "definition": "describes the client and the health-care team collaborating on treatment and participating together in the services provided"
+    },
+    {
+     "term": "family dynamics",
+     "definition": "way that the family members interact, communicate, and problem-solve"
+    },
+    {
+     "term": "fusion",
+     "definition": "family members reacting immediately, without hesitation, to another family member’s demands"
+    },
+    {
+     "term": "objective burden",
+     "definition": "person’s distraction, caused by the ill family member, to things such as finances, routines, and other family members"
+    },
+    {
+     "term": "peer support specialist",
+     "definition": "nonclinical person who uses their experiences with mental illness and recovery to help others"
+    },
+    {
+     "term": "post-traumatic growth",
+     "definition": "positive changes in a person’s outlook after experiencing a trauma"
+    },
+    {
+     "term": "re-traumatization",
+     "definition": "feeling like the past trauma is reoccurring or that the person is in an unsafe situation as they were when the trauma occurred"
+    },
+    {
+     "term": "subjective burden",
+     "definition": "feelings, such as stigma, fears about interactions, disturbing behaviors, feeling trapped, feeling resentful, and being anxious about the future"
+    },
+    {
+     "term": "trauma",
+     "definition": "emotional reaction to a terrible experience"
+    },
+    {
+     "term": "trauma-informed care",
+     "definition": "health-care providers acknowledge all past and present parts of a person’s life situation, including any trauma they have endured, in an effort to provide treatment that supports the client’s autonomy, strength, and control over health-care decisions"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Interprofessional Care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "care coordination",
+     "definition": "organization and distribution of health-care services across different providers and settings in order to ensure that clients receive the right care at the right time"
+    },
+    {
+     "term": "case management",
+     "definition": "collaborative and organized approach that involves assessing, planning, coordinating, and monitoring services and resources to meet the needs of individuals or groups, often in complex or challenging situations"
+    },
+    {
+     "term": "confidentiality",
+     "definition": "ethical obligation to protect and keep private a client’s personal health information, preventing its disclosure to unauthorized individuals or entities"
+    },
+    {
+     "term": "continuity of care",
+     "definition": "coordination of care and consistent care at regular intervals by mental health specialists and the primary care provider"
+    },
+    {
+     "term": "continuum of care",
+     "definition": "different stages of care that a person may receive, from prevention and early intervention to treatment and recovery"
+    },
+    {
+     "term": "Emergency Medical Treatment and Active Labor Act (EMTALA)",
+     "definition": "federal law regulating how hospitals provide emergency medical treatment to clients; the law also prohibits hospitals from transferring clients with emergency medical conditions to other facilities without stabilizing them first, or without the client’s consent"
+    },
+    {
+     "term": "mental health and psychosocial support (MHPSS)",
+     "definition": "range of interventions and services that promote mental health, prevent and treat mental health disorders, and support individuals and communities affected by crises and disasters"
+    },
+    {
+     "term": "mentalization-based therapy (MBT)",
+     "definition": "encourages clients to think about how their thoughts influence their behaviors and relationships with other people"
+    },
+    {
+     "term": "online self-help",
+     "definition": "use of internet-based resources, such as websites, forums, mobile applications, and digital tools, to address personal mental health issues and challenges"
+    },
+    {
+     "term": "online support group",
+     "definition": "online community of individuals who share similar experiences and can offer advice and support to one another"
+    },
+    {
+     "term": "personalized safety plan",
+     "definition": "document that outlines the client’s specific warning signs, coping strategies, support systems, and emergency contacts"
+    },
+    {
+     "term": "privacy",
+     "definition": "safeguarding an individual’s personal and sensitive health information from unauthorized access, use, or disclosure, ensuring confidentiality and maintaining the individual’s control over their health data"
+    },
+    {
+     "term": "rehabilitation",
+     "definition": "holistic and structured process aimed at assisting individuals with mental health challenges in regaining or enhancing their functional abilities, independence, and quality of life"
+    },
+    {
+     "term": "rehabilitative resources",
+     "definition": "various programs, services, and interventions that aim to support people with mental health conditions in their recovery and return to their highest level of functioning"
+    },
+    {
+     "term": "teletherapy",
+     "definition": "therapy or counseling that happens remotely instead of in-person"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Cultural Considerations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alternative therapies",
+     "definition": "nonmainstream approaches that are used in place of conventional Western medical care"
+    },
+    {
+     "term": "Ayurveda",
+     "definition": "traditional Hindu form of medicine from India that is based on the idea that disease is caused by an imbalance in the body"
+    },
+    {
+     "term": "cisgender",
+     "definition": "person whose gender identity matches their sex assigned at birth"
+    },
+    {
+     "term": "collectivism",
+     "definition": "when a culture emphasizes the importance of the community over the individual"
+    },
+    {
+     "term": "complementary therapies",
+     "definition": "nonmainstream approaches to health that are used alongside conventional Western medical care"
+    },
+    {
+     "term": "cultural blindness",
+     "definition": "belief that all cultural groups are the same and share identical experiences"
+    },
+    {
+     "term": "cultural competency",
+     "definition": "skill of applying evidence-based nursing care in agreement with the cultural values, beliefs, worldview, and practices of clients to produce improved client outcomes"
+    },
+    {
+     "term": "cultural diversity",
+     "definition": "existence of societies, communities, or subcultures that differ substantially from one another"
+    },
+    {
+     "term": "cultural humility",
+     "definition": "respecting and learning about the cultures of others while exploring one’s own cultural biases"
+    },
+    {
+     "term": "cultural imposition",
+     "definition": "imposition of one’s own values, beliefs, and practices upon another person or group"
+    },
+    {
+     "term": "cultural negotiation",
+     "definition": "process where the client and nurse seek a mutually acceptable way to deal with competing interests of nursing care, prescribed medical care, and the client’s cultural needs"
+    },
+    {
+     "term": "cultural self-awareness",
+     "definition": "person’s understanding of their own culture and its impact on themselves"
+    },
+    {
+     "term": "culturally responsive care",
+     "definition": "when an individual’s cultural beliefs are integrated into their health care"
+    },
+    {
+     "term": "culture",
+     "definition": "set of beliefs, attitudes, and practices shared by a group of people or community that is accepted, followed, and passed down to other members of the group"
+    },
+    {
+     "term": "culture conflict",
+     "definition": "tension or opposition between different cultures"
+    },
+    {
+     "term": "curanderismo",
+     "definition": "holistic practice traditional to Hispanic cultures that is rooted in beliefs that health is achieved through the right balance of mind, body, and spirit"
+    },
+    {
+     "term": "ethnocentrism",
+     "definition": "belief that one’s culture (or race, ethnicity, country) is better and preferable to another’s"
+    },
+    {
+     "term": "gender identity",
+     "definition": "individual’s deeply held sense of their gender, which may or may not align with the sex assigned to them at birth"
+    },
+    {
+     "term": "health disparities",
+     "definition": "health outcomes impacted by social determinants of health that represent preventable differences experienced by underrepresented individuals"
+    },
+    {
+     "term": "health equality",
+     "definition": "when nurses treat all clients as individuals, show respect for their personal choices and differences, and recognize their dignity and human rights"
+    },
+    {
+     "term": "health equity",
+     "definition": "when everyone has a fair opportunity to obtain optimal health"
+    },
+    {
+     "term": "homeopathy",
+     "definition": "using natural products in extremely diluted doses to treat illness"
+    },
+    {
+     "term": "inclusion",
+     "definition": "practice of creating an environment in which individuals of all backgrounds feel respected, valued, and supported"
+    },
+    {
+     "term": "individualism",
+     "definition": "culture that focuses on the importance of the individual over community"
+    },
+    {
+     "term": "interpersonal",
+     "definition": "component of cultural humility that involves a respect for the client’s culture and openness to their beliefs and experiences"
+    },
+    {
+     "term": "intrapersonal",
+     "definition": "component of cultural humility that consists of a personal awareness of one’s own limited knowledge of the client’s culture"
+    },
+    {
+     "term": "justice",
+     "definition": "principle and moral obligation to act on the basis of equality and equity"
+    },
+    {
+     "term": "racism",
+     "definition": "belief that races are distinct from one another, and that there is a hierarchy to race, implying that races are unequal"
+    },
+    {
+     "term": "sexual orientation",
+     "definition": "person’s physical and emotional interest or desire for others"
+    },
+    {
+     "term": "Traditional Chinese Medicine (TCM)",
+     "definition": "ancient practice based on the ideas of qi and yin and yang"
+    },
+    {
+     "term": "traditional healing",
+     "definition": "various medicines and healing practices around the world that differ from the modern, Western health-care system"
+    },
+    {
+     "term": "transcultural nursing",
+     "definition": "incorporates cultural beliefs and practices of individuals to help them maintain and regain health or to face death in a meaningful way"
+    },
+    {
+     "term": "Transgender",
+     "definition": "person whose gender identity or expression differs from traditional cultural gender roles for one’s sex assigned at birth"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Social and Emotional Concerns",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "aggression",
+     "definition": "behaviors intended to harm or assert dominance over others"
+    },
+    {
+     "term": "anger",
+     "definition": "subjective, emotional state characterized by antagonism toward someone or something perceived as causing harm or offense"
+    },
+    {
+     "term": "assisted dying",
+     "definition": "intentionally ending a life to prevent further pain and suffering"
+    },
+    {
+     "term": "burnout",
+     "definition": "state of chronic physical and emotional exhaustion often associated with feelings of cynicism and detachment from work"
+    },
+    {
+     "term": "compassion fatigue",
+     "definition": "decreased capacity for empathy over time due to repeated exposure to traumatic events or losses"
+    },
+    {
+     "term": "complicated grief",
+     "definition": "type of grief characterized by prolonged and intense mourning"
+    },
+    {
+     "term": "de-escalation",
+     "definition": "recognizing early signs of agitation or aggression, such as changes in a client’s body language, tone of voice, or behavior to prevent an escalating situation from becoming harmful or violent by reducing the intensity and reestablishing communication with the individual involved"
+    },
+    {
+     "term": "disenfranchised grief",
+     "definition": "type of grief that is not openly acknowledged or socially supported"
+    },
+    {
+     "term": "emotional abuse",
+     "definition": "(also: psychological abuse) involves a person subjecting or exposing another individual to behavior that can result in psychological trauma"
+    },
+    {
+     "term": "emotional dysregulation",
+     "definition": "inability to manage or appropriately express emotions"
+    },
+    {
+     "term": "grief",
+     "definition": "natural emotional response to loss"
+    },
+    {
+     "term": "loss",
+     "definition": "actual or perceived deprivation of someone or something valued, leading to an experience of grief"
+    },
+    {
+     "term": "physical abuse",
+     "definition": "intentional use of physical force that results in injury, pain, or impairment"
+    },
+    {
+     "term": "psychological abuse",
+     "definition": "(also: emotional abuse) involves a person subjecting or exposing another individual to behavior that can result in psychological trauma"
+    },
+    {
+     "term": "restraint",
+     "definition": "technique where physical or mechanical means restrict a client’s movement"
+    },
+    {
+     "term": "seclusion",
+     "definition": "confining a client in a room from which the client cannot freely exit"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Legal and Ethical Guidelines",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absconding",
+     "definition": "leaving an inpatient facility without permission, which can include failing to return from an authorized leave"
+    },
+    {
+     "term": "assault",
+     "definition": "intentionally putting another person in reasonable apprehension of imminent harmful or offensive contact"
+    },
+    {
+     "term": "autonomy",
+     "definition": "ability to make decisions with one’s own free choice, if competent to do so"
+    },
+    {
+     "term": "battery",
+     "definition": "intentional causation of harmful or offensive contact with another person without that person’s consent"
+    },
+    {
+     "term": "beneficence",
+     "definition": "doing or producing good for others"
+    },
+    {
+     "term": "client confidentiality",
+     "definition": "expectation that information shared with the health-care providers or organization will not be divulged"
+    },
+    {
+     "term": "duty to warn",
+     "definition": "professional responsibility to warn another person if they are being threatened"
+    },
+    {
+     "term": "false imprisonment",
+     "definition": "confining a person without the consent of the person or legal authority"
+    },
+    {
+     "term": "fidelity",
+     "definition": "devotion to obligations and duties"
+    },
+    {
+     "term": "fraud",
+     "definition": "deceiving another for personal gain"
+    },
+    {
+     "term": "Health Insurance Portability and Accountability Act (HIPAA)",
+     "definition": "federal law that requires the creation of national standards to protect sensitive client health information from being disclosed without the client’s consent or knowledge"
+    },
+    {
+     "term": "informed consent",
+     "definition": "communication between a client and a health-care provider that results in agreement and permission by the client for treatment or services"
+    },
+    {
+     "term": "intentional tort",
+     "definition": "wrong that the defendant knew (or should have known) would be caused by their actions"
+    },
+    {
+     "term": "libel",
+     "definition": "published untrue statement that damages a person’s reputation"
+    },
+    {
+     "term": "malpractice",
+     "definition": "when a professional fails to exercise their duty of care to a client"
+    },
+    {
+     "term": "mandatory reporting",
+     "definition": "obligation to report to stated authorities when neglect or abuse is suspected"
+    },
+    {
+     "term": "negligence",
+     "definition": "failure to exercise care that a reasonable person in the same circumstances would have exercised"
+    },
+    {
+     "term": "nonmaleficence",
+     "definition": "doing no harm"
+    },
+    {
+     "term": "patient bill of rights",
+     "definition": "minimum standards for the ways that clients can expect to be treated by health-care professionals"
+    },
+    {
+     "term": "privileged communication",
+     "definition": "confidential conversations between parties deemed to be protected"
+    },
+    {
+     "term": "protected health information (PHI)",
+     "definition": "any information in the medical record that can be used to identify an individual and that was created, used, or disclosed while providing a health-care service"
+    },
+    {
+     "term": "right to privacy",
+     "definition": "belief that one’s personal information is protected from public access"
+    },
+    {
+     "term": "slander",
+     "definition": "false statement that harms a person’s reputation"
+    },
+    {
+     "term": "standards of care",
+     "definition": "guidelines that create a baseline of appropriate (reasonable) professional conduct for nurses"
+    },
+    {
+     "term": "tort",
+     "definition": "commission or omission that harms someone, creating a civil case for courts to adjudicate liability"
+    },
+    {
+     "term": "unintentional tort",
+     "definition": "wrong that occurs when a defendant’s actions or inactions were reckless or unreasonably unsafe"
+    },
+    {
+     "term": "veracity",
+     "definition": "telling the truth"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Court Involvement",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advance directive",
+     "definition": "document that allows a person to make decisions when they are still capable of making them; includes the living will, power of attorney, and health-care proxy"
+    },
+    {
+     "term": "assisted outpatient treatment (AOT)",
+     "definition": "form of civil commitment within the community, not confined to a facility"
+    },
+    {
+     "term": "behavioral emergency response team (BERT)",
+     "definition": "multidisciplinary group trained to respond to emergent behavioral incidents in treatment facilities"
+    },
+    {
+     "term": "civil commitment",
+     "definition": "legal process that keeps involuntary hospitalization from qualifying as false imprisonment"
+    },
+    {
+     "term": "competency",
+     "definition": "ability for self-care with decision-making and communication as essential components"
+    },
+    {
+     "term": "conditional release/discharge",
+     "definition": "person must adhere to prescribed treatment (medication, counseling, follow-up appointments) or be returned to the hospital"
+    },
+    {
+     "term": "conservatorship",
+     "definition": "created through the courts due to the absence of responsible parties, such as for children with absent parents, and may focus more specifically on financial decisions"
+    },
+    {
+     "term": "debriefing",
+     "definition": "focused, purposeful discussion after an incident used to enhance education or make improvements"
+    },
+    {
+     "term": "emergency admission",
+     "definition": "hospital admission for persons reasonably determined to have mental illness and, due to this, are deemed to be dangerous to self or others"
+    },
+    {
+     "term": "emergency treatment orders (ETO)",
+     "definition": "allow medically prescribed treatment to be provided, with or without consent"
+    },
+    {
+     "term": "ex parte",
+     "definition": "a court order where all of the parties are not yet involved"
+    },
+    {
+     "term": "guardianship",
+     "definition": "created through the courts to manage financial, legal, and personal matters for a person who lacks capacity to do so"
+    },
+    {
+     "term": "health-care power of attorney",
+     "definition": "can speak for the person if the person cannot make their own health-care decisions"
+    },
+    {
+     "term": "health-care proxy",
+     "definition": "legal authorization to represent a person in their health-care decisions; the proxy will decide as the person would have decided"
+    },
+    {
+     "term": "involuntary commitment",
+     "definition": "kept in custody without consent after a waiting period"
+    },
+    {
+     "term": "living will",
+     "definition": "document that identifies acceptable medical treatment, especially at end of life"
+    },
+    {
+     "term": "power of attorney (POA)",
+     "definition": "written designation of authority to act for another person in specified matters"
+    },
+    {
+     "term": "PRN",
+     "definition": "medical abbreviation for the Latin pro re nata meaning, “as it is needed”"
+    },
+    {
+     "term": "psychiatric advance directives (PAD)",
+     "definition": "legal document, variable by state, created by the person for use if the person becomes unable to make their own mental health-care decisions"
+    },
+    {
+     "term": "psychiatric hold",
+     "definition": "persons received under emergency situations remain in the facility for a waiting period of twenty-four to seventy-two hours for a psychiatric assessment and crisis treatment"
+    },
+    {
+     "term": "time-out",
+     "definition": "temporary, unconfined, and brief removal from adverse stimulation to reduce stressors"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Self-Determination and Advocacy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "advocacy",
+     "definition": "supporting a cause or proposal"
+    },
+    {
+     "term": "agency",
+     "definition": "feeling of being in charge of one’s life"
+    },
+    {
+     "term": "apprising",
+     "definition": "informing someone"
+    },
+    {
+     "term": "client representation",
+     "definition": "consulting with the client regarding the client’s objectives, how the client wants to proceed, and then take the action approved by the client"
+    },
+    {
+     "term": "diminished responsibility",
+     "definition": "reduces liability for a criminal act on the part of a defendant who has experienced certain alterations in thought processes"
+    },
+    {
+     "term": "empowerment",
+     "definition": "assist individual to take action toward improving their own health"
+    },
+    {
+     "term": "enablement",
+     "definition": "attempt to make life easier for an individual with negative consequences"
+    },
+    {
+     "term": "independence",
+     "definition": "ability to do things on one’s own"
+    },
+    {
+     "term": "mediating",
+     "definition": "speak for a client, settle a dispute, or create agreement"
+    },
+    {
+     "term": "rationality",
+     "definition": "apparent logical decisions given for unconscious impulses"
+    },
+    {
+     "term": "safeguard",
+     "definition": "protect"
+    },
+    {
+     "term": "self-advocacy",
+     "definition": "ability to speak for oneself, have full autonomy, and complete agency"
+    },
+    {
+     "term": "social justice",
+     "definition": "fair distribution of resources and opportunities"
+    },
+    {
+     "term": "value",
+     "definition": "respect for the person regardless of social factors"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Clinical Guidelines and Practice",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "American Association of Colleges of Nursing (AACN)",
+     "definition": "professional organization that establishes quality standards for nursing education."
+    },
+    {
+     "term": "American Nurses Association (ANA)",
+     "definition": "professional organization that advances and protects the nursing profession"
+    },
+    {
+     "term": "American Psychiatric Nurses Association (APNA)",
+     "definition": "professional organization that provides leadership in issues related to all nurses working in the mental health field in all practice settings"
+    },
+    {
+     "term": "asylum",
+     "definition": "institution offering shelter"
+    },
+    {
+     "term": "burnout",
+     "definition": "psychological phenomenon characterized by emotional exhaustion, depersonalization, and a diminished sense of personal accomplishment related to one’s work"
+    },
+    {
+     "term": "coercive measures",
+     "definition": "treatments provided through external control"
+    },
+    {
+     "term": "Commission on Collegiate Nursing Education (CCNE)",
+     "definition": "voluntary accrediting arm of the AACN"
+    },
+    {
+     "term": "consumer",
+     "definition": "those who purchase a service"
+    },
+    {
+     "term": "Current Procedural Terminology (CPT)",
+     "definition": "standardized system of medical codes to describe procedures or services"
+    },
+    {
+     "term": "deinstitutionalization",
+     "definition": "policy, process, and movement that released thousands of mentally ill persons from state institutions back into the communities"
+    },
+    {
+     "term": "diagnostic overshadowing",
+     "definition": "phenomenon of clinical bias that may occur in mental health treatment when symptoms are attributed to the psychiatric diagnosis and medical comorbidities are missed, increasing mortality for these clients"
+    },
+    {
+     "term": "do no harm",
+     "definition": "premise wherein interventions may be withheld if harm ensues"
+    },
+    {
+     "term": "DSM-5-TR",
+     "definition": "standard reference in clinical practice for the diagnosis of mental health disorders"
+    },
+    {
+     "term": "Healthy People 2030",
+     "definition": "objectives and goals to improve the health of the nation"
+    },
+    {
+     "term": "incivility",
+     "definition": "disrespectful or offensive behaviors"
+    },
+    {
+     "term": "International Classification of Diseases (ICD)",
+     "definition": "clinical diagnostic tool maintained by the World Health Organization"
+    },
+    {
+     "term": "Joint Commission for Accreditation of Healthcare Organizations (JCAHO)",
+     "definition": "independent, nonprofit organization that accredits and certifies health-care organizations and programs in the United States. It focuses on quality improvement and client safety"
+    },
+    {
+     "term": "milieu manager",
+     "definition": "person in charge of the therapeutic value of the environment"
+    },
+    {
+     "term": "National Patient Safety Goals (NPSGs)",
+     "definition": "set by JCAHO to ensure safety in client care"
+    },
+    {
+     "term": "NCSBN Model Act",
+     "definition": "defines the scope of practice for all levels of nursing"
+    },
+    {
+     "term": "Nurse Practice Act",
+     "definition": "set of state laws and regulations that govern the practice of nursing within a specific jurisdiction"
+    },
+    {
+     "term": "Occupational Safety and Health Administration (OSHA)",
+     "definition": "federal agency that ensures the safety and health of working conditions required to improve the quality and safety of the health-care system"
+    },
+    {
+     "term": "person-first language",
+     "definition": "speaking of the person without focus on the diagnosis"
+    },
+    {
+     "term": "recovery model",
+     "definition": "emphasizes ability and personal control of one’s health and well-being, functioning at higher levels, and achieving a meaningful life even without complete cure"
+    },
+    {
+     "term": "Standards of Nursing Practice",
+     "definition": "describes competent levels of nursing care"
+    },
+    {
+     "term": "taxonomy",
+     "definition": "system of classification"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Neurocognitive Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Alzheimer disease",
+     "definition": "most common neurocognitive disorders; affects the brain by causing atrophy in the cortex and deposits of amyloid plaques and neurofibrillary tangles in the neurons, which cause degeneration of the neurons"
+    },
+    {
+     "term": "delirium",
+     "definition": "mental state in which the client becomes temporarily confused, disoriented, and not able to think or remember clearly"
+    },
+    {
+     "term": "dementia",
+     "definition": "older term to describe major neurodegenerative brain disorders that cause changes in a person’s cognition"
+    },
+    {
+     "term": "frontotemporal degeneration",
+     "definition": "affects nerve cells in the frontal and temporal lobes of the brain, most common form in younger people"
+    },
+    {
+     "term": "Huntington disease",
+     "definition": "genetic mutation that causes both physical and cognitive declines; the disease attacks the neurons in the brain, causing them to die"
+    },
+    {
+     "term": "Lewy body dementia",
+     "definition": "involves Lewy bodies, insoluble deposits of alpha-synuclei protein that damage the brain"
+    },
+    {
+     "term": "major neurocognitive disorder",
+     "definition": "group of disorders that can affect younger and older individuals’ cognition with a gradual decline in at least one of the following domains of cognition: executive function, complex attention, language, learning, memory, perceptual-motor, or social cognition"
+    },
+    {
+     "term": "mild neurocognitive disorder (MiND)",
+     "definition": "diminishment in an individual’s cognition, attention, memory, learning, and/or social and motor skills that is greater than expected from the regular aging process but that does not cause the individual to be unable to function on their own"
+    },
+    {
+     "term": "neurocognitive disorder",
+     "definition": "brain function disorders that mark gradual or sudden diminishment in cognition, attention, memory, learning, social, and/or motor skills and often affect the ability to perform activities of daily living"
+    },
+    {
+     "term": "Parkinson disease",
+     "definition": "similar to Lewy body dementia, involving Lewy bodies, insoluble deposits of alpha-synuclei protein that damage the brain"
+    },
+    {
+     "term": "Prion disease (Creutzfeldt-Jakob disease)",
+     "definition": "very rare dementia that progresses rapidly and leads to death within one year"
+    },
+    {
+     "term": "vascular dementia",
+     "definition": "stem from injuries to the brain caused by ischemia, such as a stroke, that block blood flow to the brain and lead to permanent neuron death"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Schizophrenia Spectrum Disorder and Other Psychotic Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anosognosia",
+     "definition": "not having insight or awareness into disease"
+    },
+    {
+     "term": "auditory hallucination",
+     "definition": "altered perception of hearing in the absence of external stimuli"
+    },
+    {
+     "term": "bizarre delusion",
+     "definition": "fixed false beliefs with content that is not reasonably possible in this world"
+    },
+    {
+     "term": "cognitive symptoms",
+     "definition": "deficits in ability to think or reason"
+    },
+    {
+     "term": "delusion",
+     "definition": "fixed false belief that cannot be changed in the mind of those who hold them despite evidence to the contrary"
+    },
+    {
+     "term": "formication",
+     "definition": "hallucination that bugs are crawling on the skin"
+    },
+    {
+     "term": "gustatory hallucination",
+     "definition": "false perception involving taste"
+    },
+    {
+     "term": "hallucination",
+     "definition": "perception of sensory experiences without natural external stimuli, including auditory, visual, tactile, gustatory, and olfactory types"
+    },
+    {
+     "term": "negative symptoms",
+     "definition": "“take away” from a person’s personality, including cognitive decline and apathy"
+    },
+    {
+     "term": "non-bizarre delusion",
+     "definition": "fixed false belief containing content that is plausible but inconsistent with evidence"
+    },
+    {
+     "term": "olfactory hallucination",
+     "definition": "false sensory experience involving the sense of smell"
+    },
+    {
+     "term": "positive symptoms",
+     "definition": "changes to behaviors or content of thought, or the presence of symptoms, including hallucinations and delusions"
+    },
+    {
+     "term": "psychosis",
+     "definition": "severe mental condition where a person loses the ability to recognize reality or has lost contact with external reality, causing a loss of function and disorganization of personality"
+    },
+    {
+     "term": "schizophrenia",
+     "definition": "severe mental illness and disturbance involving a collection of cognitive, affective, and behavioral symptoms that negatively impact social, educational, or occupational functioning"
+    },
+    {
+     "term": "tactile hallucination",
+     "definition": "false sensory perceptions involving the sense of touch"
+    },
+    {
+     "term": "visual hallucination",
+     "definition": "false sensory experience that is seen"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Mood Disorders and Suicide",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bipolar disorder",
+     "definition": "recurrent illness that involves changes in mood and energy that may be severe and involves both depression and mania, or hypomania"
+    },
+    {
+     "term": "depression",
+     "definition": "feelings of sadness and/or loss of interest in once enjoyable activities"
+    },
+    {
+     "term": "depressive disorders",
+     "definition": "mental health conditions characterized by persistent feelings of sadness, loss of interest in activities, and difficulties in carrying out daily activities"
+    },
+    {
+     "term": "elation",
+     "definition": "exhilarating state of pride and optimism without feelings of depression"
+    },
+    {
+     "term": "hypomania",
+     "definition": "energized activity level of behavior"
+    },
+    {
+     "term": "lethality assessment",
+     "definition": "structured evaluation of the risk factors associated with a person’s potential for engaging in a life-threatening behavior, such as suicide"
+    },
+    {
+     "term": "mania",
+     "definition": "when a person’s mood is abnormally elevated and accompanied by high energy or activity"
+    },
+    {
+     "term": "manic elation",
+     "definition": "symptom of a manic episode, as seen in bipolar I disorder, that is more severe and disruptive than hypomanic elation"
+    },
+    {
+     "term": "mood disorder",
+     "definition": "disturbances in a person’s emotional state that are intense, long-lasting, and not necessarily tied to any specific event or situation"
+    },
+    {
+     "term": "nonsuicidal self-injury (NSSI)",
+     "definition": "(also, self-harm) behavior involving deliberate self-inflicted harm that is not intended to result in suicide"
+    },
+    {
+     "term": "persistent depressive disorder",
+     "definition": "(formerly called dysthymia) type of depression less severe than major depression but chronic, lasting for at least two years"
+    },
+    {
+     "term": "self-harm",
+     "definition": "(also, nonsuicidal self-injury) behavior that involves deliberately causing harm to one’s own body as a way to cope with emotional distress or regain a sense of control"
+    },
+    {
+     "term": "spectrum model of mood disorders",
+     "definition": "acknowledges the variability in symptom presentations and offers a framework for individualized care"
+    },
+    {
+     "term": "suicidal ideation",
+     "definition": "thoughts, fantasies, or preoccupations with committing suicide"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Anxiety, OCD, and Trauma-Stressor Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acute stress disorder (ASD)",
+     "definition": "psychiatric condition that can occur in the aftermath of a traumatic event"
+    },
+    {
+     "term": "anxiety",
+     "definition": "heightened state of arousal and worry that may not always have a clear external cause"
+    },
+    {
+     "term": "attachment disorders",
+     "definition": "group of psychiatric conditions resulting from a disruption in the normal attachment process between a child and a caregiver"
+    },
+    {
+     "term": "attachment theory",
+     "definition": "theory that suggests early attachments have lasting effects"
+    },
+    {
+     "term": "biofeedback",
+     "definition": "technique used to increase awareness of and control over some body functions"
+    },
+    {
+     "term": "body dysmorphic disorder (BDD)",
+     "definition": "mental disorder in which a person is preoccupied with perceived defects or flaws in their appearance"
+    },
+    {
+     "term": "compulsion",
+     "definition": "repeated behavior or mental act that a person feels driven to complete in response to an obsession"
+    },
+    {
+     "term": "depersonalization",
+     "definition": "alteration in the perception or experience of oneself, where an individual may feel detached or estranged from their thoughts, feelings, body, or actions"
+    },
+    {
+     "term": "derealization",
+     "definition": "feeling of detachment or estrangement from one’s surroundings"
+    },
+    {
+     "term": "desensitization",
+     "definition": "exposure therapy that involves gradually exposing the individual to the feared stimulus or situation until they no longer experience anxiety in response to it"
+    },
+    {
+     "term": "disinhibited social engagement disorder (DSED)",
+     "definition": "attachment disorder that makes it hard for children to form an emotional bond with others"
+    },
+    {
+     "term": "dissociative amnesia",
+     "definition": "gaps in memory involving important personal information"
+    },
+    {
+     "term": "dissociative disorder",
+     "definition": "group of mental conditions characterized by a disconnection between thoughts, memories, feelings, actions, or sense of identity"
+    },
+    {
+     "term": "dissociative fugue",
+     "definition": "characterized by unexpected travel and amnesia regarding one’s identity"
+    },
+    {
+     "term": "dissociative identity disorder",
+     "definition": "characterized by the presence of two or more distinct identity states that control an individual’s behavior, consciousness, and memory"
+    },
+    {
+     "term": "excoriation",
+     "definition": "psychiatric condition classified under the obsessive-compulsive and related disorders category that involves repetitive and compulsive picking at the skin, leading to tissue damage, scarring, and sometimes serious medical complications like infections"
+    },
+    {
+     "term": "exposure and response prevention (ERP)",
+     "definition": "treatment for OCD that involves gradually exposing oneself to anxiety-provoking stimuli while simultaneously refraining from engaging in compulsion"
+    },
+    {
+     "term": "generalized anxiety disorder",
+     "definition": "mental health condition characterized by persistent and excessive worry about everyday life events and activities"
+    },
+    {
+     "term": "habit reversal training (HRT)",
+     "definition": "behavioral therapy technique primarily used for treating tic disorders and body-focused repetitive behaviors"
+    },
+    {
+     "term": "hoarding disorder",
+     "definition": "mental health condition characterized by persistent difficulty discarding or parting with possessions"
+    },
+    {
+     "term": "imaginal exposure",
+     "definition": "therapeutic approach that involves mentally confronting and engaging with a feared situation, traumatic memory, or anxiety-provoking thought in a safe and controlled environment"
+    },
+    {
+     "term": "integrated functioning",
+     "definition": "process of synthesizing different aspects of a person’s identity, experience, and functioning into a cohesive and harmonious whole"
+    },
+    {
+     "term": "obsession",
+     "definition": "repeated thought, urge, or mental image that causes anxiety"
+    },
+    {
+     "term": "obsessive-compulsive disorder (OCD)",
+     "definition": "chronic mental health disorder in which obsessive thoughts lead to compulsive rituals"
+    },
+    {
+     "term": "panic attack",
+     "definition": "sudden and intense episode of anxiety brought on by a real or perceived threat"
+    },
+    {
+     "term": "panic disorder",
+     "definition": "reaction to stress that usually exhibits anxiety in the form of a panic attack"
+    },
+    {
+     "term": "phobia",
+     "definition": "excessive and irrational fear of a specific object, situation, or activity that is typically harmless"
+    },
+    {
+     "term": "reactive attachment disorder (RAD)",
+     "definition": "condition in which an infant or young child doesn’t establish healthy attachments with parents or caregivers"
+    },
+    {
+     "term": "resilience",
+     "definition": "ability developed to adapt to difficult or challenging life experiences"
+    },
+    {
+     "term": "stress",
+     "definition": "body’s response to external pressures or threats, often resulting in physiological and emotional reactions"
+    },
+    {
+     "term": "trichotillomania",
+     "definition": "mental health disorder characterized by a chronic need to pull out one’s hair"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Personality Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "body illusion",
+     "definition": "discrepancy between the actual physical characteristics of the body and the way it is perceived by an individual"
+    },
+    {
+     "term": "de-escalation",
+     "definition": "use of strategies and communication techniques to calm and reduce agitation or aggression in individuals experiencing heightened emotional distress or crisis"
+    },
+    {
+     "term": "dissociative symptoms",
+     "definition": "experience of detachment from oneself or reality"
+    },
+    {
+     "term": "grandiosity",
+     "definition": "exaggerated sense of self-importance, with beliefs of being unique, superior, and deserving of special treatment, associated with narcissistic personality disorder"
+    },
+    {
+     "term": "ideas of reference",
+     "definition": "false belief that coincidental events relate to oneself"
+    },
+    {
+     "term": "magical thinking",
+     "definition": "idea that one can influence the outcome of specific events by doing something that has no bearing on the circumstances"
+    },
+    {
+     "term": "maladaptive behavior",
+     "definition": "patterns of thoughts, emotions, and actions that are ineffective or counterproductive to normal everyday life"
+    },
+    {
+     "term": "personality",
+     "definition": "unique and enduring patterns of thoughts, emotions, and behaviors that characterize an individual and distinguish them from others"
+    },
+    {
+     "term": "personality disorder",
+     "definition": "when a personality exhibits enduring patterns of thoughts, emotions, and behaviors that deviate significantly from cultural norms and cause significant distress and impairment in functioning"
+    },
+    {
+     "term": "personality traits",
+     "definition": "characteristics, whether considered positive or negative, that make up one’s personality"
+    },
+    {
+     "term": "splitting",
+     "definition": "alternating between extremes of idealization and devaluation of one’s partner"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Substance Use and Misuse",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "addiction",
+     "definition": "associated with compulsive or uncontrolled use of one or more substances"
+    },
+    {
+     "term": "alcohol intoxication",
+     "definition": "refers to problematic behavioral or psychological changes that develop during or shortly after alcohol ingestion"
+    },
+    {
+     "term": "alcohol use disorder (AUD)",
+     "definition": "chronic medical condition that is categorized by difficulty stopping or controlling alcohol use, and by using alcohol to relieve or avoid withdrawal symptoms, even when it is causing negative social, occupational, or health-related consequences"
+    },
+    {
+     "term": "Alcoholics Anonymous (AA)",
+     "definition": "offers social fellowship and a twelve-step program of action that was formulated based on members’ experiences of recovery from severe alcohol use disorders"
+    },
+    {
+     "term": "binge drinking",
+     "definition": "consuming several standard drinks on one occasion in the past thirty days"
+    },
+    {
+     "term": "dependence",
+     "definition": "characterized by the lack of the substance causing physical symptoms"
+    },
+    {
+     "term": "detoxification",
+     "definition": "period of time during which the body rids itself of the substances"
+    },
+    {
+     "term": "drug diversion",
+     "definition": "when medication is redirected from its intended destination for personal use, sale, or distribution to others; includes drug theft, use, or tampering (adulteration or substitution)"
+    },
+    {
+     "term": "euphoric",
+     "definition": "experiencing an intense feeling of happiness"
+    },
+    {
+     "term": "habituation",
+     "definition": "getting used to doing something—such as using a substance—and then not wanting to stop"
+    },
+    {
+     "term": "harm reduction",
+     "definition": "focuses on meeting the client where they are and helping to prevent overdose, reduce transmission of infectious diseases, and improve the overall health of the client"
+    },
+    {
+     "term": "heavy drinking",
+     "definition": "consumption of eight or more drinks per week for women and fifteen or more drinks per week for men or binge drinking on five or more of the previous thirty days"
+    },
+    {
+     "term": "intoxication",
+     "definition": "disturbance in behavior or mental function during or after the consumption of a substance"
+    },
+    {
+     "term": "MDMA",
+     "definition": "synthetic psychoactive drug more commonly known by the names Molly or Ecstasy"
+    },
+    {
+     "term": "mutual aid (support) group",
+     "definition": "recovery supports in which members share their substance use problem and value learning from each other’s experiences as they focus on personal-change goals"
+    },
+    {
+     "term": "Narcotics Anonymous",
+     "definition": "provides behavior modification with the support of others with lived experience"
+    },
+    {
+     "term": "overdose",
+     "definition": "biological response of the human body when it has ingested a lethal or toxic amount of a substance"
+    },
+    {
+     "term": "protective factors",
+     "definition": "shield people from developing a substance use disorder or addiction"
+    },
+    {
+     "term": "stabilization",
+     "definition": "assisting a client through a period of acute detoxification and withdrawal so that they are medically stable and substance-free"
+    },
+    {
+     "term": "stimulant",
+     "definition": "type of drug that causes the release of dopamine in the brain and is highly addictive because the flood of dopamine in the brain’s reward circuit strongly reinforces drug-taking behaviors"
+    },
+    {
+     "term": "substance",
+     "definition": "psychoactive compound with the potential to cause health and social problems, including substance use disorder"
+    },
+    {
+     "term": "substance use disorder (SUD)",
+     "definition": "repeated use of alcohol and/or drugs that significantly impairs a person’s health and results in the inability for them to meet major responsibilities at work, school, or home"
+    },
+    {
+     "term": "tolerance",
+     "definition": "as a person continues to use substances, the neurotransmitters adapt and the person demonstrates a reduced response to the substance and requires more of the substance to feel an effect"
+    },
+    {
+     "term": "withdrawal",
+     "definition": "when the reward control center begins to take over and the person begins to feel physical or emotional upset when they are not using a substance"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Eating Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anorexia nervosa",
+     "definition": "self-induced restriction of food due to fear of weight gain that results in weight being below the normal parameters for age and height"
+    },
+    {
+     "term": "avoidant/restrictive food intake disorder (ARFID)",
+     "definition": "disturbance with eating or feeding where nutritional or energy needs are continuously not met"
+    },
+    {
+     "term": "binge eating disorder",
+     "definition": "repeated episodes of excessive eating in shorter amounts of time than most people would eat in that situation, accompanied by significant lack of control over eating"
+    },
+    {
+     "term": "binge eating/purging type anorexia",
+     "definition": "kind of anorexia where binge eating and/or purging is used to achieve weight loss"
+    },
+    {
+     "term": "binge-purge cycle",
+     "definition": "cycle of out-of-control consumption of large amounts of food in a short period of time followed by methods to prevent weight gain"
+    },
+    {
+     "term": "body mass index (BMI)",
+     "definition": "value that is calculated from an individual’s height and weight"
+    },
+    {
+     "term": "bulimia nervosa",
+     "definition": "recurrent episodes of binge eating that are followed by behaviors to prevent weight gain like purging"
+    },
+    {
+     "term": "cognitive distortion",
+     "definition": "irrational or exaggerated thinking patterns"
+    },
+    {
+     "term": "control issues",
+     "definition": "where clients with binge eating disorder consume large amounts of food and have the inability to stop eating"
+    },
+    {
+     "term": "craving",
+     "definition": "intense desire for something"
+    },
+    {
+     "term": "differential reinforcement",
+     "definition": "strategy used to redirect an unwanted behavior to more favorable activities"
+    },
+    {
+     "term": "eating disorder",
+     "definition": "illness where there is an abnormal disturbance in attitudes and behaviors related to food"
+    },
+    {
+     "term": "family-based care",
+     "definition": "treatment approach that involves partnering with the clients’ families in care planning and decision making"
+    },
+    {
+     "term": "heritability",
+     "definition": "how much genes influence differences in traits"
+    },
+    {
+     "term": "ideal body weight",
+     "definition": "height and weight with the lowest risk for mortality"
+    },
+    {
+     "term": "lanugo",
+     "definition": "soft, fine hair that typically covers the face and back of newborns"
+    },
+    {
+     "term": "merycism",
+     "definition": "another term used for rumination syndrome, an eating disorder where food is repeatedly regurgitated and rechewed or spat out after being ingested"
+    },
+    {
+     "term": "nonfood",
+     "definition": "items that lack nutritional value"
+    },
+    {
+     "term": "nutritional deficiency",
+     "definition": "reduction in the essential nutrients that are needed to maintain adequate bodily functions"
+    },
+    {
+     "term": "pagophagia",
+     "definition": "consuming large amounts of ice"
+    },
+    {
+     "term": "pica",
+     "definition": "eating disorder where an individual repeatedly consumes nonfood items that lack nutritional benefits"
+    },
+    {
+     "term": "refeeding",
+     "definition": "the gradual starting of oral intake for a client with anorexia nervosa"
+    },
+    {
+     "term": "refeeding syndrome",
+     "definition": "rapid changes in fluid and electrolytes causing complications like cardiac arrhythmias, delirium, coma, and even death"
+    },
+    {
+     "term": "regurgitation",
+     "definition": "when food that has been ingested is effortlessly brought back into the mouth"
+    },
+    {
+     "term": "restricting type anorexia",
+     "definition": "where weight loss is achieved by dieting, fasting, or extreme exercise"
+    },
+    {
+     "term": "rumination",
+     "definition": "when gastrointestinal related, is when ingested food is repeatedly regurgitated and rechewed or spat out"
+    },
+    {
+     "term": "rumination syndrome",
+     "definition": "an eating disorder where food is repeatedly regurgitated and rechewed or spat out after being ingested"
+    },
+    {
+     "term": "social norms",
+     "definition": "socially accepted practices"
+    },
+    {
+     "term": "thought-shape fusion",
+     "definition": "type of distortion seen with eating disorders like anorexia where there are altered beliefs about food, weight, and shape"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Somatic Symptom Disorders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "factitious disorder",
+     "definition": "mental health condition in which individuals feign illness or intentionally make others believe they are sick, characterized by a desire for attention and validation"
+    },
+    {
+     "term": "factitious disorder imposed on another (FDIA)",
+     "definition": "form of factitious disorder where an individual intentionally causes illness or symptoms in another person under their care, often a dependent, such as a child, older parent, or other vulnerable individual"
+    },
+    {
+     "term": "functional neurological disorder (FND)",
+     "definition": "condition in which a person experiences neurological symptoms in the form of one or more altered motor or sensory symptoms that cannot be attributed to a specific medical or neurological condition"
+    },
+    {
+     "term": "globus",
+     "definition": "sensation of a lump in the throat associated with functional neurological disorder"
+    },
+    {
+     "term": "illness anxiety disorder (IAD)",
+     "definition": "mental health condition characterized by excessive worry and fear about having a serious medical condition, despite having little or no medical evidence to support the belief and few to no somatic symptoms"
+    },
+    {
+     "term": "malingering",
+     "definition": "individuals feign symptoms for external incentives, such as financial compensation"
+    },
+    {
+     "term": "pseudoseizures",
+     "definition": "seizure-like episodes without the characteristic electrical abnormalities observed in epilepsy on an electroencephalogram (EEG)"
+    },
+    {
+     "term": "secondary gain",
+     "definition": "inadvertent advantages derived from adopting a sick role, such as receiving attention, sympathy, or support from others, or avoiding responsibilities or stressful situations"
+    },
+    {
+     "term": "services utilization",
+     "definition": "use of health-care services"
+    },
+    {
+     "term": "somatic",
+     "definition": "relating to or affecting the body"
+    },
+    {
+     "term": "somatic symptom disorder (SSD)",
+     "definition": "condition that occurs when a client is focused on physical symptoms to the point of significant distress and disruption of normal functioning"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Sexual Dysfunction and Gender Dysphoria",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cisnormative",
+     "definition": "person who has a gender identity that is congruent with their biological sex, or sex assigned at birth"
+    },
+    {
+     "term": "dyspareunia",
+     "definition": "painful intercourse"
+    },
+    {
+     "term": "ejaculation disorder",
+     "definition": "pattern of ejaculation occurring either prematurely or delayed"
+    },
+    {
+     "term": "erectile disorder",
+     "definition": "difficulty in obtaining or maintaining a penile erection or experiencing a significant decrease in the rigidity of the erection during sexual activity"
+    },
+    {
+     "term": "exhibitionism",
+     "definition": "exposure of one’s external genitalia to another person without their consent"
+    },
+    {
+     "term": "female genital mutilation/circumcision (FGM/C)",
+     "definition": "intentional removal of one or more parts of the external genitalia of young girls to protect their femininity and virginity in paternalistic cultures"
+    },
+    {
+     "term": "fetishistic disorder",
+     "definition": "paraphilia in which an individual has had intense and recurring sexual arousal from the use of nonliving objects, such as garments, or a highly specific focus on nongenital body parts"
+    },
+    {
+     "term": "frotteurism",
+     "definition": "person’s tendency to become sexually aroused by rubbing oneself against another person without their consent"
+    },
+    {
+     "term": "gender dysphoria",
+     "definition": "personal, distressing disconnect between one’s gender identity and their sex assigned at birth"
+    },
+    {
+     "term": "gender identity",
+     "definition": "one’s sense of “self” as being a male, female, or some combination thereof"
+    },
+    {
+     "term": "hypogonadism",
+     "definition": "decreased activity of the ovaries or testes, which can cause endocrine disorders"
+    },
+    {
+     "term": "myotonia",
+     "definition": "increase in muscle tension (voluntary and involuntary muscles) throughout the body that occurs during sexual activity"
+    },
+    {
+     "term": "orgasmic disorder",
+     "definition": "disordered frequency or intensity of orgasm during sexual arousal and stimulation"
+    },
+    {
+     "term": "paraphilia",
+     "definition": "sexual desire or behavior involving inanimate objects or nonconsenting other persons, or including subjugation"
+    },
+    {
+     "term": "pedophilic disorder",
+     "definition": "paraphilia in which an individual, age sixteen years or older, is intensely attracted to a child or children and may engage in actual sexual behavior, including vaginal or rectal penetration"
+    },
+    {
+     "term": "sexual dysfunction",
+     "definition": "person’s inability to respond sexually to mental or physical stimulation or to experience sexual pleasure"
+    },
+    {
+     "term": "sexual interest/arousal disorder",
+     "definition": "greatly reduced or lack of interest in or arousal by sexual stimulation"
+    },
+    {
+     "term": "sexual masochism disorder",
+     "definition": "paraphilia in which an individual has intense and recurring sexual arousal from being made to suffer from being beaten, bound, or humiliated"
+    },
+    {
+     "term": "sexual response cycle",
+     "definition": "pattern of physiological changes that occur in the human body during sexual arousal, stimulation, and engagement in sexual behavior"
+    },
+    {
+     "term": "sexual sadism",
+     "definition": "sexual arousal that results from inflicting physical or psychological suffering on another person"
+    },
+    {
+     "term": "Transgender",
+     "definition": "describes a person whose sex assigned at birth may differ from their gender identity"
+    },
+    {
+     "term": "transvestic disorder",
+     "definition": "paraphilia in which the person becomes sexually aroused or has urges and fantasies about becoming sexually aroused from cross-dressing"
+    },
+    {
+     "term": "vaginismus",
+     "definition": "very strong, involuntary contractions of muscles in the outer layers of the vagina, often associated with female sexual dysfunctions"
+    },
+    {
+     "term": "vasocongestion",
+     "definition": "increased presence of blood in spongy body tissues such as the penis and clitoris, labia, and nipples that occurs during sexual arousal and stimulation"
+    },
+    {
+     "term": "vestibulodynia",
+     "definition": "severe pain at the entrance of the vagina, often associated with female sexual dysfunctions"
+    },
+    {
+     "term": "voyeurism",
+     "definition": "being aroused by watching other people as they undress or engage in sexual activity, without their knowledge or consent"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Children and Adolescents",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptive functioning",
+     "definition": "person’s ability to conduct their activities of daily living through communication and independent living"
+    },
+    {
+     "term": "Asperger syndrome",
+     "definition": "disorder that has been reclassified as under ASD and has no requirement for onset by age three or language delay, and no criteria for communication or cognitive deficit"
+    },
+    {
+     "term": "attention-deficit disorder (ADD)",
+     "definition": "disorder involving distractibility and difficulties with mental focus and working memory"
+    },
+    {
+     "term": "attention-deficit hyperactivity disorder (ADHD)",
+     "definition": "disorder commonly diagnosed in childhood that involves difficulty paying attention, difficulty controlling impulsive behaviors, or excessive activity"
+    },
+    {
+     "term": "autism spectrum disorder (ASD)",
+     "definition": "developmental disorder of the brain that causes impairment in behavior, communication, interaction with others, and learning"
+    },
+    {
+     "term": "child-onset fluency disorder",
+     "definition": "chronic stuttering that persists into adulthood"
+    },
+    {
+     "term": "childhood disintegrative disorder (CDD)",
+     "definition": "rare, severe form of autism with a late onset"
+    },
+    {
+     "term": "communication disorder",
+     "definition": "persistent difficulty with language and/or speech"
+    },
+    {
+     "term": "conceptual domain",
+     "definition": "includes a person’s abilities in language, reading, writing, math, reasoning, knowledge, and memory"
+    },
+    {
+     "term": "conduct disorder (CD)",
+     "definition": "diagnosed when a child shows an ongoing pattern of aggression toward others with serious violations of rules and social norms at home, at school, and with peers"
+    },
+    {
+     "term": "disruptive mood dysregulation disorder (DMDD)",
+     "definition": "disorder in which children experience chronic, intense angry outbursts"
+    },
+    {
+     "term": "Down syndrome",
+     "definition": "intellectual disability where a baby is born with an extra chromosome 21"
+    },
+    {
+     "term": "dyscalculia",
+     "definition": "difficulty with calculation and completion of arithmetic problems"
+    },
+    {
+     "term": "dysgraphia",
+     "definition": "having distorted writing even with instruction and intact motor ability"
+    },
+    {
+     "term": "dyslexia",
+     "definition": "most common learning disability, affects a person’s ability to read as it causes problems with phonological processing"
+    },
+    {
+     "term": "emotional dysregulation",
+     "definition": "inability to control emotions, can result in mood swings, angry outbursts, and losing temper"
+    },
+    {
+     "term": "fetal alcohol syndrome",
+     "definition": "most serious of the fetal alcohol spectrum disorders, and often features problems with the central nervous system, facial features, growth, learning disabilities, vision or hearing problems, and difficulty in school"
+    },
+    {
+     "term": "Fragile X syndrome",
+     "definition": "genetic disorder that involves the Fragile X Messenger Ribonucleoprotein 1 (FMR1) gene responsible for producing a protein that helps brain development"
+    },
+    {
+     "term": "impulsive",
+     "definition": "describes the behavior associated with ADHD that involves interrupting others, grabbing things from other people, or speaking at inappropriate times"
+    },
+    {
+     "term": "inattentive",
+     "definition": "describes the behavior associated with ADHD that involves difficulty for individual to organize or finish a task, pay attention to details, or follow instructions or conversations"
+    },
+    {
+     "term": "intellectual developmental disorder",
+     "definition": "child is not meeting age-appropriate developmental guidelines for speech, language, socialization, motor skills, and behavior"
+    },
+    {
+     "term": "intellectual disability",
+     "definition": "preferred term for intellectual functioning that falls below an IQ of 70 and starts before age eighteen"
+    },
+    {
+     "term": "intellectual functioning",
+     "definition": "way a person learns and problem-solves"
+    },
+    {
+     "term": "language disorder",
+     "definition": "difficulty learning spoken, written, or signed language"
+    },
+    {
+     "term": "learning disorder",
+     "definition": "occurs when a person has a difficult time in an area of learning, but it is not related to motivation or IQ level, emotional problems, cultural differences, or level of disadvantage"
+    },
+    {
+     "term": "motor disorders",
+     "definition": "group of disorders that begin in the developmental years and cause delays in children reaching motor milestones"
+    },
+    {
+     "term": "oppositional defiant disorder (ODD)",
+     "definition": "behavioral condition in which the child has symptoms of being uncooperative, defiant, and may be hostile toward people in authority"
+    },
+    {
+     "term": "pervasive developmental disorder not otherwise specified (PDD-NOS)",
+     "definition": "disorder reclassified as under ASD and was formerly used when the child did not meet all the criteria for autism"
+    },
+    {
+     "term": "practical domain",
+     "definition": "considers the individual’s ability to act independently in their personal care, job role, school and work tasks, and money management"
+    },
+    {
+     "term": "Prader-Willi syndrome",
+     "definition": "abnormality in the fifteenth chromosome that results in a neurobiological disorder that affects metabolism and behavior"
+    },
+    {
+     "term": "repetitive and stereotyped behaviors",
+     "definition": "unusual behaviors, such as hand flapping, body rocking, repeating words, and placing toys in the same order"
+    },
+    {
+     "term": "Rett syndrome",
+     "definition": "disorder that affects mostly girls and often displays symptoms that are similar to autism"
+    },
+    {
+     "term": "social communication disorder",
+     "definition": "disorder in which a person has difficulty using verbal and nonverbal communication within a social situation"
+    },
+    {
+     "term": "social domain",
+     "definition": "considers the individual’s ability to make friends and have relationships with others"
+    },
+    {
+     "term": "speech sound disorder",
+     "definition": "inability to articulate words or sounds in order to communicate with others"
+    },
+    {
+     "term": "tic disorder",
+     "definition": "disorder that causes a person to uncontrollably twitch, move, or make sounds"
+    },
+    {
+     "term": "Tourette syndrome",
+     "definition": "disorder that is diagnosed with the presence of two or more motor tics and at least one vocal tic that have lasted for at least a year, began before age eighteen, and are not due to another medical condition"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Older Adults",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acute pain",
+     "definition": "caused by injury, surgery, illness, trauma, or by a medical procedure that is short term in duration"
+    },
+    {
+     "term": "ageism",
+     "definition": "discrimination against older adults"
+    },
+    {
+     "term": "analgesics",
+     "definition": "class of drug specifically created to relieve pain"
+    },
+    {
+     "term": "anhedonia",
+     "definition": "inability to feel pleasure"
+    },
+    {
+     "term": "chronic pain",
+     "definition": "lasts over three months"
+    },
+    {
+     "term": "codependency",
+     "definition": "imbalanced relationship where a person enables another person’s self-destructive behavior"
+    },
+    {
+     "term": "cognitive impairment",
+     "definition": "alteration in cognition that causes a decline in memory and thinking that happens with age and many medical and inherited factors"
+    },
+    {
+     "term": "comprehensive geriatric assessment (CGA)",
+     "definition": "multidisciplinary assessment that identifies the functional, medical, and psychosocial capabilities in an older adult"
+    },
+    {
+     "term": "ego integrity",
+     "definition": "resolution of crises and acceptance of life in final stages"
+    },
+    {
+     "term": "healthy aging",
+     "definition": "supporting the body and well-being, including functional ability through aging"
+    },
+    {
+     "term": "ineffective coping",
+     "definition": "inability to employ personal strategies to manage psychological distress"
+    },
+    {
+     "term": "nonsteroidal anti-inflammatory drugs (NSAIDs)",
+     "definition": "medications that provide mild to moderate pain relief and also reduce fever and inflammation by inhibiting the production of prostaglandins"
+    },
+    {
+     "term": "opioids",
+     "definition": "compound drug that is derived from or synthetically resembles opium and has addictive properties"
+    },
+    {
+     "term": "organizational health literacy",
+     "definition": "degree to which organizations enable individuals to find, understand, and use information to make informed, health-related decisions"
+    },
+    {
+     "term": "outcome",
+     "definition": "client behavior that can be measured in response to an intervention used by a nurse"
+    },
+    {
+     "term": "pain scales",
+     "definition": "tool used to measure pain as reported by clients"
+    },
+    {
+     "term": "personal health literacy",
+     "definition": "ability to obtain, understand, synthesize, communicate, and apply health-related information"
+    },
+    {
+     "term": "pseudodementia",
+     "definition": "reversible cognitive impairment caused by severe depression"
+    },
+    {
+     "term": "quality of life (QOL)",
+     "definition": "extent to which life is comfortable or satisfying"
+    },
+    {
+     "term": "self-management",
+     "definition": "person’s active involvement in their own health-care decisions and intervention to promote their own best possible wellness with the help of the medical team"
+    },
+    {
+     "term": "tolerance",
+     "definition": "when the same dose of a drug has been given repeatedly, clients demonstrate a reduced response to pain medication"
+    },
+    {
+     "term": "transition of care",
+     "definition": "movement of a client from one setting to another, including their care plan"
+    },
+    {
+     "term": "worry",
+     "definition": "to think about problems or issues that may happen in the future that cause anxiety"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Community Mental Health Treatment",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Assertive Community Treatment (ACT)",
+     "definition": "model of care that provides individualized support for clients in the community to help prevent relapse and recidivism and support recovery"
+    },
+    {
+     "term": "community mental health",
+     "definition": "mental health treatment and activities that occur outside of an institution"
+    },
+    {
+     "term": "community mental health center",
+     "definition": "health-care center that targets medically underserved populations in specific communities, also known as Federally Qualified Health Centers"
+    },
+    {
+     "term": "emotional regulation",
+     "definition": "ability to recognize, understand, and regulate one’s emotions in a healthy and adaptive way"
+    },
+    {
+     "term": "food insecurity",
+     "definition": "limited or inconsistent access to the amount of food required to live a healthy lifestyle"
+    },
+    {
+     "term": "group housing",
+     "definition": "type of small-scale living facility that, in addition to housing, provides support, supervision, and other types of assistance"
+    },
+    {
+     "term": "home visiting service",
+     "definition": "providing mental health care that is personalized, convenient, and tailored to the client’s needs within the comfort of their own home environment, promoting early intervention, treatment adherence, and overall well-being"
+    },
+    {
+     "term": "individualized education program (IEP)",
+     "definition": "student-specific document that outlines the learning plan for public school students who qualify for special education"
+    },
+    {
+     "term": "intensive outpatient program (IOP)",
+     "definition": "type of community care that provides structure and support for clients in a community setting, allowing them to receive intensive treatment without the disruption of hospitalization"
+    },
+    {
+     "term": "social belonging",
+     "definition": "feeling of being connected to and valued by others"
+    },
+    {
+     "term": "workforce reentry program",
+     "definition": "structured initiative designed to support individuals as they transition back into the workforce after a period of absence"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Adjuncts to Treatments",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adjunctive treatments",
+     "definition": "range of alternative treatments designed to enhance the impact of primary treatments, improving overall mental health outcomes"
+    },
+    {
+     "term": "anti-psychiatry movement",
+     "definition": "political/social and intellectual phenomenon that emerged in the 1960s as a response to perceived injustices and inadequacies within the traditional psychiatric system"
+    },
+    {
+     "term": "internet interventions",
+     "definition": "therapies delivered via web-based services, flexible and adapted to suit adult lifestyles and responsibilities"
+    },
+    {
+     "term": "medicalization",
+     "definition": "process by which mental health issues are framed and treated primarily as medical conditions"
+    },
+    {
+     "term": "nursing informatics",
+     "definition": "integration of nursing science, computer science, and information science to manage and communicate data"
+    },
+    {
+     "term": "residual symptoms",
+     "definition": "such as fatigue, anxiety, and sleep disturbances that are commonly left over after treatment and are associated with relapse and disability"
+    },
+    {
+     "term": "user group",
+     "definition": "structured gatherings of individuals who share common experiences, in this case related to mental health issues"
+    },
+    {
+     "term": "validation therapy",
+     "definition": "empathetic and holistic approach to care that emphasizes understanding and respect for the client’s subjective experiences"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Current Trends and Growing Needs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "androgyny",
+     "definition": "no distinction between male and female"
+    },
+    {
+     "term": "asexual",
+     "definition": "people who experience little to no sexual attraction to any gender"
+    },
+    {
+     "term": "assigned sex",
+     "definition": "category, typically male or female, that is assigned to an individual at birth based on physical and biological characteristics, such as genitalia and chromosomes"
+    },
+    {
+     "term": "bisexual/pansexual",
+     "definition": "attracted to more than one gender or any gender"
+    },
+    {
+     "term": "diversity, equity, and inclusion (DEI)",
+     "definition": "commitment to recognizing and embracing differences, ensuring fairness, and fostering a sense of belonging for all individuals in order to create a more equitable and enriched nursing profession and health-care system"
+    },
+    {
+     "term": "exploitation",
+     "definition": "different ways in which traffickers financially benefit from their victims’ labor or sexual services"
+    },
+    {
+     "term": "flattening the curve",
+     "definition": "public health strategy aimed at slowing the spread of a contagious disease, like COVID-19, to ensure that the health-care system can manage the capacity"
+    },
+    {
+     "term": "force",
+     "definition": "physical or psychological violence used to control victims, including threats, abuse, or confinement"
+    },
+    {
+     "term": "gender identity",
+     "definition": "individual’s deeply held sense of their gender, which may or may not align with the sex assigned to them at birth"
+    },
+    {
+     "term": "heterosexual",
+     "definition": "attracted to the opposite sex or gender"
+    },
+    {
+     "term": "homeless",
+     "definition": "lacking a stable, safe, and adequate place to live"
+    },
+    {
+     "term": "housing instability",
+     "definition": "state of uncertainty or vulnerability in one’s housing situation, characterized by frequent moves, risk of eviction, difficulty paying rent or mortgage, or a lack of stable, secure housing"
+    },
+    {
+     "term": "human trafficking",
+     "definition": "illegal trade of people, typically for forced labor or commercial sexual exploitation, using coercion, fraud, or force"
+    },
+    {
+     "term": "marginalization",
+     "definition": "exclusion, discrimination, and denial of rights"
+    },
+    {
+     "term": "minority stress",
+     "definition": "unique stressors and adverse mental health outcomes experienced by individuals in marginalized and stigmatized groups"
+    },
+    {
+     "term": "motivational interviewing (MI)",
+     "definition": "client-centered approach that aims to enhance an individual’s intrinsic motivation to change their behavior"
+    },
+    {
+     "term": "nonbinary",
+     "definition": "people, also known as genderqueer, genderfluid, or agender, who do not exclusively identify as male or female and may have a gender identity that falls outside the traditional binary understanding of gender"
+    },
+    {
+     "term": "queer",
+     "definition": "term that can encompass various nonheteronormative sexual orientations and gender identities"
+    },
+    {
+     "term": "recovery housing",
+     "definition": "supportive and substance-free living environment that offers individuals recovering from substance use disorders a structured and safe living space"
+    },
+    {
+     "term": "secondary trauma",
+     "definition": "where health-care providers experience symptoms similar to those of trauma survivors, including intrusive thoughts, nightmares, and hypervigilance"
+    },
+    {
+     "term": "serious mental illness (SMI)",
+     "definition": "mental, behavioral, or emotional disorders that significantly impair an individual’s ability to carry out major life activities and engage in social, occupational, or educational roles"
+    },
+    {
+     "term": "third gender",
+     "definition": "separate gender apart from male or female"
+    },
+    {
+     "term": "Transgender",
+     "definition": "individuals who have a gender identity that differs from their assigned sex"
+    },
+    {
+     "term": "two spirit",
+     "definition": "incorporating qualities of both binary genders, sometimes used by Indigenous people"
+    },
+    {
+     "term": "unsheltered",
+     "definition": "individuals experiencing homelessness who lack any form of shelter, such as living on the streets, in cars, or in other places not meant for human habitation"
+    },
+    {
+     "term": "vicarious trauma",
+     "definition": "emotional toll that exposure to the trauma of others can have on health-care providers"
+    },
+    {
+     "term": "vulnerability",
+     "definition": "ability to be harmed or influenced"
+    },
+    {
+     "term": "wellness coaching",
+     "definition": "collaborating with the client to set achievable goals related to their mental and emotional well-being"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Critical Thinking in Psychiatric-Mental Health Nursing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analysis",
+     "definition": "critical examination of the meaning of identified cues"
+    },
+    {
+     "term": "assessment",
+     "definition": "collection of available data to inform care planning"
+    },
+    {
+     "term": "clinical judgment",
+     "definition": "decision-making from use of critical thinking in the nursing process"
+    },
+    {
+     "term": "critical thinking",
+     "definition": "metacognitive process that is learned academically and experientially on the continuum of nursing education and practice"
+    },
+    {
+     "term": "evaluation",
+     "definition": "process of reviewing outcomes for effectiveness, as determined by the nurse and the client"
+    },
+    {
+     "term": "evidence-based practice (EBP)",
+     "definition": "interventions formed by a combination of formal research findings, nursing competency, and the preferences of the client and family"
+    },
+    {
+     "term": "implementation",
+     "definition": "nursing action of intervening according to the plan"
+    },
+    {
+     "term": "National Council Licensure Examination for Registered Nurses (NCLEX-RN)",
+     "definition": "exam that measures graduate nurses’ understanding of safe practice at the entry level"
+    },
+    {
+     "term": "National Council of State Boards of Nursing (NCSBN)",
+     "definition": "agency that coordinates the regulatory functions of individual state boards of nursing in the United States"
+    },
+    {
+     "term": "nursing process",
+     "definition": "decision-making method in nursing practice"
+    },
+    {
+     "term": "outcomes of care",
+     "definition": "measurable responses to interventions; results of goal-setting"
+    },
+    {
+     "term": "person-centered care",
+     "definition": "client is the focused recipient of nursing care"
+    },
+    {
+     "term": "planning",
+     "definition": "cognitive process of generating solutions to identified problems, setting goals of treatment, and developing nursing interventions to accomplish these objectives"
+    },
+    {
+     "term": "therapeutic alliance",
+     "definition": "partnership with the client"
+    },
+    {
+     "term": "therapeutic environment",
+     "definition": "safe physical location, such as a hospital, clinic, or home, and the supportive conditions within that location"
+    },
+    {
+     "term": "unfolding case study",
+     "definition": "example of a client care scenario where the situation changes, seeking to replicate a real-life situation and to call upon decision-making skills of the nurse to respond as client needs present or change"
+    }
+   ]
+  }
+ ]
+}

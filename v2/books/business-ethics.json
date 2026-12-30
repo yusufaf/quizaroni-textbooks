@@ -1,0 +1,635 @@
+{
+ "slug": "business-ethics",
+ "title": "Business Ethics",
+ "authors": [
+  "Stephen M. Byars",
+  "David Shapiro",
+  "Kurt Stanberry",
+  "Barbara Boerner",
+  "Robert Brancatelli",
+  "Wade Chumney",
+  "Laura Dendinger",
+  "Bill Nantz",
+  "Mark Poepsel"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/business-ethics/pages/1-introduction",
+ "attribution": "Business Ethics by Stephen M. Byars, David Shapiro, Kurt Stanberry, Barbara Boerner, Robert Brancatelli, Wade Chumney, Laura Dendinger, Bill Nantz, Mark Poepsel, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/business-ethics/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Why Ethics Matter",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business ethics",
+     "definition": "the conduct by which companies and their agents abide by the law and respect the rights of their stakeholders, particularly their customers, clients, employees, and the surrounding community and environment"
+    },
+    {
+     "term": "compliance",
+     "definition": "the extent to which a company conducts its business operations in accordance with applicable regulation and statutes"
+    },
+    {
+     "term": "deontology",
+     "definition": "a normative ethical theory suggesting that an ethical decision requires us to observe only the rights and duties we owe to others, and, in the context of business, act on the basis of a primary motive to do what is right by all stakeholders"
+    },
+    {
+     "term": "ethics",
+     "definition": "the standards of behavior to which we hold ourselves in our personal and professional lives"
+    },
+    {
+     "term": "integrity",
+     "definition": "the adherence to a code of moral values implying trustworthiness and incorruptibility because there is unity between what we say and what we do"
+    },
+    {
+     "term": "normative ethical theories",
+     "definition": "a group of philosophical theories that describe how people ought to behave on the basis of reason"
+    },
+    {
+     "term": "stakeholders",
+     "definition": "individuals and entities affected by a business’s decisions, including customers, suppliers, investors, employees, the community, and the environment, among others"
+    },
+    {
+     "term": "utilitarianism",
+     "definition": "a normative theory of ethics suggesting that an ethical act is the one whose consequences create the greatest good for the greatest number of people"
+    },
+    {
+     "term": "virtue theory",
+     "definition": "a normative theory that focuses on proper conduct guided by the training we received growing up"
+    },
+    {
+     "term": "corporate culture",
+     "definition": "the shared beliefs, values, and behaviors that create the organizational context within which employees and managers interact"
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "the practice in which a business views itself within a broader context, as a member of society with certain implicit social obligations and responsibility for its own effects on environmental and social well-being"
+    },
+    {
+     "term": "goodwill",
+     "definition": "the value of a business beyond its tangible assets, usually including its reputation, the value of its brand, the attitude of its workforce, and customer relations"
+    },
+    {
+     "term": "long-term perspective",
+     "definition": "a broad view of profit maximization that recognizes the fact that the impact of a business decision may not manifest for a long time"
+    },
+    {
+     "term": "shareholder",
+     "definition": "an individual or institution that owns stock or shares in a corporation, by definition a type of stakeholder; also called stockholder"
+    },
+    {
+     "term": "short-term perspective",
+     "definition": "a focus on the goal of maximizing periodic (i.e., quarterly and annual) profits"
+    },
+    {
+     "term": "social contract",
+     "definition": "an implicit agreement among societal members to cooperate for social benefit; when applied specifically to a business, it suggests a company that responsibly gives back to the society that permits it to incorporate, benefiting the community at the same time that it enriches itself"
+    },
+    {
+     "term": "stockholder",
+     "definition": "an individual or institution that owns stock or shares in a corporation, by definition a type of stakeholder; also called shareholder"
+    },
+    {
+     "term": "ethical relativism",
+     "definition": "a view that ethics depends entirely upon context"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Ethics from Antiquity to the Present",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "eudaimonia",
+     "definition": "the happiness or human flourishing that results from virtuous activity; it is more than contentment or satisfaction"
+    },
+    {
+     "term": "golden mean",
+     "definition": "in Aristotelian virtue ethics, the aim of ethical behavior, a value between excess and deficiency"
+    },
+    {
+     "term": "phrónēsis",
+     "definition": "prudence or practical wisdom; the intellectual virtue Aristotle considered most important"
+    },
+    {
+     "term": "virtue ethics",
+     "definition": "an ethical system based on the exercise of certain virtues (loyalty, honor, courage) emphasizing the formation of character"
+    },
+    {
+     "term": "junzi",
+     "definition": "a person who is gracious, magnanimous, and cultured; a flourishing human being"
+    },
+    {
+     "term": "li",
+     "definition": "the proper order of the universe and the customs and rituals that support order and harmony on Earth"
+    },
+    {
+     "term": "quan",
+     "definition": "expediency; a practical consideration of the relative rightness of options when considering a moral dilemma"
+    },
+    {
+     "term": "managerial ethics",
+     "definition": "a way of relating to self, employees, and the organization that balances individual and collective responsibility"
+    },
+    {
+     "term": "consequentialism",
+     "definition": "an ethical theory in which actions are judged solely by their consequences without regard to character, motivation, or absolute principles of good and evil and separate from their capacity to produce happiness and pleasure"
+    },
+    {
+     "term": "harm principle",
+     "definition": "the idea that the only purpose for which the power of the state can rightly be used is to prevent harm to others"
+    },
+    {
+     "term": "utility function",
+     "definition": "a measure, in “utils,” of the value of a good, service, or proposed action relative to the utilitarian principle of the greater good, that is, increasing happiness or decreasing pain"
+    },
+    {
+     "term": "categorical imperative",
+     "definition": "Kant’s unconditional precept that we must “act only according to that maxim whereby you can, at the same time, will that it should become a universal law”; to act on the basis of good will rather than purely self-interested motives and never treat others as means toward an end without consideration of them as ends in themselves"
+    },
+    {
+     "term": "justice as fairness",
+     "definition": "Rawls’s summary of the essence of his theory of justice"
+    },
+    {
+     "term": "justice theory",
+     "definition": "the idea of fairness applied beyond the individual to include the community as well as analysis of social injustice with remedies to correct it"
+    },
+    {
+     "term": "original position",
+     "definition": "in Rawls’s justice theory, a hypothetical situation in which rational people can arrive at a contractual agreement about how resources are to be distributed in accordance with the principles of justice as fairness"
+    },
+    {
+     "term": "social contract theory",
+     "definition": "a theory that holds the natural state of human beings is freedom, but that human beings will rationally submit to some restrictions on their freedom to secure their mutual safety and benefit"
+    },
+    {
+     "term": "unanimity of acceptance",
+     "definition": "in Rawls’s theory, the requirement that all agree to the contract before it goes into effect"
+    },
+    {
+     "term": "veil of ignorance",
+     "definition": "in Rawls’s theory, a condition in which people arrive at the original position imagining they have no identity regarding age, sex, ethnicity, education, income, physical attractiveness, or other characteristics; in this way, they reduce their bias and self-interest"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Defining and Prioritizing Stakeholders",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amenities",
+     "definition": "resources made available to employees in addition to wages, salary, and other standard benefits"
+    },
+    {
+     "term": "ethical maximum",
+     "definition": "the strongest action a company can choose to behave ethically in a given situation"
+    },
+    {
+     "term": "ethical minimum",
+     "definition": "the least a company might do to claim it holds an ethically positive position"
+    },
+    {
+     "term": "social responsibility of business",
+     "definition": "the view that stakeholders are not the means to the end (profit) but are ends in and of themselves as human beings"
+    },
+    {
+     "term": "descriptive approach",
+     "definition": "a theory that views the company as composed of various stakeholders, each with its own interests"
+    },
+    {
+     "term": "diffused stakeholder",
+     "definition": "a stakeholder with an interest in a company’s decisions and whose impacts on a firm can be large even if the relationship is generally weaker than other types"
+    },
+    {
+     "term": "enabling stakeholder",
+     "definition": "a stakeholder who permits an organization to function within the economic and legal system"
+    },
+    {
+     "term": "functional stakeholder",
+     "definition": "a stakeholder whose relationships influence or govern an organization’s inputs and outputs"
+    },
+    {
+     "term": "instrumental approach",
+     "definition": "a theory proposing that good management of stakeholders is important because it can help the bottom line"
+    },
+    {
+     "term": "normative approach",
+     "definition": "a theory that considers stakeholders as ends unto themselves rather than means to achieve a better bottom line"
+    },
+    {
+     "term": "normative stakeholder",
+     "definition": "a stakeholder in the organization’s industry who influences its norms or informal rules"
+    },
+    {
+     "term": "stakeholder claim",
+     "definition": "a particular stakeholder’s interest in a business decision"
+    },
+    {
+     "term": "exigency",
+     "definition": "the level of urgency of a stakeholder claim"
+    },
+    {
+     "term": "stakeholder management",
+     "definition": "the process of accurately assessing stakeholder claims so an organization can manage them effectively"
+    },
+    {
+     "term": "stakeholder prioritization",
+     "definition": "the process of deciding which stakeholders to focus on and in what sequence"
+    },
+    {
+     "term": "greenwashing",
+     "definition": "carrying out superficial CSR efforts that merely cover up systemic ethics problems for the sake of public relations"
+    },
+    {
+     "term": "triple bottom line (TBL)",
+     "definition": "a measure that accounts for an organization’s results in terms of its effects on people, planet, and profits"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Three Special Stakeholders: Society, the Environment, and Government",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business judgment rule",
+     "definition": "the principle that officers, directors, and managers of a corporation are not liable for losses incurred when the evidence demonstrates that decisions were reasonable and made in good faith"
+    },
+    {
+     "term": "fiduciary duty",
+     "definition": "a very high level of legal responsibility owed by those who manage someone else’s money, which includes the duties of care and loyalty"
+    },
+    {
+     "term": "limited liability",
+     "definition": "a business owner’s protection against loss of personal assets, granted with corporate status"
+    },
+    {
+     "term": "moral minimum",
+     "definition": "the minimal actions or practices a business must undertake to satisfy the base threshold for acting ethically"
+    },
+    {
+     "term": "quid pro quo",
+     "definition": "the tradeoff someone makes in return for getting something of value; from the Latin meaning this for that"
+    },
+    {
+     "term": "shareholder primacy",
+     "definition": "a company’s duty to maximize profits for stockholders"
+    },
+    {
+     "term": "cap and trade",
+     "definition": "a system that limits greenhouse gas emissions by companies while allowing them to buy and sell pollution allowances"
+    },
+    {
+     "term": "carbon footprint",
+     "definition": "the amount of carbon dioxide and other carbon compounds released by the consumption of fossil fuels"
+    },
+    {
+     "term": "carbon tax",
+     "definition": "a pay-to-pollute system in which those who discharge carbon into the air pay a fee or tax"
+    },
+    {
+     "term": "corporate personhood",
+     "definition": "the legal doctrine holding that a corporation, separate and apart from the people who are its owners and managers, has some of the same legal rights and responsibilities enjoyed by natural persons"
+    },
+    {
+     "term": "sustainability",
+     "definition": "a long-term approach to the interaction between business activity and societal impact on the environment and other stakeholders"
+    },
+    {
+     "term": "tragedy of the commons",
+     "definition": "an economy theory highlighting the human tendency to use as much of a free natural resource as wanted without regard for others’ needs or for long-term environmental effects or issues"
+    },
+    {
+     "term": "Citizens United",
+     "definition": "a 2010 Supreme Court ruling in favor of unlimited spending by individuals and corporations on political campaigns"
+    },
+    {
+     "term": "Commerce Clause",
+     "definition": "an enumerated power listed in the Constitution giving the federal government the right to regulate commerce between states"
+    },
+    {
+     "term": "Sarbanes-Oxley",
+     "definition": "legislation passed in 2002 that mandates reporting transparency by businesses in areas ranging from finance to accounting to supply chain activities"
+    },
+    {
+     "term": "states’ rights",
+     "definition": "a view that states should have more governing authority than the federal government, based on the Tenth Amendment, which reserves to the states any right not specifically delegated to the federal government"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "The Impact of Culture and Time on Business Ethics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acculturation",
+     "definition": "the cultural transmission and socialization process that stems from cultural exchange"
+    },
+    {
+     "term": "consumerism",
+     "definition": "a lifestyle characterized by the acquisition of goods and services"
+    },
+    {
+     "term": "enculturation",
+     "definition": "the process by which humans learn the rules, customs, skills, and values to participate in a society"
+    },
+    {
+     "term": "mercantilism",
+     "definition": "the economic theory that global wealth is static and prosperity comes from the accumulation of wealth through extraction of resources or trade"
+    },
+    {
+     "term": "localization",
+     "definition": "the process of adapting a product for non-native environments and languages, especially in other nations and cultures"
+    },
+    {
+     "term": "humanistic business model",
+     "definition": "a business model for balancing profitability and responsibility fairly, especially with regard to stakeholders"
+    },
+    {
+     "term": "moral agency",
+     "definition": "the self-awareness, freedom, and ability to make choices based on one’s perception of right and wrong"
+    },
+    {
+     "term": "universal values",
+     "definition": "ethical principles that apply everywhere despite differences in time, geography, and culture"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "What Employers Owe Employees",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "EEOC",
+     "definition": "the Equal Employment Opportunity Commission, created by the U.S. Civil Rights Act of 1964 and which attempts to eliminate discrimination in the workplace based on race, gender, or creed"
+    },
+    {
+     "term": "OSHA",
+     "definition": "the Occupational Safety and Health Act, which governs workplace safety, and the Occupational Safety and Health Administration, which administers the act at the federal level"
+    },
+    {
+     "term": "sexual harassment",
+     "definition": "unwelcome touching, requests for sexual favors, and other verbal or physical harassment of a sexual nature from a supervisor, coworker, client, or customer"
+    },
+    {
+     "term": "comparable worth",
+     "definition": "the idea that pay should be based upon a job holder’s worth to the organization rather than on salary history"
+    },
+    {
+     "term": "closed shop",
+     "definition": "a union environment that requires new hires to be automatically enrolled in the labor union and union dues to be automatically deducted from their pay"
+    },
+    {
+     "term": "codetermination",
+     "definition": "a concept popular in Europe that gives workers the right to participate on the board of directors of their company"
+    },
+    {
+     "term": "collective bargaining",
+     "definition": "union negotiations with an employer on behalf of employees"
+    },
+    {
+     "term": "pay ratio",
+     "definition": "the number of times greater the average executive’s salary is than the average worker’s"
+    },
+    {
+     "term": "right-to-work law",
+     "definition": "a state law that says a worker cannot be forced to join a union"
+    },
+    {
+     "term": "business purpose exception",
+     "definition": "an exception to the Electronic Communications Privacy Act of 1986 that permits employers to monitor all oral and electronic communications, assuming they can show a legitimate business purpose for doing so"
+    },
+    {
+     "term": "consent exception",
+     "definition": "an exception to the Electronic Communications Privacy Act of 1986 that allows employers to monitor employee communications provided employees have given their consent"
+    },
+    {
+     "term": "employment at will",
+     "definition": "a legal philosophy that holds that either the employee or the employer may dissolve the employment arrangement at will (i.e., without cause and at any time unless an employment contract is in effect that stipulates differently)"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "What Employees Owe Employers",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "duty of confidentiality",
+     "definition": "a common-law rule giving an employee responsibility to protect the secrecy of the employer’s proprietary information, such as trade secrets, material covered by patents and copyrights, employee records and salary information, and customer data"
+    },
+    {
+     "term": "duty of loyalty",
+     "definition": "a common-law rule that requires an employee to refrain from acting in a manner contrary to the employer’s interest"
+    },
+    {
+     "term": "intellectual property",
+     "definition": "the manifestation of original ideas, protected by legal means such as patent, copyright, or trademark"
+    },
+    {
+     "term": "non-compete agreement",
+     "definition": "a contract clause ensuring that employees will not compete with the company during or after employment there"
+    },
+    {
+     "term": "nondisclosure agreement",
+     "definition": "an agreement to prevent the theft of trade secrets, most of which are protected only by a duty of secrecy and not by federal intellectual property law"
+    },
+    {
+     "term": "nonsolicitation clause",
+     "definition": "an agreement that protects a business from an employee who leaves for another job and then attempts to lure customers or former colleagues away"
+    },
+    {
+     "term": "trade secret",
+     "definition": "a company’s technical or design information, advertising and marketing plans, and research and development data that would be useful to competitors"
+    },
+    {
+     "term": "brand",
+     "definition": "a type of product or service marketed by a particular company under a particular name"
+    },
+    {
+     "term": "branding",
+     "definition": "the process of creating, differentiating, and maintaining a particular image and/or reputation for a company, product, or service"
+    },
+    {
+     "term": "internal marketing",
+     "definition": "the process of getting employees to believe in the company’s product and even to buy it"
+    },
+    {
+     "term": "work style",
+     "definition": "the way and order in which we are most comfortable accomplishing our tasks at work"
+    },
+    {
+     "term": "workplace personality",
+     "definition": "the manner in which we think and act on the job"
+    },
+    {
+     "term": "bribe",
+     "definition": "a payment in some form (cash or noncash) for an act that runs counter to the legal and ethical culture of the work environment"
+    },
+    {
+     "term": "Foreign Corrupt Practices Act",
+     "definition": "an amendment to the Securities and Exchange Act of 1934; its main purpose is to make it illegal for companies and their managers to influence or bribe foreign officials with monetary payments or rewards of any kind in an attempt to get or keep business opportunities outside the United States"
+    },
+    {
+     "term": "insider trading",
+     "definition": "the buying or selling of stocks, bonds, or other investments based on nonpublic information that is likely to favorably affect the price of the security being traded"
+    },
+    {
+     "term": "pay secrecy",
+     "definition": "a policy of some companies to prevent employees from discussing their salary with other workers"
+    },
+    {
+     "term": "qui tam provision",
+     "definition": "the section of the False Claims Act of 1863 that allows private persons to file lawsuits for violations of the act on behalf of the government as well as for themselves and so receive part of any penalty imposed"
+    },
+    {
+     "term": "whistleblowing",
+     "definition": "the act of reporting an employer to a governmental entity for violating the law"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Recognizing and Respecting the Rights of All",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "diversity dividend",
+     "definition": "the financial benefit of improved performance resulting from a diverse workforce"
+    },
+    {
+     "term": "inclusion",
+     "definition": "the engagement of all employees in the corporate culture"
+    },
+    {
+     "term": "reasonable accommodation",
+     "definition": "a change or adjustment to a job or other aspect of the work environment that permits an employee with a disability or other need to perform that job"
+    },
+    {
+     "term": "undue hardship",
+     "definition": "a difficulty or expense to the firm significant enough that reasonable accommodation may not be required"
+    },
+    {
+     "term": "income inequality",
+     "definition": "the unequal distribution of income among the participants of an economy"
+    },
+    {
+     "term": "animal rights",
+     "definition": "the entitlement of nonhuman animals to ethical treatment"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Professions under the Microscope",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "entrepreneur",
+     "definition": "a business leader willing to take on the risk of starting a new company and offering a product or service in the hope of a profit"
+    },
+    {
+     "term": "entrepreneurial culture",
+     "definition": "the combination of personality and management style with which entrepreneurs shape the initial business practices and ethical environment of their firm"
+    },
+    {
+     "term": "advertising",
+     "definition": "commercial messages urging the purchase of new or improved products or services that reach us in every medium: print, online, digital, television, radio, and outdoor"
+    },
+    {
+     "term": "psychological appeal",
+     "definition": "advertising intended to bolster consumers’ self-esteem if certain products or services are purchased"
+    },
+    {
+     "term": "subliminal advertising",
+     "definition": "appeals including words and images that reach us at a level below our consciousness"
+    },
+    {
+     "term": "claim",
+     "definition": "a request to an insurance carrier for monetary compensation for a loss sustained by a customer"
+    },
+    {
+     "term": "premiums",
+     "definition": "the fees customers pay for different forms of coverage"
+    },
+    {
+     "term": "redlining",
+     "definition": "a discriminatory (and usually illegal) insurance practice of denying certain coverages in specific neighborhoods or selling them there at a higher price"
+    },
+    {
+     "term": "Affordable Care Act (ACA)",
+     "definition": "the Patient Protection and Affordable Care Act of 2010, often known as the Affordable Care Act or simply “Obamacare,” a comprehensive federal health care management system"
+    },
+    {
+     "term": "copayment",
+     "definition": "a partial charge for covered care negotiated by the provider and the employer and paid by the employee"
+    },
+    {
+     "term": "deductible",
+     "definition": "the annual portion of health care costs the patient must assume before full insurance coverage applies"
+    },
+    {
+     "term": "multipayer health care system",
+     "definition": "a means of providing health care in which the patient and others such as an employer and a private health insurance company all pay for the patient’s care"
+    },
+    {
+     "term": "single-payer health care system",
+     "definition": "a means of providing health care in which state or national tax revenues would pay for citizens’ medical care, with the government being the sole payer"
+    },
+    {
+     "term": "universal health care system",
+     "definition": "a means of providing health care to all, funded through taxes and overseen by the central or federal government"
+    },
+    {
+     "term": "wellness programs",
+     "definition": "employer initiatives that stress healthy eating, exercise, weight management, smoking cessation, and other efforts, to sustain employees’ health and reduce health care costs"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Changing Work Environments and Future Trends",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "telecommuting",
+     "definition": "working from a remote location (home or other space) by means of electronic connections"
+    },
+    {
+     "term": "access economy",
+     "definition": "a nontraditional business model in which consumers participate on both sides of a transaction, sometimes facilitated by a third party"
+    },
+    {
+     "term": "flextime",
+     "definition": "a work schedule in which employees can select their own start and finish time"
+    },
+    {
+     "term": "gig economy",
+     "definition": "an environment in which individuals and businesses contract with independent workers for the completion of short-term assignments, engagements, or projects, offering few or no benefits beyond compensation"
+    },
+    {
+     "term": "job sharing",
+     "definition": "the use of two or more employees to perform the work of one full-time position"
+    },
+    {
+     "term": "artificial intelligence (AI)",
+     "definition": "the branch of science that uses computer algorithms to replicate human intelligent behavior by machines with minimal human intervention"
+    },
+    {
+     "term": "robotics",
+     "definition": "a field of research that includes computer science, mechanical and electronics engineering, and science process with the objective to produce robots, or related forms of automation, to replicate human tasks"
+    }
+   ]
+  }
+ ]
+}

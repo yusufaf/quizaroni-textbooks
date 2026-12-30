@@ -1,0 +1,2439 @@
+{
+ "slug": "introduction-business-2e",
+ "title": "Introduction to Business 2e",
+ "authors": [
+  "Lawrence J. Gitman",
+  "Carl McDaniel",
+  "Amit Shah",
+  "Monique Reece",
+  "Linda Koffel",
+  "Bethann Talsma",
+  "James C. Hyatt"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/introduction-business-2e/pages/1-introduction",
+ "attribution": "Introduction to Business 2e by Lawrence J. Gitman, Carl McDaniel, Amit Shah, Monique Reece, Linda Koffel, Bethann Talsma, James C. Hyatt, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-business-2e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Understanding Economic Systems and Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business",
+     "definition": "An organization that strives for a profit by providing goods and services desired by its customers."
+    },
+    {
+     "term": "capital",
+     "definition": "The inputs, such as tools, machinery, equipment, and buildings, used to produce goods and services and get them to the customer."
+    },
+    {
+     "term": "costs",
+     "definition": "Expenses incurred from creating and selling goods and services."
+    },
+    {
+     "term": "entrepreneurs",
+     "definition": "People who combine the inputs of natural resources, labor, and capital to produce goods or services with the intention of making a profit or accomplishing a not-for-profit goal."
+    },
+    {
+     "term": "factors of production",
+     "definition": "The resources used to create goods and services."
+    },
+    {
+     "term": "goods",
+     "definition": "Tangible items manufactured by businesses."
+    },
+    {
+     "term": "knowledge",
+     "definition": "The combined talents and skills of the workforce."
+    },
+    {
+     "term": "knowledge workers",
+     "definition": "Workers who create, distribute, and apply knowledge."
+    },
+    {
+     "term": "not-for-profit organization",
+     "definition": "An organization that exists to achieve some goal other than the usual business goal of profit."
+    },
+    {
+     "term": "profit",
+     "definition": "The money left over after all costs are paid."
+    },
+    {
+     "term": "quality of life",
+     "definition": "The general level of human happiness based on such things as life expectancy, educational standards, health, sanitation, and leisure time."
+    },
+    {
+     "term": "revenue",
+     "definition": "The money a company receives by providing services or selling goods to customers."
+    },
+    {
+     "term": "risk",
+     "definition": "The potential to lose time and money or otherwise not be able to accomplish an organization’s goals."
+    },
+    {
+     "term": "services",
+     "definition": "Intangible offerings of businesses that can’t be held, touched, or stored."
+    },
+    {
+     "term": "standard of living",
+     "definition": "A country’s output of goods and services that people can buy with the money they have."
+    },
+    {
+     "term": "demography",
+     "definition": "The study of people’s vital statistics, such as their age, gender, race and ethnicity, and location."
+    },
+    {
+     "term": "productivity",
+     "definition": "The amount of goods and services one worker can produce."
+    },
+    {
+     "term": "technology",
+     "definition": "The application of science and engineering skills and knowledge to solve production and organizational problems."
+    },
+    {
+     "term": "capitalism",
+     "definition": "An economic system based on competition in the marketplace and private ownership of the factors of production (resources); also known as the private enterprise system."
+    },
+    {
+     "term": "circular flow",
+     "definition": "The movement of inputs and outputs among households, businesses, and governments; a way of showing how the sectors of the economy interact."
+    },
+    {
+     "term": "communism",
+     "definition": "An economic system characterized by government ownership of virtually all resources, government control of all markets, and economic decision-making by central government planning."
+    },
+    {
+     "term": "economic system",
+     "definition": "The combination of policies, laws, and choices made by a nation’s government to establish the systems that determine what goods and services are produced and how they are allocated."
+    },
+    {
+     "term": "economics",
+     "definition": "The study of how a society uses scarce resources to produce and distribute goods and services."
+    },
+    {
+     "term": "macroeconomics",
+     "definition": "The subarea of economics that focuses on the economy as a whole by looking at aggregate data for large groups of people, companies, or products."
+    },
+    {
+     "term": "microeconomics",
+     "definition": "The subarea of economics that focuses on individual parts of the economy, such as households or firms."
+    },
+    {
+     "term": "mixed economies",
+     "definition": "Economies that combine several economic systems; for example, an economy where the government owns certain industries but others are owned by the private sector."
+    },
+    {
+     "term": "socialism",
+     "definition": "An economic system in which the basic industries are owned either by the government itself or by the private sector under strong government control."
+    },
+    {
+     "term": "business cycles",
+     "definition": "Upward and downward changes in the level of economic activity."
+    },
+    {
+     "term": "consumer price index (CPI)",
+     "definition": "An index of the prices of a “market basket” of goods and services purchased by typical urban consumers."
+    },
+    {
+     "term": "cost-push inflation",
+     "definition": "Inflation that occurs when increases in production costs push up the prices of final goods and services."
+    },
+    {
+     "term": "cyclical unemployment",
+     "definition": "Unemployment that occurs when a downturn in the business cycle reduces the demand for labor throughout the economy."
+    },
+    {
+     "term": "demand-pull inflation",
+     "definition": "Inflation that occurs when the demand for goods and services is greater than the supply."
+    },
+    {
+     "term": "economic growth",
+     "definition": "An increase in a nation’s output of goods and services."
+    },
+    {
+     "term": "frictional unemployment",
+     "definition": "Short-term unemployment that is not related to the business cycle."
+    },
+    {
+     "term": "full employment",
+     "definition": "The condition when all people who want to work and can work have jobs."
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "The total market value of all final goods and services produced within a nation’s borders each year."
+    },
+    {
+     "term": "inflation",
+     "definition": "The situation in which the average of all prices of goods and services is rising."
+    },
+    {
+     "term": "producer price index (PPI)",
+     "definition": "An index of the prices paid by producers and wholesalers for various commodities, such as raw materials, partially finished goods, and finished products."
+    },
+    {
+     "term": "purchasing power",
+     "definition": "The value of what money can buy."
+    },
+    {
+     "term": "recession",
+     "definition": "A decline in GDP that lasts for at least two consecutive quarters."
+    },
+    {
+     "term": "seasonal unemployment",
+     "definition": "Unemployment that occurs during specific seasons in certain industries."
+    },
+    {
+     "term": "structural unemployment",
+     "definition": "Unemployment that is caused by a mismatch between available jobs and the skills of available workers in an industry or region; not related to the business cycle."
+    },
+    {
+     "term": "unemployment rate",
+     "definition": "The percentage of the total labor force that is not working but is actively looking for work."
+    },
+    {
+     "term": "contractionary policy",
+     "definition": "The use of monetary policy by the Federal Reserve System to tighten the money supply by selling government securities or raising interest rates."
+    },
+    {
+     "term": "crowding out",
+     "definition": "The situation that occurs when government spending replaces spending by the private sector."
+    },
+    {
+     "term": "expansionary policy",
+     "definition": "The use of monetary policy by the Fed to increase, or loosen, the growth of the money supply."
+    },
+    {
+     "term": "federal budget deficit",
+     "definition": "The condition that occurs when the federal government spends more for programs than it collects in taxes."
+    },
+    {
+     "term": "Federal Reserve System (the Fed)",
+     "definition": "The central banking system of the United States."
+    },
+    {
+     "term": "fiscal policy",
+     "definition": "The government’s use of taxation and spending to affect the economy."
+    },
+    {
+     "term": "monetary policy",
+     "definition": "A government’s programs for controlling the amount of money circulating in the economy and interest rates."
+    },
+    {
+     "term": "national debt",
+     "definition": "The accumulated total of all of the federal government’s annual budget deficits."
+    },
+    {
+     "term": "savings bonds",
+     "definition": "Government bonds issued in relatively small denominations."
+    },
+    {
+     "term": "demand",
+     "definition": "The quantity of a good or service that people are willing to buy at various prices."
+    },
+    {
+     "term": "demand curve",
+     "definition": "A graph showing the quantity of a good or service that people are willing to buy at various prices."
+    },
+    {
+     "term": "equilibrium",
+     "definition": "The point at which quantity demanded equals quantity supplied."
+    },
+    {
+     "term": "supply",
+     "definition": "The quantity of a good or service that businesses will make available at various prices."
+    },
+    {
+     "term": "supply curve",
+     "definition": "A graph showing the quantity of a good or service that businesses will make available at various prices."
+    },
+    {
+     "term": "barriers to entry",
+     "definition": "Factors, such as technological or legal conditions, that prevent new firms from competing equally with an existing firm."
+    },
+    {
+     "term": "market structure",
+     "definition": "The number of suppliers in a market."
+    },
+    {
+     "term": "monopolistic competition",
+     "definition": "A market structure in which many firms offer products that are close substitutes and in which entry is relatively easy."
+    },
+    {
+     "term": "oligopoly",
+     "definition": "A market structure in which a few firms produce most or all of the output and in which large capital requirements or other factors limit the number of firms."
+    },
+    {
+     "term": "perfect (pure) competition",
+     "definition": "A market structure in which a large number of small firms sell similar products, buyers and sellers have good information, and businesses can be easily opened or closed."
+    },
+    {
+     "term": "pure monopoly",
+     "definition": "A market structure in which a single firm accounts for all industry sales of a particular good or service and in which there are barriers to entry."
+    },
+    {
+     "term": "relationship management",
+     "definition": "The practice of building, maintaining, and enhancing interactions with customers and other parties to develop long-term satisfaction through mutually beneficial partnerships."
+    },
+    {
+     "term": "strategic alliance",
+     "definition": "A cooperative agreement between business firms; sometimes called a strategic partnership."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Making Ethical Decisions and Managing a Socially Responsible Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "deontology",
+     "definition": "A philosophy in which a person will follow his or her obligations to an individual or society because upholding one's duty is what is ethically correct."
+    },
+    {
+     "term": "ethical issue",
+     "definition": "A situation where a person must choose from a set of actions that may be ethical or unethical."
+    },
+    {
+     "term": "ethics",
+     "definition": "A set of moral standards for judging whether something is right or wrong."
+    },
+    {
+     "term": "justice",
+     "definition": "What is considered fair according to the prevailing standards of society; an equitable distribution of the burdens and rewards that society has to offer."
+    },
+    {
+     "term": "utilitarianism",
+     "definition": "A philosophy that focuses on the consequences of an action to determine whether it is right or wrong; holds that an action that affects the majority adversely is morally wrong."
+    },
+    {
+     "term": "code of ethics",
+     "definition": "A set of guidelines prepared by a firm to provide its employees with the knowledge of what the firm expects in terms of their responsibilities and behavior toward fellow employees, customers, and suppliers."
+    },
+    {
+     "term": "corporate social responsibility (CSR)",
+     "definition": "The concern of businesses for the welfare of society as a whole; consists of obligations beyond those required by law or contracts."
+    },
+    {
+     "term": "corporate philanthropy",
+     "definition": "The practice of charitable giving by corporations; includes contributing cash, donating equipment and products, and supporting the volunteer efforts of company employees."
+    },
+    {
+     "term": "social investing",
+     "definition": "The practice of limiting investments to securities of companies that behave in accordance with the investor’s beliefs about ethical and social responsibility to encourage businesses to be more socially responsible."
+    },
+    {
+     "term": "stakeholders",
+     "definition": "Individuals or groups to whom a business has a responsibility; includes employees, customers, the general public, and investors."
+    },
+    {
+     "term": "strategic giving",
+     "definition": "The practice of tying philanthropy and corporate social responsibility efforts closely to a company’s mission or goals and targeting donations to the communities where a company does business."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Competing in the Global Marketplace",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balance of payments",
+     "definition": "A summary of a country’s international financial transactions showing the difference between the country’s total payments to and its total receipts from other countries."
+    },
+    {
+     "term": "balance of trade",
+     "definition": "The difference between the value of a country’s exports and the value of its imports during a specific time."
+    },
+    {
+     "term": "devaluation",
+     "definition": "A lowering of the value of a nation’s currency relative to other currencies."
+    },
+    {
+     "term": "exports",
+     "definition": "Goods and services produced in one country and sold to other countries."
+    },
+    {
+     "term": "floating exchange rates",
+     "definition": "A system in which prices of currencies move up and down based upon the demand for and supply of the various currencies."
+    },
+    {
+     "term": "global vision",
+     "definition": "The ability to recognize and react to international business opportunities, be aware of threats from foreign competition, and effectively use international distribution networks to obtain raw materials and move finished products to customers."
+    },
+    {
+     "term": "imports",
+     "definition": "Goods and services that are bought from other countries."
+    },
+    {
+     "term": "trade deficit",
+     "definition": "An unfavorable balance of trade that occurs when a country imports more than it exports."
+    },
+    {
+     "term": "trade surplus",
+     "definition": "A favorable balance of trade that occurs when a country exports more than it imports."
+    },
+    {
+     "term": "absolute advantage",
+     "definition": "The situation when a country can produce and sell a product at a lower cost than any other country or when it is the only country that can provide the product."
+    },
+    {
+     "term": "free trade",
+     "definition": "The policy of permitting the people and businesses of a country to buy and sell where they please without restrictions."
+    },
+    {
+     "term": "G20",
+     "definition": "Forum that brings together 19 countries plus the European Union and the African Union—the largest and fastest-growing economies in the world."
+    },
+    {
+     "term": "outsourcing",
+     "definition": "Sending work functions to another country, resulting in domestic workers losing their jobs."
+    },
+    {
+     "term": "principle of comparative advantage",
+     "definition": "The concept that each country should specialize in the products that it can produce most readily and cheaply and trade those products for those that other countries can produce more readily and cheaply."
+    },
+    {
+     "term": "protectionism",
+     "definition": "The policy of protecting home industries from outside competition by establishing artificial barriers such as tariffs and quotas."
+    },
+    {
+     "term": "buy-national regulations",
+     "definition": "Government rules that give special privileges to domestic manufacturers and retailers."
+    },
+    {
+     "term": "embargo",
+     "definition": "A total ban on imports or exports of a product."
+    },
+    {
+     "term": "exchange controls",
+     "definition": "Laws that require a company earning foreign exchange (foreign currency) from its exports to sell the foreign exchange to a control agency, such as a central bank."
+    },
+    {
+     "term": "import quota",
+     "definition": "A limit on the quantity of a certain good that can be imported."
+    },
+    {
+     "term": "protective tariffs",
+     "definition": "Tariffs that are imposed in order to make imports less attractive to buyers than domestic products are."
+    },
+    {
+     "term": "tariff",
+     "definition": "A tax imposed on imported goods."
+    },
+    {
+     "term": "dumping",
+     "definition": "The practice of charging a lower price for a product in foreign markets than in the firm’s home market."
+    },
+    {
+     "term": "International Monetary Fund (IMF)",
+     "definition": "An international organization, founded in 1945, that promotes trade, makes short-term loans to member nations, and acts as a lender of last resort for troubled nations."
+    },
+    {
+     "term": "Uruguay Round",
+     "definition": "A 1994 agreement originally signed by 117 nations to lower trade barriers worldwide."
+    },
+    {
+     "term": "World Bank",
+     "definition": "An international bank that offers low-interest loans, as well as advice and information, to developing nations."
+    },
+    {
+     "term": "World Trade Organization (WTO)",
+     "definition": "An organization established by the Uruguay Round in 1994 to oversee international trade, reduce trade barriers, and resolve disputes among member nations."
+    },
+    {
+     "term": "European integration",
+     "definition": "The delegation of limited sovereignty by European Union member states to the EU so that common laws and policies can be created at the European level."
+    },
+    {
+     "term": "European Union",
+     "definition": "Trade agreement among 27 European nations."
+    },
+    {
+     "term": "free-trade zone",
+     "definition": "An area where the nations allow free, or almost free, trade among each other while imposing tariffs on goods of nations outside the zone."
+    },
+    {
+     "term": "Mercosur",
+     "definition": "Trade agreement between Argentina, Bolivia, Brazil, Paraguay, and Uruguay."
+    },
+    {
+     "term": "North American Free Trade Agreement (NAFTA)",
+     "definition": "A 1993 agreement creating a free-trade zone including Canada, Mexico, and the United States; now replaced by the United States-Mexico-Canada Agreement (USMCA)."
+    },
+    {
+     "term": "preferential tariff",
+     "definition": "A tariff that is lower for some nations than for others."
+    },
+    {
+     "term": "contract manufacturing",
+     "definition": "The practice in which a foreign firm manufactures private-label goods under a domestic firm’s brand name."
+    },
+    {
+     "term": "countertrade",
+     "definition": "A form of international trade in which part or all of the payment for goods or services is in the form of other goods and services."
+    },
+    {
+     "term": "direct foreign investment",
+     "definition": "Active ownership of a foreign company or of manufacturing or marketing facilities in a foreign country."
+    },
+    {
+     "term": "exporting",
+     "definition": "The practice of selling domestically produced goods to buyers in another country."
+    },
+    {
+     "term": "joint venture",
+     "definition": "An agreement in which a domestic firm buys part of a foreign firm or joins with a foreign firm to create a new entity."
+    },
+    {
+     "term": "licensing",
+     "definition": "The legal process whereby a firm agrees to allow another firm to use a manufacturing process, trademark, patent, trade secret, or other proprietary knowledge in exchange for the payment of a royalty."
+    },
+    {
+     "term": "infrastructure",
+     "definition": "The basic institutions and public facilities upon which an economy’s development depends."
+    },
+    {
+     "term": "nationalism",
+     "definition": "A sense of national consciousness that boosts the culture and interests of one country over those of all other countries."
+    },
+    {
+     "term": "multinational corporations",
+     "definition": "Corporations that move resources, goods, services, and skills across national boundaries without regard to the country in which their headquarters are located."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Forms of Business Ownership",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "sole proprietorship",
+     "definition": "A business that is established, owned, operated, and often financed by one person."
+    },
+    {
+     "term": "general partners",
+     "definition": "Partners who have unlimited liability for all of the firm’s business obligations and who control its operations."
+    },
+    {
+     "term": "general partnership",
+     "definition": "A partnership in which all partners share in the management and profits. Each partner can act on behalf of the firm and has unlimited liability for all its business obligations."
+    },
+    {
+     "term": "limited partners",
+     "definition": "Partners whose liability for the firm’s business obligations is limited to the amount of their investment. They help to finance the business but do not participate in the firm’s operations."
+    },
+    {
+     "term": "limited partnership",
+     "definition": "A partnership with one or more general partners, who have unlimited liability, and one or more limited partners, whose liability is limited to the amount of their investment in the company."
+    },
+    {
+     "term": "partnership",
+     "definition": "An association of two or more individuals who agree to operate a business together for profit."
+    },
+    {
+     "term": "board of directors",
+     "definition": "A group of people elected by the stockholders to handle the overall management of a corporation, such as setting major corporate goals and policies, hiring corporate officers, and overseeing the firm’s operations and finances."
+    },
+    {
+     "term": "corporation",
+     "definition": "A legal entity with an existence and life separate from its owners, who are not personally liable for the entity’s debts. A corporation is chartered by the state in which it is formed and can own property, enter into contracts, sue and be sued, and engage in business operations under the terms of its charter."
+    },
+    {
+     "term": "C corporation",
+     "definition": "A conventional or basic form of corporate organization."
+    },
+    {
+     "term": "limited liability company (LLC)",
+     "definition": "A hybrid organization that offers the same liability protection as a corporation but may be taxed as either a partnership or a corporation."
+    },
+    {
+     "term": "S corporation",
+     "definition": "A hybrid entity that is organized like a corporation, with stockholders, directors, and officers, but taxed like a partnership, with income and losses flowing through to the stockholders and taxed as their personal income."
+    },
+    {
+     "term": "stockholders (or shareholders)",
+     "definition": "The owners of a corporation who hold shares of stock that carry certain rights."
+    },
+    {
+     "term": "buyer cooperative",
+     "definition": "A group of cooperative members who unite for combined purchasing power."
+    },
+    {
+     "term": "cooperative",
+     "definition": "A legal entity typically formed by people with similar interests, such as suppliers or customers, to reduce costs and gain economic power. A cooperative has limited liability, an unlimited life span, an elected board of directors, and an administrative staff; all profits are distributed to the member-owners in proportion to their contributions."
+    },
+    {
+     "term": "joint venture",
+     "definition": "Two or more companies that form an alliance to pursue a specific project, usually for a specified time period."
+    },
+    {
+     "term": "seller cooperative",
+     "definition": "Individual producers who join together to compete more effectively with large producers."
+    },
+    {
+     "term": "franchise agreement",
+     "definition": "A contract setting out the terms of a franchising arrangement, including the rules for running the franchise, the services provided by the franchisor, and the financial terms. Under the contract, the franchisee is allowed to use the franchisor’s business name, trademark, and logo."
+    },
+    {
+     "term": "franchisee",
+     "definition": "In a franchising arrangement, the individual or company that sells the goods or services of the franchisor in a certain geographic area."
+    },
+    {
+     "term": "franchising",
+     "definition": "A form of business organization based on a business arrangement between a franchisor, which supplies the product or service concept, and the franchisee, who sells the goods or services of the franchisor in a certain geographic area."
+    },
+    {
+     "term": "franchisor",
+     "definition": "In a franchising arrangement, the company that supplies the product or service concept to the franchisee."
+    },
+    {
+     "term": "acquisition",
+     "definition": "The purchase of a target company by another corporation or by an investor group typically negotiated with the target company board of directors."
+    },
+    {
+     "term": "conglomerate merger",
+     "definition": "A merger of companies in unrelated businesses; done to reduce risk."
+    },
+    {
+     "term": "horizontal merger",
+     "definition": "A merger of companies at the same stage in the same industry; done to reduce costs, expand product offerings, or reduce competition."
+    },
+    {
+     "term": "leveraged buyout (LBO)",
+     "definition": "A corporate takeover financed by large amounts of borrowed money; can be started by outside investors or the corporation’s management."
+    },
+    {
+     "term": "merger",
+     "definition": "The combination of two or more firms to form one new company."
+    },
+    {
+     "term": "vertical merger",
+     "definition": "A merger of companies at different stages in the same industry; done to gain control over supplies of resources or to gain access to different markets."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Entrepreneurship: Starting and Managing Your Own Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "entrepreneurs",
+     "definition": "People with vision, drive, and creativity who are willing to take the risk of starting and managing a business to make a profit, or greatly changing the scope and direction of an existing firm."
+    },
+    {
+     "term": "intrapreneurs",
+     "definition": "Entrepreneurs who apply their creativity, vision, and risk-taking within a large corporation, rather than starting a company of their own."
+    },
+    {
+     "term": "small business",
+     "definition": "A business with under 500 employees that is independently managed, is owned by an individual or a small group of investors, is based locally, and is not a dominant company in its industry."
+    },
+    {
+     "term": "angel investors",
+     "definition": "Individual investors or groups of experienced investors who provide financing for start-up businesses by investing their own funds."
+    },
+    {
+     "term": "business plan",
+     "definition": "A formal written statement that describes in detail the idea for a new business and how it will be carried out; includes a general description of the company, the qualifications of the owner(s), a description of the product or service, an analysis of the market, and a financial plan."
+    },
+    {
+     "term": "debt",
+     "definition": "A form of business financing consisting of borrowed funds that must be repaid with interest over a stated time period."
+    },
+    {
+     "term": "equity",
+     "definition": "A form of business financing consisting of funds raised through the sale of stock (i.e., ownership) in a business."
+    },
+    {
+     "term": "venture capital",
+     "definition": "Financing obtained from venture capitalists, investment firms that specialize in financing small, high-growth companies and receive an ownership interest and a voice in management in return for their money."
+    },
+    {
+     "term": "Small Business Administration (SBA)",
+     "definition": "A government agency that advocates for small business; specifically it helps people start and manage small businesses, advises them in the areas of finance and management, and helps them win federal contracts."
+    },
+    {
+     "term": "Small Business Investment Company (SBIC)",
+     "definition": "Privately owned and managed investment companies that are licensed by the Small Business Administration and provide long-term financing for small businesses."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Management and Leadership in Today's Organizations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "effectiveness",
+     "definition": "The ability to produce the desired result or good."
+    },
+    {
+     "term": "efficiency",
+     "definition": "Using the least amount of resources to accomplish the organization’s goals."
+    },
+    {
+     "term": "management",
+     "definition": "The process of guiding the development, maintenance, and allocation of resources to attain organizational goals."
+    },
+    {
+     "term": "contingency plans",
+     "definition": "Plans that identify alternative courses of action for very unusual or crisis situations; typically stipulate the chain of command, standard operating procedures, and communication channels the organization will use during an emergency."
+    },
+    {
+     "term": "mission",
+     "definition": "An organization’s purpose and reason for existing; its long-term goals."
+    },
+    {
+     "term": "mission statement",
+     "definition": "A statement that conveys an organization’s purpose and reason for existing and describes its basic philosophy."
+    },
+    {
+     "term": "operational planning",
+     "definition": "The process of creating specific standards, methods, policies, and procedures that are used in specific functional areas of the organization; helps guide and control the implementation of tactical plans."
+    },
+    {
+     "term": "planning",
+     "definition": "The process of deciding what needs to be done to achieve organizational objectives; identifying when and how it will be done; and determining who should do it."
+    },
+    {
+     "term": "strategic planning",
+     "definition": "The process of creating long-range (one to five years), broad goals for the organization and determining what resources will be needed to accomplish those goals."
+    },
+    {
+     "term": "tactical planning",
+     "definition": "The process of beginning to implement a strategic plan by addressing issues of coordination and allocating resources to different parts of the organization; has a shorter time frame (less than one year) and more specific objectives than strategic planning."
+    },
+    {
+     "term": "middle management",
+     "definition": "Managers who design and carry out tactical plans in specific areas of the company."
+    },
+    {
+     "term": "organizing",
+     "definition": "The process of coordinating and allocating a firm’s resources in order to carry out its plans."
+    },
+    {
+     "term": "supervisory (first-line) management",
+     "definition": "Managers who design and carry out operation plans for the ongoing daily activities of the firm."
+    },
+    {
+     "term": "top management",
+     "definition": "The highest level of managers; includes CEOs, presidents, and vice presidents, who develop strategic plans."
+    },
+    {
+     "term": "autocratic leaders",
+     "definition": "Directive leaders who prefer to make decisions and solve problems on their own with little input from subordinates"
+    },
+    {
+     "term": "coercive power",
+     "definition": "Power that is derived from an individual’s ability to threaten negative outcomes."
+    },
+    {
+     "term": "consensual leaders",
+     "definition": "Leaders who encourage discussion about issues and then require that all parties involved agree to the final decision."
+    },
+    {
+     "term": "consultative leaders",
+     "definition": "Leaders who confer with subordinates before making a decision but who retain the final decision-making authority."
+    },
+    {
+     "term": "corporate culture",
+     "definition": "The set of attitudes, values, and standards that distinguishes one organization from another."
+    },
+    {
+     "term": "democratic leaders",
+     "definition": "Leaders who solicit input from all members of the group and then allow the members to make the final decision through a vote."
+    },
+    {
+     "term": "empowerment",
+     "definition": "The process of giving employees increased autonomy and discretion to make decisions, as well as control over the resources needed to implement those decisions."
+    },
+    {
+     "term": "expert power",
+     "definition": "Power that is derived from an individual’s extensive knowledge in one or more areas."
+    },
+    {
+     "term": "free-rein (laissez-faire) leadership",
+     "definition": "A leadership style in which the leader turns over all authority and control to subordinates."
+    },
+    {
+     "term": "leadership",
+     "definition": "The process of guiding and motivating others toward the achievement of organizational goals."
+    },
+    {
+     "term": "leadership style",
+     "definition": "The relatively consistent way that individuals in leadership positions attempt to influence the behavior of others."
+    },
+    {
+     "term": "legitimate power",
+     "definition": "Power that is derived from an individual’s position in an organization."
+    },
+    {
+     "term": "participative leaders",
+     "definition": "Leaders who share decision-making with group members and encourage discussion of issues and alternatives; includes democratic, consensual, and consultative styles."
+    },
+    {
+     "term": "power",
+     "definition": "The ability to influence others to behave in a particular way."
+    },
+    {
+     "term": "referent power",
+     "definition": "Power that is derived from an individual’s personal charisma and the respect and/or admiration the individual inspires."
+    },
+    {
+     "term": "reward power",
+     "definition": "Power that is derived from an individual’s control over rewards."
+    },
+    {
+     "term": "situational leadership",
+     "definition": "Selecting a leadership style based on the maturity and competency level of those who will complete the task."
+    },
+    {
+     "term": "controlling",
+     "definition": "The process of assessing the organization’s progress toward accomplishing its goals; includes monitoring the implementation of a plan and correcting deviations from the plan."
+    },
+    {
+     "term": "decisional roles",
+     "definition": "A manager’s activities as an entrepreneur, resource allocator, conflict resolver, or negotiator."
+    },
+    {
+     "term": "informational roles",
+     "definition": "A manager’s activities as an information gatherer, an information disseminator, or a spokesperson for the company."
+    },
+    {
+     "term": "interpersonal roles",
+     "definition": "A manager’s activities as a figurehead, company leader, or liaison."
+    },
+    {
+     "term": "nonprogrammed decisions",
+     "definition": "Responses to infrequent, unforeseen, or very unusual problems and opportunities where the manager does not have a precedent to follow in decision-making."
+    },
+    {
+     "term": "programmed decisions",
+     "definition": "Decisions made in response to frequently occurring routine situations."
+    },
+    {
+     "term": "conceptual skills",
+     "definition": "A manager’s ability to view the organization as a whole, understand how the various parts are interdependent, and assess how the organization relates to its external environment."
+    },
+    {
+     "term": "human relations skills",
+     "definition": "A manager’s interpersonal skills that are used to accomplish goals through the use of human resources."
+    },
+    {
+     "term": "technical skills",
+     "definition": "A manager’s specialized areas of knowledge and expertise, as well as the ability to apply that knowledge."
+    },
+    {
+     "term": "global management skills",
+     "definition": "A manager’s ability to operate in diverse cultural environments."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Designing Organizational Structures",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "customer departmentalization",
+     "definition": "Departmentalization that is based on the primary type of customer served by the organizational unit."
+    },
+    {
+     "term": "departmentalization",
+     "definition": "The process of grouping jobs together so that similar or associated tasks and activities can be coordinated."
+    },
+    {
+     "term": "division of labor",
+     "definition": "The process of dividing work into separate jobs and assigning tasks to workers."
+    },
+    {
+     "term": "functional departmentalization",
+     "definition": "Departmentalization that is based on the primary functions performed within an organizational unit."
+    },
+    {
+     "term": "geographic departmentalization",
+     "definition": "Departmentalization that is based on the geographic segmentation of the organizational units."
+    },
+    {
+     "term": "line-and-staff organization",
+     "definition": "An organizational structure that includes both line and staff positions."
+    },
+    {
+     "term": "line organization",
+     "definition": "An organizational structure with direct, clear lines of authority and communication flowing from the top managers downward."
+    },
+    {
+     "term": "line positions",
+     "definition": "All positions in the organization directly concerned with producing goods and services and that are directly connected from top to bottom."
+    },
+    {
+     "term": "organization",
+     "definition": "The order and design of relationships within a firm; consists of two or more people working together with a common objective and clarity of purpose."
+    },
+    {
+     "term": "organization chart",
+     "definition": "A visual representation of the structured relationships among tasks and the people given the authority to do those tasks."
+    },
+    {
+     "term": "process departmentalization",
+     "definition": "Departmentalization that is based on the production process used by the organizational unit."
+    },
+    {
+     "term": "product departmentalization",
+     "definition": "Departmentalization that is based on the goods or services produced or sold by the organizational unit."
+    },
+    {
+     "term": "specialization",
+     "definition": "The degree to which tasks are subdivided into smaller jobs."
+    },
+    {
+     "term": "staff positions",
+     "definition": "Positions in an organization held by individuals who provide the administrative and support services that line employees need to achieve the firm’s goals."
+    },
+    {
+     "term": "committee structure",
+     "definition": "An organizational structure in which authority and responsibility are held by a group rather than an individual."
+    },
+    {
+     "term": "matrix structure (project management)",
+     "definition": "An organizational structure that combines functional and product departmentalization by bringing together people from different functional areas of the organization to work on a special project."
+    },
+    {
+     "term": "cross-functional team",
+     "definition": "Members from the same organizational level but from different functional areas."
+    },
+    {
+     "term": "group cohesiveness",
+     "definition": "The degree to which group members want to stay in the group and tend to resist outside influences."
+    },
+    {
+     "term": "problem-solving teams",
+     "definition": "Usually members of the same department who meet regularly to suggest ways to improve operations and solve specific problems."
+    },
+    {
+     "term": "self-managed work teams",
+     "definition": "Teams without formal supervision that plan, select alternatives, and evaluate their own performance."
+    },
+    {
+     "term": "work groups",
+     "definition": "The groups that share resources and coordinate efforts to help members better perform their individual jobs."
+    },
+    {
+     "term": "work teams",
+     "definition": "Like a work group but also requires the pooling of knowledge, skills, abilities, and resources to achieve a common goal."
+    },
+    {
+     "term": "authority",
+     "definition": "Legitimate power, granted by the organization and acknowledged by employees, that allows an individual to request action and expect compliance."
+    },
+    {
+     "term": "chain of command",
+     "definition": "The line of authority that extends from one level of an organization’s hierarchy to the next, from top to bottom, and makes clear who reports to whom."
+    },
+    {
+     "term": "delegation of authority",
+     "definition": "The assignment of some degree of authority and responsibility to persons lower in the chain of command."
+    },
+    {
+     "term": "managerial hierarchy",
+     "definition": "The levels of management within an organization; typically includes top, middle, and supervisory management."
+    },
+    {
+     "term": "span of control",
+     "definition": "The number of employees a manager directly supervises; also called span of management."
+    },
+    {
+     "term": "centralization",
+     "definition": "The degree to which formal authority is concentrated in one area or level of an organization. Top management makes most of the decisions."
+    },
+    {
+     "term": "decentralization",
+     "definition": "The process of pushing decision-making authority down the organizational hierarchy."
+    },
+    {
+     "term": "mechanistic organization",
+     "definition": "An organizational structure that is characterized by a relatively high degree of job specialization, rigid departmentalization, many layers of management, narrow spans of control, centralized decision-making, and a long chain of command."
+    },
+    {
+     "term": "organic organization",
+     "definition": "An organizational structure that is characterized by a relatively low degree of job specialization, loose departmentalization, few levels of management, wide spans of control, decentralized decision-making, and a short chain of command."
+    },
+    {
+     "term": "formal organization",
+     "definition": "The order and design of relationships within a firm; consists of two or more people working together with a common objective and clarity of purpose."
+    },
+    {
+     "term": "informal organization",
+     "definition": "The network of connections and channels of communication based on the informal relationships of individuals inside an organization."
+    },
+    {
+     "term": "reengineering",
+     "definition": "The complete redesign of business structures and processes in order to improve operations."
+    },
+    {
+     "term": "virtual corporation",
+     "definition": "A network of independent companies linked by information technology to share skills, costs, and access to one another’s markets; allows the companies to come together quickly to exploit rapidly changing opportunities."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Managing Human Resources and Labor Relations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contingent worker",
+     "definition": "Individual who has temporary employment, either full- or part-time, hired on a non-permanent basis."
+    },
+    {
+     "term": "human resource (HR) management",
+     "definition": "The process of hiring, developing, motivating, and evaluating employees to achieve organizational goals."
+    },
+    {
+     "term": "human resource planning",
+     "definition": "Creating a strategy for meeting current and future human resource needs."
+    },
+    {
+     "term": "job analysis",
+     "definition": "A study of the tasks required to do a particular job well."
+    },
+    {
+     "term": "job description",
+     "definition": "The tasks and responsibilities of a job."
+    },
+    {
+     "term": "job specification",
+     "definition": "A list of the skills, knowledge, and abilities a person must have to fill a job."
+    },
+    {
+     "term": "succession planning",
+     "definition": "Examination of current employees to identify people who can fill vacancies and be promoted."
+    },
+    {
+     "term": "job fair",
+     "definition": "An event, typically one or two days, held at a convention center to bring together job seekers and firms that are searching for employees."
+    },
+    {
+     "term": "recruitment",
+     "definition": "The attempt to find and attract qualified applicants in the external labor market."
+    },
+    {
+     "term": "recruitment branding",
+     "definition": "Presenting an accurate and positive image of the firm to those being recruited."
+    },
+    {
+     "term": "selection",
+     "definition": "The process of determining which persons in the applicant pool possess the qualifications necessary to be successful on the job."
+    },
+    {
+     "term": "selection interview",
+     "definition": "An in-depth discussion of an applicant’s work experience, skills and abilities, education, and career interests."
+    },
+    {
+     "term": "apprenticeship",
+     "definition": "A form of on-the-job training that combines specific job instruction with classroom instruction."
+    },
+    {
+     "term": "job rotation",
+     "definition": "Reassignment of workers to several different jobs over time so that they can learn the basics of each job."
+    },
+    {
+     "term": "mentoring",
+     "definition": "A form of on-the-job training in which a senior manager or other experienced employee provides job- and career-related information to a mentee."
+    },
+    {
+     "term": "orientation",
+     "definition": "Presentation to get the new employee ready to perform their job."
+    },
+    {
+     "term": "programmed instruction",
+     "definition": "A form of computer-assisted off-the-job training."
+    },
+    {
+     "term": "simulation",
+     "definition": "A scaled-down version or mock-up of equipment, processes, or a work environment."
+    },
+    {
+     "term": "training and development",
+     "definition": "Activities that provide learning situations in which an employee acquires additional knowledge or skills to increase job performance."
+    },
+    {
+     "term": "performance appraisal",
+     "definition": "A comparison of actual performance with expected performance to assess an employee’s contributions to the organization."
+    },
+    {
+     "term": "incentive pay",
+     "definition": "Additional pay for attaining a specific goal."
+    },
+    {
+     "term": "unemployment compensation",
+     "definition": "Government payment to unemployed former workers."
+    },
+    {
+     "term": "worker’s compensation",
+     "definition": "Pay for lost work time due to employment-related injuries."
+    },
+    {
+     "term": "agency shop",
+     "definition": "Workers don’t have to join a union but must pay union dues."
+    },
+    {
+     "term": "collective bargaining",
+     "definition": "Negotiating a labor agreement."
+    },
+    {
+     "term": "federation",
+     "definition": "A collection of unions banded together to achieve common goals."
+    },
+    {
+     "term": "labor union",
+     "definition": "An organization that represents workers in dealing with management."
+    },
+    {
+     "term": "local union",
+     "definition": "Branch of a national union that represents workers in a specific plant or geographic area."
+    },
+    {
+     "term": "management rights clause",
+     "definition": "Clause in a labor agreement that gives management the right to manage the business except as specified in the contract."
+    },
+    {
+     "term": "open shop",
+     "definition": "Workers do not have to join the union or pay union dues."
+    },
+    {
+     "term": "right-to-work law",
+     "definition": "State laws that an employee does not have to join a union."
+    },
+    {
+     "term": "shop steward",
+     "definition": "An elected union official that represents union members to management when workers have complaints."
+    },
+    {
+     "term": "union shop",
+     "definition": "Nonunion workers can be hired but must join the union later."
+    },
+    {
+     "term": "arbitration",
+     "definition": "Settling labor-management disputes through a third party. The decision is final and binding."
+    },
+    {
+     "term": "grievance",
+     "definition": "A formal complaint by a union worker that management has violated the contract."
+    },
+    {
+     "term": "selective strike strategy",
+     "definition": "Strike at a critical plant that typically stops operations system-wide."
+    },
+    {
+     "term": "affirmative action programs",
+     "definition": "Programs established by organizations to expand job opportunities for women and minorities."
+    },
+    {
+     "term": "conciliation",
+     "definition": "Negotiation process in which a specialist in labor-management negotiations acts as a go-between for management and the unions and helps focus on the problems."
+    },
+    {
+     "term": "Equal Employment Opportunity Commission (EEOC)",
+     "definition": "Processes discrimination complaints, issues regulations regarding discrimination, and disseminates information."
+    },
+    {
+     "term": "mediation",
+     "definition": "Negotiation process in which a specialist facilitates labor-management contract discussions and suggests compromises."
+    },
+    {
+     "term": "Occupational Safety and Health Administration (OSHA)",
+     "definition": "Sets workplace safety and health standards and assures compliance."
+    },
+    {
+     "term": "protected classes",
+     "definition": "The specific groups who have legal protection against employment discrimination; include categories of race, national origin, disability, religion, and others."
+    },
+    {
+     "term": "competitive advantage",
+     "definition": "A set of unique features of an organization that are perceived by customers and potential customers as significant and superior to the competition."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Motivating Employees",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "motivation",
+     "definition": "Something that prompts a person to release his or her energy in a certain direction."
+    },
+    {
+     "term": "need",
+     "definition": "The gap between what is and what is required."
+    },
+    {
+     "term": "scientific management",
+     "definition": "A system of management developed by Frederick W. Taylor and based on four principles: developing a scientific approach for each element of a job, scientifically selecting and training workers, encouraging cooperation between workers and managers, and dividing work and responsibility between management and workers according to who can better perform a particular task."
+    },
+    {
+     "term": "want",
+     "definition": "The gap between what is and what is desired."
+    },
+    {
+     "term": "Hawthorne effect",
+     "definition": "The phenomenon that employees perform better when they feel singled out for attention or feel that management is concerned about their welfare."
+    },
+    {
+     "term": "Maslow’s hierarchy of needs",
+     "definition": "A theory of motivation developed by Abraham Maslow; holds that humans have five levels of needs and act to satisfy their unmet needs. At the base of the hierarchy are fundamental physiological needs, followed in order by safety, social, esteem, and self-actualization needs."
+    },
+    {
+     "term": "Theory X",
+     "definition": "A management style, formulated by Douglas McGregor, that is based on a pessimistic view of human nature and assumes that the average person dislikes work, will avoid it if possible, prefers to be directed, avoids responsibility, and wants security above all."
+    },
+    {
+     "term": "Theory Y",
+     "definition": "A management style, formulated by Douglas McGregor, that is based on a relatively optimistic view of human nature; assumes that the average person wants to work, accepts responsibility, is willing to help solve problems, and can be self-directed and self-controlled."
+    },
+    {
+     "term": "Theory Z",
+     "definition": "A theory developed by William Ouchi that combines U.S. and Japanese business practices by emphasizing long-term employment, slow career development, moderate specialization, group decision-making, individual responsibility, relatively informal control over the employee, and concern for workers."
+    },
+    {
+     "term": "hygiene factors",
+     "definition": "Extrinsic elements of the work environment that do not serve as a source of employee satisfaction or motivation."
+    },
+    {
+     "term": "motivating factors",
+     "definition": "Intrinsic job elements that lead to worker satisfaction."
+    },
+    {
+     "term": "equity theory",
+     "definition": "A theory of motivation that holds that worker satisfaction is influenced by employees’ perceptions about how fairly they are treated compared with their coworkers."
+    },
+    {
+     "term": "expectancy theory",
+     "definition": "A theory of motivation that holds that the probability of an individual acting in a particular way depends on the strength of that individual’s belief that the act will have a particular outcome and on whether the individual values that outcome."
+    },
+    {
+     "term": "goal-setting theory",
+     "definition": "A theory of motivation based on the premise that an individual’s intention to work toward a goal is a primary source of motivation."
+    },
+    {
+     "term": "punishment",
+     "definition": "Anything that decreases a specific behavior."
+    },
+    {
+     "term": "reinforcement theory",
+     "definition": "A theory of motivation that holds that people do things because they know that certain consequences will follow."
+    },
+    {
+     "term": "reward",
+     "definition": "Anything that increases a specific behavior."
+    },
+    {
+     "term": "job enlargement",
+     "definition": "The horizontal expansion of a job by increasing the number and variety of tasks that a person performs."
+    },
+    {
+     "term": "job enrichment",
+     "definition": "The vertical expansion of a job by increasing the employee’s autonomy, responsibility, and decision-making authority."
+    },
+    {
+     "term": "job rotation",
+     "definition": "The shifting of workers from one job to another; also called cross-training."
+    },
+    {
+     "term": "job sharing",
+     "definition": "A scheduling option that allows two individuals to split the tasks, responsibilities, and work hours of one 40-hour-per-week job."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Achieving World-Class Operations Management",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "operations management",
+     "definition": "Management of the production process."
+    },
+    {
+     "term": "production",
+     "definition": "The creation of products and services by turning inputs, such as natural resources, raw materials, human resources, and capital, into outputs, which are products and services."
+    },
+    {
+     "term": "production planning",
+     "definition": "The aspect of operations management in which the firm considers the competitive environment and its own strategic goals in an effort to find the best production methods."
+    },
+    {
+     "term": "assembly process",
+     "definition": "A production process in which the basic inputs are either combined to create the output or transformed into the output."
+    },
+    {
+     "term": "continuous process",
+     "definition": "A production process that uses long production runs lasting days, weeks, or months without equipment shutdowns; generally used for high-volume, low-variety products with standardized parts."
+    },
+    {
+     "term": "customization",
+     "definition": "The production of goods or services one at a time according to the specific needs or wants of individual customers."
+    },
+    {
+     "term": "intermittent process",
+     "definition": "A production process that uses short production runs to make batches of different products; generally used for low-volume, high-variety products."
+    },
+    {
+     "term": "job shop",
+     "definition": "A manufacturing firm that produces goods in response to customer orders."
+    },
+    {
+     "term": "mass customization",
+     "definition": "A manufacturing process in which goods are mass-produced up to a point and then custom-tailored to the needs or desires of individual customers."
+    },
+    {
+     "term": "mass production",
+     "definition": "The manufacture of many identical goods at once."
+    },
+    {
+     "term": "process manufacturing",
+     "definition": "A production process in which the basic input is broken down into one or more outputs (products)."
+    },
+    {
+     "term": "production process",
+     "definition": "The way a good or service is created."
+    },
+    {
+     "term": "cellular manufacturing",
+     "definition": "Production technique that uses small, self-contained production units, each performing all or most of the tasks necessary to complete a manufacturing order."
+    },
+    {
+     "term": "fixed-position layout",
+     "definition": "A facility arrangement in which the product stays in one place and workers and machinery move to it as needed."
+    },
+    {
+     "term": "process layout",
+     "definition": "A facility arrangement in which work flows according to the production process. All workers performing similar tasks are grouped together, and products pass from one workstation to another."
+    },
+    {
+     "term": "product (or assembly-line) layout",
+     "definition": "A facility arrangement in which workstations or departments are arranged in a line with products moving along the line."
+    },
+    {
+     "term": "bill of material",
+     "definition": "A list of the items and the number of each required to make a given product."
+    },
+    {
+     "term": "blockchain technology",
+     "definition": "Refers to a decentralized “public ledger” of all transactions that have ever been executed. It is constantly expanding, as “completed” blocks are added to the ledger with each new transaction."
+    },
+    {
+     "term": "electronic data interchange (EDI)",
+     "definition": "The electronic exchange of information between two trading partners."
+    },
+    {
+     "term": "enterprise resource planning (ERP)",
+     "definition": "A computerized resource-planning system that incorporates information about the firm’s suppliers and customers with its internally generated data."
+    },
+    {
+     "term": "inventory",
+     "definition": "The supply of goods that a firm holds for use in production or for sale to customers."
+    },
+    {
+     "term": "inventory management",
+     "definition": "The determination of how much of each type of inventory a firm will keep on hand and the ordering, receiving, storing, and tracking of inventory."
+    },
+    {
+     "term": "make-or-buy decision",
+     "definition": "The determination by a firm of whether to make its own production materials or to buy them from outside sources."
+    },
+    {
+     "term": "manufacturing resource planning II (MRPII)",
+     "definition": "A complex computerized system that integrates data from many departments to allow managers to more accurately forecast and assess the impact of production plans on profitability."
+    },
+    {
+     "term": "materials requirement planning (MRP)",
+     "definition": "A computerized system of controlling the flow of resources and inventory. A compehensive schedule is used to ensure that the materials, labor, and equipment needed for production are at the right places in the right amounts at the right times."
+    },
+    {
+     "term": "outsourcing",
+     "definition": "The purchase of items from an outside source rather than making them internally."
+    },
+    {
+     "term": "perpetual inventory",
+     "definition": "A continuously updated list of inventory levels, orders, sales, and receipts."
+    },
+    {
+     "term": "purchasing",
+     "definition": "The process of buying production inputs from various sources; also called procurement."
+    },
+    {
+     "term": "supply chain",
+     "definition": "The entire sequence of securing inputs, producing goods, and delivering goods to customers."
+    },
+    {
+     "term": "supply-chain management",
+     "definition": "The process of smoothing transitions along the supply chain so that the firm can satisfy its customers with quality products and services; focuses on developing tight bonds with suppliers."
+    },
+    {
+     "term": "critical path",
+     "definition": "In a critical path method network, the longest path through the linked activities."
+    },
+    {
+     "term": "critical path method (CPM)",
+     "definition": "A scheduling tool that enables a manager to determine the critical path of activities for a project—the activities that will cause the entire project to fall behind schedule if they are not completed on time."
+    },
+    {
+     "term": "Gantt charts",
+     "definition": "Bar graphs plotted on a time line that show the relationship between scheduled and actual production."
+    },
+    {
+     "term": "program evaluation and review technique (PERT)",
+     "definition": "A scheduling tool that is similar to the CPM method but assigns three time estimates for each activity (optimistic, most probable, and pessimistic); allows managers to anticipate delays and potential problems and schedule accordingly."
+    },
+    {
+     "term": "routing",
+     "definition": "The aspect of production control that involves setting out the work flow—the sequence of machines and operations through which the product or service progresses from start to finish."
+    },
+    {
+     "term": "scheduling",
+     "definition": "The aspect of production control that involves specifying and controlling the time required for each step in the production process."
+    },
+    {
+     "term": "value-stream mapping",
+     "definition": "Routing technique that uses simple icons to visually represent the flow of materials and information from suppliers through the factory to customers."
+    },
+    {
+     "term": "continuous improvement",
+     "definition": "A commitment to constantly seek better ways of doing things in order to achieve greater efficiency and improve quality."
+    },
+    {
+     "term": "ISO 9000",
+     "definition": "A set of five technical standards of quality management created by the International Organization for Standardization to provide a uniform way of determining whether manufacturing plants and service organizations conform to sound quality procedures."
+    },
+    {
+     "term": "ISO 14000",
+     "definition": "A set of technical standards designed by the International Organization for Standardization to promote clean production processes to protect the environment."
+    },
+    {
+     "term": "just-in-time (JIT)",
+     "definition": "A system in which materials arrive exactly when they are needed for production, rather than being stored on-site."
+    },
+    {
+     "term": "lean manufacturing",
+     "definition": "Streamlining production by eliminating steps in the production process that do not add benefits that customers want."
+    },
+    {
+     "term": "Malcolm Baldrige National Quality Award",
+     "definition": "An award given to recognize U.S. companies that offer goods and services of world-class quality; established by Congress and named for a former secretary of commerce."
+    },
+    {
+     "term": "quality",
+     "definition": "Goods and services that meet customer expectations by providing reliable performance."
+    },
+    {
+     "term": "quality control",
+     "definition": "The process of creating quality standards, producing goods that meet them, and measuring finished goods and services against them."
+    },
+    {
+     "term": "Six Sigma",
+     "definition": "A quality-control process that relies on defining what needs to be done to ensure quality, measuring and analyzing production results statistically, and finding ways to improve and control quality."
+    },
+    {
+     "term": "Total Quality Management (TQM)",
+     "definition": "The use of quality principles in all aspects of a company’s production and operations."
+    },
+    {
+     "term": "CAD/CAM systems",
+     "definition": "Linked computer systems that combine the advantages of computer-aided design and computer-aided manufacturing. The system helps design the product, control the flow of resources needed to produce the product, and operate the production process."
+    },
+    {
+     "term": "computer-aided design (CAD)",
+     "definition": "The use of computers to design and test new products and modify existing ones."
+    },
+    {
+     "term": "computer-aided manufacturing (CAM)",
+     "definition": "The use of computers to develop and control the production process."
+    },
+    {
+     "term": "computer-integrated manufacturing (CIM)",
+     "definition": "The combination of computerized manufacturing processes (such as robots and flexible manufacturing systems) with other computerized systems that control design, inventory, production, and purchasing."
+    },
+    {
+     "term": "flexible manufacturing system (FMS)",
+     "definition": "A system that combines automated workstations with computer-controlled transportation devices—automatic guided vehicles (AGV)—that move materials between workstations and into and out of the system."
+    },
+    {
+     "term": "robotics",
+     "definition": "The technology involved in designing, constructing, and operating computer-controlled machines that can perform tasks independently."
+    },
+    {
+     "term": "business process management (BPM)",
+     "definition": "A unified system that has the power to integrate and optimize a company’s sprawling functions by automating much of what it does."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Creating Products and Pricing Strategies to Meet Customers' Needs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "customer satisfaction",
+     "definition": "The customer’s feeling that a product has met or exceeded expectations."
+    },
+    {
+     "term": "customer value",
+     "definition": "The ratio of benefits to the sacrifice necessary to obtain those benefits, as determined by the customer; reflects the willingness of customers to actually buy a product."
+    },
+    {
+     "term": "exchange",
+     "definition": "The process in which two parties give something of value to each other to satisfy their respective needs."
+    },
+    {
+     "term": "marketing",
+     "definition": "The process of discovering the needs and wants of potential buyers and customers and then providing goods and services that meet or exceed their expectations."
+    },
+    {
+     "term": "marketing concept",
+     "definition": "Identifying consumer needs and then producing the goods or services that will satisfy them while making a profit for the organization."
+    },
+    {
+     "term": "relationship marketing",
+     "definition": "A strategy that focuses on forging long-term partnerships with customers by offering value and providing customer satisfaction."
+    },
+    {
+     "term": "competitive advantage",
+     "definition": "A set of unique features of a company and its products that are perceived by the target market as significant and superior to those of the competition; also called differential advantage."
+    },
+    {
+     "term": "cost competitive advantage",
+     "definition": "A firm’s ability to produce a product or service at a lower cost than all other competitors in an industry while maintaining satisfactory profit margins."
+    },
+    {
+     "term": "differential competitive advantage",
+     "definition": "A firm’s ability to provide a unique product or service with a set of features that the target market perceives as important and better than the competitor’s."
+    },
+    {
+     "term": "environmental scanning",
+     "definition": "The process in which a firm continually collects and evaluates information about its external environment."
+    },
+    {
+     "term": "five Ps",
+     "definition": "The traditional 4Ps of marketing: product, price, promotion, place (distribution), now with people added as a key marketing component, which together make up the marketing mix."
+    },
+    {
+     "term": "niche competitive advantage",
+     "definition": "A firm’s ability to target and effectively serve a single segment of the market, often within a limited geographic area."
+    },
+    {
+     "term": "target market",
+     "definition": "The specific group of consumers toward which a firm could direct its marketing efforts. It is often divided into segments so that marketing strategies can be directed to a more specific target."
+    },
+    {
+     "term": "distribution strategy",
+     "definition": "Creating the means by which products flow from the producer to the consumer."
+    },
+    {
+     "term": "marketing mix",
+     "definition": "The blend of product offering, pricing, promotional methods, distribution system, and strategies for utilizing people that creates an offering that brings a specific group of consumers superior value."
+    },
+    {
+     "term": "pricing strategy",
+     "definition": "Setting a price based upon the demand for and cost of a good or service."
+    },
+    {
+     "term": "product strategy",
+     "definition": "Taking the good or service and selecting a brand name, packaging, colors, a warranty, accessories, and a service program."
+    },
+    {
+     "term": "promotion strategy",
+     "definition": "The tools and channels that a firm uses to generate awareness demand for their product or services, including traditional advertising, public relations, social media, sales promotions, and online presence. Sometimes referred to as the promotion mix."
+    },
+    {
+     "term": "buyer behavior",
+     "definition": "The actions people take in buying and using goods and services."
+    },
+    {
+     "term": "culture",
+     "definition": "The set of values, ideas, attitudes, and other symbols created to shape human behavior."
+    },
+    {
+     "term": "personality",
+     "definition": "A way of organizing and grouping how an individual reacts to situations."
+    },
+    {
+     "term": "reference groups",
+     "definition": "Formal and informal groups that influence buyer behavior."
+    },
+    {
+     "term": "benefit segmentation",
+     "definition": "The differentiation of markets based on what a product will do rather than on customer characteristics."
+    },
+    {
+     "term": "demographic segmentation",
+     "definition": "The differentiation of markets through the use of categories such as age, education, gender, income, and household size."
+    },
+    {
+     "term": "experiment",
+     "definition": "A marketing research method in which the investigator changes one or more variables—price, packaging, design, shelf space, advertising theme, or advertising expenditures—while observing the effects of these changes on another variable (usually sales)."
+    },
+    {
+     "term": "geographic segmentation",
+     "definition": "The differentiation of markets by region of the country, city or county size, market density, or climate."
+    },
+    {
+     "term": "market segmentation",
+     "definition": "The process of separating, identifying, and evaluating the layers of a market in order to identify a target market."
+    },
+    {
+     "term": "marketing research",
+     "definition": "The process of planning, collecting, and analyzing data relevant to a marketing decision."
+    },
+    {
+     "term": "observation research",
+     "definition": "A marketing research method in which the investigator monitors respondents’ actions without interacting directly with the respondents; for example, by using cash registers with scanners."
+    },
+    {
+     "term": "psychographic segmentation",
+     "definition": "The differentiation of markets by personality or lifestyle."
+    },
+    {
+     "term": "survey research",
+     "definition": "A marketing research method in which data are gathered from respondents, either in person, by telephone, by mail, at a mall, or through the internet to obtain facts, opinions, and attitudes."
+    },
+    {
+     "term": "volume segmentation",
+     "definition": "The differentiation of markets based on the amount of the product purchased."
+    },
+    {
+     "term": "capital products",
+     "definition": "Large, expensive items with a long life span that are purchased by businesses for use in making other products or providing a service."
+    },
+    {
+     "term": "convenience products",
+     "definition": "Relatively inexpensive items that require little shopping effort and are purchased routinely without planning."
+    },
+    {
+     "term": "expense items",
+     "definition": "Items (purchased by businesses) that are smaller and less expensive than capital products and usually have a life span of less than one year."
+    },
+    {
+     "term": "product",
+     "definition": "In marketing, a good, service or idea, along with its perceived attributes and benefits, that creates value for the customer."
+    },
+    {
+     "term": "shopping products",
+     "definition": "Items that are bought after considerable planning, including brand-to-brand and store-to-store comparisons of price, suitability, and style."
+    },
+    {
+     "term": "specialty products",
+     "definition": "Items for which consumers search long and hard and for which they refuse to accept substitutes."
+    },
+    {
+     "term": "unsought products",
+     "definition": "Products that either are not planned as a purchase by a potential buyer or are known but the buyer does not actively seek them, such as funeral services."
+    },
+    {
+     "term": "brainstorming",
+     "definition": "A method of generating ideas in which group members suggest as many possibilities as they can without criticizing or evaluating any of the suggestions."
+    },
+    {
+     "term": "focus group",
+     "definition": "A group of eight to 12 participants led by a moderator in an in-depth discussion on one particular topic or concept."
+    },
+    {
+     "term": "line extension",
+     "definition": "A new flavor, size, or model using an existing brand name in an existing category."
+    },
+    {
+     "term": "product manager",
+     "definition": "The person who develops and implements a complete strategy and marketing program for a specific product or brand."
+    },
+    {
+     "term": "test marketing",
+     "definition": "The process of testing a new product among potential users."
+    },
+    {
+     "term": "product life cycle",
+     "definition": "The pattern of sales and profits over time for a product or product category; consists of an introductory stage, growth stage, maturity, and decline (and death)."
+    },
+    {
+     "term": "bundling",
+     "definition": "The strategy of grouping two or more related products together and pricing them as a single product."
+    },
+    {
+     "term": "dynamic pricing",
+     "definition": "Computer algorithms that allow for prices to change based on demand."
+    },
+    {
+     "term": "leader pricing",
+     "definition": "The strategy of pricing products below the normal markup or even below cost to attract customers to a store where they would not otherwise shop."
+    },
+    {
+     "term": "loss leader",
+     "definition": "A product priced below cost as part of a leader-pricing strategy."
+    },
+    {
+     "term": "odd-even (psychological) pricing",
+     "definition": "The strategy of setting a price at an odd number to connote a bargain and at an even number to suggest quality."
+    },
+    {
+     "term": "penetration pricing",
+     "definition": "The strategy of selling new products at low prices in the hope of achieving a large sales volume."
+    },
+    {
+     "term": "prestige pricing",
+     "definition": "The strategy of increasing the price of a product so that consumers will perceive it as being of higher quality, status, or value."
+    },
+    {
+     "term": "price skimming",
+     "definition": "The strategy of introducing a product with a high initial price and lowering the price over time as the product moves through its life cycle."
+    },
+    {
+     "term": "big data",
+     "definition": "Large data sets and systems and solutions developed to manage large accumulations of data."
+    },
+    {
+     "term": "marketing database",
+     "definition": "Computerized file of customers’ and potential customers’ profiles and purchase patterns."
+    },
+    {
+     "term": "one-to-one marketing",
+     "definition": "Creating a unique marketing mix for every customer."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Distributing and Promoting Products and Services",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "5Ps",
+     "definition": "The traditional 4Ps of marketing: product, price, promotion, and place (distribution), now with packaging added as a key marketing component."
+    },
+    {
+     "term": "agents",
+     "definition": "Sales representatives of manufacturers and wholesalers."
+    },
+    {
+     "term": "breaking bulk",
+     "definition": "The process of breaking large shipments of similar products into smaller, more usable lots."
+    },
+    {
+     "term": "brokers",
+     "definition": "Go-betweens that bring buyers and sellers together."
+    },
+    {
+     "term": "distribution (logistics)",
+     "definition": "Efficiently managing the acquisition of raw materials by the factory and the movement of products from the producer to industrial users and consumers."
+    },
+    {
+     "term": "distribution channel",
+     "definition": "The series of marketing entities through which goods and services pass on their way from producers to end users."
+    },
+    {
+     "term": "industrial distributors",
+     "definition": "Independent wholesalers that buy related product lines from many manufacturers and sell them to industrial users."
+    },
+    {
+     "term": "marketing intermediaries",
+     "definition": "Organizations that assist in moving goods and services from producers to end users."
+    },
+    {
+     "term": "retailers",
+     "definition": "Firms that sell goods to consumers and to industrial users for their own consumption."
+    },
+    {
+     "term": "wholesalers",
+     "definition": "Firms that sell finished goods to retailers, manufacturers, and institutions."
+    },
+    {
+     "term": "manufacturer",
+     "definition": "A producer; an organization that converts raw materials to finished products."
+    },
+    {
+     "term": "manufacturers’ representatives",
+     "definition": "Salespeople who represent noncompeting manufacturers; function as independent agents rather than as salaried employees of the manufacturers."
+    },
+    {
+     "term": "merchant wholesaler",
+     "definition": "An institution that buys goods from manufacturers (takes ownership) and resells them to businesses, government agencies, other wholesalers, or retailers."
+    },
+    {
+     "term": "advertising",
+     "definition": "Any paid form of nonpersonal presentation by an identified sponsor."
+    },
+    {
+     "term": "integrated marketing communications (IMC)",
+     "definition": "The careful coordination of all promotional activities—media advertising, sales promotion, personal selling, and public relations, as well as direct marketing, packaging, and other forms of promotion—to produce a consistent, unified message that is customer focused."
+    },
+    {
+     "term": "promotion",
+     "definition": "The attempt by marketers to inform, persuade, or remind consumers and industrial users to engage in the exchange process."
+    },
+    {
+     "term": "promotional mix",
+     "definition": "The combination of advertising, personal selling, sales promotion, and public relations used to promote a product."
+    },
+    {
+     "term": "advertising media",
+     "definition": "The channels through which advertising is carried to prospective customers; includes print media, broadcast media, outdoor advertising, and online advertising including social media."
+    },
+    {
+     "term": "audience selectivity",
+     "definition": "An advertising medium’s ability to reach a precisely defined market."
+    },
+    {
+     "term": "cost per thousand (CPM)",
+     "definition": "Cost per thousand contacts is a term used in expressing advertising costs; refers to the cost of reaching 1,000 members of the target market."
+    },
+    {
+     "term": "frequency",
+     "definition": "The number of times an individual is exposed to an advertising message."
+    },
+    {
+     "term": "reach",
+     "definition": "The number of different target consumers who are exposed to a commercial at least once during a specific period, usually four weeks."
+    },
+    {
+     "term": "personal selling",
+     "definition": "A face-to-face sales presentation to a prospective customer."
+    },
+    {
+     "term": "prospecting",
+     "definition": "The process of looking for sales prospects."
+    },
+    {
+     "term": "qualifying questions",
+     "definition": "Inquiries used by salespeople to separate prospects from those who do not have the potential to buy."
+    },
+    {
+     "term": "sales prospects",
+     "definition": "The companies and people who are most likely to buy a seller’s offerings."
+    },
+    {
+     "term": "sales promotion",
+     "definition": "Marketing events or sales efforts—not including advertising, personal selling, and public relations—that stimulate buying."
+    },
+    {
+     "term": "public relations",
+     "definition": "Any communication or activity designed to win goodwill or prestige for a company or person."
+    },
+    {
+     "term": "publicity",
+     "definition": "Information about a company or product that appears in the news media and is not directly paid for by the company."
+    },
+    {
+     "term": "social media",
+     "definition": "A marketing channel that includes platforms such as Facebook, TikTok, and Instagram."
+    },
+    {
+     "term": "e-commerce",
+     "definition": "E-commerce refers to the development and maintenance of a company’s website and the facilitation of commerce on the website, such as the ability for customers to order products online and other activities."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Using Technology to Manage Information",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chief information officer (CIO)",
+     "definition": "An executive with responsibility for managing all information resources in an organization."
+    },
+    {
+     "term": "database",
+     "definition": "An electronic filing system that collects and organizes data and information."
+    },
+    {
+     "term": "information technology (IT)",
+     "definition": "The equipment and techniques used to manage and process information."
+    },
+    {
+     "term": "knowledge worker",
+     "definition": "A worker who develops or uses knowledge, contributing to and benefiting from information used to perform planning, acquiring, searching, analyzing, organizing, storing, programming, producing, distributing, marketing, or selling functions."
+    },
+    {
+     "term": "management information system (MIS)",
+     "definition": "The methods and equipment that provide information about all aspects of a firm’s operations."
+    },
+    {
+     "term": "application service providers (ASP)",
+     "definition": "A service company that buys and maintains software on its servers and distributes it through high-speed networks to subscribers for a set period and price."
+    },
+    {
+     "term": "computer network",
+     "definition": "A group of two or more computer systems linked together by communications channels to share data and information."
+    },
+    {
+     "term": "enterprise portal",
+     "definition": "A customizable internal website that provides proprietary corporate information to a defined user group, such as employees, supply-chain partners, or customers."
+    },
+    {
+     "term": "intranet",
+     "definition": "An internal corporate-wide area network that uses internet technology to connect computers and link employees in many locations and with different types of computers."
+    },
+    {
+     "term": "local area network (LAN)",
+     "definition": "A network that connects computers at one site, enabling the computer users to exchange data and share the use of hardware and software from a variety of computer manufacturers."
+    },
+    {
+     "term": "managed service providers (MSP)",
+     "definition": "Next generation of ASPs, offering customization and expanded capabilities such as business processes and complete management of the network servers."
+    },
+    {
+     "term": "virtual private networks (VPN)",
+     "definition": "Private corporate networks connected over a public network, such as the internet. VPNs include strong security measures to allow only authorized users to access the network."
+    },
+    {
+     "term": "wide area network (WAN)",
+     "definition": "A network that connects computers at different sites via telecommunications media such as phone lines, satellites, and microwaves."
+    },
+    {
+     "term": "batch processing",
+     "definition": "A method of updating a database in which data are collected over some time period and processed together."
+    },
+    {
+     "term": "data mart",
+     "definition": "Special subset of a data warehouse that deals with a single area of data and is organized for quick analysis."
+    },
+    {
+     "term": "data warehouse",
+     "definition": "An information technology that combines many databases across a whole company into one central database that supports management decision-making."
+    },
+    {
+     "term": "decision support system (DSS)",
+     "definition": "A management support system that helps managers make decisions using interactive computer models that describe real-world processes."
+    },
+    {
+     "term": "executive information system (EIS)",
+     "definition": "A management support system that is customized for an individual executive; provides specific information for strategic decisions."
+    },
+    {
+     "term": "expert system",
+     "definition": "A management support system that gives managers advice similar to what they would get from a human consultant; it uses artificial intelligence to enable computers to reason and learn to solve problems in much the same way humans do."
+    },
+    {
+     "term": "management support system (MSS)",
+     "definition": "An information system that uses the internal primary database to perform high-level analyses that help managers make better decisions."
+    },
+    {
+     "term": "online (real-time) processing",
+     "definition": "A method of updating a database in which data are processed as they become available."
+    },
+    {
+     "term": "transaction processing system (TPS)",
+     "definition": "An information system that handles the daily business operations of a firm. The system receives and organizes raw data from internal and external sources for storage in a database using either batch or online processing."
+    },
+    {
+     "term": "knowledge management (KM)",
+     "definition": "The process of researching, gathering, organizing, and sharing an organization’s collective knowledge to improve productivity, foster innovation, and gain competitive advantage."
+    },
+    {
+     "term": "computer virus",
+     "definition": "A computer program that copies itself into other software and can spread to other computer systems."
+    },
+    {
+     "term": "data mining",
+     "definition": "Sophisticated database applications that look for hidden patterns in a group of data to help track and predict future behavior."
+    },
+    {
+     "term": "cloud computing",
+     "definition": "A general term for the delivery of hosted services over the internet."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Using Financial Information and Accounting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting",
+     "definition": "The process of collecting, recording, classifying, summarizing, reporting, and analyzing financial activities."
+    },
+    {
+     "term": "annual report",
+     "definition": "A yearly document that describes a firm’s financial status and usually discusses the firm’s activities during the past year and its prospects for the future."
+    },
+    {
+     "term": "financial accounting",
+     "definition": "Accounting that focuses on preparing external financial reports that are used by outsiders such as lenders, suppliers, investors, and government agencies to assess the financial strength of a business."
+    },
+    {
+     "term": "Financial Accounting Standards Board (FASB)",
+     "definition": "The private organization that is responsible for establishing financial accounting standards in the United States."
+    },
+    {
+     "term": "generally accepted accounting principles (GAAP)",
+     "definition": "The financial accounting standards followed by accountants in the United States when preparing financial statements."
+    },
+    {
+     "term": "managerial accounting",
+     "definition": "Accounting that provides financial information that managers inside the organization can use to evaluate and make decisions about current and future operations."
+    },
+    {
+     "term": "auditing",
+     "definition": "The process of reviewing the records used to prepare financial statements and issuing a formal auditor’s opinion indicating whether the statements have been prepared in accordance with accepted accounting rules."
+    },
+    {
+     "term": "certified management accountant (CMA)",
+     "definition": "A managerial accountant who has completed a professional certification program, including passing an examination."
+    },
+    {
+     "term": "certified public accountant (CPA)",
+     "definition": "An accountant who has completed an approved bachelor’s degree program, passed a test prepared by the American Institute of CPAs, and met state requirements. Only a CPA can issue an auditor’s opinion on a firm’s financial statements."
+    },
+    {
+     "term": "private accountants",
+     "definition": "Accountants who are employed to serve one particular organization."
+    },
+    {
+     "term": "public accountants",
+     "definition": "Independent accountants who serve organizations and individuals on a fee basis."
+    },
+    {
+     "term": "Sarbanes-Oxley Act (SOX)",
+     "definition": "Legislation passed in 2002 that sets new standards for auditor independence, financial disclosure and reporting, and internal controls; establishes an independent oversight board; and restricts the types of non-audit services auditors can provide audit clients."
+    },
+    {
+     "term": "assets",
+     "definition": "Things of value owned by a firm."
+    },
+    {
+     "term": "double-entry bookkeeping",
+     "definition": "A method of accounting in which each transaction is recorded as two entries so that two accounts or records are changed."
+    },
+    {
+     "term": "liabilities",
+     "definition": "What a firm owes to its creditors; also called debts."
+    },
+    {
+     "term": "owners’ equity",
+     "definition": "The total amount of investment in the firm minus any liabilities; also called net worth."
+    },
+    {
+     "term": "balance sheet",
+     "definition": "A financial statement that summarizes a firm’s financial position at a specific point in time."
+    },
+    {
+     "term": "current assets",
+     "definition": "Assets that can or will be converted to cash within the next 12 months."
+    },
+    {
+     "term": "current liabilities",
+     "definition": "Short-term claims that are due within a year of the date of the balance sheet."
+    },
+    {
+     "term": "depreciation",
+     "definition": "The allocation of an asset’s original cost to the years in which it is expected to produce revenues."
+    },
+    {
+     "term": "fixed assets",
+     "definition": "Long-term assets used by a firm for more than a year such as land, buildings, and machinery."
+    },
+    {
+     "term": "intangible assets",
+     "definition": "Long-term assets with no physical existence, such as patents, copyrights, trademarks, and goodwill."
+    },
+    {
+     "term": "liquidity",
+     "definition": "The speed with which an asset can be converted to cash."
+    },
+    {
+     "term": "long-term liabilities",
+     "definition": "Claims that come due more than one year after the date of the balance sheet."
+    },
+    {
+     "term": "retained earnings",
+     "definition": "The amounts left over from profitable operations since the firm’s beginning; equal to total profits minus all dividends paid to stockholders."
+    },
+    {
+     "term": "cost of goods sold",
+     "definition": "The total expense of buying or producing a firm’s goods or services."
+    },
+    {
+     "term": "expenses",
+     "definition": "The costs of generating revenues."
+    },
+    {
+     "term": "gross profit",
+     "definition": "The amount a company earns after paying to produce or buy its products but before deducting operating expenses."
+    },
+    {
+     "term": "gross sales",
+     "definition": "The total dollar amount of a company’s sales."
+    },
+    {
+     "term": "income statement",
+     "definition": "A financial statement that summarizes a firm’s revenues and expenses and shows its total profit or loss over a period of time."
+    },
+    {
+     "term": "net loss",
+     "definition": "The amount obtained by subtracting all of a firm’s expenses from its revenues, when the expenses are more than the revenues."
+    },
+    {
+     "term": "net profit (net income)",
+     "definition": "The amount obtained by subtracting all of a firm’s expenses from its revenues, when the revenues are more than the expenses."
+    },
+    {
+     "term": "net sales",
+     "definition": "The amount left after deducting sales discounts and returns and allowances from gross sales."
+    },
+    {
+     "term": "operating expenses",
+     "definition": "The expenses of running a business that are not directly related to producing or buying its products."
+    },
+    {
+     "term": "revenues",
+     "definition": "The dollar amount of a firm’s sales plus any other income it received from sources such as interest, dividends, and rents."
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "A financial statement that provides a summary of the money flowing into and out of a firm during a certain period, typically one year."
+    },
+    {
+     "term": "acid-test (quick) ratio",
+     "definition": "The ratio of total current assets excluding inventory to total current liabilities; used to measure a firm’s liquidity."
+    },
+    {
+     "term": "activity ratios",
+     "definition": "Ratios that measure how well a firm uses its assets."
+    },
+    {
+     "term": "current ratio",
+     "definition": "The ratio of total current assets to total current liabilities; used to measure a firm’s liquidity."
+    },
+    {
+     "term": "debt ratios",
+     "definition": "Ratios that measure the degree and effect of a firm’s use of borrowed funds (debt) to finance its operations."
+    },
+    {
+     "term": "debt-to-equity ratio",
+     "definition": "The ratio of total liabilities to owners’ equity; measures the relationship between the amount of debt financing (borrowing) and the amount of equity financing (owner’s funds)."
+    },
+    {
+     "term": "earnings per share (EPS)",
+     "definition": "The ratio of net profit to the number of shares of common stock outstanding; measures the number of dollars earned by each share of stock."
+    },
+    {
+     "term": "inventory turnover ratio",
+     "definition": "The ratio of cost of goods sold to average inventory; measures the speed with which inventory moves through a firm and is turned into sales."
+    },
+    {
+     "term": "liquidity ratios",
+     "definition": "Ratios that measure a firm’s ability to pay its short-term debts as they come due."
+    },
+    {
+     "term": "net profit margin",
+     "definition": "The ratio of net profit to net sales; also called return on sales. It measures the percentage of each sales dollar remaining after all expenses, including taxes, have been deducted."
+    },
+    {
+     "term": "net working capital",
+     "definition": "The amount obtained by subtracting total current liabilities from total current assets; used to measure a firm’s liquidity."
+    },
+    {
+     "term": "profitability ratios",
+     "definition": "Ratios that measure how well a firm is using its resources to generate profit and how efficiently it is being managed."
+    },
+    {
+     "term": "ratio analysis",
+     "definition": "The calculation and interpretation of financial ratios using data taken from the firm’s financial statements in order to assess its condition and performance."
+    },
+    {
+     "term": "return on equity (ROE)",
+     "definition": "The ratio of net profit to total owners’ equity; measures the return that owners receive on their investment in the firm."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Understanding Money and Financial Institutions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "currency",
+     "definition": "Cash held in the form of coins and paper money."
+    },
+    {
+     "term": "demand deposits",
+     "definition": "Money kept in accounts that can be withdrawn by depositors on demand."
+    },
+    {
+     "term": "M1",
+     "definition": "The total amount of readily available money in the system; includes currency and demand deposits."
+    },
+    {
+     "term": "M2",
+     "definition": "A term used by economists to describe the U.S. monetary supply. Includes all M1 monies plus time deposits and other money that is not immediately accessible."
+    },
+    {
+     "term": "money",
+     "definition": "Anything that is acceptable as payment for goods and services."
+    },
+    {
+     "term": "time deposits",
+     "definition": "Deposits at a bank or other financial institution that pay interest but cannot be withdrawn on demand."
+    },
+    {
+     "term": "discount rate",
+     "definition": "The interest rate that the Federal Reserve charges its member banks."
+    },
+    {
+     "term": "Federal Reserve System (Fed)",
+     "definition": "The central bank of the United States; consists of 12 district banks, each located in a major U.S. city."
+    },
+    {
+     "term": "open market operations",
+     "definition": "The purchase or sale of U.S. government bonds by the Federal Reserve to stimulate or slow down the economy."
+    },
+    {
+     "term": "reserve requirement",
+     "definition": "Requires banks that are members of the Federal Reserve System to hold some of their deposits in cash in their vaults or in an account at a district bank."
+    },
+    {
+     "term": "selective credit controls",
+     "definition": "The power of the Federal Reserve to control consumer credit rules and margin requirements."
+    },
+    {
+     "term": "bank charter",
+     "definition": "An operating license issued to a bank by the federal government or a state government; required for a commercial bank to do business."
+    },
+    {
+     "term": "commercial banks",
+     "definition": "Profit-oriented financial institutions that accept deposits, make business and consumer loans, invest in government and corporate securities, and provide other financial services."
+    },
+    {
+     "term": "credit unions",
+     "definition": "Not-for-profit, member-owned financial cooperatives."
+    },
+    {
+     "term": "financial intermediation",
+     "definition": "The process in which financial institutions act as intermediaries between the suppliers and demanders of funds."
+    },
+    {
+     "term": "pension funds",
+     "definition": "Large pools of money set aside by corporations, unions, and governments for later use in paying retirement benefits to their employees or members."
+    },
+    {
+     "term": "thrift institutions",
+     "definition": "Depository institutions formed specifically to encourage household saving and to make home mortgage loans."
+    },
+    {
+     "term": "Federal Deposit Insurance Corporation (FDIC)",
+     "definition": "An independent, quasi-public corporation backed by the full faith and credit of the U.S. government that insures deposits in commercial banks and thrift institutions for up to a ceiling of $250,000 per account."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Understanding Financial Management and Securities Markets",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cash flows",
+     "definition": "The inflow and outflow of cash for a firm."
+    },
+    {
+     "term": "financial management",
+     "definition": "The art and science of managing a firm’s money so that it can meet its goals."
+    },
+    {
+     "term": "return",
+     "definition": "The opportunity for profit."
+    },
+    {
+     "term": "risk",
+     "definition": "The potential for loss or the chance that an investment will not achieve the expected level of return."
+    },
+    {
+     "term": "risk-return trade-off",
+     "definition": "A basic principle in finance that holds that the higher the risk, the greater the return that is required."
+    },
+    {
+     "term": "accounts receivable",
+     "definition": "Sales for which a firm has not yet been paid."
+    },
+    {
+     "term": "capital budgeting",
+     "definition": "The process of analyzing long-term projects and selecting those that offer the best returns while maximizing the firm’s value."
+    },
+    {
+     "term": "capital expenditures",
+     "definition": "Investments in long-lived assets, such as land, buildings, machinery, equipment, and information services, that are expected to provide benefits over a period longer than one year."
+    },
+    {
+     "term": "cash management",
+     "definition": "The process of making sure that a firm has enough cash on hand to pay bills as they come due and to meet unexpected expenses."
+    },
+    {
+     "term": "commercial paper",
+     "definition": "Unsecured short-term debt—an IOU—issued by a financially strong corporation."
+    },
+    {
+     "term": "marketable securities",
+     "definition": "Short-term investments that are easily converted into cash."
+    },
+    {
+     "term": "accounts payable",
+     "definition": "Purchases for which a buyer has not yet paid the seller."
+    },
+    {
+     "term": "factoring",
+     "definition": "A form of short-term financing in which a firm sells its accounts receivable outright at a discount to a factor."
+    },
+    {
+     "term": "line of credit",
+     "definition": "An agreement between a bank and a business that specifies the maximum amount of unsecured short-term borrowing the bank will allow the firm over a given period, typically one year."
+    },
+    {
+     "term": "revolving credit agreement",
+     "definition": "A guaranteed line of credit whereby a bank agrees that a certain amount of funds will be available for a business to borrow over a given period, typically two to five years."
+    },
+    {
+     "term": "secured loans",
+     "definition": "Loans for which the borrower is required to pledge specific assets as collateral, or security."
+    },
+    {
+     "term": "trade credit",
+     "definition": "The extension of credit by the seller to the buyer between the time the buyer receives the goods or services and when it pays for them."
+    },
+    {
+     "term": "unsecured loans",
+     "definition": "Loans for which the borrower does not have to pledge specific assets as security."
+    },
+    {
+     "term": "bonds",
+     "definition": "Long-term debt obligations (liabilities) issued by corporations and governments."
+    },
+    {
+     "term": "financial risk",
+     "definition": "The chance that a firm will be unable to make scheduled interest and principal payments on its debt."
+    },
+    {
+     "term": "interest",
+     "definition": "A fixed amount of money paid by the issuer of a bond to the bondholder on a regular schedule, typically every six months; stated as the coupon rate."
+    },
+    {
+     "term": "mortgage loan",
+     "definition": "A long-term loan made against real estate as collateral."
+    },
+    {
+     "term": "principal",
+     "definition": "The amount borrowed by the issuer of a bond; also called par value."
+    },
+    {
+     "term": "term loan",
+     "definition": "A business loan with a maturity of more than one year; can be unsecured or secured."
+    },
+    {
+     "term": "common stock",
+     "definition": "A security that represents an ownership interest in a corporation."
+    },
+    {
+     "term": "dividends",
+     "definition": "Payments to stockholders from a corporation’s profits."
+    },
+    {
+     "term": "preferred stock",
+     "definition": "An equity security for which the dividend amount is set at the time the stock is issued and the dividend must be paid before the company can pay dividends to common stockholders."
+    },
+    {
+     "term": "retained earnings",
+     "definition": "Profits that have been reinvested in a firm."
+    },
+    {
+     "term": "stock dividends",
+     "definition": "Payments to stockholders in the form of more stock; may replace or supplement cash dividends."
+    },
+    {
+     "term": "bond ratings",
+     "definition": "Letter grades assigned to bond issues to indicate their quality or level of risk; assigned by rating agencies such as Moody’s and Standard & Poor’s (S&P)."
+    },
+    {
+     "term": "exchange traded fund (ETF)",
+     "definition": "A security similar to a mutual fund; holds a broad basket of stocks with a common theme but trades on a stock exchange so that its price changes throughout the day."
+    },
+    {
+     "term": "futures contracts",
+     "definition": "Legally binding obligations to buy or sell specified quantities of commodities or financial instruments at an agreed-on price at a future date."
+    },
+    {
+     "term": "institutional investors",
+     "definition": "Investment professionals who are paid to manage other people’s money."
+    },
+    {
+     "term": "investment bankers",
+     "definition": "Firms that act as intermediaries, buying securities from corporations and governments and reselling them to the public."
+    },
+    {
+     "term": "municipal bonds",
+     "definition": "Bonds issued by states, cities, counties, and other state and local government agencies."
+    },
+    {
+     "term": "mutual fund",
+     "definition": "A financial-service company that pools investors’ funds to buy a selection of securities that meet its stated investment goals."
+    },
+    {
+     "term": "options",
+     "definition": "Contracts that entitle holders to buy or sell specified quantities of common stocks or other financial instruments at a set price during a specified time."
+    },
+    {
+     "term": "primary market",
+     "definition": "The securities market where new securities are sold to the public."
+    },
+    {
+     "term": "secondary market",
+     "definition": "The securities market where old (already issued) securities are bought and sold, or traded, among investors; includes broker markets, dealer markets, the over-the-counter market, and the commodities exchanges."
+    },
+    {
+     "term": "securities",
+     "definition": "Investment certificates issued by corporations or governments that represent either equity or debt."
+    },
+    {
+     "term": "stockbroker",
+     "definition": "A person who is licensed to buy and sell securities on behalf of clients."
+    },
+    {
+     "term": "underwriting",
+     "definition": "The process of buying securities from corporations and governments and reselling them to the public; the main activity of investment bankers."
+    },
+    {
+     "term": "broker markets",
+     "definition": "National and regional securities exchanges that bring buyers and sellers together through brokers on a centralized trading floor."
+    },
+    {
+     "term": "circuit breakers",
+     "definition": "Corrective measures that, under certain conditions, stop trading in the securities markets for a short cooling-off period to limit the amount the market can drop in one day."
+    },
+    {
+     "term": "dealer markets",
+     "definition": "Securities markets where buy and sell orders are executed through dealers, or “market makers,” linked by telecommunications networks."
+    },
+    {
+     "term": "electronic communications networks (ECNs)",
+     "definition": "Private trading networks that allow institutional traders and some individuals to make direct transactions in the fourth market."
+    },
+    {
+     "term": "insider trading",
+     "definition": "The use of information that is not available to the general public to make profits on securities transactions."
+    },
+    {
+     "term": "National Association of Securities Dealers Automated Quotation (NASDAQ) system",
+     "definition": "The first and largest electronic stock market, which is a sophisticated telecommunications network that links dealers throughout the United States."
+    },
+    {
+     "term": "over-the-counter (OTC) market",
+     "definition": "Markets, other than the exchanges, on which small companies trade; includes the Over-the-Counter Bulletin Board (OTCBB) and the Pink Sheets."
+    }
+   ]
+  }
+ ]
+}

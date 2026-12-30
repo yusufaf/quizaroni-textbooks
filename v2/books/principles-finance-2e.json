@@ -1,0 +1,2012 @@
+{
+ "slug": "principles-finance-2e",
+ "title": "Principles of Finance 2e",
+ "authors": [
+  "Julie Dahlquist",
+  "Rainford Knight",
+  "Alan S. Adams",
+  "Curtis J. Bacon",
+  "Samantha T. Cooper",
+  "Michael P. Griffin",
+  "Kevin C. Higgins",
+  "Larry Musolino"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/principles-finance-2e/pages/1-why-it-matters",
+ "attribution": "Principles of Finance 2e by Julie Dahlquist, Rainford Knight, Alan S. Adams, Curtis J. Bacon, Samantha T. Cooper, Michael P. Griffin, Kevin C. Higgins, Larry Musolino, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-finance-2e/pages/1-why-it-matters",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Finance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business finance",
+     "definition": "the study and application of how managers can apply financial principles to maximize the value of a firm in a risky environment"
+    },
+    {
+     "term": "capital budgeting",
+     "definition": "the process of determining which long-term or fixed assets to acquire in an effort to maximize shareholder value"
+    },
+    {
+     "term": "capital structure",
+     "definition": "the mix of financing, usually debt and equity, used by a firm"
+    },
+    {
+     "term": "default risk",
+     "definition": "the risk that the issuer of a financial security will be unable to make payments as specified in the terms of a financial contract"
+    },
+    {
+     "term": "diversifiable risk",
+     "definition": "also called unsystematic risk, a risk that can be eliminated without the loss of expected return by holding a portfolio of securities"
+    },
+    {
+     "term": "financial industry regulatory authority (FINRA)",
+     "definition": "an independent, nongovernmental organization that writes and enforces the rules governing registered brokers and broker-dealer firms in the United States"
+    },
+    {
+     "term": "financial markets and institutions",
+     "definition": "one of the three main areas of the field of finance; firms and regulatory agencies that oversee our financial system"
+    },
+    {
+     "term": "inflation risk",
+     "definition": "the risk of reduced purchasing power of goods and services due to rising prices"
+    },
+    {
+     "term": "investments",
+     "definition": "one of the three main areas of finance; products and processes used to create individual and institutional portfolios with the intent of growing wealth"
+    },
+    {
+     "term": "non-diversifiable risk",
+     "definition": "risk that cannot be eliminated by simply holding a portfolio of securities; also known as systematic risk"
+    },
+    {
+     "term": "political risk",
+     "definition": "the risk of local, state, or national governments “changing the rules” and disrupting firm cash flows"
+    },
+    {
+     "term": "Securities Investor Protection Corporation (SIPC)",
+     "definition": "a nonprofit corporation that provides brokerage customers up to $500,000 coverage for cash and securities held by the firm"
+    },
+    {
+     "term": "working capital management",
+     "definition": "the development, oversight, and management of a firm’s short-term assets and liabilities"
+    },
+    {
+     "term": "chief financial officer (CFO)",
+     "definition": "an executive-level officer who sets policy for working capital management, determines optimal capital structure for the firm, and makes the final decision in matters of capital budgeting"
+    },
+    {
+     "term": "comptroller",
+     "definition": "also referred to as controller, individual in charge of financial reporting and the oversight of the accounting activities necessary to develop financial reports"
+    },
+    {
+     "term": "treasurer",
+     "definition": "position responsible for monitoring cash flow at a firm and frequently is the contact person for bankers, underwriters, and other outside sources of financing"
+    },
+    {
+     "term": "brokers",
+     "definition": "individuals or a firm that brings together potential buyers and sellers of a product and receives a commission at transaction"
+    },
+    {
+     "term": "dealers",
+     "definition": "facilitate a market and the trading of securities by holding a portfolio of the underlying asset for easy purchase and sale; earn money on the spread between ask and bid prices for the asset"
+    },
+    {
+     "term": "financial intermediary",
+     "definition": "a commercial bank or a mutual fund investment company that serves as an intermediary to enable easier and more efficient exchanges among transacting parties, often accepting one form of financial asset from which they create another, such as taking demand deposits to create mortgage loans"
+    },
+    {
+     "term": "primary market",
+     "definition": "a term used in financial markets to identify the market for the purchase and sale of new securities"
+    },
+    {
+     "term": "secondary market",
+     "definition": "a term used in financial markets to represent the purchase or sale of used securities that trade after the initial sale by the offering firm"
+    },
+    {
+     "term": "capital market",
+     "definition": "market for longer-term financial instruments, such as stocks and bonds, used to finance long-term projects for organizations"
+    },
+    {
+     "term": "commercial paper (CP)",
+     "definition": "short-term, unsecured financial obligations issued by firms as a means of short-term financing for items such as inventory or payables"
+    },
+    {
+     "term": "economic value",
+     "definition": "the amount a consumer is willing to pay for a particular asset or service, usually greater than or equal to the current market price or present value of the asset"
+    },
+    {
+     "term": "federal funds rate",
+     "definition": "the rate targeted by the Federal Reserve in the implementation of monetary policy"
+    },
+    {
+     "term": "money market",
+     "definition": "the market for short-term, low-risk, highly liquid, homogeneous financial securities; common money market securities include T-bills, NCDs, and commercial paper"
+    },
+    {
+     "term": "money market mutual funds",
+     "definition": "created by investment companies to pool the money of many investors to purchase and then manage short-term, low-risk, liquid financial portfolios of securities"
+    },
+    {
+     "term": "municipal bonds (munis)",
+     "definition": "long-term debt obligations issued by state or local governments that often have important tax advantages relative to corporate bonds"
+    },
+    {
+     "term": "negotiable certificate of deposit",
+     "definition": "very large CDs issued by financial institutions, redeemable only at maturity but can and often do trade prior to maturity in a broad secondary market; also called jumbo CDs because they sell in increments of $100,000 or more"
+    },
+    {
+     "term": "Treasury bills (T-bills)",
+     "definition": "short-term debt obligations of one year or less issued by the US government"
+    },
+    {
+     "term": "Treasury bonds",
+     "definition": "long-term debt obligations issued by the US government characterized by having maturities of greater than 10 years and making periodic interest payments as well as principal payment at maturity"
+    },
+    {
+     "term": "Treasury notes",
+     "definition": "long-term debt obligations issued by the US government characterized by having maturities of 2 to 10 years and making periodic interest payment as well as principal payment at maturity"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Corporate Structure and Governance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "articles of incorporation",
+     "definition": "a set of formal documents filed with a government body to legally document the creation of a corporation"
+    },
+    {
+     "term": "board of directors (BOD)",
+     "definition": "a group of people who jointly supervise the activities of an organization"
+    },
+    {
+     "term": "C corporation",
+     "definition": "a legal structure for a corporation in which the owners, or shareholders, are taxed separately from the entity"
+    },
+    {
+     "term": "close (closely held) corporation",
+     "definition": "a company that has only a limited number of shareholders"
+    },
+    {
+     "term": "corporation",
+     "definition": "a legal entity that is separate and distinct from its owners"
+    },
+    {
+     "term": "domestic corporation (in state)",
+     "definition": "a corporation incorporated under the laws of the country or state in which it does business"
+    },
+    {
+     "term": "foreign corporation (out of state or out of country)",
+     "definition": "an existing corporation that conducts business in a state or jurisdiction other than where it was originally incorporated"
+    },
+    {
+     "term": "hybrid form of business",
+     "definition": "a limited liability company (LLC) or limited liability partnership (LLP) that combines the characteristics of a corporation with those of a sole proprietorship or partnership"
+    },
+    {
+     "term": "investor",
+     "definition": "a person or an entity, such as a firm or mutual fund, that invests capital with the expectation of receiving financial returns"
+    },
+    {
+     "term": "limited liability corporation (LLC)",
+     "definition": "a US-specific form of a private limited company; a business structure that can combine the pass-through taxation of a partnership or sole proprietorship with the limited liability of a corporation"
+    },
+    {
+     "term": "limited liability partnership (LLP)",
+     "definition": "a partnership in which some or all partners have limited liabilities; can exhibit elements of both partnerships and corporations"
+    },
+    {
+     "term": "nonprofit (not-for-profit) corporation",
+     "definition": "a legal entity that has been incorporated under the law of its jurisdiction for purposes other than making profits for its owners or shareholders"
+    },
+    {
+     "term": "non-stock corporation",
+     "definition": "a corporation that does not have owners represented by shares of stock but typically has members who are the functional equivalent of stockholders in a stock corporation (having the right to vote, etc.); describes the vast majority of not-for-profit corporations"
+    },
+    {
+     "term": "partnership",
+     "definition": "a formal arrangement by two or more parties to manage and operate a business and share its profits and liabilities equally"
+    },
+    {
+     "term": "professional corporation",
+     "definition": "a form of corporate entity used by licensed professionals such as attorneys, architects, engineers, public accountants, and physicians, which is regulated by special provisions in many corporation statutes"
+    },
+    {
+     "term": "public benefit corporation",
+     "definition": "a specific type of Delaware general corporation that is owned by shareholders who expect the company to make a profit and return some of that money to them in the form of dividends"
+    },
+    {
+     "term": "S corporation",
+     "definition": "a closely held corporation that makes a valid election to be taxed under Subchapter S of Chapter 1 of the Internal Revenue Code, which does not require such corporations to pay income taxes and instead taxes owners as individuals"
+    },
+    {
+     "term": "secretaries of state",
+     "definition": "the state officials who head the agencies responsible for, among other functions, the chartering of businesses (usually including partnerships and corporations) that wish to operate within their state and, in most states, for maintaining all records on business activities within the state; also known as secretaries of the commonwealth in Massachusetts, Pennsylvania, and Virginia"
+    },
+    {
+     "term": "sole proprietor (and sole proprietorship)",
+     "definition": "a form of business that is operated and run by a single individual, known as the sole trader, with no legal distinction between the owner and the business entity"
+    },
+    {
+     "term": "stock corporation",
+     "definition": "a for-profit organization that issues shares of stock to shareholders (also known as stockholders) to raise capital, with each share representing partial ownership of the corporation and granting shareholders certain ownership rights to shape company policies"
+    },
+    {
+     "term": "shareholder (stockholder)",
+     "definition": "an individual or institution that legally owns one or more shares of the share capital of a public or private corporation; may be referred to as members of a corporation"
+    },
+    {
+     "term": "stakeholder",
+     "definition": "a person with an interest or concern in a business"
+    },
+    {
+     "term": "subscriber",
+     "definition": "an initial shareholder of a company at the time of its incorporation whose name appears on the memorandum of association, a legal document prepared in the formation and registration process of a company to define its relationship with shareholders"
+    },
+    {
+     "term": "corporate governance",
+     "definition": "the system of rules, practices, and processes by which a firm is directed and controlled"
+    },
+    {
+     "term": "Securities and Exchange Commission (SEC)",
+     "definition": "a large, independent agency of the United States federal government whose primary purpose is to enforce laws against market manipulation; created following the stock market crash of 1929 to protect investors and the national banking system"
+    },
+    {
+     "term": "agency theory",
+     "definition": "a principle that is used to explain and resolve issues in the relationship between business principals and their agents, most commonly between shareholders (principals) and company executives (agents)"
+    },
+    {
+     "term": "agent",
+     "definition": "a person who acts on behalf of another person or group"
+    },
+    {
+     "term": "ESG",
+     "definition": "environmental, social, and governance (ESG) standards for a company’s operations that socially conscious investors use to screen potential investments"
+    },
+    {
+     "term": "principal",
+     "definition": "the person with the highest authority or most important position in a company, organization, institution, or group"
+    },
+    {
+     "term": "annual meeting",
+     "definition": "a meeting of the general membership and shareholders of a corporation; also known as an annual general meeting (AGM)"
+    },
+    {
+     "term": "annual report",
+     "definition": "a document describing a public corporation’s operations and financial condition that must be provided to shareholders once per year; also known as Securities and Exchange Commission (SEC) Form 10-K"
+    },
+    {
+     "term": "conference call",
+     "definition": "a meeting or presentation conducted via telephone or internet to relay company information to all interested parties, including institutional and individual investors, as well as buy-and-sell side analysts; also known as an earnings conference call"
+    },
+    {
+     "term": "International Financial Reporting Standards (IFRS)",
+     "definition": "accounting standards used by international corporations, issued by the IFRS Foundation and the International Accounting Standards Board"
+    },
+    {
+     "term": "investor relations (IR)",
+     "definition": "a strategic management responsibility that is capable of integrating finance, communication, marketing, and securities law compliance to enable the most effective two-way communication between a company and the financial community or other constituencies, which ultimately contributes to a company’s securities achieving fair valuation"
+    },
+    {
+     "term": "press release",
+     "definition": "an official statement delivered to members of the news media for the purpose of making an announcement or otherwise providing information"
+    },
+    {
+     "term": "quarterly report",
+     "definition": "a document describing a public corporation’s operations and financial condition that must be provided to shareholders four times per year; also known as Securities and Exchange Commission (SEC) Form 10-Q"
+    },
+    {
+     "term": "Electronic Data Gathering, Analysis, and Retrieval system (EDGAR)",
+     "definition": "the primary system for collecting and indexing documents submitted by companies and others under the Securities Act of 1933, the Securities Exchange Act of 1934, the Trust Indenture Act of 1939, and the Investment Company Act of 1940"
+    },
+    {
+     "term": "Generally Accepted Accounting Principles (GAAP)",
+     "definition": "a common set of accounting principles, standards, and procedures issued by the Financial Accounting Standards Board (FASB)"
+    },
+    {
+     "term": "global markets",
+     "definition": "economies or markets that are multinational in nature, spanning several different countries or jurisdictions"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Economic Foundations: Money and Rates",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ceteris paribus",
+     "definition": "holding all other things constant"
+    },
+    {
+     "term": "demand",
+     "definition": "the quantity of a good or service that consumers are willing and able to purchase during a given time period, ceteris paribus"
+    },
+    {
+     "term": "equilibrium",
+     "definition": "the point at which the demand and supply curves for a good or service intersect"
+    },
+    {
+     "term": "equilibrium price",
+     "definition": "the price at which quantity demanded equals quantity supplied"
+    },
+    {
+     "term": "law of demand",
+     "definition": "the principle that the quantity of purchases varies inversely with price; the higher the price, the lower the quantity"
+    },
+    {
+     "term": "microeconomics",
+     "definition": "the study of the economy at the individual level, focusing on how individuals and businesses choose to allocate scarce resources"
+    },
+    {
+     "term": "supply",
+     "definition": "the quantity of a good or service that firms are willing to sell in the market during a given time period, ceteris paribus"
+    },
+    {
+     "term": "consumer price index (CPI)",
+     "definition": "a measure of inflation based on the cost of a market basket of goods that a typical urban family of four might purchase"
+    },
+    {
+     "term": "core inflation index",
+     "definition": "a measure of inflation that removes food and energy prices from the CPI"
+    },
+    {
+     "term": "GDP deflator",
+     "definition": "a measure of inflation tracked by the Bureau of Economic Analysis, intended to measure what GDP would be if prices did not change from one year to the next"
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "the market value of all goods and services produced within an economy during a year"
+    },
+    {
+     "term": "inflation",
+     "definition": "a general increase in prices"
+    },
+    {
+     "term": "macroeconomics",
+     "definition": "the study of the economy as a whole, focusing on unemployment, inflation, and total output"
+    },
+    {
+     "term": "producer price index (PPI)",
+     "definition": "a measure of the prices that producers of goods and services pay for their supplies and raw materials"
+    },
+    {
+     "term": "unemployed",
+     "definition": "members of the labor force who are not currently working but are actively seeking a job"
+    },
+    {
+     "term": "business cycle",
+     "definition": "a period of economic expansion followed by economic contraction"
+    },
+    {
+     "term": "expansion",
+     "definition": "the part of the business cycle in which GDP is growing"
+    },
+    {
+     "term": "recession",
+     "definition": "the part of the business cycle characterized by contraction"
+    },
+    {
+     "term": "nominal interest rate",
+     "definition": "the quoted or stated interest rate"
+    },
+    {
+     "term": "real interest rate",
+     "definition": "the nominal interest rate minus the rate of inflation"
+    },
+    {
+     "term": "economic exposure",
+     "definition": "the risk that a change in exchange rates will impact a business’s sales and number of customers"
+    },
+    {
+     "term": "spot exchange rate",
+     "definition": "the price to immediately buy one currency in terms of another currency"
+    },
+    {
+     "term": "transaction exposure",
+     "definition": "the risk that the value of a business’s expected receipts or expenses will change as a result of a change in currency exchange rates"
+    },
+    {
+     "term": "translation exposure",
+     "definition": "the risk that a change in exchange rates will impact the financial statements of a company"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Accrual Accounting Process",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "accrual-basis accounting",
+     "definition": "an accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid"
+    },
+    {
+     "term": "cash-basis accounting",
+     "definition": "a method of accounting in which transactions are not recorded in the financial statements until there is an exchange of cash"
+    },
+    {
+     "term": "expense",
+     "definition": "a cost associated with providing goods or services"
+    },
+    {
+     "term": "net income",
+     "definition": "income earned when revenues and gains are greater than expenses and losses"
+    },
+    {
+     "term": "revenue",
+     "definition": "inflows or other enhancements of assets of an entity or settlements of its liabilities (or a combination of both) from delivering or producing goods, rendering services, or other activities that constitute the entity’s ongoing major or central operations"
+    },
+    {
+     "term": "credit",
+     "definition": "a record of financial information on the right side of an account"
+    },
+    {
+     "term": "debit",
+     "definition": "a record of financial information on the left side of each account"
+    },
+    {
+     "term": "double-entry accounting",
+     "definition": "an accounting method that requires the sum of the debits to equal the sum of the credits for each transaction"
+    },
+    {
+     "term": "gains",
+     "definition": "increases in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "income statement",
+     "definition": "a financial statement that measures the organization’s financial performance for a given period of time"
+    },
+    {
+     "term": "losses",
+     "definition": "decreases in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "T-account",
+     "definition": "a graphic representation of a general ledger account in which each account is visually split into left and right sides"
+    },
+    {
+     "term": "revenue recognition",
+     "definition": "principle stating that a company must recognize revenue in the period in which it is earned; it is not considered earned until a product or service has been provided"
+    },
+    {
+     "term": "capitalize",
+     "definition": "the process in which a long-term asset is recorded on the balance sheet and its allocated costs are expensed on the income statement over the asset’s economic life"
+    },
+    {
+     "term": "depreciation",
+     "definition": "the process of allocating the costs of a tangible asset over the asset’s economic life"
+    },
+    {
+     "term": "expense recognition",
+     "definition": "(also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated"
+    },
+    {
+     "term": "long-term asset",
+     "definition": "asset used in the normal, ongoing course of business for more than one year that is not intended to be resold"
+    },
+    {
+     "term": "tangible asset",
+     "definition": "an asset that has physical substance"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Financial Statements",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "depreciation",
+     "definition": "process of allocating the costs of a tangible asset over the asset’s economic life"
+    },
+    {
+     "term": "expenses",
+     "definition": "costs associated with providing goods or services"
+    },
+    {
+     "term": "gains",
+     "definition": "increases in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "income statement",
+     "definition": "financial statement that measures the organization’s financial performance for a given period of time"
+    },
+    {
+     "term": "loss",
+     "definition": "decrease in organizational value from activities that are “incidental or peripheral” to the primary purpose of the business"
+    },
+    {
+     "term": "net income",
+     "definition": "revenues and gains that are greater than expenses and losses"
+    },
+    {
+     "term": "revenue",
+     "definition": "inflows or other enhancements of assets of an entity or settlements of liabilities from delivering or producing goods, rendering services, or other activities that constitute the entity’s ongoing major or central operations"
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "financial statement listing the cash inflows and cash outflows for the business for a period of time"
+    },
+    {
+     "term": "accounting equation",
+     "definition": "assets = liabilities + owner’s equity"
+    },
+    {
+     "term": "assets",
+     "definition": "tangible or intangible resources owned or controlled by a company, individual, or other entity with the intent that they will provide economic value"
+    },
+    {
+     "term": "current assets",
+     "definition": "asset typically used up, sold, or converted to cash in one year or less"
+    },
+    {
+     "term": "current liabilities",
+     "definition": "debt or obligation due within one year or, in rare cases, a company’s standard operating cycle, whichever is greater"
+    },
+    {
+     "term": "liabilities",
+     "definition": "probable future sacrifice of economic benefits arising from present obligations of a particular entity to transfer assets or provide services to other entities in the future as a result of past transactions or events"
+    },
+    {
+     "term": "noncurrent assets",
+     "definition": "assets used in the normal course of business for more than one year that are not intended to be resold"
+    },
+    {
+     "term": "noncurrent liabilities",
+     "definition": "liabilities that are expected to be settled in more than one year"
+    },
+    {
+     "term": "retained earnings",
+     "definition": "cumulative, undistributed net income or net loss for the business since its inception"
+    },
+    {
+     "term": "dividends",
+     "definition": "portion of the net worth (equity) that is returned to owners of a corporation as a reward for their investment"
+    },
+    {
+     "term": "owner’s equity",
+     "definition": "residual interest in the assets of an entity that remains after deducting its liabilities"
+    },
+    {
+     "term": "accrual basis",
+     "definition": "accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid"
+    },
+    {
+     "term": "cash basis",
+     "definition": "method of accounting in which transactions are not recorded in the financial statements until there is an exchange of cash"
+    },
+    {
+     "term": "direct method",
+     "definition": "approach used to determine net cash flows from operating activities, whereby accrual basis revenue and expenses are converted to cash basis collections and payments"
+    },
+    {
+     "term": "free cash flow",
+     "definition": "operating cash, reduced by expected capital expenditures"
+    },
+    {
+     "term": "indirect method",
+     "definition": "approach used to determine net cash flows from operating activities, starting with net income and adjusting for items that impact new income but do not require outlay of cash"
+    },
+    {
+     "term": "noncash expenses",
+     "definition": "expenses that reduce net income but are not associated with a cash flow; most common example is depreciation expense"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Measures of Financial Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounts receivable turnover ratio",
+     "definition": "measures how many times in a period (usually a year) a company will collect cash from accounts receivable"
+    },
+    {
+     "term": "days’ sales in inventory",
+     "definition": "the number of days it takes a company to turn inventory into sales"
+    },
+    {
+     "term": "efficiency ratios",
+     "definition": "ratios that show how well a company uses and manages its assets"
+    },
+    {
+     "term": "inventory turnover",
+     "definition": "measures the number of times an average quantity of inventory was bought and sold during the period"
+    },
+    {
+     "term": "operating cycle",
+     "definition": "amount of time it takes a company to use its cash to provide a product or service and collect payment from the customer"
+    },
+    {
+     "term": "total asset turnover",
+     "definition": "measures the ability of a company to use its assets to generate revenues"
+    },
+    {
+     "term": "cash ratio",
+     "definition": "represents the firm’s cash and cash equivalents divided by current liabilities; often used by investors and lender to assess an organization’s liquidity"
+    },
+    {
+     "term": "current ratio",
+     "definition": "current assets divided by current liabilities; used to determine a company’s liquidity (ability to meet short-term obligations)"
+    },
+    {
+     "term": "liquidity",
+     "definition": "ability to convert assets into cash in order to meet primarily short-term cash needs or emergencies"
+    },
+    {
+     "term": "quick ratio",
+     "definition": "also known as the acid test ratio; ratio used to determine a firm’s ability to pay short-term debts using its most liquid assets"
+    },
+    {
+     "term": "debt-to-assets ratio",
+     "definition": "measures the portion of debt used by a company relative to the amount of assets"
+    },
+    {
+     "term": "debt-to-equity ratio",
+     "definition": "measures the portion of debt used by a company relative to the amount of stockholders’ equity"
+    },
+    {
+     "term": "solvency",
+     "definition": "implies that a company can meet its long-term obligations and will likely stay in business in the future"
+    },
+    {
+     "term": "times interest earned (TIE) ratio",
+     "definition": "measures the company’s ability to pay interest expense on long-term debt incurred"
+    },
+    {
+     "term": "book value per share",
+     "definition": "total book value (assets – liabilities) of a firm expressed on a per-share basis"
+    },
+    {
+     "term": "earnings per share (EPS)",
+     "definition": "measures the portion of a corporation’s profit allocated to each outstanding share of common stock"
+    },
+    {
+     "term": "market value ratios",
+     "definition": "measures used to assess a firm’s overall market price"
+    },
+    {
+     "term": "price/earnings (P/E) ratio",
+     "definition": "company’s stock price divided by the company’s earnings per share; indicates the amount investors are willing to pay for one dollar of earnings"
+    },
+    {
+     "term": "DuPont method",
+     "definition": "framework for financial analysis that breaks return on equity down into smaller elements"
+    },
+    {
+     "term": "profit margin",
+     "definition": "represents how much of sales revenue has translated into income"
+    },
+    {
+     "term": "return on equity",
+     "definition": "measures the company’s ability to use its invested capital to generate income"
+    },
+    {
+     "term": "return on total assets",
+     "definition": "measures the company’s ability to use its assets successfully to generate a profit"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Time Value of Money I: Single Payment Value",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "interest",
+     "definition": "the amount of money that is paid by a borrower to a lender for the use of their money, typically calculated from an annualized rate"
+    },
+    {
+     "term": "investment",
+     "definition": "an asset or item acquired with the goal of generating financial gain through increased income or appreciation in value"
+    },
+    {
+     "term": "time value of money (TMV)",
+     "definition": "the concept that an amount of money is worth more today than the exact same amount of money at some point in the future"
+    },
+    {
+     "term": "financial instrument",
+     "definition": "an asset or bundle of assets, including monetary contracts between parties, that can be bought, sold, or traded for financial gain"
+    },
+    {
+     "term": "financial risk",
+     "definition": "the possibility of losing money or purchasing power on an investment, business transaction, or venture or simply due to inflation"
+    },
+    {
+     "term": "future value (FV)",
+     "definition": "the value that a current amount will grow to at a given interest rate over a given period of time"
+    },
+    {
+     "term": "growth rate",
+     "definition": "the percentage increase of a specific variable within a specific time period; synonymous with interest rate in the context of the time value of money"
+    },
+    {
+     "term": "present value (PV)",
+     "definition": "the current value of a future amount, calculated by discounting the future value back at a known discount or interest rate for a specified period of time"
+    },
+    {
+     "term": "Treasury investments",
+     "definition": "debt obligations such as T-bills (Treasury bills), bonds, and notes issued by the US Department of the Treasury"
+    },
+    {
+     "term": "single payment or lump sum",
+     "definition": "a single payment or deposit made at one time, as opposed to a number of smaller payments or deposits made in installments"
+    },
+    {
+     "term": "Bureau of Labor Statistics",
+     "definition": "a group within the United States Department of Labor that is the primary fact-finding agency for the US government in the fields of labor, statistics, and economics; serves as the principal agency of the US Federal Statistical System"
+    },
+    {
+     "term": "compounding interest",
+     "definition": "the continual addition of interest to the original principal sum of a loan or deposit, often referred to as interest on interest"
+    },
+    {
+     "term": "compounding period",
+     "definition": "the period between points in time when interest is paid or added to the principal"
+    },
+    {
+     "term": "consumer price index (CPI)",
+     "definition": "a measure that examines the weighted average of prices of a basket of consumer goods and services such as transportation, food, and medical care"
+    },
+    {
+     "term": "discount rate",
+     "definition": "the interest rate used to determine the present value of future cash inflows"
+    },
+    {
+     "term": "Federal Reserve",
+     "definition": "the central bank system of the United States"
+    },
+    {
+     "term": "Fisher effect",
+     "definition": "an economic theory created by economist Irving Fisher that describes the relationship between inflation and both real and nominal interest rates"
+    },
+    {
+     "term": "gross domestic product (GDP)",
+     "definition": "the total value of goods produced and services provided in a country during one year"
+    },
+    {
+     "term": "liquid asset",
+     "definition": "an asset that can be readily converted into cash within a short period of time"
+    },
+    {
+     "term": "money market investments",
+     "definition": "low-risk financial instruments such as T-bills, federal notes, commercial paper, certificates of deposit (CDs), repurchase agreements (repos), and bankers’ acceptances, among others"
+    },
+    {
+     "term": "money supply",
+     "definition": "the total dollar value of legal tender that is available to consumers within an economy at any single point in time"
+    },
+    {
+     "term": "opportunity cost",
+     "definition": "the loss of potential gain from other alternatives when a single alternative is chosen"
+    },
+    {
+     "term": "real interest rate",
+     "definition": "a rate of interest that has been adjusted to account for the effects of inflation"
+    },
+    {
+     "term": "uninvested",
+     "definition": "describes cash that is being held in reserve, is not invested in an account or financial instrument, and is not earning interest or any return"
+    },
+    {
+     "term": "underinvested",
+     "definition": "describes an insufficient amount of investment or an investment that is earning an insufficient rate of interest"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Time Value of Money II: Equal Multiple Payments",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "constant perpetuity",
+     "definition": "a stream of periodic payments that is expected to continue indefinitely with no change in the amount paid or received"
+    },
+    {
+     "term": "growing perpetuity",
+     "definition": "a stream of periodic payments that is expected to continue indefinitely with growth of the amount paid or received in the future, usually by a fixed percentage"
+    },
+    {
+     "term": "perpetuity",
+     "definition": "a stream of periodic payments that is expected to continue indefinitely"
+    },
+    {
+     "term": "preferred stock",
+     "definition": "shares of ownership in a corporation that typically entitle the holder to a fixed dividend per share, if declared by the corporation, with priority over holders of that corporation’s common stock"
+    },
+    {
+     "term": "required rate of return",
+     "definition": "the minimum amount of return that an investor will accept on an investment given the level of risk involved"
+    },
+    {
+     "term": "annuity",
+     "definition": "a stream of regular, periodic payments to be received or paid"
+    },
+    {
+     "term": "annuity due",
+     "definition": "a stream of periodic payments in which the payment or receipt occurs at the beginning of each period"
+    },
+    {
+     "term": "discount rate",
+     "definition": "an interest rate used in time value of money calculations to determine present value; may derive from several sources, such as stated contract rates, costs to borrow, or expected rates of return on investments"
+    },
+    {
+     "term": "lump sum",
+     "definition": "a single cash payment made in lieu of a series of future payments, such as a lottery payout or a legal settlement"
+    },
+    {
+     "term": "ordinary annuity",
+     "definition": "a stream of periodic payments in which the payment or receipt occurs at the end of each period"
+    },
+    {
+     "term": "retirement planning",
+     "definition": "the process of determining one’s objectives for retirement, including one’s finances, and developing strategies and tactics to achieve them"
+    },
+    {
+     "term": "structured settlements",
+     "definition": "monetary legal settlements that are paid out in installments, such as an annuity, rather than a lump sum cash amount"
+    },
+    {
+     "term": "loan amortization",
+     "definition": "the scheduling of periodic repayment of a debt, typically involving regular payments or receipts of amounts that include both interest payment and repayment of the principal of the amount owed"
+    },
+    {
+     "term": "effective interest rate",
+     "definition": "the interest rate that results when compounding occurs multiple times within a year; the true cost of borrowing"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Time Value of Money III: Unequal Multiple Payment Values",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "capital investment",
+     "definition": "a major expenditure that requires a large up-front investment and is expected to generate substantial cash inflow in return"
+    },
+    {
+     "term": "cash flow",
+     "definition": "the amount of cash actually flowing into and out of a business, as opposed to income (which is based on accounting rules, accruals, and reports)"
+    },
+    {
+     "term": "future value",
+     "definition": "the value of an asset or holding at a point in the future based on expectations of that asset’s growth at a certain rate of return"
+    },
+    {
+     "term": "mixed stream",
+     "definition": "a set of cash flows over a period of time that can vary in amount from one period to the next"
+    },
+    {
+     "term": "present value",
+     "definition": "the value of an asset in today’s dollars based on future growth expectations at an assumed interest rate"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bonds and Bond Valuation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bond price",
+     "definition": "the present, discounted value of the future cash stream generated by a bond; the sum of the present values of all likely coupon payments and the present value of the par value at maturity"
+    },
+    {
+     "term": "convertible bonds",
+     "definition": "fixed-income corporate debt securities that yield interest payments but can be converted into a predetermined number of common stock or equity shares"
+    },
+    {
+     "term": "coupon payment",
+     "definition": "the periodic dollar value of interest that is paid to a bondholder by the bond issuer"
+    },
+    {
+     "term": "coupon rate",
+     "definition": "the amount of annual interest paid by the bond issuer; is multiplied by the face value of a bond to determine annual interest or coupon payment amounts"
+    },
+    {
+     "term": "deep discount bonds",
+     "definition": "bonds that sell at significantly lower values than their par values"
+    },
+    {
+     "term": "default",
+     "definition": "when an issuer fails to make scheduled interest or principal payments on its bonds"
+    },
+    {
+     "term": "Federal Reserve funds rate (federal funds rate)",
+     "definition": "the target interest rate, set by the Federal Reserve, at which commercial banks borrow and lend their excess reserves to each other"
+    },
+    {
+     "term": "floating-rate bonds",
+     "definition": "bonds with variable interest rates that allow investors to benefit from rising interest rates"
+    },
+    {
+     "term": "interest income",
+     "definition": "annual interest amounts paid, or coupon payments made, on a bond between its issue date and the date of maturity"
+    },
+    {
+     "term": "junk bonds",
+     "definition": "bonds that have been given a low credit rating, below investment grade; riskier than other bonds due to a greater chance that the issuer will default or experience a credit event"
+    },
+    {
+     "term": "London Interbank Offered Rate (LIBOR)",
+     "definition": "a benchmark interest rate at which major global banks lend to one another in the international interbank market for short-term loans"
+    },
+    {
+     "term": "maturity date",
+     "definition": "the date on which a bondholder ceases to receive interest payments on a bond investment and instead is repaid its par, or face, value"
+    },
+    {
+     "term": "municipal bonds (“munis”)",
+     "definition": "debt securities issued by state and local governments; can be thought of as loans that investors make to local governments to fund infrastructure"
+    },
+    {
+     "term": "par value",
+     "definition": "also called the face amount or face value; the value written on the front of the bond, which is the amount of money that bond issuers promise to be paid at maturity"
+    },
+    {
+     "term": "prime rate",
+     "definition": "the interest rate that banks charge creditworthy corporate customers; among the most widely used benchmarks for setting home equity lines of credit and credit card rates, based on the federal funds rate set by the Federal Reserve"
+    },
+    {
+     "term": "savings bonds",
+     "definition": "debt securities purchased by investors, as a personal investments or as gifts, that the US government issues to pay for certain public or government programs"
+    },
+    {
+     "term": "US Treasury note rate",
+     "definition": "the interest rate that the US government pays to borrow money for different lengths of time; notes are issued in terms of two, three, five, seven, and 10 years"
+    },
+    {
+     "term": "US Treasury bills (T-bills)",
+     "definition": "short-term US government debt obligations backed by the Treasury Department with a maturity of one year or less"
+    },
+    {
+     "term": "yield to maturity (YTM)",
+     "definition": "the total return anticipated on a bond if the investment is held until maturity"
+    },
+    {
+     "term": "zero-coupon bonds",
+     "definition": "bonds that are issued at a deep discount from face value and offer no interest or coupon payments"
+    },
+    {
+     "term": "discount bond",
+     "definition": "a bond currently trading for less than its par value in the secondary market; offers a coupon rate that is lower than prevailing interest rates"
+    },
+    {
+     "term": "Federal Reserve System (the Fed)",
+     "definition": "the central banking system of the United States, responsible for administering fiscal policy for the country"
+    },
+    {
+     "term": "premium bond",
+     "definition": "a bond that is trading above its par value in the secondary market; offers a coupon rate that is higher than the current prevailing interest rates being offered"
+    },
+    {
+     "term": "Business Cycle Dating Committee",
+     "definition": "a subdivision of the National Bureau of Economic Research (NBER), the US government agency that maintains a chronology of US business cycles"
+    },
+    {
+     "term": "cash rate",
+     "definition": "the interest rate that a central bank, such as the Reserve Bank of Australia or the US Federal Reserve System, will charge commercial banks for loans; also known as the bank rate or the base interest rate"
+    },
+    {
+     "term": "yield curve",
+     "definition": "a line that plots yields (interest rates) of bonds having equal credit quality but differing maturity dates; gives an idea of future interest rate changes and economic activity"
+    },
+    {
+     "term": "bond call",
+     "definition": "a feature of certain bonds or other fixed-income instruments that allows the issuer to repurchase and retire these instruments before maturity"
+    },
+    {
+     "term": "bond ratings",
+     "definition": "grades assigned to bonds by rating services that indicate their overall credit quality"
+    },
+    {
+     "term": "call risk",
+     "definition": "the risk that a bond issuer will redeem a callable bond prior to maturity"
+    },
+    {
+     "term": "capital gains",
+     "definition": "the increase in a capital asset’s value that is realized when the asset is sold"
+    },
+    {
+     "term": "credit risk",
+     "definition": "the risk taken by a bond investor that the bond issuer will default by failing to pay interest and repay the principal on schedule"
+    },
+    {
+     "term": "default risk",
+     "definition": "the risk taken by investors that payments will be delayed or will not occur"
+    },
+    {
+     "term": "duration",
+     "definition": "a measure of how much bond prices are likely to change if and when interest rates move"
+    },
+    {
+     "term": "duration risk",
+     "definition": "the risk associated with the sensitivity of a bond’s price to a 1% change in interest rates"
+    },
+    {
+     "term": "fixed-income securities",
+     "definition": "investments that provide a return in the form of fixed, periodic interest payments and the eventual return of principal at maturity; the most common forms are bonds"
+    },
+    {
+     "term": "interest rate risk",
+     "definition": "the risk of investment losses that result from changes in interest rates"
+    },
+    {
+     "term": "investment grade",
+     "definition": "describes a municipal or corporate bond with a rating that indicates it presents a low risk of default"
+    },
+    {
+     "term": "liquidity risk",
+     "definition": "risk that stems from the lack of marketability of an investment, meaning that it cannot be bought or sold quickly enough to prevent or minimize a loss"
+    },
+    {
+     "term": "rating agencies (bond rating services)",
+     "definition": "independent service agencies, such as Fitch, Moody’s, or Standard & Poor’s, that perform the isolated function of credit risk evaluation"
+    },
+    {
+     "term": "realized return",
+     "definition": "the actual return that an investor earns over a given time period through the buying and selling of a security"
+    },
+    {
+     "term": "reinvestment risk",
+     "definition": "the risk that an investor will be unable to reinvest cash flows received from an investment (e.g., coupon payments or interest) at a rate comparable to their current rate of return"
+    },
+    {
+     "term": "term risk",
+     "definition": "the risk of potentially earning lower returns on longer-term bond holdings compared to those potentially available when making several shorter-term investments over the same period of time"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Stocks and Stock Valuation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "amortization",
+     "definition": "the process of spreading business costs in accounting; similar to depreciation, but differs in that it generally refers to intangible assets such as patents or copyrights"
+    },
+    {
+     "term": "capital employed",
+     "definition": "also known as funds employed; the total amount of capital used for the acquisition of profits by a firm or on a project"
+    },
+    {
+     "term": "common stock",
+     "definition": "a security that represents partial ownership of a corporation"
+    },
+    {
+     "term": "comparable company analysis (comps)",
+     "definition": "a method for valuating a company using the metrics of other businesses of similar size in the same industry"
+    },
+    {
+     "term": "depreciation",
+     "definition": "the process of spreading business costs in accounting; similar to amortization, but differs in that it generally refers to fixed, tangible assets such as buildings, machinery, furniture, fixtures, and equipment"
+    },
+    {
+     "term": "dividend",
+     "definition": "a sum of money paid regularly (typically quarterly) by a company to its shareholders out of its profits or reserves"
+    },
+    {
+     "term": "dividend yield",
+     "definition": "a financial ratio (dividend/price) that shows how much a company pays out in dividends each year relative to its stock price, expressed as a percentage"
+    },
+    {
+     "term": "earnings per share (EPS)",
+     "definition": "the ratio of a company’s profits to the outstanding shares of its common stock; serves as an indicator of a company’s profitability"
+    },
+    {
+     "term": "EBIT",
+     "definition": "short for earnings before interest and taxes; an indicator of a firm’s profitability before the effects of interest or taxes; also referred to as operating earnings, operating profit, and profit before interest and tax"
+    },
+    {
+     "term": "enterprise value (EV)",
+     "definition": "a company’s total value; often used as a more comprehensive alternative to equity market capitalization"
+    },
+    {
+     "term": "enterprise value (EV) multiples",
+     "definition": "also known as company value multiples; ratios used to determine the overall value of a company and, by extension, the value of its common stock"
+    },
+    {
+     "term": "equity multiples",
+     "definition": "metrics that calculate the expected or achieved total return on an initial investment"
+    },
+    {
+     "term": "intangible assets",
+     "definition": "assets that are not physical in nature, such as goodwill, brand recognition, and intellectual property (i.e., patents, trademarks, and copyrights)"
+    },
+    {
+     "term": "market capitalization",
+     "definition": "the value of a company traded on the stock market, calculated by multiplying the total number of shares by the current share price"
+    },
+    {
+     "term": "net book value",
+     "definition": "also called net asset value (NAV); the total assets of a company minus its total liabilities"
+    },
+    {
+     "term": "precedent transaction analysis (precedents)",
+     "definition": "a method for valuating a company in which the price paid for similar companies in the past is considered an indicator of the company’s current value"
+    },
+    {
+     "term": "price-to-book (P/B) ratio",
+     "definition": "also called the market-to-book (M/B) ratio; a metric used to compare a company’s market capitalization, or market value, to its book value"
+    },
+    {
+     "term": "price-to-cash-flow (P/CF) ratio",
+     "definition": "a stock valuation indicator or multiple that measures the value of a stock’s price relative to its operating cash flow per share"
+    },
+    {
+     "term": "price-to-earnings (P/E) ratio",
+     "definition": "a ratio that indicates the dollar amount an investor can expect to invest in a company in order to receive one dollar of that company’s earnings"
+    },
+    {
+     "term": "price-to-sales (P/S) ratio",
+     "definition": "a ratio that indicates how much investors are willing to pay for a company’s stock per dollar of that company’s sales"
+    },
+    {
+     "term": "secondary markets",
+     "definition": "markets where investors buy and sell securities they already own"
+    },
+    {
+     "term": "stock value",
+     "definition": "also called intrinsic value; the fundamental, objective value of a share of stock"
+    },
+    {
+     "term": "dividend discount model (DDM)",
+     "definition": "a quantitative method for predicting the price of a company’s stock based on the theory that its present-day price is worth the sum of all of its future dividend payments when discounted back to their present value"
+    },
+    {
+     "term": "Gordon growth model",
+     "definition": "a methodology used to determine the intrinsic value of a stock based on a future series of dividends that grow at a constant rate"
+    },
+    {
+     "term": "growth rate",
+     "definition": "the rate at which the dollar amount of dividends paid on a specific stock holding increases"
+    },
+    {
+     "term": "intrinsic value",
+     "definition": "the value of a firm’s stock based entirely on internal factors, such as products, management, and the strength of company brands in the marketplace"
+    },
+    {
+     "term": "perpetuity",
+     "definition": "in terms of investments, an annuity with no end date"
+    },
+    {
+     "term": "required return",
+     "definition": "the minimum return an investor expects to achieve by investing in a project"
+    },
+    {
+     "term": "discounted cash flow (DCF)",
+     "definition": "a method for estimating the value of an investment based on the present value of its expected future cash flows"
+    },
+    {
+     "term": "preferred stock",
+     "definition": "stock that entitles the holder to a fixed dividend, the payment of which takes priority over payment of common stock dividends"
+    },
+    {
+     "term": "efficient markets",
+     "definition": "markets in which costs are minimal and prices are current, fair, and reflective of all available relevant information"
+    },
+    {
+     "term": "NASDAQ (National Association of Securities Dealers Automated Quotations)",
+     "definition": "short for National Association of Securities Dealers Automated Quotations; an American stock exchange based in New York City, ranked second behind the New York Stock Exchange in terms of total market capitalization of shares traded"
+    },
+    {
+     "term": "NYSE (New York Stock Exchange)",
+     "definition": "the world’s largest stock exchange by market capitalization of its listed companies, based in New York City; often referred to as the “Big Board”"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Historical Performance of US Markets",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "commercial paper (CP)",
+     "definition": "a short-term, unsecured security issued by corporations and financial institutions to meet short-term financing needs such as inventory and receivables"
+    },
+    {
+     "term": "debenture",
+     "definition": "a common type of unsecured bond issued by a corporation"
+    },
+    {
+     "term": "indenture",
+     "definition": "legal term for a bond contract"
+    },
+    {
+     "term": "inflation",
+     "definition": "a general increase in prices and a reduction in purchasing power; expected rate is a key component of interest rates"
+    },
+    {
+     "term": "initial public offering (IPO)",
+     "definition": "the first time a firm offers stock to the public"
+    },
+    {
+     "term": "mortgage bond",
+     "definition": "bond issued by a corporation using a real asset, such as property or buildings, to guarantee it"
+    },
+    {
+     "term": "municipal bonds (munis)",
+     "definition": "bonds issued by a local government, territory, or agency; generally used to finance infrastructure projects"
+    },
+    {
+     "term": "negotiable certificates of deposit (NCDs)",
+     "definition": "large CDs issued by financial institutions; redeemable at maturity but can trade prior to maturity in a broad secondary market"
+    },
+    {
+     "term": "primary market",
+     "definition": "market for new securities"
+    },
+    {
+     "term": "seasoned equity offering (SEO)",
+     "definition": "a method used by new IPOs to raise capital by offering additional shares of stock to the public"
+    },
+    {
+     "term": "secondary market",
+     "definition": "market for used securities"
+    },
+    {
+     "term": "shelf registration",
+     "definition": "part of Securities and Exchange Commission (SEC) Rule 415; allows a company to register with the SEC to issue new shares but allows up to two years before issuing the shares"
+    },
+    {
+     "term": "special purpose acquisition companies (SPACs)",
+     "definition": "a special form of IPO"
+    },
+    {
+     "term": "Treasury bills (T-bills)",
+     "definition": "short-term debt instruments issued by the federal government and maturing in a year or less"
+    },
+    {
+     "term": "Treasury bonds",
+     "definition": "government debt instruments with maturities of 20 or 30 years"
+    },
+    {
+     "term": "Treasury notes (T-notes)",
+     "definition": "government debt instruments with maturities of 2, 3, 5, 7, or 10 years"
+    },
+    {
+     "term": "bond returns",
+     "definition": "sums the periodic interest payments and the change in bond price in a given period and divides by the bond price at the beginning of the period"
+    },
+    {
+     "term": "total returns",
+     "definition": "the sum of all cash flows received from an investment; includes periodic cash flows plus price appreciation or price depreciation"
+    },
+    {
+     "term": "stock returns",
+     "definition": "sums the periodic dividend payments plus the change in stock price in a given period divided by the stock price at the beginning of the period"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Statistical Analysis in Finance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "arithmetic mean",
+     "definition": "a measure of center of a data set, calculated by adding up the data values and dividing the sum by the number of data values"
+    },
+    {
+     "term": "geometric mean",
+     "definition": "a measure of center of a data set, calculated by multiplying the data values and then raising the product to the exponent \\(\\frac{1}{n}\\), where n is the number of data values"
+    },
+    {
+     "term": "median",
+     "definition": "the middle value in an ordered data set"
+    },
+    {
+     "term": "mode",
+     "definition": "the most frequently occurring data value in a data set"
+    },
+    {
+     "term": "outliers",
+     "definition": "data values that are significantly different from the other data values in a data set"
+    },
+    {
+     "term": "population data",
+     "definition": "data representing all the outcomes or measurements that are of interest"
+    },
+    {
+     "term": "sample data",
+     "definition": "data representing outcomes or measurements collected from a subset or part of a population"
+    },
+    {
+     "term": "weighted mean",
+     "definition": "a measure of center of a data set in which each data value has a corresponding weighting"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "a measure of the spread of a data set that indicates how far a typical data value is from the mean"
+    },
+    {
+     "term": "variance",
+     "definition": "the measure of the spread of data values calculated as the square of the standard deviation"
+    },
+    {
+     "term": "interquartile range (IQR)",
+     "definition": "a number that indicates the spread of the middle half, or middle 50%, of the data; the difference between the third quartile (Q₃) and the first quartile (Q₁)"
+    },
+    {
+     "term": "percentiles",
+     "definition": "numbers that divide an ordered data set into hundredths; often used to indicate position of a data value in a data set"
+    },
+    {
+     "term": "quartiles",
+     "definition": "numbers that divide an ordered data set into quarters; the second quartile is the same as the median"
+    },
+    {
+     "term": "z-score (or z-value)",
+     "definition": "a measure of the position of a data value in the data set, calculated by subtracting the mean from the data value and then dividing the difference by the standard deviation"
+    },
+    {
+     "term": "exponential distribution",
+     "definition": "a continuous probability distribution that is useful for calculating probabilities within the time between events"
+    },
+    {
+     "term": "frequency distribution",
+     "definition": "a method of organizing and summarizing a data set that provides the frequency with which each value in the data set occurs"
+    },
+    {
+     "term": "normal distribution",
+     "definition": "a bell-shaped distribution curve that is used to model many measurements, including IQ scores, salaries, heights, weights, blood pressures, etc."
+    },
+    {
+     "term": "empirical rule",
+     "definition": "a rule that provides the percentages of data values falling within one, two, and three standard deviations from the mean for a bell-shaped (normal) distribution"
+    },
+    {
+     "term": "expected value",
+     "definition": "a weighted average of the values of a variable where the weights are the associated probabilities"
+    },
+    {
+     "term": "portfolio",
+     "definition": "a collection of financial investments, such as stocks, bonds, mutual funds, certificates of deposit, etc."
+    },
+    {
+     "term": "probability distribution",
+     "definition": "a mathematical function that assigns probabilities to various outcomes"
+    },
+    {
+     "term": "bar graph",
+     "definition": "a chart that presents categorical data in a summarized form based on frequency or relative frequency"
+    },
+    {
+     "term": "bivariate data",
+     "definition": "paired data in which each value of one variable is paired with a value of a second variable"
+    },
+    {
+     "term": "data visualization",
+     "definition": "the use of graphical displays, such as bar charts, histograms, and scatter plots, to help interpret patterns and trends in a data set"
+    },
+    {
+     "term": "histogram",
+     "definition": "a graphical display of continuous data showing class intervals on the horizontal axis and frequency or relative frequency on the vertical axis"
+    },
+    {
+     "term": "scatter plot (or scatter diagram)",
+     "definition": "a graphical display that shows the relationship between a dependent variable and an independent variable"
+    },
+    {
+     "term": "time series graph",
+     "definition": "a graphical display used to show measurement data plotted versus time, where time is displayed on the horizontal axis"
+    },
+    {
+     "term": "x-axis",
+     "definition": "the horizontal axis in a rectangular coordinate system"
+    },
+    {
+     "term": "y-axis",
+     "definition": "the vertical axis in a rectangular coordinate system"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Regression Analysis in Finance",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "correlation",
+     "definition": "the measure of association between two numeric variables"
+    },
+    {
+     "term": "correlation coefficient",
+     "definition": "a measure of the strength and direction of the linear relationship between two variables"
+    },
+    {
+     "term": "linear correlation",
+     "definition": "a measure of the association between two variables that exhibit an approximate straight-line fit when plotted on a scatter plot"
+    },
+    {
+     "term": "method of least squares",
+     "definition": "a mathematical method to generate a linear equation that is the “best fit” to the points on the scatter plot in the sense that the line minimizes the differences between the predicted values and observed values for y"
+    },
+    {
+     "term": "prediction",
+     "definition": "a forecast for the dependent variable based on a specific value of the independent variable generated using the linear model"
+    },
+    {
+     "term": "residual",
+     "definition": "the difference between an observed y-value and the predicted y-value obtained from the linear regression equation"
+    },
+    {
+     "term": "scatter plot (scatter diagram)",
+     "definition": "graphical display that shows values of the independent variable plotted on the x-axis and values of the dependent variable plotted on the y-axis"
+    },
+    {
+     "term": "best-fit linear regression model",
+     "definition": "an equation of the form \\(\\widehat{y}=a+bx\\) that provides the best-fit straight line to the (x, y) data points"
+    },
+    {
+     "term": "beta",
+     "definition": "the measure of the volatility of a stock as compared to a benchmark such as the S&P 500 index"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "How to Think about Investing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "arithmetic average return",
+     "definition": "the sum of an asset’s annual returns over a number of years divided by the number of years"
+    },
+    {
+     "term": "capital gain yield",
+     "definition": "the difference between the price a stock is sold for and the price that was originally paid for it divided by the price originally paid"
+    },
+    {
+     "term": "dividend yield",
+     "definition": "the total dividends received by the owner of a share of stock divided by the price originally paid for the stock"
+    },
+    {
+     "term": "effective annual rate (EAR)",
+     "definition": "returns expressed on an annualized or yearly basis; allows for the comparison of various investments"
+    },
+    {
+     "term": "geometric average return",
+     "definition": "the compound annual return derived from the effective annual rate and time value of money formulas"
+    },
+    {
+     "term": "holding period percentage return",
+     "definition": "the gain received from holding a stock, calculated by adding the amount received when the stock is sold to any dividends earned while holding the stock, subtracting the price originally paid for the stock, then dividing the difference by the price originally paid"
+    },
+    {
+     "term": "realized return",
+     "definition": "the total return of an investment that occurs over a particular time period"
+    },
+    {
+     "term": "diversification",
+     "definition": "holding a variety of assets in a portfolio"
+    },
+    {
+     "term": "firm-specific risk",
+     "definition": "the risk that an event may impact the expected revenue or costs of a firm, thereby impacting the returns to investors; also known as diversifiable risk"
+    },
+    {
+     "term": "portfolio",
+     "definition": "a collection of owned stocks"
+    },
+    {
+     "term": "systematic risk",
+     "definition": "risk that impacts the entire market and cannot be diversified away; also known as market risk"
+    },
+    {
+     "term": "beta",
+     "definition": "a measure of how a stock moves relative to the market"
+    },
+    {
+     "term": "capital asset pricing model (CAPM)",
+     "definition": "the expected return of a security, equal to the risk-free rate plus a premium for the amount of risk taken"
+    },
+    {
+     "term": "market risk premium",
+     "definition": "the reward for taking on the average amount of market risk"
+    },
+    {
+     "term": "risk-free rate",
+     "definition": "the reward for lending money when there is no risk of not receiving the principal and interest as promised"
+    },
+    {
+     "term": "risk premium",
+     "definition": "the extra return earned by taking on risk"
+    },
+    {
+     "term": "Jensen’s alpha",
+     "definition": "a measure of portfolio performance, calculated as the raw portfolio return minus the expected portfolio return predicted by the CAPM"
+    },
+    {
+     "term": "Sharpe ratio",
+     "definition": "a reward-to-risk measure of portfolio performance, calculated by subtracting the risk-free rate from the average portfolio return and then dividing by the standard deviation of the portfolio"
+    },
+    {
+     "term": "Treynor ratio",
+     "definition": "a reward-to-risk measure of portfolio performance, calculated by subtracting the risk-free rate from the average portfolio return and then dividing by the beta of the portfolio"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "How Companies Think about Investing",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "capital budgeting",
+     "definition": "the process a business follows to evaluate potential major projects or investments"
+    },
+    {
+     "term": "payback period",
+     "definition": "the length of time it will take for a company to make enough money from an investment to recover the initial cost of the investment"
+    },
+    {
+     "term": "net present value (NPV)",
+     "definition": "the present value of the cash inflows of a project minus the present value of the cash outflows of the project"
+    },
+    {
+     "term": "internal rate of return (IRR)",
+     "definition": "the discount rate that sets the NPV of a project equal to zero"
+    },
+    {
+     "term": "discounted payback period",
+     "definition": "the length of time it will take for the present value of the future cash inflows of a project to equal the initial cost of the investment"
+    },
+    {
+     "term": "modified internal rate of return (MIRR)",
+     "definition": "the yield that sets the future value of the cash inflows of a project equal to the present value of the cash outflows of the project"
+    },
+    {
+     "term": "profitability index (PI)",
+     "definition": "the present value of cash inflows divided by the present value of cash outflows"
+    },
+    {
+     "term": "equal annuity approach",
+     "definition": "a method of comparing projects of different lives by assuming that the projects can be repeated forever"
+    },
+    {
+     "term": "mutually exclusive projects",
+     "definition": "projects that compete against each other so that when one project is chosen, the other project cannot be done"
+    },
+    {
+     "term": "replacement chain approach",
+     "definition": "a method of comparing projects of differing lives by repeating shorter projects multiple times until they reach the lifetime of the longest project"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "How Firms Raise Capital",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "capital",
+     "definition": "a company’s sources of financing"
+    },
+    {
+     "term": "capital structure",
+     "definition": "the percentages of a company’s assets that are financed by debt capital, preferred stock capital, and common stock capital"
+    },
+    {
+     "term": "financial leverage",
+     "definition": "the debt used in a company’s capital structure"
+    },
+    {
+     "term": "weighted average cost of capital (WACC)",
+     "definition": "the average of a firm’s debt and equity costs of capital, weighted by the fractions of the firm’s value that correspond to debt and equity"
+    },
+    {
+     "term": "after-tax cost of debt",
+     "definition": "the net cost of interest on a company’s debt after taxes; the firm’s effective cost of debt"
+    },
+    {
+     "term": "net debt",
+     "definition": "a company’s total debt minus any cash or risk-free assets the company holds"
+    },
+    {
+     "term": "interest tax shield",
+     "definition": "the reduction in taxes paid because interest payments on debt are a tax-deductible expense; calculated as the corporate tax rate multiplied by interest payments"
+    },
+    {
+     "term": "levered equity",
+     "definition": "equity in a firm that has debt outstanding"
+    },
+    {
+     "term": "unlevered equity",
+     "definition": "equity in a firm that has no debt outstanding"
+    },
+    {
+     "term": "financial distress",
+     "definition": "when a firm has trouble meeting debt obligations"
+    },
+    {
+     "term": "trade-off theory",
+     "definition": "a theory stating that the total value of a levered company is the value of the firm without leverage plus the value of the interest tax shield less financial distress costs"
+    },
+    {
+     "term": "conversion price",
+     "definition": "the face value of a convertible bond divided by its conversion ratio"
+    },
+    {
+     "term": "conversion ratio",
+     "definition": "the number of shares of common stock receivable for each convertible bond that is converted"
+    },
+    {
+     "term": "convertible bonds",
+     "definition": "bonds that can be converted into a fixed number of shares of common stock upon maturity"
+    },
+    {
+     "term": "flotation costs",
+     "definition": "costs involved in the issuing and placing of new securities"
+    },
+    {
+     "term": "preferred stock",
+     "definition": "equity capital that has a fixed dividend; preferred shareholders fall in between debt holders and common stockholders in the order of claimants"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Financial Forecasting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balance sheet",
+     "definition": "a financial statement that reflects a firm’s asset, liability, and equity account balances at a given point in time"
+    },
+    {
+     "term": "common-size",
+     "definition": "describes a financial statement in which each element is expressed as a percentage of a base amount"
+    },
+    {
+     "term": "financing activities",
+     "definition": "cash business transactions reported on the statement of cash flows that reflect the use of financed funds"
+    },
+    {
+     "term": "forecast",
+     "definition": "an estimate of future performance based on historical performance and other contextual information"
+    },
+    {
+     "term": "income statement",
+     "definition": "a financial statement that measures a firm’s financial performance over a given period of time"
+    },
+    {
+     "term": "investing activities",
+     "definition": "cash business transactions reported on the statement of cash flows that reflect the acquisition or disposal of long-term assets"
+    },
+    {
+     "term": "operating activities",
+     "definition": "cash business transactions reported on the statement of cash flows that relate to ongoing day-to-day operations"
+    },
+    {
+     "term": "statement of cash flows",
+     "definition": "a financial statement that lists a firm’s cash inflows and outflows over a given period of time"
+    },
+    {
+     "term": "statement of stockholders’ equity",
+     "definition": "a financial statement that reports the difference between the beginning and ending balances of each of the stockholders’ equity accounts during a given period"
+    },
+    {
+     "term": "pro forma",
+     "definition": "in the context of financial statements, forward-looking"
+    },
+    {
+     "term": "cash deficit",
+     "definition": "an excess of cash outflows over cash inflows for a given period"
+    },
+    {
+     "term": "cash forecast",
+     "definition": "a financial statement that estimates a firm’s future cash inflows and outflows"
+    },
+    {
+     "term": "cash surplus",
+     "definition": "an excess of cash inflows over cash outflows for a given period"
+    },
+    {
+     "term": "scenario analysis",
+     "definition": "analysis of how various situations and circumstances would impact the financial forecast"
+    },
+    {
+     "term": "sensitivity analysis",
+     "definition": "analysis of the sensitivity of an output variable to a change in an input variable"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "The Importance of Trade Credit and Working Capital in Planning",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cash cycle or cash conversion cycle",
+     "definition": "the time period (measured in days) between when a business begins production and acquires resources from its suppliers (for example, acquisition of materials and other forms of inventory) and when it receives cash from its customers; offset by the time it takes to pay suppliers (called the payables deferral period)"
+    },
+    {
+     "term": "benchmarking",
+     "definition": "the process of performance analysis that involves comparing financial condition and operating results against a standard, called a benchmark"
+    },
+    {
+     "term": "credit rating",
+     "definition": "a type of score that indicates a business’s creditworthiness"
+    },
+    {
+     "term": "current assets",
+     "definition": "assets that are cash or cash equivalents or are expected to be converted to cash in a short period of time and will be consumed, used, or expire through business operations within one year or the business’s operating cycle, whichever is shorter"
+    },
+    {
+     "term": "factoring",
+     "definition": "the process of selling accounts receivables to a financial institution or, in some cases, using the accounts receivables as security for a loan from a financial institution"
+    },
+    {
+     "term": "floor planning",
+     "definition": "a type of inventory financing whereby a financial institution provides a loan so that the company can acquire inventory with proceeds from the sale of inventory used to pay down the loan; a common method of financing inventory for automobile dealers and sellers of other big-ticket (high-priced) items"
+    },
+    {
+     "term": "gross working capital",
+     "definition": "synonymous with the current assets of a company, those assets that include cash and other assets that can be converted into cash within a period of 12 months"
+    },
+    {
+     "term": "just-in-time inventory",
+     "definition": "inventory management method in which a company maintains as little inventory on hand as possible while still being able to satisfy the demands of its customers"
+    },
+    {
+     "term": "liquidity",
+     "definition": "ability to convert assets into cash in order to meet primarily short-term cash needs or emergencies"
+    },
+    {
+     "term": "marketable securities",
+     "definition": "investments that can be converted to cash quickly; short-term liquid securities that can be bought or sold on a public exchange (market) and tend to mature in a year or less"
+    },
+    {
+     "term": "net working capital",
+     "definition": "the difference between current assets and current liabilities (Current Assets – Current Liabilities = Net Working Capital)"
+    },
+    {
+     "term": "operating cycle",
+     "definition": "the time it takes a company to acquire inventory, sell inventory, and collect the cash from the sale of said goods; synonymous with cash cycle"
+    },
+    {
+     "term": "ratios",
+     "definition": "numerical values taken from financial statements that are used in formulas to examine financial relationships and create metrics of performance, strengths, weaknesses; help analysts gain insight and meaning"
+    },
+    {
+     "term": "trade credit",
+     "definition": "credit granted to a business, also called accounts payable; allows a business to buy goods and services on account and pay the cash at some point in the future"
+    },
+    {
+     "term": "working capital",
+     "definition": "the resources that are needed to meet the daily, weekly, and monthly operating cash flow needs"
+    },
+    {
+     "term": "bill of lading",
+     "definition": "a document that is a detailed list of a goods that have been shipped; a receipt given by the carrier (shipping company) to the seller as evidence that the goods have been shipped to the buyer"
+    },
+    {
+     "term": "cash discount",
+     "definition": "discount granted to a customer who has purchased goods or services on account (credit) and pays the invoice within a certain number of days as specified by credit terms"
+    },
+    {
+     "term": "credit period",
+     "definition": "the number of days that a business purchaser has before they must pay their invoice"
+    },
+    {
+     "term": "discount period",
+     "definition": "the number of days the buyer has to take advantage of the cash discount for an early payment"
+    },
+    {
+     "term": "letter of credit",
+     "definition": "a letter issued by a bank that is evidence of a guarantee for payments made to a specified entity (such as a supplier) under specified conditions; common in international trade transactions"
+    },
+    {
+     "term": "net terms",
+     "definition": "also referred to as the full credit period; the number of days that a business purchaser has before they must pay their invoice"
+    },
+    {
+     "term": "opportunity cost",
+     "definition": "the cost of a forgone opportunity"
+    },
+    {
+     "term": "quick payment",
+     "definition": "a payment made on an account payable during a period of time that falls within the discount period"
+    },
+    {
+     "term": "cash budget",
+     "definition": "a report that shows an estimation of cash inflows, outflows, and cash balances over a specific period of time, such as monthly, quarterly, or annually"
+    },
+    {
+     "term": "compensating balance",
+     "definition": "minimum balance of cash that a business must deposit and maintain in a bank account to obtain a loan"
+    },
+    {
+     "term": "precautionary motive",
+     "definition": "a reason to hold cash balances for unexpected expenditures such as repairs, costs associated with unexpected breakdown of equipment, and hiring temporary workers to meet unexpected production demands"
+    },
+    {
+     "term": "speculative motive",
+     "definition": "a reason for holding an amount of cash—to be able to take advantage of investment opportunities"
+    },
+    {
+     "term": "transactional motive",
+     "definition": "holding an amount of cash to meet operational expenditures such as payroll, payments to vendors, and loan payments"
+    },
+    {
+     "term": "accounts receivable aging schedule",
+     "definition": "a report that shows amounts owed by customers by the age of the account, as measured by the number of days since the sale"
+    },
+    {
+     "term": "allowance for doubtful accounts",
+     "definition": "an account that contains the estimated amount of accounts receivable that will not be collected"
+    },
+    {
+     "term": "bad debt expense",
+     "definition": "an expense that a business incurs as a result of uncollectible accounts receivables"
+    },
+    {
+     "term": "bankruptcies",
+     "definition": "federal court procedures that protect distressed businesses from creditor collection efforts while allowing the debtor firm to liquidate its assets or devise a reorganization plan"
+    },
+    {
+     "term": "contra-asset",
+     "definition": "an account with a balance that is used to offset (reduce) its related asset on the balance sheet (for example, allowance for doubtful accounts reduces the value of accounts receivable reported on the balance sheet)"
+    },
+    {
+     "term": "credit terms",
+     "definition": "the terms that are part of a sales credit agreement that indicate when payment is due, possible discounts, and any fees that will be charged for a late payment"
+    },
+    {
+     "term": "carrying costs",
+     "definition": "all costs associated with having inventory in stock including storage costs, insurance, inventory obsolescence, and spoilage"
+    },
+    {
+     "term": "ordering costs",
+     "definition": "costs associated with placing an order with a vendor or supplier"
+    },
+    {
+     "term": "stockout costs",
+     "definition": "an opportunity cost (lost revenue) incurred when a customer order cannot be filled because the item is out of stock and the customer goes elsewhere for the product"
+    },
+    {
+     "term": "supply chain",
+     "definition": "the network of participants and activities between a company and its suppliers and the company and its customers; exists to distribute a product or to provide a service to the final buyer"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Risk Management and the Financial Manager",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "hedging",
+     "definition": "taking an action to reduce exposure to a risk"
+    },
+    {
+     "term": "speculating",
+     "definition": "attempting to profit by betting on the uncertain future, knowing that a risk of loss is involved"
+    },
+    {
+     "term": "futures contract",
+     "definition": "a standardized contract to trade an asset on some future date at a price locked in today"
+    },
+    {
+     "term": "margin",
+     "definition": "the collateral that must be posted to guarantee that a trader will honor a futures contract"
+    },
+    {
+     "term": "marking to market",
+     "definition": "a procedure by which cash flows are exchanged daily for a futures contract, rather than at the end of the contract"
+    },
+    {
+     "term": "vertical integration",
+     "definition": "the merger of a company with its supplier"
+    },
+    {
+     "term": "American option",
+     "definition": "an option that the holder can exercise at any time up to and including the exercise date"
+    },
+    {
+     "term": "appreciate",
+     "definition": "when one unit of a currency will purchase more of a foreign currency than it did previously"
+    },
+    {
+     "term": "call option",
+     "definition": "an option that gives the owner the right, but not the obligation, to buy the underlying asset at a specified price on some future date"
+    },
+    {
+     "term": "depreciate",
+     "definition": "when one unit of a currency will purchase less of a foreign currency than it did previously"
+    },
+    {
+     "term": "derivative",
+     "definition": "a security that derives its value from another asset"
+    },
+    {
+     "term": "economic risk",
+     "definition": "the risk that a change in exchange rates will impact the number of customers a business has or its sales"
+    },
+    {
+     "term": "European option",
+     "definition": "an option that the holder can exercise only on the expiration date"
+    },
+    {
+     "term": "exchange rate",
+     "definition": "the price of one currency in terms of another currency"
+    },
+    {
+     "term": "exercise price (strike price)",
+     "definition": "the price the option holder pays for the underlying asset when exercising an option"
+    },
+    {
+     "term": "exercising",
+     "definition": "choosing to purchase or sell the asset underlying a held option according to the terms of the option contract"
+    },
+    {
+     "term": "expiration date",
+     "definition": "the date an option contract expires"
+    },
+    {
+     "term": "forward contract",
+     "definition": "a contractual agreement between two parties to exchange a specified amount of assets on a specified future date"
+    },
+    {
+     "term": "natural hedge",
+     "definition": "when a company offsets the risk that something will decrease in value by having a company activity that would increase in value at the same time"
+    },
+    {
+     "term": "option",
+     "definition": "an agreement that gives the owner the right, but not the obligation, to purchase or sell an asset at a specified price on some future date"
+    },
+    {
+     "term": "option writer",
+     "definition": "seller of a call or put option"
+    },
+    {
+     "term": "premium",
+     "definition": "the price a buyer of an option pays for the option contract"
+    },
+    {
+     "term": "put option",
+     "definition": "an option that gives the owner the right, but not the obligation, to sell the underlying asset at a specified price on some future date"
+    },
+    {
+     "term": "spot rate",
+     "definition": "the current market exchange rate"
+    },
+    {
+     "term": "strike price (exercise price)",
+     "definition": "the price an option holder pays for the underlying asset when exercising the option"
+    },
+    {
+     "term": "transaction risk",
+     "definition": "the risk that a change in exchange rates will impact the value of a business’s expected receipts or expenses"
+    },
+    {
+     "term": "translation risk",
+     "definition": "the risk that a change in exchange rates will impact the value of items on a company’s financial statements"
+    },
+    {
+     "term": "duration",
+     "definition": "a measure of interest rate risk"
+    },
+    {
+     "term": "swap",
+     "definition": "an agreement between two parties to exchange something, such as their obligations to make specified payment streams"
+    }
+   ]
+  }
+ ]
+}
