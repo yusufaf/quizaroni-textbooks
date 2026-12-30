@@ -236,7 +236,7 @@
     },
     {
      "term": "y-intercept",
-     "definition": "the y − value when x= 0, or when the graph crosses the y-axis"
+     "definition": "the y-value when x= 0, or when the graph crosses the y-axis"
     }
    ]
   },
@@ -2762,7 +2762,7 @@
     },
     {
      "term": "classical velocity addition",
-     "definition": "the method of adding velocities when v < < c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
+     "definition": "the method of adding velocities when v ≪ c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
     },
     {
      "term": "rest mass",
@@ -3123,7 +3123,7 @@
     },
     {
      "term": "isotopes",
-     "definition": "nuclei having the same Z and different N s"
+     "definition": "nuclei having the same Z and different Ns"
     },
     {
      "term": "magic numbers",

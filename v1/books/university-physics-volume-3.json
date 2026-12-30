@@ -472,7 +472,7 @@
     },
     {
      "term": "classical (Galilean) velocity addition",
-     "definition": "method of adding velocities when v < < c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
+     "definition": "method of adding velocities when v ≪ c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
     },
     {
      "term": "relativistic velocity addition",

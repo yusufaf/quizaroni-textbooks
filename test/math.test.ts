@@ -43,6 +43,12 @@ describe('simple math', () => {
         ['HCO₃⁻', sup(sub(t('HCO'), n('3')), o('−'))],
         ['|A| < B, |A| > B or |A| = B', o('|') + i('A') + o('|') + o('&lt;') + t('B,') + o('|') + i('A') + o('|') + o('&gt;') + i('B') + t('or') + o('|') + i('A') + o('|') + o('=') + i('B')],
         ['B, |A|', i('B') + o(',') + gap + o('|') + i('A') + o('|')],
+        ['v ≪ c', i('v') + t('&lt;&lt;') + i('c')],
+        ['a ≫ b', i('a') + o('&gt;') + gap + o('&gt;') + i('b')],
+        ['x ≠ 2', i('x') + o('!=') + n('2')],
+        ['0.74 μm', n('0') + o('.') + n('74') + gap + t('μm')],
+        ['1, 200', n('1') + o(',') + gap + n('200')],
+        ['x = 1 or −1', i('x') + o('=') + n('1') + t(' or ') + o('−') + n('1')],
         ['x and y', i('x') + t('and') + i('y')],
     ])('writes %s', (expected, content) => {
         expect(math(content)).toBe(expected);
@@ -54,6 +60,16 @@ describe('simple math', () => {
         const x = `<m:math>${i('n')}</m:math>`;
         expect(text(`in${x}parts`)).toBe('in n parts');
         expect(text(`the ${x}th (${x})`)).toBe('the nth (n)');
+        expect(text(`two ${x}s`)).toBe('two ns');
+        expect(text(x + x)).toBe('n n');
+    });
+
+    test('keeps a hyphen that was put in the formula', () => {
+        const text = (xml: string) =>
+            plainText(parseDocument(`<p>${xml}</p>`, { xmlMode: true }));
+        const y = `<m:math>${i('y')}${t('-')}</m:math>`;
+        expect(text(`the ${y} axis`)).toBe('the y-axis');
+        expect(text(`the ${y}value`)).toBe('the y-value');
     });
 
     test('reads only the first notation', () => {
@@ -72,6 +88,12 @@ describe('simple math', () => {
         ['a script on a bare group', sup(row(i('a') + o('+') + i('b')), n('2'))],
         ['a fraction in a script', sup(i('x'), row(n('1') + o('/') + n('2')))],
         ['a number after a value', i('x') + n('2')],
+        ['a power after a number', n('2') + sup(n('10'), n('3'))],
+        ['a number as text after a value', i('x') + t('2')],
+        ['a number split at its comma', n('1') + o(',') + n('000')],
+        ['words in a script', sup(i('x'), i('a') + t(' or ') + i('b'))],
+        ['two relations in a row', i('x') + o('=') + o('=') + i('y')],
+        ['a sign with nothing after it', i('x') + o('−')],
         ['two numbers in a row', n('1') + n('2')],
         ['a hyphen before a degree sign', n('1') + o('-') + t('°C')],
         ['an unknown operator', o('⊛') + i('x')],

@@ -138,6 +138,14 @@ describe('website', () => {
         ]);
     });
 
+    test('reads a formula on a page', () => {
+        expect(
+            readPageGlossary(
+                '<dl><dt>zorb</dt><dd>so <math><semantics><mrow><mi>z</mi><mspace width="0.2em"/><mo>=</mo><mn>2</mn></mrow><annotation-xml><mi>z</mi></annotation-xml></semantics></math></dd></dl>'
+            ).cards
+        ).toEqual([{ term: 'zorb', definition: 'so z = 2' }]);
+    });
+
     test('reads a glossary page', () => {
         expect(
             readPageGlossary(

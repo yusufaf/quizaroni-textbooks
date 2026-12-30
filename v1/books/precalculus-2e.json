@@ -125,7 +125,7 @@
     },
     {
      "term": "even function",
-     "definition": "a function whose graph is unchanged by horizontal reflection, f(x) = f(−x), and is symmetric about the y − axis"
+     "definition": "a function whose graph is unchanged by horizontal reflection, f(x) = f(−x), and is symmetric about the y-axis"
     },
     {
      "term": "horizontal compression",
@@ -339,7 +339,7 @@
     },
     {
      "term": "Intermediate Value Theorem",
-     "definition": "for two numbers a and b in the domain of f, if a < b and f(a) ≠ f(b), then the function f takes on every value between f(a) and f(b); specifically, when a polynomial function changes from a negative value to a positive value, the function must cross the x − axis"
+     "definition": "for two numbers a and b in the domain of f, if a < b and f(a) ≠ f(b), then the function f takes on every value between f(a) and f(b); specifically, when a polynomial function changes from a negative value to a positive value, the function must cross the x-axis"
     },
     {
      "term": "multiplicity",

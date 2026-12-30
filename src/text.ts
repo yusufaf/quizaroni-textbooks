@@ -39,15 +39,25 @@ export const shiftDown = (text: string) => shift(text, SUBSCRIPT);
 export const localName = (element: Element): string =>
     element.name.split(':').at(-1)!.toLowerCase();
 
-/** Some formulas in the books have no space between them and a word. */
-const apart = ({ prev, next }: Element, text: string): string =>
-    [
-        prev && isText(prev) && /[\p{L}\d]$/u.test(prev.data) ? ' ' : '',
-        text,
-        next && isText(next) && /^(?!(st|nd|rd|th)\b)[\p{L}\d]/u.test(next.data)
-            ? ' '
-            : '',
-    ].join('');
+// Marks where the space that follows must go.
+const NO_SPACE = '\uE000';
+
+/** A formula and the space, or lack of it, between it and its neighbours. */
+const apart = ({ prev, next }: Element, text: string): string => {
+    const before = prev && isText(prev) ? prev.data : '';
+    const after = next && isText(next) ? next.data : '';
+    if (text.endsWith('−')) {
+        // The hyphen of "y-axis", caught in the formula.
+        if (!/^\s*\p{L}/u.test(after)) throw new NotPlainText('loose sign');
+        return apartBefore(before) + text.replace(/ ?−$/, `-${NO_SPACE}`);
+    }
+    const isSuffix = /^(st|nd|rd|th|s)\b/.test(after);
+    const isWord = !isSuffix && /^[\p{L}\d]/u.test(after);
+    const isFormula = next && isTag(next) && localName(next) === 'math';
+    return apartBefore(before) + text + (isWord || isFormula ? ' ' : '');
+};
+const apartBefore = (before: string) =>
+    /[\p{L}\d]$/u.test(before) ? ' ' : '';
 
 const render = (node: AnyNode): string => {
     if (isText(node)) return node.data;
@@ -99,4 +109,8 @@ const render = (node: AnyNode): string => {
 
 /** One line of text. Throws NotPlainText when the content needs more. */
 export const plainText = (node: AnyNode): string =>
-    render(node).normalize('NFC').replace(/\s+/g, ' ').trim();
+    render(node)
+        .normalize('NFC')
+        .replace(/\uE000\s*/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();

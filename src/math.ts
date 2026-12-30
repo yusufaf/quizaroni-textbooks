@@ -29,6 +29,7 @@ const CLOSE = new Set(')]}〉⟩');
 const BARS = new Set('|∣‖');
 const FUNCTION =
     /^(a?(sin|cos|tan|cot|sec|csc)h?|arc(sin|cos|tan|cot|sec|csc)|log|ln|exp|lim|max|min|det)$/;
+const JOINING = /^(and|or|if|to|then|is)$/;
 // A script of only these is already raised.
 const RAISED = /^[°′″]+$/;
 
@@ -55,6 +56,7 @@ const operator = (raw: string): Token[] => {
         .trim()
         .replace(/[-–]/g, '−')
         .replace(/∕/g, '/')
+        .replace(/!=/g, '≠')
         .replace(/\.\.\.|⋯/g, '…')
         // Function application and invisible times.
         .replace(/[\u2061\u2062]/g, '');
@@ -112,6 +114,8 @@ const script = (element: Element, up: boolean): Token[] => {
     }
     const text = join(read(raised)).replace(/∘/g, '°');
     if (!text) throw new NotPlainText('empty script');
+    // Scripts lose their spaces, and words would run together.
+    if (/[\p{L}\d] [\p{L}\d]/u.test(text)) throw new NotPlainText('words');
     const moved =
         up && RAISED.test(text) ? text : (up ? shiftUp : shiftDown)(text);
     return [
@@ -189,14 +193,34 @@ const isValue = (kind: Token['kind'] | undefined) =>
     kind === 'close' ||
     kind === 'word';
 
+const refuseLooseNumber = ({ text }: Token, tokens: Token[]) => {
+    const [twoBack, before] = [tokens.at(-2), tokens.at(-1)];
+    const follows = twoBack?.kind === 'number' ? before?.text : undefined;
+    // "0", "." and "74" are one number.
+    if (follows === '.') return;
+    // So are "1", "," and "000", unlike a list.
+    const isSplit =
+        follows === ',' &&
+        /^[1-9]\d{0,2}$/.test(twoBack?.text ?? '') &&
+        /^\d{3}$/.test(text);
+    // "x 2" is more likely a lost exponent than a product.
+    if (isSplit || (isValue(before?.kind) && before?.kind !== 'word')) {
+        throw new NotPlainText('number after a value');
+    }
+};
+
 /** Pairs up bars, and tells `a − b` from `−b`. */
 const resolve = (tokens: Token[]): Token[] => {
     const resolved: Token[] = [];
     let openBars = 0;
     for (const token of tokens) {
-        const last = resolved.findLast(
+        const solid = resolved.filter(
             ({ kind }) => kind !== 'space' && kind !== 'gap'
-        )?.kind;
+        );
+        const before = solid.at(-1);
+        const last = JOINING.test(before?.text ?? '')
+            ? undefined
+            : before?.kind;
         if (BARS.has(token.text)) {
             const closes = openBars > 0;
             openBars += closes ? -1 : 1;
@@ -206,15 +230,17 @@ const resolve = (tokens: Token[]): Token[] => {
         } else if (/^[°′″]/.test(token.text) && last && !isValue(last)) {
             // "1-°C" has a hyphen, not a minus.
             throw new NotPlainText('mark without a value');
-        } else {
-            // "x 2" is more likely a lost exponent than a product.
-            if (
-                token.kind === 'number' &&
-                isValue(resolved.at(-1)?.kind) &&
-                resolved.at(-1)?.kind !== 'word'
-            ) {
-                throw new NotPlainText('number after a value');
+        } else if (token.kind === 'relation' && last === 'relation') {
+            const pair = `${before?.text}${token.text}`;
+            if (pair !== '<<' && pair !== '>>') {
+                throw new NotPlainText('two relations');
             }
+            resolved.splice(resolved.lastIndexOf(before!), Infinity, {
+                kind: 'relation',
+                text: pair === '<<' ? '≪' : '≫',
+            });
+        } else {
+            if (/^\d/.test(token.text)) refuseLooseNumber(token, resolved);
             resolved.push(token);
         }
     }
@@ -225,7 +251,9 @@ const needsSpace = (before: Token, after: Token, gap: boolean): boolean => {
     if (before.kind === 'space' || after.kind === 'space') return true;
     if (after.kind === 'comma' || after.kind === 'close') return false;
     if (before.kind === 'comma' || /[,;×]$/.test(before.text)) return true;
-    if (before.kind === 'word' && BARS.has(after.text)) return true;
+    if ((before.kind === 'word' || gap) && BARS.has(after.text)) {
+        return before.kind !== 'open' && before.kind !== 'sign';
+    }
     if (before.kind === 'relation' || after.kind === 'relation') return true;
     if (before.kind === 'binary' || after.kind === 'binary') return true;
     if (before.kind === 'open' || before.kind === 'sign') return false;

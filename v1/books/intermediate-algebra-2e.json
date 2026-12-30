@@ -588,7 +588,7 @@
     },
     {
      "term": "logarithmic function",
-     "definition": "The function f(x) = logₐ x is the logarithmic function with base a, where a > 0,x > 0, and a ≠ 1. y = logₐ x is equivalent to x = aʸ"
+     "definition": "The function f(x) = logₐ x is the logarithmic function with base a, where a > 0, x > 0, and a ≠ 1. y = logₐ x is equivalent to x = aʸ"
     },
     {
      "term": "natural logarithmic function",
