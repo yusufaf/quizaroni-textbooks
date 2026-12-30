@@ -31,12 +31,12 @@
  },
  "url": "https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
  "attribution": "University Physics Volume 1 by Stephen D. Druger, William Moebs, Samuel J. Ling, Jeff Sanny, David Anderson, Daniel Bowman, Gerald Friedman, Edw. S. Ginsberg, Kenneth Podolak, Takashi Sato, David Smith, Joseph Trout, Kevin Wheelock, Dedra Demaree, Richard Ludlow, Patrick Motl, Lev Gasparov, Lee LaRue, Mark Lattery, Tao Pang, Alice Kolakowska, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Units and Measurement",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "law",
@@ -111,8 +111,16 @@
      "definition": "a ratio that expresses how many of one unit are equal to another unit"
     },
     {
+     "term": "dimension",
+     "definition": "expression of the dependence of a physical quantity on the base quantities as a product of powers of symbols representing the base quantities; in general, the dimension of a quantity has the form LᵃMᵇTᶜIᵈΘᵉNᶠJᵍ for some powers a, b, c, d, e, f, and g."
+    },
+    {
      "term": "dimensionally consistent",
      "definition": "equation in which every term has the same dimensions and the arguments of any mathematical functions appearing in the equation are dimensionless"
+    },
+    {
+     "term": "dimensionless",
+     "definition": "quantity with a dimension of L⁰M⁰T⁰I⁰Θ⁰N⁰J⁰ = 1; also called quantity of dimension 1 or a pure number"
     },
     {
      "term": "estimation",
@@ -151,8 +159,12 @@
   {
    "number": 2,
    "title": "Vectors",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "antiparallel vectors",
+     "definition": "two vectors with directions that differ by 180°"
+    },
     {
      "term": "associative",
      "definition": "terms can be grouped in any fashion"
@@ -176,6 +188,10 @@
     {
      "term": "magnitude",
      "definition": "length of a vector"
+    },
+    {
+     "term": "orthogonal vectors",
+     "definition": "two vectors with directions that differ by exactly 90°, synonymous with perpendicular vectors"
     },
     {
      "term": "parallelogram rule",
@@ -361,7 +377,7 @@
   {
    "number": 4,
    "title": "Motion in Two and Three Dimensions",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "displacement vector",
@@ -396,6 +412,10 @@
      "definition": "path of a projectile through the air"
     },
     {
+     "term": "angular frequency",
+     "definition": "ω, rate of change of an angle with which an object that is moving on a circular path"
+    },
+    {
      "term": "centripetal acceleration",
      "definition": "component of acceleration of an object moving in a circle that is directed radially inward toward the center of the circle"
     },
@@ -420,7 +440,7 @@
   {
    "number": 5,
    "title": "Newton's Laws of Motion",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "dynamics",
@@ -441,6 +461,10 @@
     {
      "term": "net external force",
      "definition": "vector sum of all external forces acting on an object or system; causes a mass to accelerate"
+    },
+    {
+     "term": "newton",
+     "definition": "SI unit of force; 1 N is the force needed to accelerate an object with a mass of 1 kg at a rate of 1 m/s²"
     },
     {
      "term": "inertia",
@@ -628,7 +652,7 @@
   {
    "number": 9,
    "title": "Linear Momentum and Collisions",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "momentum",
@@ -681,13 +705,21 @@
     {
      "term": "internal force",
      "definition": "force that the simple particles that make up an extended object exert on each other. Internal forces can be attractive or repulsive"
+    },
+    {
+     "term": "linear mass density",
+     "definition": "λ, expressed as the number of kilograms of material per meter"
+    },
+    {
+     "term": "rocket equation",
+     "definition": "derived by the Soviet physicist Konstantin Tsiolkovsky in 1897, it gives us the change of velocity that the rocket obtains from burning a mass of fuel that decreases the total rocket mass from mᵢ down to m"
     }
    ]
   },
   {
    "number": 10,
    "title": "Fixed-Axis Rotation",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "angular acceleration",
@@ -726,12 +758,20 @@
      "definition": "kinetic energy due to the rotation of an object; this is part of its total kinetic energy"
     },
     {
+     "term": "linear mass density",
+     "definition": "the mass per unit length λ of a one dimensional object"
+    },
+    {
      "term": "parallel axis",
      "definition": "axis of rotation that is parallel to an axis about which the moment of inertia of an object is known"
     },
     {
      "term": "parallel-axis theorem",
      "definition": "if the moment of inertia is known for a given axis, it can be found for any axis parallel to it"
+    },
+    {
+     "term": "surface mass density",
+     "definition": "mass per unit area σ of a two dimensional object"
     },
     {
      "term": "lever arm",
@@ -1011,7 +1051,7 @@
   {
    "number": 14,
    "title": "Fluid Mechanics",
-   "skipped": 5,
+   "skipped": 4,
    "cards": [
     {
      "term": "density",
@@ -1056,6 +1096,10 @@
     {
      "term": "buoyant force",
      "definition": "net upward force on any object in any fluid due to the pressure difference at different depths"
+    },
+    {
+     "term": "flow rate",
+     "definition": "abbreviated Q, it is the volume V that flows past a particular point during a time t, or Q = dV/dt"
     },
     {
      "term": "ideal fluid",

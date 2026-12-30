@@ -15,7 +15,7 @@
  },
  "url": "https://openstax.org/books/principles-data-science/pages/1-introduction",
  "attribution": "Principles of Data Science by Dr. Shaun V. Ault, Dr. Soohyun Nam Liao, Larry Musolino, Wisam Bukaita, Aeron Zentner, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-data-science/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -430,7 +430,7 @@
   {
    "number": 3,
    "title": "Descriptive Statistics: Statistical Measurements and Probability Distributions",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "central tendency",
@@ -515,6 +515,10 @@
     {
      "term": "conditional probability",
      "definition": "the probability of an event given that another event has already occurred"
+    },
+    {
+     "term": "interquartile range (IQR)",
+     "definition": "a number that indicates the spread of the middle half, or middle 50%, of the data; the difference between the third quartile (Q₃) and the first quartile (Q₁)"
     },
     {
      "term": "percentiles",
@@ -633,7 +637,7 @@
   {
    "number": 4,
    "title": "Inferential Statistics and Regression Analysis",
-   "skipped": 4,
+   "skipped": 2,
    "cards": [
     {
      "term": "alternative hypothesis",
@@ -752,6 +756,10 @@
      "definition": "the sample from one population that is not related to the sample taken from the second population"
     },
     {
+     "term": "level of significance (a)",
+     "definition": "the maximum allowed probability of making a Type I error; the level of significance is the probability value used to determine when the sample data indicates significant evidence against the null hypothesis"
+    },
+    {
      "term": "matched pairs",
      "definition": "samples from one population that can be paired or matched to the samples taken from the second population"
     },
@@ -800,6 +808,10 @@
      "definition": "a measure that expresses the relationship between a part and the whole; a proportion represents the fraction or percentage of a dataset that exhibits a particular characteristic or falls into a specific category"
     },
     {
+     "term": "scatterplot (or scatter diagram)",
+     "definition": "graphical display that shows values of the independent variable plotted on the x-axis and values of the dependent variable plotted on the y-axis"
+    },
+    {
      "term": "analysis of variance (ANOVA)",
      "definition": "statistical method to compare three or more means and determine if the means are all statistically the same or if at least one mean is different from the others"
     },
@@ -816,7 +828,7 @@
   {
    "number": 5,
    "title": "Time Series and Forecasting",
-   "skipped": 6,
+   "skipped": 5,
    "cards": [
     {
      "term": "error",
@@ -959,6 +971,10 @@
      "definition": "moving average in which terms are given weights according to some formula or rule"
     },
     {
+     "term": "differencing",
+     "definition": "found by taking differences of consecutive terms, that is, xₙ₊₁ − xₙ"
+    },
+    {
      "term": "measures of error (or measures of fit)",
      "definition": "the metrics used to assess how well a model's predictions align with observed data"
     },
@@ -975,7 +991,7 @@
   {
    "number": 6,
    "title": "Decision-Making Using Machine Learning Basics",
-   "skipped": 10,
+   "skipped": 9,
    "cards": [
     {
      "term": "accuracy",
@@ -1068,6 +1084,10 @@
     {
      "term": "multiclass (multinomial) classification",
      "definition": "classification of data into more than two categories"
+    },
+    {
+     "term": "odds",
+     "definition": "probability of an event E occurring divided by the probability of E not occurring"
     },
     {
      "term": "silhouette score",
@@ -1174,7 +1194,7 @@
   {
    "number": 7,
    "title": "Deep Learning and AI Basics",
-   "skipped": 9,
+   "skipped": 5,
    "cards": [
     {
      "term": "activation",
@@ -1205,6 +1225,10 @@
      "definition": "neurons that accept the initial input data"
     },
     {
+     "term": "leaky ReLU",
+     "definition": "common activation function, LReLU(x) = max(cx, x), for some small positive parameter c"
+    },
+    {
      "term": "multilayer perceptron (MLP)",
      "definition": "basic paradigm for neural networks having multiple hidden layers"
     },
@@ -1217,6 +1241,10 @@
      "definition": "individual decision-making unit of a neural network that takes some number of inputs and produces an output"
     },
     {
+     "term": "nonlinear",
+     "definition": "not linear; that is, not of the form f(x) = mx + b"
+    },
+    {
      "term": "output layer",
      "definition": "neurons that are used to interpret the answer or give classification information"
     },
@@ -1225,8 +1253,16 @@
      "definition": "single-layer neural network using the step function as activation function, designed for binary classification tasks"
     },
     {
+     "term": "rectified linear unit (ReLU)",
+     "definition": "common activation function, ReLU(x) = max(0, x)"
+    },
+    {
      "term": "softmax",
      "definition": "activation function that takes a vector of real-number values and yields a vector of values scaled into the interval between 0 and 1, which can be interpreted as discrete probability distribution"
+    },
+    {
+     "term": "softplus",
+     "definition": "common activation function, f(x) = ln(1 + eˣ)"
     },
     {
      "term": "sparse categorical cross entropy",
@@ -1504,7 +1540,7 @@
   {
    "number": 9,
    "title": "Visualizing Data",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "bar graph",
@@ -1537,6 +1573,14 @@
     {
      "term": "histogram",
      "definition": "a graphical display of continuous data showing class intervals on the horizontal axis and frequency or relative frequency on the vertical axis"
+    },
+    {
+     "term": "interquartile range (IQR)",
+     "definition": "a number that indicates the spread of the middle half, or middle 50%, of the data; the difference between the third quartile (Q₃) and the first quartile (Q₁)"
+    },
+    {
+     "term": "line chart",
+     "definition": "a type of graph that uses lines to connect (x, y) data points"
     },
     {
      "term": "median",
@@ -1607,7 +1651,7 @@
   {
    "number": 10,
    "title": "Reporting Results",
-   "skipped": 3,
+   "skipped": 1,
    "cards": [
     {
      "term": "alt text",
@@ -1684,6 +1728,14 @@
     {
      "term": "hyperparameter tuning",
      "definition": "fine-tuning of certain constants that affect the performance of a model"
+    },
+    {
+     "term": "k-fold cross-validation",
+     "definition": "cross-validation strategy that works by dividing the dataset into k equally sized subsets or folds, where the model is trained on k − 1 of the folds and tested on the remaining fold, a process that is repeated k times with each fold serving as the test set once"
+    },
+    {
+     "term": "leave-one-out cross-validation (LOOCV)",
+     "definition": "special case of k-fold cross-validation where k is set to the number of data points in the dataset so that the model is trained on all data points except one, which is used as the validation set, and this process is repeated for each data point in the dataset"
     },
     {
      "term": "Monte Carlo simulation",

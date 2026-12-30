@@ -1,4 +1,5 @@
 import { isDocument, isTag, isText, type AnyNode, type Element } from 'domhandler';
+import { plainMath } from './math.ts';
 
 /** The card can't be shown as plain text without changing what it says. */
 export class NotPlainText extends Error {}
@@ -32,8 +33,31 @@ const shift = (text: string, table: Record<string, string>): string =>
         })
         .join('');
 
+export const shiftUp = (text: string) => shift(text, SUPERSCRIPT);
+export const shiftDown = (text: string) => shift(text, SUBSCRIPT);
+
 export const localName = (element: Element): string =>
     element.name.split(':').at(-1)!.toLowerCase();
+
+// Marks where the space that follows must go.
+const NO_SPACE = '\uE000';
+
+/** A formula and the space, or lack of it, between it and its neighbours. */
+const apart = ({ prev, next }: Element, text: string): string => {
+    const before = prev && isText(prev) ? prev.data : '';
+    const after = next && isText(next) ? next.data : '';
+    if (text.endsWith('−')) {
+        // The hyphen of "y-axis", caught in the formula.
+        if (!/^\s*\p{L}/u.test(after)) throw new NotPlainText('loose sign');
+        return apartBefore(before) + text.replace(/ ?−$/, `-${NO_SPACE}`);
+    }
+    const isSuffix = /^(st|nd|rd|th|s)\b/.test(after);
+    const isWord = !isSuffix && /^[\p{L}\d]/u.test(after);
+    const isFormula = next && isTag(next) && localName(next) === 'math';
+    return apartBefore(before) + text + (isWord || isFormula ? ' ' : '');
+};
+const apartBefore = (before: string) =>
+    /[\p{L}\d]$/u.test(before) ? ' ' : '';
 
 const render = (node: AnyNode): string => {
     if (isText(node)) return node.data;
@@ -43,7 +67,7 @@ const render = (node: AnyNode): string => {
     if ('data-math' in node.attribs) throw new NotPlainText('math');
     switch (localName(node)) {
         case 'math':
-            throw new NotPlainText('math');
+            return apart(node, plainMath(node));
         case 'media':
         case 'image':
         case 'img':
@@ -51,10 +75,10 @@ const render = (node: AnyNode): string => {
             throw new NotPlainText('media');
         case 'sup': {
             const text = inner().trim();
-            return PLAIN_SUPERSCRIPT.test(text) ? text : shift(text, SUPERSCRIPT);
+            return PLAIN_SUPERSCRIPT.test(text) ? text : shiftUp(text);
         }
         case 'sub':
-            return shift(inner(), SUBSCRIPT);
+            return shiftDown(inner());
         // CNXML writes "Figure 4.2" as an empty link and numbers it later.
         case 'link': {
             const text = inner();
@@ -85,4 +109,8 @@ const render = (node: AnyNode): string => {
 
 /** One line of text. Throws NotPlainText when the content needs more. */
 export const plainText = (node: AnyNode): string =>
-    render(node).normalize('NFC').replace(/\s+/g, ' ').trim();
+    render(node)
+        .normalize('NFC')
+        .replace(/\uE000\s*/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();

@@ -28,12 +28,12 @@
  },
  "url": "https://openstax.org/books/calculus-volume-3/pages/1-introduction",
  "attribution": "Calculus Volume 3 by Gilbert Strang, Nicoleta Virginia Bila, Sheri J. Boyd, David Smith, Elaine A. Terry, David Torain, Edwin “Jed” Herman, Kirsten R. Messer, Alfred K. Mulzet, William Radulovich, Erica M. Rutter, David McCune, Michelle Merriweather, Joseph Lakey, Julie Levandosky, Valeree Falduto, Catherine Abbott, Joyati Debnath, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-3/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Parametric Equations and Polar Coordinates",
-   "skipped": 11,
+   "skipped": 0,
    "cards": [
     {
      "term": "cycloid",
@@ -52,12 +52,52 @@
      "definition": "an independent variable that both x and y depend on in a parametric curve; usually represented by the variable t"
     },
     {
+     "term": "parametric curve",
+     "definition": "the graph of the parametric equations x(t) and y(t) over an interval a ≤ t ≤ b combined with the equations"
+    },
+    {
+     "term": "parametric equations",
+     "definition": "the equations x = x(t) and y = y(t) that define a parametric curve"
+    },
+    {
+     "term": "parameterization of a curve",
+     "definition": "rewriting the equation of a curve defined by a function y = f(x) as parametric equations"
+    },
+    {
+     "term": "angular coordinate",
+     "definition": "θ the angle formed by a line segment connecting the origin to a point in the polar coordinate system with the positive radial (x) axis, measured counterclockwise"
+    },
+    {
+     "term": "cardioid",
+     "definition": "a plane curve traced by a point on the perimeter of a circle that is rolling around a fixed circle of the same radius; the equation of a cardioid is r = a(1 + sin θ) or r = a(1 + cos θ)"
+    },
+    {
+     "term": "limaçon",
+     "definition": "the graph of the equation r = a + b sin θ or r = a + b cos θ. If a = b then the graph is a cardioid"
+    },
+    {
+     "term": "polar axis",
+     "definition": "the horizontal axis in the polar coordinate system corresponding to r ≥ 0"
+    },
+    {
+     "term": "polar coordinate system",
+     "definition": "a system for locating points in the plane. The coordinates are r, the radial coordinate, and θ, the angular coordinate"
+    },
+    {
      "term": "polar equation",
      "definition": "an equation or function relating the radial coordinate to the angular coordinate in the polar coordinate system"
     },
     {
      "term": "pole",
      "definition": "the central point of the polar coordinate system, equivalent to the origin of a Cartesian system"
+    },
+    {
+     "term": "radial coordinate",
+     "definition": "r the coordinate in the polar coordinate system that measures the distance from a point in the plane to the pole"
+    },
+    {
+     "term": "rose",
+     "definition": "graph of the polar equation r = a cos 2θ or r = a sin 2θ for a positive constant a"
     },
     {
      "term": "space-filling curve",
@@ -70,6 +110,10 @@
     {
      "term": "directrix",
      "definition": "a directrix (plural: directrices) is a line used to construct and define a conic section; a parabola has one directrix; ellipses and hyperbolas have two"
+    },
+    {
+     "term": "discriminant",
+     "definition": "the value 4AC − B², which is used to identify a conic when the equation contains a term involving xy, is called a discriminant"
     },
     {
      "term": "focus",
@@ -112,7 +156,7 @@
   {
    "number": 2,
    "title": "Vectors in Space",
-   "skipped": 24,
+   "skipped": 18,
    "cards": [
     {
      "term": "component",
@@ -147,6 +191,10 @@
      "definition": "a vector operation that defines the product of a scalar and a vector"
     },
     {
+     "term": "standard-position vector",
+     "definition": "a vector with initial point (0, 0)"
+    },
+    {
      "term": "terminal point",
      "definition": "the endpoint of a vector"
     },
@@ -159,12 +207,20 @@
      "definition": "a method for finding the sum of two vectors; position the vectors so the terminal point of one vector is the initial point of the other; these vectors then form two sides of a triangle; the sum of the vectors is the vector that forms the third side; the initial point of the sum is the initial point of the first vector; the terminal point of the sum is the terminal point of the second vector"
     },
     {
+     "term": "unit vector",
+     "definition": "a vector with margnitude 1"
+    },
+    {
      "term": "vector",
      "definition": "a mathematical object that has both magnitude and direction"
     },
     {
      "term": "vector addition",
      "definition": "a vector operation that defines the sum of two vectors"
+    },
+    {
+     "term": "zero vector",
+     "definition": "the vector with both initial point and terminal point (0, 0)"
     },
     {
      "term": "coordinate plane",
@@ -181,6 +237,14 @@
     {
      "term": "sphere",
      "definition": "the set of all points equidistant from a given point known as the center"
+    },
+    {
+     "term": "standard equation of a sphere",
+     "definition": "(x − a)² + (y − b)² + (z − c)² = r² describes a sphere with center (a, b, c) and radius r"
+    },
+    {
+     "term": "three-dimensional rectangular coordinate system",
+     "definition": "a coordinate system defined by three lines that intersect at right angles; every point in space is described by an ordered triple (x, y, z) that plots its location relative to the defining axes"
     },
     {
      "term": "direction angles",
@@ -249,21 +313,33 @@
     {
      "term": "trace",
      "definition": "the intersection of a three-dimensional surface with a coordinate plane"
+    },
+    {
+     "term": "cylindrical coordinate system",
+     "definition": "a way to describe a location in space with an ordered triple (r, θ, z), where (r, θ) represents the polar coordinates of the point’s projection in the xy-plane, and z represents the point’s projection onto the z-axis"
     }
    ]
   },
   {
    "number": 3,
    "title": "Vector-Valued Functions",
-   "skipped": 12,
+   "skipped": 9,
    "cards": [
     {
      "term": "helix",
      "definition": "a three-dimensional curve in the shape of a spiral"
     },
     {
+     "term": "plane curve",
+     "definition": "the set of ordered pairs (f(t), g(t)) together with their defining parametric equations x = f(t) and y = g(t)"
+    },
+    {
      "term": "reparameterization",
      "definition": "an alternative parameterization of a given vector-valued function"
+    },
+    {
+     "term": "space curve",
+     "definition": "the set of ordered triples (f(t), g(t), h(t)) together with their defining parametric equations x = f(t), y = g(t) and z = h(t)"
     },
     {
      "term": "vector parameterization",
@@ -280,6 +356,10 @@
     {
      "term": "principal unit tangent vector",
      "definition": "a unit vector tangent to a curve C"
+    },
+    {
+     "term": "arc-length function",
+     "definition": "a function s(t) that describes the arc length of curve C as a function of t"
     },
     {
      "term": "arc-length parameterization",
@@ -334,8 +414,68 @@
   {
    "number": 4,
    "title": "Differentiation of Functions of Several Variables",
-   "skipped": 25,
+   "skipped": 7,
    "cards": [
+    {
+     "term": "contour map",
+     "definition": "a plot of the various level curves of a given function f(x, y)"
+    },
+    {
+     "term": "function of two variables",
+     "definition": "a function z = f(x, y) that maps each ordered pair (x, y) in a subset D of ℝ² to a unique real number z"
+    },
+    {
+     "term": "graph of a function of two variables",
+     "definition": "a set of ordered triples (x, y, z) that satisfies the equation z = f(x, y) plotted in three-dimensional Cartesian space"
+    },
+    {
+     "term": "level curve of a function of two variables",
+     "definition": "the set of points satisfying the equation f(x, y) = c for some real number c in the range of f"
+    },
+    {
+     "term": "level surface of a function of three variables",
+     "definition": "the set of points satisfying the equation f(x, y, z) = c for some real number c in the range of f"
+    },
+    {
+     "term": "surface",
+     "definition": "the graph of a function of two variables, z = f(x, y)"
+    },
+    {
+     "term": "vertical trace",
+     "definition": "the set of ordered triples (c, y, z) that solves the equation f(c, y) = z for a given constant x = c or the set of ordered triples (x, d, z) that solves the equation f(x, d) = z for a given constant y = d"
+    },
+    {
+     "term": "boundary point",
+     "definition": "a point P₀ of R is a boundary point if every δ disk centered around P₀ contains points both inside and outside R"
+    },
+    {
+     "term": "closed set",
+     "definition": "a set S that contains all its boundary points"
+    },
+    {
+     "term": "connected set",
+     "definition": "an open set S that cannot be represented as the union of two or more disjoint, nonempty open subsets"
+    },
+    {
+     "term": "δ disk",
+     "definition": "an open disk of radius δ centered at point (a, b)"
+    },
+    {
+     "term": "δ ball",
+     "definition": "all points in ℝ³ lying at a distance of less than δ from (x₀, y₀, z₀)"
+    },
+    {
+     "term": "interior point",
+     "definition": "a point P₀ of R is a boundary point if there is a δ disk centered around P₀ contained completely in R"
+    },
+    {
+     "term": "open set",
+     "definition": "a set S that contains none of its boundary points"
+    },
+    {
+     "term": "region",
+     "definition": "an open, connected, nonempty subset of ℝ²"
+    },
     {
      "term": "higher-order partial derivatives",
      "definition": "second-order or higher partial derivatives, regardless of whether they are mixed partial derivatives"
@@ -353,8 +493,16 @@
      "definition": "an equation that involves an unknown function of more than one independent variable and one or more of its partial derivatives"
     },
     {
+     "term": "linear approximation",
+     "definition": "given a function f(x, y) and a tangent plane to the function at a point (x₀, y₀), we can approximate f(x, y) for points near (x₀, y₀) using the tangent plane formula"
+    },
+    {
      "term": "generalized chain rule",
      "definition": "the chain rule extended to functions of more than one independent variable, in which each independent variable may depend on one or more other variables"
+    },
+    {
+     "term": "intermediate variable",
+     "definition": "given a composition of functions (e.g., f(x(t), y(t))), the intermediate variables are the variables that are independent in the outer function but dependent on other variables as well; in the function f(x(t), y(t)), the variables x and y are examples of intermediate variables"
     },
     {
      "term": "tree diagram",
@@ -367,6 +515,10 @@
     {
      "term": "constraint",
      "definition": "an inequality or equation involving one or more variables that is used in an optimization problem; the constraint enforces a limit on the possible solutions for the problem"
+    },
+    {
+     "term": "Lagrange multiplier",
+     "definition": "the constant (or constants) used in the method of Lagrange multipliers; in the case of one constant, it is represented by the variable λ"
     },
     {
      "term": "method of Lagrange multipliers",
@@ -385,22 +537,50 @@
   {
    "number": 5,
    "title": "Multiple Integration",
-   "skipped": 14,
+   "skipped": 7,
    "cards": [
     {
      "term": "improper double integral",
      "definition": "a double integral over an unbounded region or of an unbounded function"
     },
     {
+     "term": "Type I",
+     "definition": "a region D in the xy-plane is Type I if it lies between two vertical lines and the graphs of two continuous functions g₁(x) and g₂(x)"
+    },
+    {
+     "term": "Type II",
+     "definition": "a region D in the xy-plane is Type II if it lies between two horizontal lines and the graphs of two continuous functions h₁(y) and h₂(y)"
+    },
+    {
+     "term": "polar rectangle",
+     "definition": "the region enclosed between the circles r = a and r = b and the angles θ = α and θ = β; it is described as R = {(r, θ)|a ≤ r ≤ b, α ≤ θ ≤ β}"
+    },
+    {
+     "term": "triple integral",
+     "definition": "the triple integral of a continuous function f(x, y, z) over a rectangular solid box B is the limit of a Riemann sum for a function of three variables, if this limit exists"
+    },
+    {
      "term": "radius of gyration",
      "definition": "the distance between the rotational axis of the object and the point where the entire mass of the object can be concentrated and have the same moment of inertia"
+    },
+    {
+     "term": "one-to-one transformation",
+     "definition": "a transformation T:G → R defined as T(u, v) = (x, y) is said to be one-to-one if no two points map to the same image point"
+    },
+    {
+     "term": "planar transformation",
+     "definition": "a function T that transforms a region G in one plane into a region R in another plane by a change of variables"
+    },
+    {
+     "term": "transformation",
+     "definition": "a function that transforms a region G in one plane into a region R in another plane by a change of variables"
     }
    ]
   },
   {
    "number": 6,
    "title": "Vector Calculus",
-   "skipped": 20,
+   "skipped": 19,
    "cards": [
     {
      "term": "radial field",
@@ -487,6 +667,10 @@
      "definition": "a theorem used to transform a difficult flux integral into an easier triple integral and vice versa"
     },
     {
+     "term": "Gauss’ law",
+     "definition": "if S is a piecewise, smooth closed surface in a vacuum and Q is the total stationary charge inside of S, then the flux of electrostatic field E across S is Q/ε₀"
+    },
+    {
      "term": "inverse-square law",
      "definition": "the electrostatic force at a given point is inversely proportional to the square of the distance from the source of the charge"
     }
@@ -495,7 +679,7 @@
   {
    "number": 7,
    "title": "Second-Order Differential Equations",
-   "skipped": 9,
+   "skipped": 0,
    "cards": [
     {
      "term": "boundary conditions",
@@ -506,12 +690,48 @@
      "definition": "a differential equation with associated boundary conditions"
     },
     {
+     "term": "characteristic equation",
+     "definition": "the equation aλ² + bλ + c = 0 for the differential equation ay″ + by′ + cy = 0"
+    },
+    {
+     "term": "homogeneous linear equation",
+     "definition": "a second-order differential equation that can be written in the form a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), but r(x) = 0 for every value of x"
+    },
+    {
+     "term": "nonhomogeneous linear equation",
+     "definition": "a second-order differential equation that can be written in the form a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), but r(x) ≠ 0 for some value of x"
+    },
+    {
+     "term": "linearly dependent",
+     "definition": "a set of functions f₁(x), f₂(x), …, fₙ(x) for which there are constants c₁, c₂, …cₙ, not all zero, such that c₁f₁(x) + c₂f₂(x) + … + cₙfₙ(x) = 0 for all x in the interval of interest"
+    },
+    {
+     "term": "linearly independent",
+     "definition": "a set of functions f₁(x), f₂(x), …, fₙ(x) for which there are no constants c₁, c₂, …cₙ, such that c₁f₁(x) + c₂f₂(x) + … + cₙfₙ(x) = 0 for all x in the interval of interest"
+    },
+    {
+     "term": "complementary equation",
+     "definition": "for the nonhomogeneous linear differential equation a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), the associated homogeneous equation, called the complementary equation, is a₂(x)y″ + a₁(x)y′ + a₀(x)y = 0"
+    },
+    {
      "term": "method of undetermined coefficients",
      "definition": "a method that involves making a guess about the form of the particular solution, then solving for the coefficients in the guess"
     },
     {
+     "term": "method of variation of parameters",
+     "definition": "a method that involves looking for particular solutions in the form yₚ(x) = u(x)y₁(x) + v(x)y₂(x), where y₁ and y₂ are linearly independent solutions to the complementary equations, and then solving a system of equations to find u(x) and v(x)"
+    },
+    {
+     "term": "particular solution",
+     "definition": "a solution yₚ(x) of a differential equation that contains no arbitrary constants"
+    },
+    {
      "term": "RLC series circuit",
      "definition": "a complete electrical path consisting of a resistor, an inductor, and a capacitor; a second-order, constant-coefficient differential equation can be used to model the charge on the capacitor in an RLC series circuit"
+    },
+    {
+     "term": "simple harmonic motion",
+     "definition": "motion described by the equation x(t) = c₁ cos(ωt) + c₂ sin(ωt), as exhibited by an undamped spring-mass system in which the mass continues to oscillate indefinitely"
     },
     {
      "term": "steady-state solution",

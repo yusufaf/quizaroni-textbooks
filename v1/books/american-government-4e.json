@@ -23,7 +23,7 @@
  },
  "url": "https://openstax.org/books/american-government-4e/pages/1-introduction",
  "attribution": "American Government 4e by Glen Krutz, Sylvie Waskiewicz, PhD, Prosper Bernard, Jr., Jennifer Danley-Scott, Ann Kordas, Christopher Lawrence, Tonya Neaves, Adam Newmark, Brooks D. Simpson, Joel Webb, Abram Trosky, Shawn Williams, Rhonda Wrzenski, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/american-government-4e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

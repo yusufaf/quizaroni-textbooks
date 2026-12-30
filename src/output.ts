@@ -32,7 +32,7 @@ export type BookFile = BookHeader & {
 };
 
 const CHANGES =
-    'Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can\'t show are left out.';
+    'Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can\'t show, are left out.';
 
 export const toBookFile = (book: CatalogBook, chapters: Chapter[]): BookFile => {
     const { uuid: _, ...header } = book;

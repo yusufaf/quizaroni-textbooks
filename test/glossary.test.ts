@@ -45,7 +45,7 @@ describe('source glossary', () => {
     });
 
     test.each([
-        ['an equation', '<m:math><m:mi>z</m:mi></m:math>'],
+        ['a fraction', '<m:math><m:mfrac><m:mi>z</m:mi><m:mn>2</m:mn></m:mfrac></m:math>'],
         ['an image', '<media alt="x"><image src="x.png"/></media>'],
         ['a subscript Unicode lacks', 'z<sub>Q</sub>'],
         ['an unnumbered reference', 'see <link target-id="fig"/> for more'],
@@ -138,11 +138,19 @@ describe('website', () => {
         ]);
     });
 
+    test('reads a formula on a page', () => {
+        expect(
+            readPageGlossary(
+                '<dl><dt>zorb</dt><dd>so <math><semantics><mrow><mi>z</mi><mspace width="0.2em"/><mo>=</mo><mn>2</mn></mrow><annotation-xml><mi>z</mi></annotation-xml></semantics></math></dd></dl>'
+            ).cards
+        ).toEqual([{ term: 'zorb', definition: 'so z = 2' }]);
+    });
+
     test('reads a glossary page', () => {
         expect(
             readPageGlossary(
                 `<dl><dt><em>zorb</em></dt> <dd>round</dd><dd>hollow</dd></dl>
-                 <dl><dt>zed</dt><dd><math><mi>z</mi></math></dd></dl>`
+                 <dl><dt>zed</dt><dd><math><msqrt><mi>z</mi></msqrt></math></dd></dl>`
             )
         ).toEqual({
             cards: [{ term: 'zorb', definition: 'round; hollow' }],

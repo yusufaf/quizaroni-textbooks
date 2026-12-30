@@ -20,7 +20,7 @@
  },
  "url": "https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
  "attribution": "Principles of Marketing by Dr. Maria Gomez Albrecht, Dr. Mark Green, Linda Hoffman, Jacqueline Babb, Lauren M. Donovan, Debra Ellerbrook, Lisa S. Goolsby, Jaciel Keltgen, Sarah M. Shepler, Deborah Toomey, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

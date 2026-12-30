@@ -42,7 +42,7 @@
  },
  "url": "https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
  "attribution": "Principles of Accounting, Volume 2: Managerial Accounting by Mitchell Franklin, Patty Graybeal, Dixon Cooper, LuAnn Bean, Ian Burt, Shana Carr, David T. Collins, Shawna Coram, Kenneth Creech, Alan Czyzewski, Michael Gauci, Cindy Greenman, Michael Haselkorn, Christine Irujo, Cynthia Johnson, Cynthia Khanlarian, Terri Lukshaitis, Debra Luna, Bill Nantz, Tatyana Pashnyak, Brian Pusateri, Ellen Rackas, Marianne Rexer, Roslyn Roberts, Rebecca Rosner, Jeffrey J. Sabolish, Jason E. Swartzlander, Diane Tanner, Mark M. Ulrich, Janis Weber, Linda Williams, Darryl Woolley, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

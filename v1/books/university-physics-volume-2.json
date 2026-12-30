@@ -31,12 +31,12 @@
  },
  "url": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
  "attribution": "University Physics Volume 2 by Gerald Friedman, Stephen D. Druger, Alice Kolakowska, Samuel J. Ling, David Anderson, Daniel Bowman, William Moebs, Lev Gasparov, Jeff Sanny, Lee LaRue, Mark Lattery, Richard Ludlow, Patrick Motl, Dedra Demaree, Edw. S. Ginsberg, David Smith, Joseph Trout, Kevin Wheelock, Tao Pang, Kenneth Podolak, Takashi Sato, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Temperature and Heat",
-   "skipped": 11,
+   "skipped": 3,
    "cards": [
     {
      "term": "heat transfer",
@@ -63,6 +63,22 @@
      "definition": "temperature at which the average kinetic energy of molecules is zero"
     },
     {
+     "term": "Celsius scale",
+     "definition": "temperature scale in which the freezing point of water is 0 °C and the boiling point of water is 100 °C"
+    },
+    {
+     "term": "degree Celsius",
+     "definition": "(°C) unit on the Celsius temperature scale"
+    },
+    {
+     "term": "degree Fahrenheit",
+     "definition": "(°F) unit on the Fahrenheit temperature scale"
+    },
+    {
+     "term": "Fahrenheit scale",
+     "definition": "temperature scale in which the freezing point of water is 32 °F and the boiling point of water is 212 °F"
+    },
+    {
      "term": "Kelvin scale (K)",
      "definition": "temperature scale in which 0 K is the lowest possible temperature, representing absolute zero"
     },
@@ -79,6 +95,10 @@
      "definition": "stress caused by thermal expansion or contraction"
     },
     {
+     "term": "calorie (cal)",
+     "definition": "energy needed to change the temperature of 1.00 g of water by 1.00 °C"
+    },
+    {
      "term": "calorimeter",
      "definition": "container that prevents heat transfer in or out"
     },
@@ -91,8 +111,16 @@
      "definition": "energy transferred solely due to a temperature difference"
     },
     {
+     "term": "kilocalorie (kcal)",
+     "definition": "energy needed to change the temperature of 1.00 kg of water between 14.5 °C and 15.5 °C"
+    },
+    {
      "term": "mechanical equivalent of heat",
      "definition": "work needed to produce the same effects as heat transfer"
+    },
+    {
+     "term": "specific heat",
+     "definition": "amount of heat necessary to change the temperature of 1.00 kg of a substance by 1.00 °C; also called “specific heat capacity”"
     },
     {
      "term": "critical point",
@@ -161,6 +189,10 @@
     {
      "term": "rate of conductive heat transfer",
      "definition": "rate of heat transfer from one material to another"
+    },
+    {
+     "term": "Stefan-Boltzmann law of radiation",
+     "definition": "P = σAeT⁴, where σ = 5.67 × 10⁻⁸ J/s·m²·K⁴ is the Stefan-Boltzmann constant, A is the surface area of the object, T is the absolute temperature, and e is the emissivity"
     },
     {
      "term": "thermal conductivity",
@@ -254,7 +286,7 @@
   {
    "number": 3,
    "title": "The First Law of Thermodynamics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "boundary",
@@ -305,6 +337,10 @@
      "definition": "evolution of a system that goes so slowly that the system involved is always in thermodynamic equilibrium"
     },
     {
+     "term": "first law of thermodynamics",
+     "definition": "the change in internal energy for any transition between two equilibrium states is ΔEᵢₙₜ = Q − W"
+    },
+    {
      "term": "adiabatic process",
      "definition": "process during which no heat is transferred to or from the system"
     },
@@ -345,7 +381,7 @@
   {
    "number": 4,
    "title": "The Second Law of Thermodynamics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "Clausius statement of the second law of thermodynamics",
@@ -396,6 +432,10 @@
      "definition": "it is impossible to convert the heat from a single source into work without any other effect"
     },
     {
+     "term": "perfect engine",
+     "definition": "engine that can convert heat into work with 100% efficiency"
+    },
+    {
      "term": "perfect refrigerator (heat pump)",
      "definition": "refrigerator (heat pump) that can remove (dump) heat without any input of work"
     },
@@ -436,7 +476,7 @@
   {
    "number": 5,
    "title": "Electric Charges and Fields",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "coulomb",
@@ -553,6 +593,14 @@
     {
      "term": "linear charge density",
      "definition": "amount of charge in an element of a charge distribution that is essentially one-dimensional (the width and height are much, much smaller than its length); its units are C/m"
+    },
+    {
+     "term": "surface charge density",
+     "definition": "amount of charge in an element of a two-dimensional charge distribution (the thickness is small); its units are C/m²"
+    },
+    {
+     "term": "volume charge density",
+     "definition": "amount of charge in an element of a three-dimensional charge distribution; its units are C/m³"
     },
     {
      "term": "field line",
@@ -740,8 +788,12 @@
   {
    "number": 9,
    "title": "Current and Resistance",
-   "skipped": 7,
+   "skipped": 2,
    "cards": [
+    {
+     "term": "ampere (amp)",
+     "definition": "SI unit for current; 1 A = 1 C/s"
+    },
     {
      "term": "circuit",
      "definition": "complete path that an electrical current travels along"
@@ -767,8 +819,24 @@
      "definition": "measure of a material’s ability to conduct or transmit electricity"
     },
     {
+     "term": "ohm",
+     "definition": "(Ω) unit of electrical resistance, 1 Ω = 1 V/A"
+    },
+    {
+     "term": "resistance",
+     "definition": "electric property that impedes current; for ohmic materials, it is the ratio of voltage to current, R = V/I"
+    },
+    {
+     "term": "resistivity",
+     "definition": "intrinsic property of a material, independent of its shape or size, directly proportional to the resistance, denoted by ρ"
+    },
+    {
      "term": "diode",
      "definition": "nonohmic circuit device that allows current flow in only one direction"
+    },
+    {
+     "term": "Ohm’s law",
+     "definition": "empirical relation stating that the current I is proportional to the potential difference V; it is often written as V = IR, where R is the resistance"
     },
     {
      "term": "ohmic",
@@ -870,7 +938,7 @@
   {
    "number": 11,
    "title": "Magnetic Forces and Fields",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "north magnetic pole",
@@ -879,6 +947,10 @@
     {
      "term": "south magnetic pole",
      "definition": "currently where a compass points to the south, near the geographic South Pole; this is the effective north pole of a bar magnet but has flipped just like the north magnetic pole"
+    },
+    {
+     "term": "gauss",
+     "definition": "G, unit of the magnetic field strength; 1 G = 10⁻⁴T"
     },
     {
      "term": "magnetic field lines",
@@ -909,6 +981,10 @@
      "definition": "closed-current loop"
     },
     {
+     "term": "magnetic dipole moment",
+     "definition": "term IA of the magnetic dipole, also called μ"
+    },
+    {
      "term": "motor (dc)",
      "definition": "loop of wire in a magnetic field; when current is passed through the loops, the magnetic field exerts torque on the loops, which rotates a shaft; electrical energy is converted into mechanical work in the process"
     },
@@ -937,11 +1013,15 @@
   {
    "number": 12,
    "title": "Sources of Magnetic Fields",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "Biot-Savart law",
      "definition": "an equation giving the magnetic field at a point produced by a current-carrying wire"
+    },
+    {
+     "term": "permeability of free space",
+     "definition": "μ₀, measure of the ability of a material, in this case free space, to support a magnetic field"
     },
     {
      "term": "Ampère’s law",
@@ -1035,8 +1115,12 @@
   {
    "number": 14,
    "title": "Inductance",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "henry (H)",
+     "definition": "unit of inductance, 1 H = 1 Ω·s; it is also expressed as a volt second per ampere"
+    },
     {
      "term": "inductance",
      "definition": "property of a device that tells how effectively it induces an emf in another device"
@@ -1056,6 +1140,10 @@
     {
      "term": "magnetic energy density",
      "definition": "energy stored per volume in a magnetic field"
+    },
+    {
+     "term": "inductive time constant",
+     "definition": "denoted by τ, the characteristic time given by quantity L/R of a particular series RL circuit"
     },
     {
      "term": "LC circuit",
@@ -1153,7 +1241,7 @@
   {
    "number": 16,
    "title": "Electromagnetic Waves",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "displacement current",
@@ -1170,6 +1258,14 @@
     {
      "term": "radiation pressure",
      "definition": "force divided by area applied by an electromagnetic wave on a surface"
+    },
+    {
+     "term": "gamma ray (γ ray)",
+     "definition": "extremely high frequency electromagnetic radiation emitted by the nucleus of an atom, either from natural nuclear decay or induced nuclear processes in nuclear reactors and weapons; the lower end of the γ -ray frequency range overlaps the upper end of the X-ray range, but γ rays can have the highest frequency of any electromagnetic radiation"
+    },
+    {
+     "term": "infrared radiation",
+     "definition": "region of the electromagnetic spectrum with a frequency range that extends from just below the red region of the visible light spectrum up to the microwave region, or from 0.74 μ m to 300 μm"
     },
     {
      "term": "microwaves",
@@ -1194,6 +1290,10 @@
     {
      "term": "visible light",
      "definition": "narrow segment of the electromagnetic spectrum to which the normal human eye responds, from about 400 to 750 nm"
+    },
+    {
+     "term": "X-ray",
+     "definition": "invisible, penetrating form of very high frequency electromagnetic radiation, overlapping both the ultraviolet range and the γ-ray range"
     }
    ]
   }

@@ -20,7 +20,7 @@
  },
  "url": "https://openstax.org/books/statistics/pages/1-introduction",
  "attribution": "Statistics by Barbara Illowsky, Susan Dean, Daniel Birmajer, Bryan Blount, Sheri Boyd, Matthew Einsohn, James Helmreich, Lynette Kenyon, Sheldon Lee, Jeff Taub, OpenStax, CC BY 4.0. Access for free at https://openstax.org/books/statistics/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -474,7 +474,7 @@
   {
    "number": 8,
    "title": "Confidence Intervals",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "confidence interval (CI)",
@@ -505,6 +505,10 @@
      "definition": "the number of objects in a sample that are free to vary"
     },
     {
+     "term": "normal distribution",
+     "definition": "a bell-shaped continuous random variable X, with center at the mean value (μ) and distance from the center to the inflection points of the bell curve given by the standard deviation (σ). We write X ~ N(μ, σ). If the mean value is 0 and the standard deviation is 1, the random variable is called the standard normal distribution, and it is denoted with the letter Z"
+    },
+    {
      "term": "standard deviation",
      "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
     },
@@ -525,7 +529,7 @@
   {
    "number": 9,
    "title": "Hypothesis Testing with One Sample",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "confidence interval (CI)",
@@ -546,6 +550,10 @@
     {
      "term": "Type 2 error",
      "definition": "the decision is not to reject the null hypothesis when, in fact, the null hypothesis is false"
+    },
+    {
+     "term": "normal distribution",
+     "definition": "a bell-shaped continuous random variable X, with center at the mean value (μ) and distance from the center to the inflection points of the bell curve given by the standard deviation (σ) We write X ~ N(μ, σ). If the mean value is 0 and the standard deviation is 1, the random variable is called the standard normal distribution, and it is denoted with the letter Z."
     },
     {
      "term": "standard deviation",

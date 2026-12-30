@@ -23,7 +23,7 @@
  },
  "url": "https://openstax.org/books/introduction-political-science/pages/1-introduction",
  "attribution": "Introduction to Political Science by Mark Carl Rom, Masaki Hidaka, Rachel Bzostek Walker, Emilia B. Carvalho, Rebecca Eissler, Terri Susan Fine, Cassandra Khatri, Timothy Lim, Brenda Norton, Robert Postic, Joseph Prud’homme, Shyam Krishnan Sriram, Victoria Williams, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-political-science/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

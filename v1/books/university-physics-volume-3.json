@@ -31,12 +31,12 @@
  },
  "url": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
  "attribution": "University Physics Volume 3 by Stephen D. Druger, Alice Kolakowska, Samuel J. Ling, David Anderson, Daniel Bowman, Jeff Sanny, Dedra Demaree, Edw. S. Ginsberg, Joseph Trout, Gerald Friedman, Lev Gasparov, Lee LaRue, Mark Lattery, Richard Ludlow, Patrick Motl, Tao Pang, Kenneth Podolak, William Moebs, Kevin Wheelock, David Smith, Takashi Sato, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "The Nature of Light",
-   "skipped": 3,
+   "skipped": 1,
    "cards": [
     {
      "term": "geometric optics",
@@ -65,6 +65,10 @@
     {
      "term": "refraction",
      "definition": "changing of a light ray’s direction when it passes through variations in matter"
+    },
+    {
+     "term": "critical angle",
+     "definition": "incident angle that produces an angle of refraction of 90°"
     },
     {
      "term": "fiber optics",
@@ -103,6 +107,10 @@
      "definition": "oscillations are in a horizontal plane"
     },
     {
+     "term": "Malus’s law",
+     "definition": "where I₀ is the intensity of the polarized wave before passing through the filter"
+    },
+    {
      "term": "optically active",
      "definition": "substances that rotate the plane of polarization of light passing through them"
     },
@@ -127,7 +135,7 @@
   {
    "number": 2,
    "title": "Geometric Optics and Image Formation",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "plane mirror",
@@ -254,6 +262,10 @@
      "definition": "visual defect in which far objects appear blurred because their images are focused in front of the retina rather than on the retina; a nearsighted person can see near objects clearly but far objects appear blurred"
     },
     {
+     "term": "optical power",
+     "definition": "(P) inverse of the focal length of a lens, with the focal length expressed in meters. The optical power P of a lens is expressed in units of diopters D; that is, 1D = 1/m = 1 m⁻¹"
+    },
+    {
      "term": "charge-coupled device (CCD)",
      "definition": "semiconductor chip that converts a light image into tiny pixels that can be converted into electronic signals of color and intensity"
     },
@@ -276,6 +288,10 @@
     {
      "term": "eyepiece",
      "definition": "lens or combination of lenses in an optical instrument nearest to the eye of the observer"
+    },
+    {
+     "term": "net magnification",
+     "definition": "(Mₙₑₜ) of the compound microscope is the product of the linear magnification of the objective and the angular magnification of the eyepiece"
     },
     {
      "term": "Newtonian design",
@@ -337,7 +353,7 @@
   {
    "number": 4,
    "title": "Diffraction",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "destructive interference for a single slit",
@@ -346,6 +362,10 @@
     {
      "term": "diffraction",
      "definition": "bending of a wave around the edges of an opening or an obstacle"
+    },
+    {
+     "term": "width of the central peak",
+     "definition": "angle between the minimum for m = 1 and m = −1"
     },
     {
      "term": "missing order",
@@ -392,7 +412,7 @@
   {
    "number": 5,
    "title": "Relativity",
-   "skipped": 7,
+   "skipped": 3,
    "cards": [
     {
      "term": "first postulate of special relativity",
@@ -427,6 +447,14 @@
      "definition": "lengthening of the time interval between two events when seen in a moving inertial frame rather than the rest frame of the events (in which the events occur at the same location)"
     },
     {
+     "term": "length contraction",
+     "definition": "decrease in observed length of an object from its proper length L₀ to length L when its length is observed in a reference frame where it is traveling at speed v"
+    },
+    {
+     "term": "proper length",
+     "definition": "L₀; the distance between two points measured by an observer who is at rest relative to both of the points; for example, earthbound observers measure proper length when measuring the distance between two points that are stationary relative to Earth"
+    },
+    {
      "term": "event",
      "definition": "occurrence in space and time specified by its position and time coordinates (x, y, z, t) measured relative to a frame of reference"
     },
@@ -443,6 +471,10 @@
      "definition": "path through space-time"
     },
     {
+     "term": "classical (Galilean) velocity addition",
+     "definition": "method of adding velocities when v ≪ c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
+    },
+    {
      "term": "relativistic velocity addition",
      "definition": "method of adding velocities of an object moving at a relativistic speeds"
     },
@@ -455,6 +487,10 @@
      "definition": "kinetic energy of an object moving at relativistic speeds"
     },
     {
+     "term": "rest energy",
+     "definition": "energy stored in an object at rest: E₀ = mc²"
+    },
+    {
      "term": "speed of light",
      "definition": "ultimate speed limit for any particle having mass"
     }
@@ -463,7 +499,7 @@
   {
    "number": 6,
    "title": "Photons and Matter Waves",
-   "skipped": 11,
+   "skipped": 1,
    "cards": [
     {
      "term": "absorber",
@@ -558,6 +594,14 @@
      "definition": "scattering effect where kinetic energy is not conserved but the total energy is conserved"
     },
     {
+     "term": "propagation vector",
+     "definition": "vector with magnitude 2π/λ that has the direction of the photon’s linear momentum"
+    },
+    {
+     "term": "reduced Planck’s constant",
+     "definition": "Planck’s constant divided by 2π"
+    },
+    {
      "term": "scattering angle",
      "definition": "angle between the direction of the scattered beam and the direction of the incident beam"
     },
@@ -570,8 +614,20 @@
      "definition": "wavelengths of absorbed radiation by atoms and molecules"
     },
     {
+     "term": "α-particle",
+     "definition": "doubly ionized helium atom"
+    },
+    {
+     "term": "α-ray",
+     "definition": "beam of α-particles (alpha-particles)"
+    },
+    {
      "term": "Balmer formula",
      "definition": "describes the emission spectrum of a hydrogen atom in the visible-light range"
+    },
+    {
+     "term": "Balmer series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 2 state of the hydrogen atom, described by the Balmer formula"
     },
     {
      "term": "β-ray",
@@ -584,6 +640,10 @@
     {
      "term": "Bohr’s model of the hydrogen atom",
      "definition": "first quantum model to explain emission spectra of hydrogen"
+    },
+    {
+     "term": "Brackett series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 4 state"
     },
     {
      "term": "emission spectrum",
@@ -610,6 +670,14 @@
      "definition": "energy of an electron in the first Bohr orbit of the hydrogen atom"
     },
     {
+     "term": "Humphreys series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 6 state"
+    },
+    {
+     "term": "hydrogen-like atom",
+     "definition": "ionized atom with one electron remaining and nucleus with charge +Ze"
+    },
+    {
      "term": "ionization energy",
      "definition": "energy needed to remove an electron from an atom"
     },
@@ -624,6 +692,14 @@
     {
      "term": "nuclear model of the atom",
      "definition": "heavy positively charged nucleus at the center is surrounded by electrons, proposed by Rutherford"
+    },
+    {
+     "term": "Paschen series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 3 state"
+    },
+    {
+     "term": "Pfund series",
+     "definition": "spectral lines corresponding to electron transitions to/from the n = 5 state"
     },
     {
      "term": "postulates of Bohr’s model",
@@ -686,7 +762,7 @@
   {
    "number": 7,
    "title": "Quantum Mechanics",
-   "skipped": 3,
+   "skipped": 2,
    "cards": [
     {
      "term": "anti-symmetric function",
@@ -789,6 +865,10 @@
      "definition": "energy quantum number"
     },
     {
+     "term": "standing wave state",
+     "definition": "stationary state for which the real and imaginary parts of Ψ(x, t) oscillate up and down like a standing wave (often modeled with sine and cosine functions)"
+    },
+    {
      "term": "field emission",
      "definition": "electron emission from conductor surfaces when a strong external electric field is applied in normal direction to conductor’s surface"
     },
@@ -837,7 +917,7 @@
   {
    "number": 8,
    "title": "Atomic Structure",
-   "skipped": 4,
+   "skipped": 1,
    "cards": [
     {
      "term": "angular momentum orbital quantum number (l)",
@@ -858,6 +938,10 @@
     {
      "term": "radial probability density function",
      "definition": "function use to determine the probability of a electron to be found in a spatial interval in r"
+    },
+    {
+     "term": "Bohr magneton",
+     "definition": "magnetic moment of an electron, equal to 9.3 × 10⁻²⁴J/T or 5.8 × 10⁻⁵ eV/T"
     },
     {
      "term": "magnetic orbital quantum number",
@@ -892,6 +976,10 @@
      "definition": "interaction between the electron magnetic moment and the magnetic field produced by the orbital angular momentum of the electron"
     },
     {
+     "term": "spin projection quantum number (mₛ)",
+     "definition": "quantum number associated with the z-component of the spin angular momentum of an electron"
+    },
+    {
      "term": "spin quantum number (s)",
      "definition": "quantum number associated with the spin angular momentum of an electron"
     },
@@ -906,6 +994,10 @@
     {
      "term": "ionic bond",
      "definition": "chemical bond formed by the electric attraction between two oppositely charged ions"
+    },
+    {
+     "term": "Pauli’s exclusion principle",
+     "definition": "no two electrons in an atom can have the same values for all four quantum numbers (n, l, m, mₛ)"
     },
     {
      "term": "transition metal",
@@ -964,7 +1056,7 @@
   {
    "number": 9,
    "title": "Condensed Matter Physics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "covalent bond",
@@ -1049,6 +1141,10 @@
     {
      "term": "electron number density",
      "definition": "number of electrons per unit volume"
+    },
+    {
+     "term": "Fermi energy",
+     "definition": "largest energy filled by electrons in a metal at T = 0 K"
     },
     {
      "term": "Fermi factor",
@@ -1191,11 +1287,15 @@
   {
    "number": 10,
    "title": "Nuclear Physics",
-   "skipped": 9,
+   "skipped": 3,
    "cards": [
     {
      "term": "atomic mass",
      "definition": "total mass of the protons, neutrons, and electrons in a single atom"
+    },
+    {
+     "term": "atomic mass unit",
+     "definition": "unit used to express the mass of an individual nucleus, where 1u = 1.66054 × 10⁻²⁷ kg"
     },
     {
      "term": "atomic nucleus",
@@ -1294,8 +1394,16 @@
      "definition": "another term for positrons"
     },
     {
+     "term": "antineutrino",
+     "definition": "antiparticle of an electron’s neutrino in β⁻ decay"
+    },
+    {
      "term": "beta decay",
      "definition": "radioactive nuclear decay associated with the emission of a beta particle"
+    },
+    {
+     "term": "beta (β) rays",
+     "definition": "one of the types of rays emitted from the nucleus of an atom as beta particles"
     },
     {
      "term": "daughter nucleus",
@@ -1308,6 +1416,10 @@
     {
      "term": "gamma decay",
      "definition": "radioactive nuclear decay associated with the emission of gamma radiation"
+    },
+    {
+     "term": "gamma (γ) rays",
+     "definition": "one of the types of rays emitted from the nucleus of an atom as gamma particles"
     },
     {
      "term": "neutrino",
@@ -1374,6 +1486,10 @@
      "definition": "dose of radiation from 0.1 Sv to 1 Sv (10 to 100 rem)"
     },
     {
+     "term": "positron emission tomography (PET)",
+     "definition": "tomography technique that uses β⁺ emitters and detects the two annihilation γ rays, aiding in source localization"
+    },
+    {
      "term": "radiation dose unit (rad)",
      "definition": "ionizing energy deposited per kilogram of tissue"
     },
@@ -1396,13 +1512,17 @@
     {
      "term": "sievert (Sv)",
      "definition": "SI equivalent of the rem"
+    },
+    {
+     "term": "single-photon-emission computed tomography (SPECT)",
+     "definition": "tomography performed with γ-emitting radiopharmaceuticals"
     }
    ]
   },
   {
    "number": 11,
    "title": "Particle Physics and Cosmology",
-   "skipped": 4,
+   "skipped": 1,
    "cards": [
     {
      "term": "antiparticle",
@@ -1461,12 +1581,24 @@
      "definition": "antielectron"
     },
     {
+     "term": "strong nuclear force",
+     "definition": "relatively strong attractive force that acts over short distances (about 10⁻¹⁵ m) responsible for binding protons and neutrons together in atomic nuclei"
+    },
+    {
      "term": "theory of everything",
      "definition": "a theory of particle interactions that unifies all four fundamental forces"
     },
     {
      "term": "W and Z boson",
      "definition": "particle with a relatively large mass that carries the weak nuclear force between leptons and quarks"
+    },
+    {
+     "term": "weak nuclear force",
+     "definition": "relative weak force (about 10⁻⁶ the strength of the strong nuclear force) responsible for decays of elementary particles and neutrino interactions"
+    },
+    {
+     "term": "baryon number",
+     "definition": "baryon number has the value B = +1 for baryons, −1 for antibaryons, and 0 for all other particles and is conserved in particle interactions"
     },
     {
      "term": "strangeness",

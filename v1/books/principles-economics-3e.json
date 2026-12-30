@@ -20,7 +20,7 @@
  },
  "url": "https://openstax.org/books/principles-economics-3e/pages/1-introduction",
  "attribution": "Principles of Economics 3e by Steven A. Greenlaw, David Shapiro, Daniel MacDonald, Eric Dodge, Cynthia Gamez, Andres Jauregui, Diane Keenan, Amyaz Moledina, Craig Richardson, Ralph Sonenshine, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-economics-3e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -471,7 +471,7 @@
   {
    "number": 7,
    "title": "Production, Costs, and Industry Structure",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "long run",
@@ -522,6 +522,10 @@
      "definition": "factors of production that can’t be easily increased or decreased in a short period of time"
     },
     {
+     "term": "marginal product",
+     "definition": "change in a firm’s output when it employees more labor; mathematically, MP = ΔTP/ΔL"
+    },
+    {
      "term": "production function",
      "definition": "mathematical equation that tells how much output a firm can produce with given amounts of the inputs"
     },
@@ -552,6 +556,10 @@
     {
      "term": "fixed cost",
      "definition": "cost of the fixed inputs; expenditure that a firm must make before production starts and that does not change regardless of the production level"
+    },
+    {
+     "term": "marginal cost",
+     "definition": "the additional cost of producing one more unit; mathematically, MC = ΔTC/ΔQ"
     },
     {
      "term": "total cost",

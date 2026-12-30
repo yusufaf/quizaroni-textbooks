@@ -20,12 +20,12 @@
  },
  "url": "https://openstax.org/books/precalculus-2e/pages/1-introduction-to-functions",
  "attribution": "Precalculus 2e by Jay Abramson, Valeree Falduto, Rachael Gross, David Lippman, Melonie Rasmussen, Rick Norwood, Nicholas Belloit, Harold Whipple, Jean-Marie Magnier, Christina Fernandez, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/precalculus-2e/pages/1-introduction-to-functions",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Functions",
-   "skipped": 14,
+   "skipped": 0,
    "cards": [
     {
      "term": "dependent variable",
@@ -80,6 +80,10 @@
      "definition": "a function in which more than one formula is used to define the output"
     },
     {
+     "term": "set-builder notation",
+     "definition": "a method of describing a set by a rule that all of its members obey; it takes the form {x|statement about x}"
+    },
+    {
      "term": "absolute maximum",
      "definition": "the greatest value of a function over an interval"
     },
@@ -90,6 +94,14 @@
     {
      "term": "average rate of change",
      "definition": "the difference in the output values of a function found for two values of the input divided by the difference between the inputs"
+    },
+    {
+     "term": "decreasing function",
+     "definition": "a function is decreasing in some open interval if f(b) < f(a) for any two input values a and b in the given interval where b > a"
+    },
+    {
+     "term": "increasing function",
+     "definition": "a function is increasing in some open interval if f(b) > f(a) for any two input values a and b in the given interval where b > a"
     },
     {
      "term": "local extrema",
@@ -112,31 +124,95 @@
      "definition": "the new function formed by function composition, when the output of one function is used as the input of another"
     },
     {
+     "term": "even function",
+     "definition": "a function whose graph is unchanged by horizontal reflection, f(x) = f(−x), and is symmetric about the y-axis"
+    },
+    {
+     "term": "horizontal compression",
+     "definition": "a transformation that compresses a function’s graph horizontally, by multiplying the input by a constant b > 1"
+    },
+    {
+     "term": "horizontal reflection",
+     "definition": "a transformation that reflects a function’s graph across the y-axis by multiplying the input by −1"
+    },
+    {
      "term": "horizontal shift",
      "definition": "a transformation that shifts a function’s graph left or right by adding a positive or negative constant to the input"
     },
     {
+     "term": "horizontal stretch",
+     "definition": "a transformation that stretches a function’s graph horizontally by multiplying the input by a constant 0 < b < 1"
+    },
+    {
+     "term": "odd function",
+     "definition": "a function whose graph is unchanged by combined horizontal and vertical reflection, f(x) = −f(−x), and is symmetric about the origin"
+    },
+    {
+     "term": "vertical compression",
+     "definition": "a function transformation that compresses the function’s graph vertically by multiplying the output by a constant 0 < a < 1"
+    },
+    {
+     "term": "vertical reflection",
+     "definition": "a transformation that reflects a function’s graph across the x-axis by multiplying the output by −1"
+    },
+    {
      "term": "vertical shift",
      "definition": "a transformation that shifts a function’s graph up or down by adding a positive or negative constant to the output"
+    },
+    {
+     "term": "vertical stretch",
+     "definition": "a transformation that stretches a function’s graph vertically by multiplying the output by a constant a > 1"
+    },
+    {
+     "term": "absolute value equation",
+     "definition": "an equation of the form |A| = B, with B ≥ 0; it will have solutions when A = B or A = −B"
+    },
+    {
+     "term": "absolute value inequality",
+     "definition": "a relationship in the form |A| < B, |A| ≤ B, |A| > B, or |A| ≥ B"
+    },
+    {
+     "term": "inverse function",
+     "definition": "for any one-to-one function f(x), the inverse is a function f⁻¹(x) such that f⁻¹(f(x)) = x for all x in the domain of f; this also implies that f(f⁻¹(x)) = x for all x in the domain of f⁻¹"
     }
    ]
   },
   {
    "number": 2,
    "title": "Linear Functions",
-   "skipped": 7,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "decreasing linear function",
+     "definition": "a function with a negative slope: If f(x) = mx + b, then m < 0."
+    },
+    {
+     "term": "increasing linear function",
+     "definition": "a function with a positive slope: If f(x) = mx + b, then m > 0."
+    },
     {
      "term": "linear function",
      "definition": "a function with a constant rate of change that is a polynomial of degree 1, and whose graph is a straight line"
+    },
+    {
+     "term": "point-slope form",
+     "definition": "the equation for a line that represents a linear function of the form y − y₁ = m(x − x₁)"
     },
     {
      "term": "slope",
      "definition": "the ratio of the change in output values to the change in input values; a measure of the steepness of a line"
     },
     {
+     "term": "slope-intercept form",
+     "definition": "the equation for a line that represents a linear function in the form f(x) = mx + b"
+    },
+    {
      "term": "y-intercept",
      "definition": "the value of a function when the input value is zero; also known as initial value"
+    },
+    {
+     "term": "horizontal line",
+     "definition": "a line defined by f(x) = b, where b is a real number. The slope of a horizontal line is 0."
     },
     {
      "term": "parallel lines",
@@ -147,8 +223,16 @@
      "definition": "two lines that intersect at right angles and have slopes that are negative reciprocals of each other"
     },
     {
+     "term": "vertical line",
+     "definition": "a line defined by x = a, where a is a real number. The slope of a vertical line is undefined."
+    },
+    {
      "term": "x-intercept",
      "definition": "the point on the graph of a linear function when the output value is 0; the point at which the graph crosses the horizontal axis"
+    },
+    {
+     "term": "correlation coefficient",
+     "definition": "a value, r, between –1 and 1 that indicates the degree of linear correlation of variables, or how closely a regression line fits a data set."
     },
     {
      "term": "extrapolation",
@@ -171,15 +255,27 @@
   {
    "number": 3,
    "title": "Polynomial and Rational Functions",
-   "skipped": 22,
+   "skipped": 4,
    "cards": [
     {
      "term": "complex conjugate",
      "definition": "the complex number in which the sign of the imaginary part is changed and the real part of the number is left unchanged; when added to or multiplied by the original complex number, the result is a real number"
     },
     {
+     "term": "complex number",
+     "definition": "the sum of a real number and an imaginary number, written in the standard form a + bi, where a is the real part, and bi is the imaginary part"
+    },
+    {
      "term": "complex plane",
      "definition": "a coordinate system in which the horizontal axis is used to represent the real part of a complex number and the vertical axis is used to represent the imaginary part of a complex number"
+    },
+    {
+     "term": "general form of a quadratic function",
+     "definition": "the function that describes a parabola, written in the form f(x) = ax² + bx + c, where a, b, and c are real numbers and a ≠ 0."
+    },
+    {
+     "term": "standard form of a quadratic function",
+     "definition": "the function that describes a parabola, written in the form f(x) = a(x − h)² + k, where (h, k) is the vertex."
     },
     {
      "term": "vertex",
@@ -188,6 +284,10 @@
     {
      "term": "vertex form of a quadratic function",
      "definition": "another name for the standard form of a quadratic function"
+    },
+    {
+     "term": "zeros",
+     "definition": "in a given function, the values of x at which y = 0, also called roots"
     },
     {
      "term": "coefficient",
@@ -218,6 +318,10 @@
      "definition": "a function that consists of either zero or the sum of a finite number of non-zero terms, each of which is a product of a number, called the coefficient of the term, and a variable raised to a non-negative integer power."
     },
     {
+     "term": "power function",
+     "definition": "a function that can be represented in the form f(x) = kxᵖ where k is a constant, the base is a variable, and the exponent, p, is a constant"
+    },
+    {
      "term": "smooth curve",
      "definition": "a graph with no sharp corners"
     },
@@ -226,12 +330,56 @@
      "definition": "the location at which the graph of a function changes direction"
     },
     {
+     "term": "global maximum",
+     "definition": "highest turning point on a graph; f(a) where f(a) ≥ f(x) for all x."
+    },
+    {
+     "term": "global minimum",
+     "definition": "lowest turning point on a graph; f(a) where f(a) ≤ f(x) for all x."
+    },
+    {
+     "term": "Intermediate Value Theorem",
+     "definition": "for two numbers a and b in the domain of f, if a < b and f(a) ≠ f(b), then the function f takes on every value between f(a) and f(b); specifically, when a polynomial function changes from a negative value to a positive value, the function must cross the x-axis"
+    },
+    {
+     "term": "multiplicity",
+     "definition": "the number of times a given factor appears in the factored form of the equation of a polynomial; if a polynomial contains a factor of the form (x − h)ᵖ, x = h is a zero of multiplicity p."
+    },
+    {
+     "term": "Division Algorithm",
+     "definition": "given a polynomial dividend f(x) and a non-zero polynomial divisor d(x) where the degree of d(x) is less than or equal to the degree of f(x), there exist unique polynomials q(x) and r(x) such that f(x) = d(x)q(x) + r(x) where q(x) is the quotient and r(x) is the remainder. The remainder is either equal to zero or has degree strictly less than d(x)."
+    },
+    {
+     "term": "synthetic division",
+     "definition": "a shortcut method that can be used to divide a polynomial by a binomial of the form x − k"
+    },
+    {
+     "term": "Descartes’ Rule of Signs",
+     "definition": "a rule that determines the maximum possible numbers of positive and negative real zeros based on the number of sign changes of f(x) and f(−x)"
+    },
+    {
+     "term": "Factor Theorem",
+     "definition": "k is a zero of polynomial function f(x) if and only if (x − k) is a factor of f(x)"
+    },
+    {
      "term": "Fundamental Theorem of Algebra",
      "definition": "a polynomial function with degree greater than 0 has at least one complex zero"
     },
     {
+     "term": "Linear Factorization Theorem",
+     "definition": "allowing for multiplicities, a polynomial function will have the same number of factors as its degree, and each factor will be in the form (x − c), where c is a complex number"
+    },
+    {
+     "term": "Remainder Theorem",
+     "definition": "if a polynomial f(x) is divided by x − k, then the remainder is equal to the value f(k)"
+    },
+    {
      "term": "arrow notation",
      "definition": "a way to symbolically represent the local and end behavior of a function by using arrows to indicate that an input or output approaches a value"
+    },
+    {
+     "term": "horizontal asymptote",
+     "definition": "a horizontal line y = b where the graph approaches the line as the inputs increase or decrease without bound."
     },
     {
      "term": "rational function",
@@ -242,8 +390,16 @@
      "definition": "a single point at which a function is undefined that, if filled in, would make the function continuous; it appears as a hole on the graph of a function"
     },
     {
+     "term": "vertical asymptote",
+     "definition": "a vertical line x = a where the graph tends toward positive or negative infinity as the inputs approach a"
+    },
+    {
      "term": "invertible function",
      "definition": "any function that has an inverse function"
+    },
+    {
+     "term": "constant of variation",
+     "definition": "the non-zero value k that helps define the relationship between variables in direct or inverse variation"
     },
     {
      "term": "direct variation",
@@ -274,7 +430,7 @@
   {
    "number": 4,
    "title": "Exponential and Logarithmic Functions",
-   "skipped": 4,
+   "skipped": 2,
    "cards": [
     {
      "term": "annual percentage rate (APR)",
@@ -291,6 +447,14 @@
     {
      "term": "nominal rate",
      "definition": "the yearly interest rate earned by an investment account, also called annual percentage rate"
+    },
+    {
+     "term": "common logarithm",
+     "definition": "the exponent to which 10 must be raised to get x; log₁₀(x) is written simply as log(x)."
+    },
+    {
+     "term": "natural logarithm",
+     "definition": "the exponent to which the number e must be raised to get x; logₑ(x) is written as ln(x)."
     },
     {
      "term": "change-of-base formula",
@@ -337,7 +501,7 @@
   {
    "number": 5,
    "title": "Trigonometric Functions",
-   "skipped": 7,
+   "skipped": 5,
    "cards": [
     {
      "term": "angle",
@@ -424,8 +588,16 @@
      "definition": "the y-value of the point on a unit circle corresponding to a given angle"
     },
     {
+     "term": "unit circle",
+     "definition": "a circle with a center at (0, 0) and radius 1."
+    },
+    {
      "term": "identities",
      "definition": "statements that are true for all values of the input on which they are defined"
+    },
+    {
+     "term": "period",
+     "definition": "the smallest interval P of a repeating function f such that f(x + P) = f(x)"
     },
     {
      "term": "adjacent side",
@@ -450,10 +622,61 @@
    ]
   },
   {
-   "number": 7,
-   "title": "Trigonometric Identities and Equations",
+   "number": 6,
+   "title": "Periodic Functions",
    "skipped": 1,
    "cards": [
+    {
+     "term": "amplitude",
+     "definition": "the vertical height of a function; the constant A appearing in the definition of a sinusoidal function"
+    },
+    {
+     "term": "midline",
+     "definition": "the horizontal line y = D, where D appears in the general form of a sinusoidal function"
+    },
+    {
+     "term": "periodic function",
+     "definition": "a function f(x) that satisfies f(x + P) = f(x) for a specific constant P and any value of x"
+    },
+    {
+     "term": "sinusoidal function",
+     "definition": "any function that can be expressed in the form f(x) = A sin(Bx − C) + D or f(x) = A cos(Bx − C) + D"
+    },
+    {
+     "term": "arccosine",
+     "definition": "another name for the inverse cosine; arccos x = cos⁻¹ x"
+    },
+    {
+     "term": "arcsine",
+     "definition": "another name for the inverse sine; arcsin x = sin⁻¹ x"
+    },
+    {
+     "term": "arctangent",
+     "definition": "another name for the inverse tangent; arctan x = tan⁻¹ x"
+    },
+    {
+     "term": "inverse cosine function",
+     "definition": "the function cos⁻¹ x, which is the inverse of the cosine function and the angle that has a cosine equal to a given number"
+    },
+    {
+     "term": "inverse sine function",
+     "definition": "the function sin⁻¹ x, which is the inverse of the sine function and the angle that has a sine equal to a given number"
+    },
+    {
+     "term": "inverse tangent function",
+     "definition": "the function tan⁻¹ x, which is the inverse of the tangent function and the angle that has a tangent equal to a given number"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Trigonometric Identities and Equations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "even-odd identities",
+     "definition": "set of equations involving trigonometric functions such that if f(−x) = −f(x), the identity is odd, and if f(−x) = f(x), the identity is even"
+    },
     {
      "term": "Pythagorean identities",
      "definition": "set of equations involving trigonometric functions based on the right triangle properties"
@@ -499,7 +722,7 @@
   {
    "number": 8,
    "title": "Further Applications of Trigonometry",
-   "skipped": 15,
+   "skipped": 7,
    "cards": [
     {
      "term": "altitude",
@@ -530,16 +753,48 @@
      "definition": "on the polar grid, the equivalent of the positive x-axis on the rectangular grid"
     },
     {
+     "term": "polar coordinates",
+     "definition": "on the polar grid, the coordinates of a point labeled (r, θ), where θ indicates the angle of rotation from the polar axis and r represents the radius, or the distance of the point from the pole in the direction of θ"
+    },
+    {
      "term": "pole",
      "definition": "the origin of the polar grid"
+    },
+    {
+     "term": "Archimedes’ spiral",
+     "definition": "a polar curve given by r = θ. When multiplied by a constant, the equation appears as r = aθ. As r = θ, the curve continues to widen in a spiral path over the domain."
+    },
+    {
+     "term": "inner-loop limaçon",
+     "definition": "a polar curve similar to the cardioid, but with an inner loop; passes through the pole twice; represented by r = a ± b cos θ and r = a ± b sin θ where a < b"
+    },
+    {
+     "term": "lemniscate",
+     "definition": "a polar curve resembling a figure 8 and given by the equation r² = a² cos 2θ and r² = a² sin 2θ, a ≠ 0"
     },
     {
      "term": "polar equation",
      "definition": "an equation describing a curve on the polar grid."
     },
     {
+     "term": "rose curve",
+     "definition": "a polar equation resembling a flower, given by the equations r = a cos nθ and r = a sin nθ; when n is even there are 2n petals, and the curve is highly symmetrical; when n is odd there are n petals."
+    },
+    {
      "term": "argument",
      "definition": "the angle associated with a complex number; the angle between the line from the origin to the point and the positive real axis"
+    },
+    {
+     "term": "De Moivre’s Theorem",
+     "definition": "formula used to find the n th power or nth roots of a complex number; states that, for a positive integer n, zⁿ is found by raising the modulus to the n th power and multiplying the angles by n"
+    },
+    {
+     "term": "modulus",
+     "definition": "the absolute value of a complex number, or the distance from the origin to the point (x, y); also called the amplitude"
+    },
+    {
+     "term": "parameter",
+     "definition": "a variable, often representing time, upon which x and y are both dependent"
     },
     {
      "term": "dot product",
@@ -582,7 +837,7 @@
   {
    "number": 9,
    "title": "Systems of Equations and Inequalities",
-   "skipped": 4,
+   "skipped": 0,
    "cards": [
     {
      "term": "addition method",
@@ -607,6 +862,18 @@
     {
      "term": "inconsistent system",
      "definition": "a system of linear equations with no common solution because they represent parallel lines, which have no point or line in common"
+    },
+    {
+     "term": "independent system",
+     "definition": "a system of linear equations with exactly one solution pair (x, y)"
+    },
+    {
+     "term": "profit function",
+     "definition": "the profit function is written as P(x) = R(x) − C(x), revenue minus cost"
+    },
+    {
+     "term": "revenue function",
+     "definition": "the function that is used to calculate revenue, simply written as R = xp, where x = quantity and p = price"
     },
     {
      "term": "substitution method",
@@ -685,6 +952,10 @@
      "definition": "after performing row operations, the matrix form that contains ones down the main diagonal and zeros at every space below the diagonal"
     },
     {
+     "term": "row-equivalent",
+     "definition": "two matrices A and B are row-equivalent if one can be obtained from the other by performing basic row operations"
+    },
+    {
      "term": "row operations",
      "definition": "adding one row to another row, multiplying a row by a constant, interchanging rows, and so on, with the goal of achieving row-echelon form"
     },
@@ -709,7 +980,7 @@
   {
    "number": 10,
    "title": "Analytic Geometry",
-   "skipped": 7,
+   "skipped": 1,
    "cards": [
     {
      "term": "center of an ellipse",
@@ -720,8 +991,16 @@
      "definition": "any shape resulting from the intersection of a right circular cone with a plane"
     },
     {
+     "term": "ellipse",
+     "definition": "the set of all points (x, y) in a plane such that the sum of their distances from two fixed points is a constant"
+    },
+    {
      "term": "foci",
      "definition": "plural of focus"
+    },
+    {
+     "term": "focus (of an ellipse)",
+     "definition": "one of the two fixed points on the major axis of an ellipse such that the sum of the distances from these points to any point (x, y) on the ellipse is a constant"
     },
     {
      "term": "major axis",
@@ -740,6 +1019,10 @@
      "definition": "the axis of a hyperbola that is perpendicular to the transverse axis and has the co-vertices as its endpoints"
     },
     {
+     "term": "hyperbola",
+     "definition": "the set of all points (x, y) in a plane such that the difference of the distances between (x, y) and the foci is a positive constant"
+    },
+    {
      "term": "transverse axis",
      "definition": "the axis of a hyperbola that includes the foci and has the vertices as its endpoints"
     },
@@ -756,27 +1039,47 @@
      "definition": "the line segment that passes through the focus of a parabola parallel to the directrix, with endpoints on the parabola"
     },
     {
+     "term": "parabola",
+     "definition": "the set of all points (x, y) in a plane that are the same distance from a fixed line, called the directrix, and a fixed point (the focus) not on the directrix"
+    },
+    {
+     "term": "angle of rotation",
+     "definition": "an acute angle formed by a set of axes rotated from the Cartesian plane where, if cot(2θ) > 0, then θ is between (0°, 45°); if cot(2θ) < 0, then θ is between (45°, 90°); and if cot(2θ) = 0, then θ = 45°"
+    },
+    {
      "term": "degenerate conic sections",
      "definition": "any of the possible shapes formed when a plane intersects a double cone through the apex. Types of degenerate conic sections include a point, a line, and intersecting lines."
     },
     {
      "term": "nondegenerate conic section",
      "definition": "a shape formed by the intersection of a plane with a double right cone such that the plane does not pass through the apex; nondegenerate conics include circles, ellipses, hyperbolas, and parabolas"
+    },
+    {
+     "term": "polar equation",
+     "definition": "an equation of a curve in polar coordinates r and θ"
     }
    ]
   },
   {
    "number": 11,
    "title": "Sequences, Probability and Counting Theory",
-   "skipped": 9,
+   "skipped": 1,
    "cards": [
     {
      "term": "explicit formula",
      "definition": "a formula that defines each term of a sequence in terms of its position in the sequence"
     },
     {
+     "term": "finite sequence",
+     "definition": "a function whose domain consists of a finite subset of the positive integers {1, 2, …n} for some positive integer n"
+    },
+    {
      "term": "infinite sequence",
      "definition": "a function whose domain is the set of positive integers"
+    },
+    {
+     "term": "n factorial",
+     "definition": "the product of all the positive integers from 1 to n"
     },
     {
      "term": "nth term of a sequence",
@@ -839,6 +1142,10 @@
      "definition": "the number used in the explicit formula to find the first term in a series"
     },
     {
+     "term": "nth partial sum",
+     "definition": "the sum of the first n terms of a sequence"
+    },
+    {
      "term": "series",
      "definition": "the sum of the terms in a sequence"
     },
@@ -851,16 +1158,36 @@
      "definition": "the number used in the explicit formula to find the last term in a series"
     },
     {
+     "term": "Addition Principle",
+     "definition": "if one event can occur in m ways and a second event with no common outcomes can occur in n ways, then the first or second event can occur in m + n ways"
+    },
+    {
      "term": "combination",
      "definition": "a selection of objects in which order does not matter"
+    },
+    {
+     "term": "Fundamental Counting Principle",
+     "definition": "if one event can occur in m ways and a second event can occur in n ways after the first event has occurred, then the two events can occur in m × n ways; also known as the Multiplication Principle"
+    },
+    {
+     "term": "Multiplication Principle",
+     "definition": "if one event can occur in m ways and a second event can occur in n ways after the first event has occurred, then the two events can occur in m × n ways; also known as the Fundamental Counting Principle"
     },
     {
      "term": "permutation",
      "definition": "a selection of objects in which order matters"
     },
     {
+     "term": "binomial expansion",
+     "definition": "the result of expanding (x + y)ⁿ by multiplying"
+    },
+    {
      "term": "Binomial Theorem",
      "definition": "a formula that can be used to expand any binomial"
+    },
+    {
+     "term": "complement of an event",
+     "definition": "the set of outcomes in the sample space that are not in the event E"
     },
     {
      "term": "event",
@@ -899,7 +1226,7 @@
   {
    "number": 12,
    "title": "Introduction to Calculus",
-   "skipped": 12,
+   "skipped": 9,
    "cards": [
     {
      "term": "properties of limits",
@@ -908,6 +1235,18 @@
     {
      "term": "continuous function",
      "definition": "a function that has no holes or breaks in its graph"
+    },
+    {
+     "term": "discontinuous function",
+     "definition": "a function that is not continuous at x = a"
+    },
+    {
+     "term": "removable discontinuity",
+     "definition": "a point of discontinuity in a function f(x) where the function is discontinuous, but can be redefined to make it continuous"
+    },
+    {
+     "term": "differentiable",
+     "definition": "a function f(x) for which the derivative exists at x = a. In other words, if f′(a) exists."
     },
     {
      "term": "secant line",
