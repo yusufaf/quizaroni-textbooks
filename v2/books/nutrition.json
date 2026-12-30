@@ -1,0 +1,1540 @@
+{
+ "slug": "nutrition",
+ "title": "Nutrition for Nurses",
+ "authors": [
+  "Emerald Charity Bilbrew",
+  "Jody Vogelzang",
+  "Kelli Whittington",
+  "Amy B. Britt",
+  "Millie Hepburn",
+  "Lisa R. McDonald",
+  "Lee Anne Oliver",
+  "Marygrace Piskorowski",
+  "Sharon R. Simon",
+  "Miranda Smith",
+  "Nicole M. Stephens",
+  "Cynthia Wagner"
+ ],
+ "subject": "medicine-health",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/nutrition/pages/1-introduction",
+ "attribution": "Nutrition for Nurses by Emerald Charity Bilbrew, Jody Vogelzang, Kelli Whittington, Amy B. Britt, Millie Hepburn, Lisa R. McDonald, Lee Anne Oliver, Marygrace Piskorowski, Sharon R. Simon, Miranda Smith, Nicole M. Stephens, Cynthia Wagner, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/nutrition/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Nutrition for Nurses",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "body mass index (BMI)",
+     "definition": "a tool using weight and height to screen and classify individuals as underweight, healthy weight, overweight, or obese"
+    },
+    {
+     "term": "calories",
+     "definition": "the units used to measure the amount of energy needed or ingested daily"
+    },
+    {
+     "term": "diet",
+     "definition": "the quantity and quality of food and drinks consumed"
+    },
+    {
+     "term": "food",
+     "definition": "edible substances made of protein, carbohydrates, fat, or other nutrients"
+    },
+    {
+     "term": "macronutrients",
+     "definition": "water and the energy-yielding nutrients (carbohydrates, fats, and proteins) needed in large amounts by the body"
+    },
+    {
+     "term": "micronutrients",
+     "definition": "vitamins and minerals"
+    },
+    {
+     "term": "nutrients",
+     "definition": "substances found in foods that can promote health and minimize illness"
+    },
+    {
+     "term": "nutrition",
+     "definition": "the intake of food to meet the needs of the body"
+    },
+    {
+     "term": "waist-to-hip ratio (WHR)",
+     "definition": "the ratio of waist-to-hip circumferences"
+    },
+    {
+     "term": "wellness",
+     "definition": "the pursuit of activities, choices, and lifestyles leading to holistic health"
+    },
+    {
+     "term": "evidence-based practice (EBP)",
+     "definition": "using critically reviewed, scientifically proven evidence to deliver nursing care"
+    },
+    {
+     "term": "integrative nutrition",
+     "definition": "combines medical nutritional therapy with functional medicine and other disciplines to provide education and guidance for a personalized diet based on whole foods and lifestyle recommendations"
+    },
+    {
+     "term": "health literacy",
+     "definition": "how much a person obtains, processes, and understands basic health information and services needed to make appropriate health decisions"
+    },
+    {
+     "term": "MyPlate",
+     "definition": "a resource directed towards consumers, provides practical information for consumers to use daily to consume nutritious foods"
+    },
+    {
+     "term": "food deserts",
+     "definition": "areas that lack access to affordable, healthy foods"
+    },
+    {
+     "term": "food insecurity",
+     "definition": "limited or uncertain access to adequate and affordable nutritious foods because of social or economic factors"
+    },
+    {
+     "term": "food literacy",
+     "definition": "the ability to understand labels and how to make good food choices"
+    },
+    {
+     "term": "food security",
+     "definition": "having access to enough food for an active, healthy life"
+    },
+    {
+     "term": "food swamps",
+     "definition": "areas that have stores that only sell calorie-dense, non-nutritive food"
+    },
+    {
+     "term": "social determinants of health (SDOH)",
+     "definition": "nonmedical factors that affect individuals’ health"
+    },
+    {
+     "term": "vulnerable population",
+     "definition": "a group of people whose health is negatively impacted by nonmedical factors"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "A Holistic View of Macronutrients",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "carbohydrates",
+     "definition": "large food category that includes starches, cellulose, and sugars"
+    },
+    {
+     "term": "complex carbohydrates",
+     "definition": "long chains of monosaccharides such as those found in starch"
+    },
+    {
+     "term": "disaccharides",
+     "definition": "compounds containing two monosaccharide molecules"
+    },
+    {
+     "term": "glucose",
+     "definition": "simple monosaccharide that is an important energy source and is found in carbohydrates"
+    },
+    {
+     "term": "glycemic index",
+     "definition": "system that ranks foods on a scale from 1 to 100 based on their effect on blood glucose levels"
+    },
+    {
+     "term": "glycemic load",
+     "definition": "method of indicating the amount of carbohydrate contained in a specified serving of a particular food and its impact on blood glucose"
+    },
+    {
+     "term": "glycogen",
+     "definition": "stored form of glucose"
+    },
+    {
+     "term": "monosaccharide",
+     "definition": "sugar molecule that cannot be further metabolized"
+    },
+    {
+     "term": "ultraprocessed foods",
+     "definition": "foods altered by commercial techniques, usually by adding five or more artificial substances"
+    },
+    {
+     "term": "whole foods",
+     "definition": "foods that have been processed or refined as little as possible and are free from additives and other artificial substances"
+    },
+    {
+     "term": "high-density lipoprotein",
+     "definition": "molecule comprising lipids and proteins; it removes cholesterol from the blood"
+    },
+    {
+     "term": "low-density lipoprotein",
+     "definition": "molecule comprising lipids and proteins; it transports cholesterol throughout the bloodstream"
+    },
+    {
+     "term": "triglycerides",
+     "definition": "compounds formed from glycerol and three fatty acid groups; the main constituents of natural fats and oils"
+    },
+    {
+     "term": "amino acid pool",
+     "definition": "molecules of essential and nonessential amino acids regulated by the liver and available for use by the body"
+    },
+    {
+     "term": "bioavailability",
+     "definition": "the ability of an organic substance to enter the circulation and produce an active effect"
+    },
+    {
+     "term": "polypeptides",
+     "definition": "linear organic molecules consisting of many amino acid residues bonded together in a chain, forming part or all of a protein"
+    },
+    {
+     "term": "proteolysis",
+     "definition": "enzymatic breakdown of proteins or peptides into amino acids"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "A Holistic View of Micronutrients",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angiogenesis",
+     "definition": "new blood vessel development"
+    },
+    {
+     "term": "antioxidant",
+     "definition": "artificial or natural substances that may prevent or delay some types of cell damage"
+    },
+    {
+     "term": "citric acid cycle",
+     "definition": "final oxidation of protein, fat, and carbohydrate"
+    },
+    {
+     "term": "coenzyme",
+     "definition": "a non-protein compound that binds with an enzyme to speed up a cellular reaction"
+    },
+    {
+     "term": "Daily Value",
+     "definition": "one value for each nutrient selected for the labels of dietary supplements and foods"
+    },
+    {
+     "term": "Daily Values",
+     "definition": "a list of the vitamins and minerals that an individual should consume each day"
+    },
+    {
+     "term": "fat-soluble vitamins",
+     "definition": "vitamins that are absorbed along with fats in the diet and are stored in the body’s fatty tissue and liver"
+    },
+    {
+     "term": "food enrichment",
+     "definition": "the practice of adding back nutrients that were lost in food processing"
+    },
+    {
+     "term": "free radicals",
+     "definition": "a type of unstable molecule that is made during normal cell metabolism"
+    },
+    {
+     "term": "Hartnup disease",
+     "definition": "a condition caused by the body’s inability to absorb amino acids from the diet resulting in the inability to produce vitamins and proteins"
+    },
+    {
+     "term": "megaloblastic anemia",
+     "definition": "a condition involving a vitamin B₁₂ and/or folate deficiency in which the bone marrow produces very large, structurally abnormal red blood cells"
+    },
+    {
+     "term": "osteoporosis",
+     "definition": "loss of bone density resulting in porous, fragile bone"
+    },
+    {
+     "term": "oxidation",
+     "definition": "a chemical reaction in which a “healthy” molecule loses or is robbed of one of its electrons, producing an unhealthy free radical"
+    },
+    {
+     "term": "percent Daily Value",
+     "definition": "the contribution of a vitamin or mineral in a food portion based on the standard benchmark of a total daily 2,000-calorie diet"
+    },
+    {
+     "term": "rickets",
+     "definition": "softening of the bone due to vitamin D deficiency resulting in bowed legs"
+    },
+    {
+     "term": "toxicity",
+     "definition": "side effects from taking large doses of supplements or medications"
+    },
+    {
+     "term": "vitamins",
+     "definition": "nutrients the body needs in small amounts to function and stay healthy"
+    },
+    {
+     "term": "water-soluble vitamins",
+     "definition": "vitamins that dissolve in water"
+    },
+    {
+     "term": "food fortification",
+     "definition": "the practice of intentionally increasing the content of one or more micronutrients (i.e., vitamins and minerals)"
+    },
+    {
+     "term": "goiter",
+     "definition": "an increase in thyroid size resulting from either iodine deficiency or hyperthyroidism"
+    },
+    {
+     "term": "Recommended Dietary Allowance (RDA)",
+     "definition": "average daily nutrient intake level necessary to meet the bodily requirements of nearly all (97–98%) healthy individuals"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Digestive Process",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absorption",
+     "definition": "the process of cells taking in digested substances"
+    },
+    {
+     "term": "amylase",
+     "definition": "an enzyme that helps to break down carbohydrates"
+    },
+    {
+     "term": "bile",
+     "definition": "a fluid created in the liver that aids in digestion of food in the duodenum"
+    },
+    {
+     "term": "carboxypeptidase",
+     "definition": "an enzyme that helps to breakdown fats"
+    },
+    {
+     "term": "cholecystokinin",
+     "definition": "a hormone produced by the small intestine that triggers the pancreas and gallbladder to contract when fats and proteins enter"
+    },
+    {
+     "term": "chyme",
+     "definition": "a mix of gastric juices and digested food"
+    },
+    {
+     "term": "chymotrypsinogen",
+     "definition": "an enzyme that breaks down proteins into smaller particles"
+    },
+    {
+     "term": "digestion",
+     "definition": "the breakdown of solid food that includes both mechanical and chemical actions to form smaller, more absorbable substances in the body’s gastrointestinal tract"
+    },
+    {
+     "term": "elastase",
+     "definition": "an enzyme that helps break down fats, proteins, and carbohydrates"
+    },
+    {
+     "term": "fistula",
+     "definition": "a condition in which two body parts are abnormally connected"
+    },
+    {
+     "term": "ingestion",
+     "definition": "the first step of the digestive process that involves bringing food and liquids into the body through the mouth"
+    },
+    {
+     "term": "insulin",
+     "definition": "a hormone that assists in the absorption of glucose into cells for energy usage"
+    },
+    {
+     "term": "lipase",
+     "definition": "an enzyme that helps to break down fats"
+    },
+    {
+     "term": "meconium",
+     "definition": "the first stool passed by a newborn"
+    },
+    {
+     "term": "metabolism",
+     "definition": "the part of digestion in which the body converts absorbed substances into energy"
+    },
+    {
+     "term": "nucleases",
+     "definition": "an enzyme that breaks down nucleic acid chains"
+    },
+    {
+     "term": "protease",
+     "definition": "an enzyme that breaks down proteins"
+    },
+    {
+     "term": "trypsinogen",
+     "definition": "an enzyme that helps break down fats into amino acids"
+    },
+    {
+     "term": "frenulum",
+     "definition": "the small tissue beneath the tongue that provides support"
+    },
+    {
+     "term": "guaiac test",
+     "definition": "a test that confirms the presence of blood in stool"
+    },
+    {
+     "term": "melena",
+     "definition": "dark, black, or sticky feces"
+    },
+    {
+     "term": "succussion splash",
+     "definition": "a sloshing or splashing sound heard on auscultation of the abdomen due to excessive fluid remaining in the stomach"
+    },
+    {
+     "term": "tympany",
+     "definition": "a resonant, hollow sound potentially heard during percussion"
+    },
+    {
+     "term": "uvula",
+     "definition": "the fleshy extension that hangs at the back of the throat and at the end of the soft palate"
+    },
+    {
+     "term": "gastrin",
+     "definition": "a peptide hormone that regulates gastric motility, gastric secretion of stomach acid, and gastric mucosal growth"
+    },
+    {
+     "term": "intrinsic factor",
+     "definition": "a glycoprotein required for vitamin B₁₂ absorption in the small intestine"
+    },
+    {
+     "term": "mastication",
+     "definition": "chewing action of the mouth"
+    },
+    {
+     "term": "pepsin",
+     "definition": "an enzyme that begins to break down proteins in the stomach"
+    },
+    {
+     "term": "somatostatin",
+     "definition": "a hormone that regulates stomach acid secretion during digestion"
+    },
+    {
+     "term": "dysbiosis",
+     "definition": "a disruption to the microbiome resulting in an imbalance in the microbiota of the intestines"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "a balanced state in the body that allows for proper function"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Neurological Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "afferent",
+     "definition": "transmits impulses from peripheral organs to the central nervous system"
+    },
+    {
+     "term": "albumin",
+     "definition": "a common protein in plasma that carries hormones and helps maintain the integrity of the blood vessels."
+    },
+    {
+     "term": "amyloids",
+     "definition": "proteins that tend to accumulate in clusters that are insoluble; amyloid proteins are associated with a number of conditions, including Alzheimer's disease"
+    },
+    {
+     "term": "autonomic nervous system",
+     "definition": "regulates involuntary body processes such as blood pressure, heart rate, respiration, digestion, and sexual arousal"
+    },
+    {
+     "term": "axons",
+     "definition": "the long slender projections of neurons that efficiently and rapidly conduct electrical impulses across nerve cells"
+    },
+    {
+     "term": "cerebral autoregulation",
+     "definition": "the inherent ability of blood vessels in the cerebrum to maintain homeostatic cerebral blood flow despite a wide range of changes in mean arterial pressure"
+    },
+    {
+     "term": "cerebral blood flow",
+     "definition": "the volume of blood that moves through the vessels in the brain"
+    },
+    {
+     "term": "cerebral cortex",
+     "definition": "the protective outer layer of the cerebrum"
+    },
+    {
+     "term": "dysphagia",
+     "definition": "difficulty swallowing"
+    },
+    {
+     "term": "efferent",
+     "definition": "carrying outward or away; in reference to the nervous system, transmitting impulses from the central nervous system outward to peripheral organs to initiate an active response or action"
+    },
+    {
+     "term": "myelin",
+     "definition": "the fatty protein membrane that provides a protective coating for nerve cells"
+    },
+    {
+     "term": "neuromuscular junctions",
+     "definition": "locations at the terminal end of motor nerves, where action potential impulses are conducted to various muscles"
+    },
+    {
+     "term": "neuroplasticity",
+     "definition": "the ability of the nervous system to change its activity in response to intrinsic or extrinsic stimuli by reorganizing its structure, functions, or connections"
+    },
+    {
+     "term": "neurotransmitters",
+     "definition": "chemicals within the body that allow neurons to communicate with each other to enable the brain to execute a wide range of functions through the process of chemical synaptic transmission"
+    },
+    {
+     "term": "parasympathetic nervous system",
+     "definition": "the part of the nervous system that relaxes the body after stress and danger and facilitates the body’s “rest-and-digest” response"
+    },
+    {
+     "term": "prealbumin",
+     "definition": "a protein synthesized by the liver that transports various thyroid hormones in the blood"
+    },
+    {
+     "term": "polyphenols",
+     "definition": "micronutrients that have health-promoting properties and are present in many fruits and vegetables"
+    },
+    {
+     "term": "soma",
+     "definition": "the body of a neuron"
+    },
+    {
+     "term": "somatic nervous system",
+     "definition": "facilitates movement and muscle control in the body"
+    },
+    {
+     "term": "sympathetic nervous system",
+     "definition": "a division of the autonomic nervous system that is responsible for the body’s “fight or flight” response"
+    },
+    {
+     "term": "tau proteins",
+     "definition": "present in nerve cells, proteins that stabilize microtubules"
+    },
+    {
+     "term": "hyponatremia",
+     "definition": "a serum sodium level less than 135 mEq/L"
+    },
+    {
+     "term": "Mediterranean diet",
+     "definition": "a diet low in saturated fat and rich in other nutrients, commonly consumed Greece and Southern Italy"
+    },
+    {
+     "term": "omega-3 fatty acids",
+     "definition": "a group of polyunsaturated fatty acids that the human body requires but does not synthesize"
+    },
+    {
+     "term": "syndrome of inappropriate antidiuretic hormone release (SIADH)",
+     "definition": "an unsuppressed release of antidiuretic hormone from the pituitary gland or other nonpituitary sources that signals the body to retain fluid"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Special Nutritional Considerations for Neurological Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cretinism",
+     "definition": "altered intellectual disability, small stature, and thickening of the facial features"
+    },
+    {
+     "term": "gangliosides",
+     "definition": "glycosphingolipids that are highly available in a healthy nervous system and carry most of the sialic acid residues in the brain"
+    },
+    {
+     "term": "hippocampus",
+     "definition": "a brain structure located just below the ventricles of the brain that is a focal point for emotion, memory, and the autonomic nervous system"
+    },
+    {
+     "term": "Mediterranean diet",
+     "definition": "a diet that emphasizes foods that are plant based and contain healthy fats, such as vegetables, fruits, whole grains, and olive oil as the main source of fat"
+    },
+    {
+     "term": "phospholipids",
+     "definition": "a type of fat (lipid) that also contains phosphorus"
+    },
+    {
+     "term": "Coenzyme Q10",
+     "definition": "a nutrient that the body produces and can be found in many foods; CoQ10 facilitates the conversion of food to energy and is a powerful antioxidant that can promote health in cardiovascular and neurologic conditions"
+    },
+    {
+     "term": "ketogenic diet",
+     "definition": "a diet that is high in fat with adequate protein and low in carbohydrates to produce ketosis; has been used successfully to treat certain neurologic conditions, such as pediatric epilepsy"
+    },
+    {
+     "term": "oxidative stress",
+     "definition": "an imbalance in the body’s production of free radicals and antioxidant defense that can set the stage for a variety of neurologic conditions"
+    },
+    {
+     "term": "hepatotoxicity",
+     "definition": "injury to the liver, or impaired liver function, due to the exposure to certain drugs, food additives, alcohol, solvents, some plants, and other environmental toxins"
+    },
+    {
+     "term": "anticonvulsants",
+     "definition": "medications used to prevent or treat epileptic seizures; many anticonvulsants are also used to treat certain psychiatric conditions"
+    },
+    {
+     "term": "homocysteine",
+     "definition": "an amino acid that can be found in meat; high levels are associated with the development of heart and neurologic conditions"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Endocrine Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Addison’s disease",
+     "definition": "inadequate secretion of hormones by the adrenal glands causing low blood pressure, weakness, and skin discoloration"
+    },
+    {
+     "term": "cortisol",
+     "definition": "a steroid hormone that helps regulate the body’s response to stress"
+    },
+    {
+     "term": "Cushing’s disease/syndrome",
+     "definition": "weight gain, bruising, and weakness caused by excessive cortisol in the body"
+    },
+    {
+     "term": "endocrine system",
+     "definition": "a network of glands that regulate and control all body processes through hormones"
+    },
+    {
+     "term": "glycemic control",
+     "definition": "maintaining optimal blood glucose levels"
+    },
+    {
+     "term": "goiter",
+     "definition": "enlarged, abnormal growth of the thyroid gland"
+    },
+    {
+     "term": "Graves’ disease",
+     "definition": "hyperthyroidism causing eye protrusion, heat intolerance, and anxiety"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "state of balance in the body"
+    },
+    {
+     "term": "hormones",
+     "definition": "body substances that coordinate biological functions like metabolism, sexual reproduction, blood pressure, body temperature, heart rate, growth and development, and sleeping"
+    },
+    {
+     "term": "hypothalamus",
+     "definition": "a critical gland found in the brain that works with the nervous system to control the endocrine system"
+    },
+    {
+     "term": "iodized salt",
+     "definition": "table salt fortified with iodine"
+    },
+    {
+     "term": "pituitary gland",
+     "definition": "gland in the brain that regulates growth and development as well as the function of other glands"
+    },
+    {
+     "term": "primary endocrine disorders",
+     "definition": "caused by dysfunction in the affected peripheral endocrine gland"
+    },
+    {
+     "term": "secondary endocrine disorders",
+     "definition": "develop when the pituitary gland is either overstimulated or understimulated by the hypothalamus causing an alteration in the peripheral gland’s function"
+    },
+    {
+     "term": "T3",
+     "definition": "triiodothyronine hormones released by the thyroid gland to help regulate weight, energy levels, and metabolism"
+    },
+    {
+     "term": "T4",
+     "definition": "tetraiodothyronine (thyroxine) long-acting hormone released by the thyroid gland that can be converted to T3"
+    },
+    {
+     "term": "type 1 diabetes",
+     "definition": "develops when insulin producing cells (beta cells) are destroyed in the pancreas resulting in low to non-existent levels of insulin"
+    },
+    {
+     "term": "type 2 diabetes",
+     "definition": "results from insulin resistance that develops gradually from obesity and aging"
+    },
+    {
+     "term": "renin-angiotensin-aldosterone system (RAAS)",
+     "definition": "system of hormones that regulates blood pressure and fluid balance"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Special Nutritional Considerations for Endocrine Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "gestational diabetes",
+     "definition": "a disorder that produces glucose intolerance during pregnancy as the result of dysfunction or delayed response of the beta cells to blood glucose"
+    },
+    {
+     "term": "glycemic index",
+     "definition": "a system that ranks carbohydrate-containing foods on a scale from 1 to 100 based on their ability to raise blood sugar levels quickly or significantly"
+    },
+    {
+     "term": "human chorionic gonadotropin (HCG)",
+     "definition": "a hormone that stimulates the corpus luteum to produce the progesterone necessary for promoting and maintaining a growing fetus; reduces the pregnant individual’s immune function to protect the fetus from immune rejection"
+    },
+    {
+     "term": "hyperemesis gravidarum",
+     "definition": "a condition during pregnancy characterized by extreme, persistent nausea and vomiting"
+    },
+    {
+     "term": "hyperglycemia",
+     "definition": "a blood glucose greater than 125 mg/dL or plasma blood glucose level greater than 150 mg/dL"
+    },
+    {
+     "term": "hyperthyroidism",
+     "definition": "a clinically abnormal, elevated level of thyroid hormone in the blood; characterized by an increased metabolic rate, excessive body heat and sweating, diarrhea, weight loss, tremors, and increased heart rate"
+    },
+    {
+     "term": "hypoglycemia",
+     "definition": "a blood glucose level at or less than 40 mg/dL"
+    },
+    {
+     "term": "hypothyroidism",
+     "definition": "a clinically abnormal, low level of thyroid hormone in the blood; characterized by low metabolic rate, weight gain, cold extremities, constipation, reduced libido, menstrual irregularities, and reduced mental activity"
+    },
+    {
+     "term": "insulin-like growth factor (IGF)",
+     "definition": "a peptide hormone that promotes bone and tissue growth"
+    },
+    {
+     "term": "malnutrition",
+     "definition": "occurs when the body either does not receive sufficient nutrients or is unable to absorb essential nutrients, resulting in body composition changes and impaired functions"
+    },
+    {
+     "term": "puberty",
+     "definition": "a stage of development in which sexual maturation and reproduction capabilities refine and mature"
+    },
+    {
+     "term": "relaxin",
+     "definition": "a hormone secreted by the corpus luteum and then by the placenta to help prepare the body for childbirth"
+    },
+    {
+     "term": "triiodothyronine (T3)",
+     "definition": "hormone released by the thyroid gland to help regulate processes including metabolism, weight, and energy levels"
+    },
+    {
+     "term": "thyroid-stimulating hormone (TSH)",
+     "definition": "a hormone that triggers secretion of thyroid hormones by the thyroid gland"
+    },
+    {
+     "term": "thyroxine (T4)",
+     "definition": "tetraiodothyronine (thyroxine) long-acting hormone released by the thyroid gland that can be converted to T3"
+    },
+    {
+     "term": "acromegaly",
+     "definition": "a disorder that results in overgrowth of bones in the face, hands, and feet in response to abnormally high levels of growth hormone"
+    },
+    {
+     "term": "dwarfism",
+     "definition": "short stature secondary to a genetic or medical condition"
+    },
+    {
+     "term": "type 1 diabetes",
+     "definition": "insulin-dependent diabetes; develops when insulin producing cells (beta cells) are destroyed in the pancreas, resulting in low to non-existent levels of insulin"
+    },
+    {
+     "term": "type 2 diabetes",
+     "definition": "noninsulin-dependent diabetes; results from insulin resistance that develops gradually from obesity and aging"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Hematologic Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "microcytic anemia",
+     "definition": "anemia that is marked by abnormally small red blood cells. Example: Iron-deficient anemia"
+    },
+    {
+     "term": "macrocytic anemia",
+     "definition": "anemia that is marked by abnormally large red blood cells. Example: Folate and vitamin B₁₂ deficient anemia"
+    },
+    {
+     "term": "pica",
+     "definition": "craving and chewing substances with no nutritional value such as ice, dirt, clay, and paper"
+    },
+    {
+     "term": "Transtheoretical Model (TTM)",
+     "definition": "an integrative model of behavior change that assesses an individual’s readiness to act on a healthier behavior and that provides strategies, or processes of change, to guide the individual"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Special Nutritional Considerations for Hematologic Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anaerobic",
+     "definition": "relating to the absence of oxygen"
+    },
+    {
+     "term": "cardiac cachexia",
+     "definition": "unintentional severe weight loss caused by heart failure"
+    },
+    {
+     "term": "cholestasis",
+     "definition": "the slowing or halt of bile flow from the liver"
+    },
+    {
+     "term": "erythropoiesis",
+     "definition": "the production of red blood cells"
+    },
+    {
+     "term": "hematopoiesis",
+     "definition": "the formation of blood cellular components"
+    },
+    {
+     "term": "hemostasis",
+     "definition": "the usual reaction to a bleeding injury to stop the blood flow"
+    },
+    {
+     "term": "menorrhagia",
+     "definition": "heavy menstrual bleeding lasting more than 7 days"
+    },
+    {
+     "term": "National Health and Nutrition Examination Survey (NHANES)",
+     "definition": "a health-related program conducted by the Centers for Disease Control and Prevention’s National Center for Health Statistics designed to assess the health and nutritional status of adults and children in the United States"
+    },
+    {
+     "term": "passive immunity",
+     "definition": "a type of immunity conferred when a person is given antibodies rather than making them via their own immune system"
+    },
+    {
+     "term": "primary health promotion",
+     "definition": "an intervention to prevent disease or injury before it occurs"
+    },
+    {
+     "term": "secondary health promotion",
+     "definition": "an intervention that emphasizes early disease detection through screening"
+    },
+    {
+     "term": "vitamin K deficiency bleeding (VKDB)",
+     "definition": "uncontrolled bleeding due to lack of sufficient vitamin K to form a blood clot"
+    },
+    {
+     "term": "functional iron deficiency",
+     "definition": "a state in which iron is insufficiently incorporated into erythroid precursors even though body iron stores are apparently adequate"
+    },
+    {
+     "term": "hemoglobinopathy",
+     "definition": "a group of disorders in which the hemoglobin molecule has abnormal production or structure"
+    },
+    {
+     "term": "oxidative stress",
+     "definition": "disturbance in the balance between the production of reactive oxygen species (free radicals) and antioxidant defenses"
+    },
+    {
+     "term": "sickle cell disease",
+     "definition": "an inherited red blood cell disorder affecting the shape of hemoglobin, resulting in blocked blood flow"
+    },
+    {
+     "term": "thalassemia",
+     "definition": "an inherited blood disorder characterized by less oxygen-carrying protein (hemoglobin) and fewer red blood cells in the body"
+    },
+    {
+     "term": "multiple myeloma",
+     "definition": "a blood cancer affecting plasma cells that are found in the bone marrow; abnormal plasma cells multiply rapidly, crowd out normal blood-producing cells, and produce an abnormal protein that leaves the bone marrow and damages organs in the body"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Cardiovascular Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "arteries",
+     "definition": "blood vessels that carry oxygenated blood from the heart to the body"
+    },
+    {
+     "term": "arterioles",
+     "definition": "arteries shrink to this smallest form and link with capillaries"
+    },
+    {
+     "term": "atria",
+     "definition": "the top two heart chambers"
+    },
+    {
+     "term": "atrioventricular (AV) node",
+     "definition": "a second node in the heart that creates a delay in the electrical impulse from the SA node to the bundle of His to allow time for ventricular filling"
+    },
+    {
+     "term": "bundle of His",
+     "definition": "a bundle of conducting fibers that branch to each ventricle of the heart"
+    },
+    {
+     "term": "capillaries",
+     "definition": "the point at which arteries and veins exchange blood supply"
+    },
+    {
+     "term": "cardiovascular system",
+     "definition": "a system within the body that includes the heart, blood vessels, blood, lymph, lymphatic vessels, and glands that moves blood and lymph through the body"
+    },
+    {
+     "term": "circulatory systems",
+     "definition": "interconnected blood vessels that flow through the body"
+    },
+    {
+     "term": "electrocardiogram (ECG/EKG)",
+     "definition": "a recording of a heart’s electrical activity in which electrodes are placed on the chest to capture signals"
+    },
+    {
+     "term": "normal sinus rhythm (NSR)",
+     "definition": "the heart’s cardiac rhythm that originates from the sinus node"
+    },
+    {
+     "term": "perfusion",
+     "definition": "the movement of blood, oxygen, and nutrients to tissues in the body"
+    },
+    {
+     "term": "pulseless electrical activity (PEA)",
+     "definition": "electrical conduction throughout the heart without physical movement of the heart muscle"
+    },
+    {
+     "term": "Purkinje fibers",
+     "definition": "terminal-conducting fibers in the ventricles"
+    },
+    {
+     "term": "sinoatrial (SA) node",
+     "definition": "the pacemaker of the heart"
+    },
+    {
+     "term": "telemetry",
+     "definition": "the measurement of a heart’s ECG through a portable device that automatically transmits to a monitor"
+    },
+    {
+     "term": "veins",
+     "definition": "blood vessels that carry deoxygenated blood from the body to the heart"
+    },
+    {
+     "term": "ventricles",
+     "definition": "the bottom chambers of the heart"
+    },
+    {
+     "term": "venules",
+     "definition": "the smallest veins that link with capillaries"
+    },
+    {
+     "term": "hypoalbuminemia",
+     "definition": "a condition where the body does not produce enough albumin, a protein that keeps fluids in blood vessels"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Special Nutritional Considerations for Cardiovascular Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angina",
+     "definition": "chest pain caused by inadequate blood supply to the heart"
+    },
+    {
+     "term": "atherosclerosis",
+     "definition": "plaque buildup within the vascular system"
+    },
+    {
+     "term": "dyspnea",
+     "definition": "difficult or labored breathing"
+    },
+    {
+     "term": "heart failure",
+     "definition": "inability of heart to pump blood effectively to keep up with body demands"
+    },
+    {
+     "term": "hyperlipidemia",
+     "definition": "excess of lipids or fats in the blood"
+    },
+    {
+     "term": "hypertension",
+     "definition": "consistent blood pressure readings above 130/80"
+    },
+    {
+     "term": "near syncope",
+     "definition": "feeling of loss of consciousness"
+    },
+    {
+     "term": "plaque",
+     "definition": "fatty deposits of cholesterol on inner lining of artery"
+    },
+    {
+     "term": "stenosis",
+     "definition": "narrowing and hardening in diameter"
+    },
+    {
+     "term": "stroke",
+     "definition": "loss of oxygen to cerebral tissue"
+    },
+    {
+     "term": "syncope",
+     "definition": "loss of consciousness for a short period of time"
+    },
+    {
+     "term": "transient ischemic attack (TIA)",
+     "definition": "temporary loss of oxygen to cerebral tissue without permanent damage"
+    },
+    {
+     "term": "uteroplacental",
+     "definition": "transfer of oxygen and nutrients from client to fetus through umbilical cord and placenta"
+    },
+    {
+     "term": "lipids",
+     "definition": "fatty acids insoluble in water; lipids in the blood are LDL, HDL, and triglycerides"
+    },
+    {
+     "term": "myocardial infarction",
+     "definition": "death of heart muscle due to lack of blood flow and oxygen"
+    },
+    {
+     "term": "triglycerides",
+     "definition": "fatty substance circulating in the cardiovascular system"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Pulmonary Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "airways",
+     "definition": "passageways through which gases move to and from the lungs"
+    },
+    {
+     "term": "atelectasis",
+     "definition": "the collapse of the alveoli"
+    },
+    {
+     "term": "auscultation",
+     "definition": "listening with a stethoscope for normal breath sounds, abnormal sounds, and voice sounds"
+    },
+    {
+     "term": "crepitus",
+     "definition": "air trapped in and under the skin, typically felt as crackling"
+    },
+    {
+     "term": "dyspnea",
+     "definition": "difficulty breathing, or breathlessness"
+    },
+    {
+     "term": "fremitus",
+     "definition": "a vibration in the chest wall as the client speaks"
+    },
+    {
+     "term": "gas exchange",
+     "definition": "oxygen being transported to the cells and carbon dioxide being transported away from the cells"
+    },
+    {
+     "term": "Mallampati score",
+     "definition": "an airway assessment scale to classify the visibility of the oropharyngeal structures"
+    },
+    {
+     "term": "orthopnea",
+     "definition": "shortness of breath that occurs when lying down and is relieved by sitting up"
+    },
+    {
+     "term": "pack-years",
+     "definition": "the number of cigarettes or other smoke packs smoked per day multiplied by number of years smoked"
+    },
+    {
+     "term": "percussion",
+     "definition": "a systematic tapping over the intercostal spaces, moving through the anterior, lateral, and posterior thorax"
+    },
+    {
+     "term": "perfusion",
+     "definition": "the process of the arterial blood moving through tissues throughout the entire body"
+    },
+    {
+     "term": "respiratory diffusion",
+     "definition": "occurs when gases move down the concentration gradient across the alveolar sacs and capillaries"
+    },
+    {
+     "term": "surfactant",
+     "definition": "a fatty protein that lines the alveoli and reduces surface tension"
+    },
+    {
+     "term": "ventilation",
+     "definition": "the movement of atmospheric air that is higher in oxygen into the lungs and removal of carbon dioxide"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Special Nutritional Considerations for Pulmonary Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "apoptosis",
+     "definition": "cellular death"
+    },
+    {
+     "term": "rhinitis",
+     "definition": "inflammation that causes symptoms such as nasal congestion, runny nose, sneezing, and postnasal drip"
+    },
+    {
+     "term": "free radicals",
+     "definition": "compounds that take part in the cellular destruction mechanism of phagocytosis through macrophages and granulocytes"
+    },
+    {
+     "term": "hyperemia",
+     "definition": "a condition that occurs as a result of a higher-than-normal blood flow"
+    },
+    {
+     "term": "asthma",
+     "definition": "a chronic disease process clinically characterized by recurrent inflammation and airway narrowing, limiting gas exchange in the lungs"
+    },
+    {
+     "term": "chronic bronchitis",
+     "definition": "when the airway lining experiences too much inflammation, leading to increased mucus production"
+    },
+    {
+     "term": "chronic obstructive pulmonary disease (COPD)",
+     "definition": "chronic pulmonary diseases known as emphysema and chronic bronchitis"
+    },
+    {
+     "term": "emphysema",
+     "definition": "damage between the walls in the alveoli that exchange gas in the lungs"
+    },
+    {
+     "term": "pneumonia",
+     "definition": "a condition that leads to inflammation of the lung parenchyma caused by infection, chronic pulmonary diseases, ventilator use, or aspiration; pneumonia can lead to chronic damage, such as lung fibrosis"
+    },
+    {
+     "term": "pulmonary embolism",
+     "definition": "a thrombus that becomes dislodged and travels to the lungs, preventing the natural flow of blood within the pulmonary artery or its branches"
+    },
+    {
+     "term": "pulmonary fibrosis",
+     "definition": "scarring of the lung tissues that causes stiffening, limiting lung function"
+    },
+    {
+     "term": "respiratory tract infections (RTI)",
+     "definition": "microorganisms that infect the upper and lower respiratory tract and lead to symptoms such as fever, sore throat, cough, chest pain, dyspnea, and myalgia"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Renal Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adrenal gland",
+     "definition": "the small glands sitting on top of the kidneys that release adrenaline, noradrenaline, cortisol, and aldosterone"
+    },
+    {
+     "term": "aldosterone",
+     "definition": "a hormone that triggers the reabsorption of sodium by the kidneys"
+    },
+    {
+     "term": "cortisol",
+     "definition": "a hormone released by the adrenal glands to help maintain blood pressure"
+    },
+    {
+     "term": "costovertebral angle",
+     "definition": "the area on the back flank at the bottom of the 12th rib forming a 90-degree angle to the spine"
+    },
+    {
+     "term": "cystitis",
+     "definition": "inflammation of the urinary bladder"
+    },
+    {
+     "term": "erythropoietin",
+     "definition": "a hormone released by the kidneys that signals the bone marrow to produce red blood cells"
+    },
+    {
+     "term": "glomerulus",
+     "definition": "a cluster of capillaries around the end of a kidney tubule that filters waste products from the blood"
+    },
+    {
+     "term": "gluconeogenesis",
+     "definition": "the generation of glucose from non-carbohydrate carbon substrates"
+    },
+    {
+     "term": "hematuria",
+     "definition": "blood in the urine"
+    },
+    {
+     "term": "kidneys",
+     "definition": "a pair of bean-shaped organs that filter out blood wastes and excrete urine"
+    },
+    {
+     "term": "micturition",
+     "definition": "the act or urinating"
+    },
+    {
+     "term": "nephron",
+     "definition": "the functional unit of the kidney that contains the glomerulus and its tubule"
+    },
+    {
+     "term": "parenchyma",
+     "definition": "the renal cortex and medulla together"
+    },
+    {
+     "term": "pruritis",
+     "definition": "uncomfortable itching"
+    },
+    {
+     "term": "pyelonephritis",
+     "definition": "inflammation of the kidney"
+    },
+    {
+     "term": "renal bone dysplasia",
+     "definition": "a life-threatening condition in which the body breaks down the bones to increase blood calcium levels by releasing the calcium stored in bones"
+    },
+    {
+     "term": "renal capsule",
+     "definition": "the outermost layer of the kidney composed of fibrous connective tissue"
+    },
+    {
+     "term": "renal cortex",
+     "definition": "the outer layer of the kidney contained inside the capsule"
+    },
+    {
+     "term": "renal medulla",
+     "definition": "the inner part of the kidney that contains working filtering units"
+    },
+    {
+     "term": "renal papilla",
+     "definition": "the apex of a renal pyramid"
+    },
+    {
+     "term": "renal pelvis",
+     "definition": "the top part of the ureter where the kidney tubules drain"
+    },
+    {
+     "term": "renin",
+     "definition": "an enzyme secreted by the kidneys that stimulates the production of angiotensin"
+    },
+    {
+     "term": "symphysis pubis",
+     "definition": "the joint consisting of a fibrocartilaginous disc sandwiched between the surfaces of the pubic bones"
+    },
+    {
+     "term": "urea",
+     "definition": "the wastes from the breakdown of proteins"
+    },
+    {
+     "term": "urinary bladder",
+     "definition": "a hollow organ posterior to the symphysis pubis that acts as a storage reservoir for urine before excretion"
+    },
+    {
+     "term": "ureters",
+     "definition": "two hollow tube-like ducts that allows passage of urine from the kidneys to the urinary bladder"
+    },
+    {
+     "term": "urethra",
+     "definition": "the hollow tube-like duct that allows urine passage from the bladder to the outside of the body"
+    },
+    {
+     "term": "uric acid",
+     "definition": "the wastes from the breakdown of nucleic acids"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Special Nutritional Considerations for Renal Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chronic kidney disease",
+     "definition": "a progressive disease of the kidneys that eventually ends in kidney failure"
+    },
+    {
+     "term": "cysteine",
+     "definition": "an amino acid that contains sulfur"
+    },
+    {
+     "term": "cystinuria",
+     "definition": "a rare genetic condition in which nephrolithiasis are made from cystine"
+    },
+    {
+     "term": "dialysis",
+     "definition": "purification of blood through means other than the kidneys"
+    },
+    {
+     "term": "dyspareunia",
+     "definition": "painful sexual intercourse"
+    },
+    {
+     "term": "enuresis",
+     "definition": "bladder incontinence after the age of 3 years"
+    },
+    {
+     "term": "hyperoxaluria",
+     "definition": "elevated amounts of oxalate in the urine"
+    },
+    {
+     "term": "nephrolithiasis",
+     "definition": "kidney stones"
+    },
+    {
+     "term": "oligohydramnios",
+     "definition": "very low to almost absent amniotic fluid, which may be related to impaired or absent kidney function in the fetus"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Gastrointestinal Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absorption",
+     "definition": "the taking in of broken-down substances into the cells"
+    },
+    {
+     "term": "Bitot’s spots",
+     "definition": "oval or triangular patches on the conjunctiva of built-up keratin"
+    },
+    {
+     "term": "chyme",
+     "definition": "gastric juices and digested food particles"
+    },
+    {
+     "term": "digestion",
+     "definition": "the process by which the body breaks down what is ingested into absorbable substances"
+    },
+    {
+     "term": "icterus",
+     "definition": "another word for jaundice, a yellowish pigmentation of the skin"
+    },
+    {
+     "term": "ingestion",
+     "definition": "the taking in of substances into the body through swallowing or transdermal absorption"
+    },
+    {
+     "term": "koilonychia",
+     "definition": "soft nails with a concave indentation, making them appear “scooped out”"
+    },
+    {
+     "term": "mastication",
+     "definition": "digestion of food using mostly mechanical and some chemical processes"
+    },
+    {
+     "term": "metabolism",
+     "definition": "the chemical processes in the body that convert absorbed substances to energy"
+    },
+    {
+     "term": "xanthelasmas",
+     "definition": "yellow plaques on or near the eyelids"
+    },
+    {
+     "term": "xanthomas",
+     "definition": "localized lipid deposits"
+    },
+    {
+     "term": "xeroderma",
+     "definition": "dry skin"
+    },
+    {
+     "term": "xerosis",
+     "definition": "extreme dryness of skin or tissue; in corneal xerosis, the cornea may appear hazy"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Special Nutritional Considerations for Gastrointestinal Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Crohn’s disease",
+     "definition": "a chronic inflammatory disease that can cause ulcerations and fistulas in the intestines, particularly the colon and ileum"
+    },
+    {
+     "term": "dysbiosis",
+     "definition": "imbalance of gut microbiota associated with an unhealthy outcome"
+    },
+    {
+     "term": "galactosemia",
+     "definition": "a genetic disorder in which the galactose-1-phosphate uridyltransferase (GALT) enzyme is missing or does not function properly"
+    },
+    {
+     "term": "hyperemesis gravidarum",
+     "definition": "persistent and severe vomiting caused by pregnancy; can lead to weight loss and dehydration"
+    },
+    {
+     "term": "malabsorption",
+     "definition": "a digestive disorder that causes the body not to absorb nutrients from food effectively"
+    },
+    {
+     "term": "microbiome",
+     "definition": "a collection of microorganisms that reside in the body, primarily in the gastrointestinal tract"
+    },
+    {
+     "term": "necrotizing enterocolitis",
+     "definition": "a gastrointestinal tract disease in which the intestinal lining becomes inflamed, dies, and is sloughed off"
+    },
+    {
+     "term": "prebiotic",
+     "definition": "nondigestible substances that stimulate growth of “good” gut bacteria"
+    },
+    {
+     "term": "probiotic",
+     "definition": "foods that contain live microorganisms intended to maintain “good” gut bacteria"
+    },
+    {
+     "term": "short bowel syndrome",
+     "definition": "a group of problems related to ineffective absorption of nutrients"
+    },
+    {
+     "term": "ulcerative colitis (UC)",
+     "definition": "an inflammatory disease that affects the superficial lining of the large intestine, causing ulcerations"
+    },
+    {
+     "term": "diverticulitis",
+     "definition": "inflammation of diverticula, which are bulging pouches that can form along the intestines"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Applying Clinical Judgment to Promote Nutrition for Musculoskeletal and Integumentary Wellness",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alopecia",
+     "definition": "hair loss"
+    },
+    {
+     "term": "autoimmune disorder",
+     "definition": "occurs when the body’s immune system attacks and destroys healthy body tissue"
+    },
+    {
+     "term": "basal ganglia",
+     "definition": "a part of the brain that starts and coordinate movements; diseases of the cells leading into the basal ganglia include Parkinson’s disease that results in tremors"
+    },
+    {
+     "term": "Braden scale",
+     "definition": "an assessment tool using six categories to determine pressure injury risk"
+    },
+    {
+     "term": "crepitus",
+     "definition": "a grating sound produced by friction between bone and cartilage or bone and bone"
+    },
+    {
+     "term": "diascopy",
+     "definition": "a test for determining how quickly the skin blanches under pressure"
+    },
+    {
+     "term": "genu varum",
+     "definition": "bowing of legs"
+    },
+    {
+     "term": "hirsutism",
+     "definition": "an abundance of hair in places where hair is normally scarce or absent"
+    },
+    {
+     "term": "intoeing",
+     "definition": "foot turned inward"
+    },
+    {
+     "term": "integumentary system",
+     "definition": "the body system that includes the skin, hair, nails, sweat glands, sebaceous glands, and nerves on the skin"
+    },
+    {
+     "term": "kyphosis",
+     "definition": "an excessive outward curvature of the spine"
+    },
+    {
+     "term": "lordosis",
+     "definition": "an excessive inward curvature of the spine"
+    },
+    {
+     "term": "musculoskeletal system",
+     "definition": "the bones of the skeleton and the cartilages, ligaments, and other connective tissues and muscles"
+    },
+    {
+     "term": "muscle tone",
+     "definition": "a measure of a muscle’s resistance to stretching while in a passive resting state"
+    },
+    {
+     "term": "osteoarthritis",
+     "definition": "a degenerative joint disease resulting in chronic pain and often edema"
+    },
+    {
+     "term": "patch testing",
+     "definition": "a skin test for allergies"
+    },
+    {
+     "term": "psoriatic arthritis",
+     "definition": "a long-term inflammatory disease of the joints"
+    },
+    {
+     "term": "range of motion (ROM)",
+     "definition": "reflects the client’s ability to move their joints actively or passively"
+    },
+    {
+     "term": "scoliosis",
+     "definition": "a sideways curvature of the spine"
+    },
+    {
+     "term": "scraping",
+     "definition": "a technique for obtaining superficial dead skin for testing"
+    },
+    {
+     "term": "tenting",
+     "definition": "when the skin remains raised after being pinched on the back of the hand"
+    },
+    {
+     "term": "Tzanck testing",
+     "definition": "a test used to diagnose viral disease with active vesicles"
+    },
+    {
+     "term": "vitiligo",
+     "definition": "skin pigmentation disturbance"
+    },
+    {
+     "term": "wood light test",
+     "definition": "a black light test used to diagnose lesions"
+    },
+    {
+     "term": "polyphenols",
+     "definition": "beneficial plant compounds with antioxidant properties"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Special Nutritional Considerations for Musculoskeletal and Integumentary Health",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "fluoride",
+     "definition": "an important mineral for bone health; it stimulates new bone formation and inhibits the formation and progression of cavities"
+    },
+    {
+     "term": "FRAX assessment",
+     "definition": "a standardized assessment used to estimate a person’s risk for a bone fracture within 10 years"
+    },
+    {
+     "term": "menopause",
+     "definition": "a shift in hormones in a middle adult woman’s life that results in physiologic changes, including cessation of the menstrual cycle"
+    },
+    {
+     "term": "osteopenia",
+     "definition": "low bone density"
+    },
+    {
+     "term": "pruritic urticarial papules and plaques of pregnancy (PUPPS)",
+     "definition": "a skin condition of unknown origin that occurs most commonly during the third trimester of pregnancy and is characterized by itchy, red, raised bumps and hives that most commonly appear on the abdomen, thighs, buttocks, and arms"
+    },
+    {
+     "term": "sarcopenia",
+     "definition": "loss of skeletal muscle mass"
+    },
+    {
+     "term": "standardized nutritional risk assessment tool",
+     "definition": "a research-based tool used to assess clients’ nutritional status"
+    },
+    {
+     "term": "bisphosphonates",
+     "definition": "medications commonly used to treat osteoporosis and other bone-related conditions"
+    }
+   ]
+  }
+ ]
+}

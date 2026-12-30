@@ -1,0 +1,1886 @@
+{
+ "slug": "us-history",
+ "title": "U.S. History",
+ "authors": [
+  "P. Scott Corbett",
+  "Volker Janssen",
+  "John M. Lund",
+  "Todd Pfannestiel",
+  "Sylvie Waskiewicz",
+  "Paul Vickery"
+ ],
+ "subject": "history",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/us-history/pages/1-introduction",
+ "attribution": "U.S. History by P. Scott Corbett, Volker Janssen, John M. Lund, Todd Pfannestiel, Sylvie Waskiewicz, Paul Vickery, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/us-history/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Americas, Europe, and Africa Before 1492",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Beringia",
+     "definition": "an ancient land bridge linking Asia and North America"
+    },
+    {
+     "term": "chasquis",
+     "definition": "Incan relay runners used to send messages over great distances"
+    },
+    {
+     "term": "chinampas",
+     "definition": "floating Aztec gardens consisting of a large barge woven from reeds, filled with dirt and floating on the water, allowing for irrigation"
+    },
+    {
+     "term": "matriarchy",
+     "definition": "a society in which women have political power"
+    },
+    {
+     "term": "mita",
+     "definition": "the Incan labor tax, with each family donating time and work to communal projects"
+    },
+    {
+     "term": "quipu",
+     "definition": "an ancient Incan device for recording information, consisting of variously colored threads knotted in different ways"
+    },
+    {
+     "term": "Black Death",
+     "definition": "two strains of the bubonic plague that simultaneously swept western Europe in the fourteenth century, causing the death of nearly half the population"
+    },
+    {
+     "term": "Crusades",
+     "definition": "a series of military expeditions made by Christian Europeans to recover the Holy Land from the Muslims in the eleventh, twelfth, and thirteenth centuries"
+    },
+    {
+     "term": "feudal society",
+     "definition": "a social arrangement in which serfs and knights provided labor and military service to noble lords, receiving protection and land use in return"
+    },
+    {
+     "term": "Inquisition",
+     "definition": "a campaign by the Catholic Church to root out heresy, especially among converted Jews and Muslims"
+    },
+    {
+     "term": "Koran",
+     "definition": "the sacred book of Islam, believed by Muslims to be the word of God, dictated to Muhammad through an angel, in the seventh century"
+    },
+    {
+     "term": "Reconquista",
+     "definition": "Spain’s nearly eight-hundred-year holy war against Islam, which ended in 1492"
+    },
+    {
+     "term": "serf",
+     "definition": "a peasant tied to the land and its lord"
+    },
+    {
+     "term": "chattel slavery",
+     "definition": "a system of servitude in which people are treated as personal property to be bought and sold"
+    },
+    {
+     "term": "polygyny",
+     "definition": "the practice of taking more than one wife"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Early Globalization: The Atlantic World, 1492–1650",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Hispaniola",
+     "definition": "the island in the Caribbean, present-day Haiti and Dominican Republic, where Columbus landed on his first voyage to the Americas and established a Spanish colony"
+    },
+    {
+     "term": "probanza de mérito",
+     "definition": "proof of merit: a letter written by a Spanish explorer to the crown to gain royal patronage"
+    },
+    {
+     "term": "Calvinism",
+     "definition": "a branch of Protestantism started by John Calvin, emphasizing human powerlessness before an omniscient God and stressing the idea of predestination"
+    },
+    {
+     "term": "indulgences",
+     "definition": "documents for purchase that absolved sinners of their errant behavior"
+    },
+    {
+     "term": "Protestant Reformation",
+     "definition": "the schism in Catholicism that began with Martin Luther and John Calvin in the early sixteenth century"
+    },
+    {
+     "term": "Puritans",
+     "definition": "a group of religious reformers in the sixteenth and seventeenth centuries who wanted to “purify” the Church of England by ridding it of practices associated with the Catholic Church and advocating greater purity of doctrine and worship"
+    },
+    {
+     "term": "joint stock company",
+     "definition": "a business entity in which investors provide the capital and assume the risk in order to reap significant returns"
+    },
+    {
+     "term": "Pilgrims",
+     "definition": "Separatists, led by William Bradford, who established the first English settlement in New England"
+    },
+    {
+     "term": "privateers",
+     "definition": "sea captains to whom the British government had given permission to raid Spanish ships at will"
+    },
+    {
+     "term": "Roanoke",
+     "definition": "the first English colony in Virginia, which mysteriously disappeared sometime between 1587 and 1590"
+    },
+    {
+     "term": "Separatists",
+     "definition": "a faction of Puritans who advocated complete separation from the Church of England"
+    },
+    {
+     "term": "Black Legend",
+     "definition": "Spain’s reputation as bloodthirsty conquistadors"
+    },
+    {
+     "term": "Columbian Exchange",
+     "definition": "the movement of plants, animals, and diseases across the Atlantic due to European exploration of the Americas"
+    },
+    {
+     "term": "commodification",
+     "definition": "the transformation of something—for example, an item of ritual significance—into a commodity with monetary value"
+    },
+    {
+     "term": "encomienda",
+     "definition": "legal rights to native labor as granted by the Spanish crown"
+    },
+    {
+     "term": "mercantilism",
+     "definition": "the protectionist economic principle that nations should control trade with their colonies to ensure a favorable balance of trade"
+    },
+    {
+     "term": "mourning wars",
+     "definition": "raids or wars that tribes waged in eastern North America in order to replace members lost to smallpox and other diseases"
+    },
+    {
+     "term": "smallpox",
+     "definition": "a disease that Europeans accidentally brought to the New World, killing millions of Native Americans, who had no immunity to the disease"
+    },
+    {
+     "term": "sugarcane",
+     "definition": "one of the primary crops of the Americas, which required a tremendous amount of labor to cultivate"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Creating New Social Orders: Colonial Societies, 1500–1700",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "repartimiento",
+     "definition": "a Spanish colonial system requiring Native American towns to supply workers for the colonizers"
+    },
+    {
+     "term": "Timucua",
+     "definition": "the native people of Florida, whom the Spanish displaced with the founding of St. Augustine, the first Spanish settlement in North America"
+    },
+    {
+     "term": "Jesuits",
+     "definition": "members of the Society of Jesus, an elite Catholic religious order founded in the 1540s to spread Catholicism and to combat the spread of Protestantism"
+    },
+    {
+     "term": "patroonships",
+     "definition": "large tracts of land and governing rights granted to merchants by the Dutch West India Company in order to encourage colonization"
+    },
+    {
+     "term": "headright system",
+     "definition": "a system in which parcels of land were granted to settlers who could pay their own way to Virginia"
+    },
+    {
+     "term": "indenture",
+     "definition": "a labor contract that promised young men, and sometimes women, money and land after they worked for a set period of years"
+    },
+    {
+     "term": "maroon communities",
+     "definition": "groups of escaped enslaved people who resisted recapture and eked a living from the land"
+    },
+    {
+     "term": "Middle Passage",
+     "definition": "the perilous, often deadly transatlantic crossing of ships carrying captured Africans from the African coast to the New World"
+    },
+    {
+     "term": "musket",
+     "definition": "a light, long-barreled European gun"
+    },
+    {
+     "term": "wampum",
+     "definition": "shell beads used in ceremonies and as jewelry and currency"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Rule Britannia! The English Empire, 1660–1763",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "English interregnum",
+     "definition": "the period from 1649 to 1660 when England had no king"
+    },
+    {
+     "term": "Navigation Acts",
+     "definition": "a series of English mercantilist laws enacted between 1651 and 1696 in order to control trade with the colonies"
+    },
+    {
+     "term": "proprietary colonies",
+     "definition": "colonies granted by the king to a trusted individual, family, or group"
+    },
+    {
+     "term": "Restoration colonies",
+     "definition": "the colonies King Charles II established or supported during the Restoration (the Carolinas, New York, New Jersey, and Pennsylvania)"
+    },
+    {
+     "term": "salutary neglect",
+     "definition": "the laxness with which the English crown enforced the Navigation Acts in the eighteenth century"
+    },
+    {
+     "term": "Dominion of New England",
+     "definition": "James II’s consolidated New England colony, made up of all the colonies from New Haven to Massachusetts and later New York and New Jersey"
+    },
+    {
+     "term": "Glorious Revolution",
+     "definition": "the overthrow of James II in 1688"
+    },
+    {
+     "term": "nonconformists",
+     "definition": "Protestants who did not conform to the doctrines or practices of the Church of England"
+    },
+    {
+     "term": "deism",
+     "definition": "an Enlightenment-era belief in the existence of a supreme being—specifically, a creator who does not intervene in the universe—representing a rejection of the belief in a supernatural deity who interacts with humankind"
+    },
+    {
+     "term": "Enlightenment",
+     "definition": "an eighteenth-century intellectual and cultural movement that emphasized reason and science over superstition, religion, and tradition"
+    },
+    {
+     "term": "First Great Awakening",
+     "definition": "an eighteenth-century Protestant revival that emphasized individual, experiential faith over church doctrine and the close study of scripture"
+    },
+    {
+     "term": "Freemasons",
+     "definition": "a fraternal society founded in the early eighteenth century that advocated Enlightenment principles of inquiry and tolerance"
+    },
+    {
+     "term": "French and Indian War",
+     "definition": "the last eighteenth-century imperial struggle between Great Britain and France, leading to a decisive British victory; this war lasted from 1754 to 1763 and was also called the Seven Years’ War"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Imperial Reforms and Colonial Protests, 1763-1774",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "indirect tax",
+     "definition": "a tax imposed on businesses, rather than directly on consumers"
+    },
+    {
+     "term": "Loyalists",
+     "definition": "colonists in America who were loyal to Great Britain"
+    },
+    {
+     "term": "Proclamation Line",
+     "definition": "a line along the Appalachian Mountains, imposed by the Proclamation of 1763, west of which British colonists could not settle"
+    },
+    {
+     "term": "vice-admiralty courts",
+     "definition": "British royal courts without juries that settled disputes occurring at sea"
+    },
+    {
+     "term": "Daughters of Liberty",
+     "definition": "well-born British colonial women who led a non-importation movement against British goods"
+    },
+    {
+     "term": "direct tax",
+     "definition": "a tax that consumers pay directly, rather than through merchants’ higher prices"
+    },
+    {
+     "term": "no taxation without representation",
+     "definition": "the principle, first articulated in the Virginia Stamp Act Resolutions, that the colonists needed to be represented in Parliament if they were to be taxed"
+    },
+    {
+     "term": "non-importation movement",
+     "definition": "a widespread colonial boycott of British goods"
+    },
+    {
+     "term": "Sons of Liberty",
+     "definition": "artisans, shopkeepers, and small-time merchants who opposed the Stamp Act and considered themselves British patriots"
+    },
+    {
+     "term": "Boston Massacre",
+     "definition": "a confrontation between a crowd of Bostonians and British soldiers on March 5, 1770, which resulted in the deaths of five people, including Crispus Attucks, the first official casualty in the war for independence"
+    },
+    {
+     "term": "Massachusetts Circular",
+     "definition": "a letter penned by Son of Liberty Samuel Adams that laid out the unconstitutionality of taxation without representation and encouraged the other colonies to boycott British goods"
+    },
+    {
+     "term": "Coercive Acts",
+     "definition": "four acts (Administration of Justice Act, Massachusetts Government Act, Port Act, Quartering Act) that Lord North passed to punish Massachusetts for destroying the tea and refusing to pay for the damage"
+    },
+    {
+     "term": "Committees of Correspondence",
+     "definition": "colonial extralegal shadow governments that convened to coordinate plans of resistance against the British"
+    },
+    {
+     "term": "Intolerable Acts",
+     "definition": "the name American Patriots gave to the Coercive Acts and the Quebec Act"
+    },
+    {
+     "term": "Suffolk Resolves",
+     "definition": "a Massachusetts plan of resistance to the Intolerable Acts that formed the basis of the eventual plan adopted by the First Continental Congress for resisting the British, including the arming of militias and the adoption of a widespread non-importation, non-exportation, and non-consumption agreement"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "America's War for Independence, 1775-1783",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Dunmore’s Proclamation",
+     "definition": "the decree signed by Lord Dunmore, the royal governor of Virginia, which proclaimed that any enslaved or indentured servants who fought on the side of the British would be rewarded with their freedom"
+    },
+    {
+     "term": "Mecklenburg Resolves",
+     "definition": "North Carolina’s declaration of rebellion against Great Britain"
+    },
+    {
+     "term": "minutemen",
+     "definition": "colonial militias prepared to mobilize and fight the British with a minute’s notice"
+    },
+    {
+     "term": "popular sovereignty",
+     "definition": "the practice of allowing the citizens of a state or territory to decide issues based on the principle of majority rule"
+    },
+    {
+     "term": "republicanism",
+     "definition": "a political philosophy that holds that states should be governed by representatives, not a monarch; as a social philosophy, republicanism required civic virtue of its citizens"
+    },
+    {
+     "term": "thirteen colonies",
+     "definition": "the British colonies in North America that declared independence from Great Britain in 1776, which included Connecticut, Delaware, Georgia, Maryland, the province of Massachusetts Bay, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island and Providence Plantations, South Carolina, and Virginia"
+    },
+    {
+     "term": "Hessians",
+     "definition": "German mercenaries hired by Great Britain to put down the American rebellion"
+    },
+    {
+     "term": "Yorktown",
+     "definition": "the Virginia port where British General Cornwallis surrendered to American forces"
+    },
+    {
+     "term": "confiscation acts",
+     "definition": "state-wide acts that made it legal for state governments to seize Loyalists’ property"
+    },
+    {
+     "term": "Continental currency",
+     "definition": "the paper currency that the Continental government printed to fund the Revolution"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Creating Republican Governments, 1776–1790",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conservative Whigs",
+     "definition": "the politically and economically elite revolutionary class that wanted to limit political participation to a few powerful families"
+    },
+    {
+     "term": "democracy",
+     "definition": "a system of government in which the majority rules"
+    },
+    {
+     "term": "majority rule",
+     "definition": "a fundamental principle of democracy, providing that the majority should have the power to make decisions binding upon the whole"
+    },
+    {
+     "term": "monarchy",
+     "definition": "a form of government with a monarch at its head"
+    },
+    {
+     "term": "radical Whigs",
+     "definition": "revolutionaries who favored broadening participation in the political process"
+    },
+    {
+     "term": "coverture",
+     "definition": "the legal status of married women in the United States, which included complete legal and economic dependence on husbands"
+    },
+    {
+     "term": "manumission",
+     "definition": "the releasing of an enslaved person by his or her owner"
+    },
+    {
+     "term": "checks and balances",
+     "definition": "the system that ensures a balance of power among the branches of government"
+    },
+    {
+     "term": "unicameral",
+     "definition": "having a single house (of legislative government)"
+    },
+    {
+     "term": "Anti-Federalists",
+     "definition": "those who opposed the 1787 Constitution and favored stronger individual states"
+    },
+    {
+     "term": "bicameral",
+     "definition": "having two legislative houses, an upper and a lower house"
+    },
+    {
+     "term": "Connecticut Compromise",
+     "definition": "also known as the Great Compromise, Roger Sherman’s proposal at the Constitutional Convention for a bicameral legislature, with the upper house having equal representation for all states and the lower house having proportional representation"
+    },
+    {
+     "term": "Electoral College",
+     "definition": "the mechanism by which electors, based on the number of representatives from each state, choose the president"
+    },
+    {
+     "term": "Federalists",
+     "definition": "those who supported the 1787 Constitution and a strong central government; these advocates of the new national government formed the ruling political party in the 1790s"
+    },
+    {
+     "term": "proportional representation",
+     "definition": "representation that gives more populous states greater political power by allowing them more representatives"
+    },
+    {
+     "term": "three-fifths compromise",
+     "definition": "the agreement at the Constitutional Convention that three out of every five enslaved persons would be counted when determining a state's population for purposes of representation"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Growing Pains: The New Republic, 1790–1820",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Bill of Rights",
+     "definition": "the first ten amendments to the United States Constitution, which guarantee individual rights"
+    },
+    {
+     "term": "Democratic-Republicans",
+     "definition": "advocates of limited government who were troubled by the expansive domestic policies of Washington’s administration and opposed the Federalists"
+    },
+    {
+     "term": "Citizen Genêt affair",
+     "definition": "the controversy over the French representative who tried to involve the United States in France’s war against Great Britain"
+    },
+    {
+     "term": "impressment",
+     "definition": "the practice of capturing sailors and forcing them into military service"
+    },
+    {
+     "term": "letters of marque",
+     "definition": "French warrants allowing ships and their crews to engage in piracy"
+    },
+    {
+     "term": "the Terror",
+     "definition": "a period during the French Revolution characterized by extreme violence and the execution of numerous enemies of the revolutionary government, from 1793 through 1794"
+    },
+    {
+     "term": "Louisiana Purchase",
+     "definition": "the U.S. purchase of the large territory of Louisiana from France in 1803"
+    },
+    {
+     "term": "Marbury v. Madison",
+     "definition": "the landmark 1803 case establishing the Supreme Court’s powers of judicial review, specifically the power to review and possibly nullify actions of Congress and the president"
+    },
+    {
+     "term": "Revolution of 1800",
+     "definition": "the peaceful transfer of power from the Federalists to the Democratic-Republicans with the election of 1800"
+    },
+    {
+     "term": "XYZ affair",
+     "definition": "the French attempt to extract a bribe from the United States during the Quasi-War of 1798–1800"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Industrial Transformation in the North, 1800–1850",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "artisan",
+     "definition": "skilled, experienced worker who produces specialized goods by hand"
+    },
+    {
+     "term": "deskilling",
+     "definition": "breaking an artisanal production process into smaller steps that unskilled workers can perform"
+    },
+    {
+     "term": "labor theory of value",
+     "definition": "an economic theory holding that profits from the sale of the goods produced by workers should be equitably distributed to those workers"
+    },
+    {
+     "term": "putting-out system",
+     "definition": "a labor system whereby a merchant hired different families to perform specific tasks in a production process"
+    },
+    {
+     "term": "Working Men’s Party",
+     "definition": "a political group that radically opposed what they viewed as the exploitation of workers"
+    },
+    {
+     "term": "land offices",
+     "definition": "sites where prospective landowners could buy public land from the government"
+    },
+    {
+     "term": "machine tools",
+     "definition": "machines that cut and shape metal to produce standardized, interchangeable parts for mechanical devices such as clocks or guns"
+    },
+    {
+     "term": "specie",
+     "definition": "“hard” money, usually in the form of gold and silver coins"
+    },
+    {
+     "term": "Cumberland Road",
+     "definition": "a national highway that provided thousands with a route from Maryland to Illinois"
+    },
+    {
+     "term": "Erie Canal",
+     "definition": "a canal that connected the Hudson River to Lake Erie and markets in the West"
+    },
+    {
+     "term": "Mohawk and Hudson Railroad",
+     "definition": "the first steam-powered locomotive railroad in the United States"
+    },
+    {
+     "term": "free moral agency",
+     "definition": "the freedom to change one’s own life and bring about one’s own salvation"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Jacksonian Democracy, 1820–1840",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "American System",
+     "definition": "the program of federally sponsored roads and canals, protective tariffs, and a national bank advocated by Henry Clay and enacted by President Adams"
+    },
+    {
+     "term": "code of deference",
+     "definition": "the practice of showing respect for individuals who had distinguished themselves through accomplishments or birth"
+    },
+    {
+     "term": "corrupt bargain",
+     "definition": "the term that Andrew Jackson’s supporters applied to John Quincy Adams’s 1824 election, which had occurred through the machinations of Henry Clay in the U.S. House of Representatives"
+    },
+    {
+     "term": "spoils system",
+     "definition": "the political system of rewarding friends and supporters with political appointments"
+    },
+    {
+     "term": "Tariff of Abominations",
+     "definition": "a federal tariff introduced in 1828 that placed a high duty on imported goods in order to help American manufacturers, which southerners viewed as unfair and harmful to their region"
+    },
+    {
+     "term": "universal manhood suffrage",
+     "definition": "voting rights for all male adults"
+    },
+    {
+     "term": "Kitchen Cabinet",
+     "definition": "a nickname for Andrew Jackson’s informal group of loyal advisers"
+    },
+    {
+     "term": "rotation in office",
+     "definition": "originally, simply the system of having term limits on political appointments; in the Jackson era, this came to mean the replacement of officials with party loyalists"
+    },
+    {
+     "term": "monster bank",
+     "definition": "the term Democratic opponents used to denounce the Second Bank of the United States as an emblem of special privilege and big government"
+    },
+    {
+     "term": "nullification",
+     "definition": "the theory, advocated in response to the Tariff of 1828, that states could void federal law at their discretion"
+    },
+    {
+     "term": "Whigs",
+     "definition": "a political party that emerged in the early 1830s to oppose what members saw as President Andrew Jackson’s abuses of power"
+    },
+    {
+     "term": "Five Civilized Tribes",
+     "definition": "the five tribes—Cherokee, Seminole, Creek, Choctaw, and Chickasaw—who had most thoroughly adopted Anglo-American culture; they also happened to be the tribes that were believed to stand in the way of western settlement in the South"
+    },
+    {
+     "term": "Trail of Tears",
+     "definition": "the route of the forced removal of the Cherokee and other tribes from the southeastern United States to the territory that is now Oklahoma"
+    },
+    {
+     "term": "log cabin campaign",
+     "definition": "the 1840 election, in which the Whigs painted William Henry Harrison as a man of the people"
+    },
+    {
+     "term": "second party system",
+     "definition": "the system in which the Democratic and Whig Parties were the two main political parties after the decline of the Federalist and Democratic-Republican Parties"
+    },
+    {
+     "term": "tyranny of the majority",
+     "definition": "Alexis de Tocqueville’s phrase warning of the dangers of American democracy"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "A Nation on the Move: Westward Expansion, 1800–1860",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Corps of Discovery",
+     "definition": "the group led by Meriwether Lewis and William Clark on the expedition to explore and map the territory acquired in the Louisiana Purchase"
+    },
+    {
+     "term": "filibuster",
+     "definition": "a person who engages in an unofficial military operation intended to seize land from foreign countries or foment revolution there"
+    },
+    {
+     "term": "Northwest Passage",
+     "definition": "the nonexistent all-water route across the North American continent sought by European and American explorers"
+    },
+    {
+     "term": "Missouri Compromise",
+     "definition": "an agreement reached in Congress in 1820 that allowed Missouri to enter the Union as a slave state, brought Maine into the Union as a free state, and prohibited slavery north of 36° 30' latitude"
+    },
+    {
+     "term": "Tallmadge Amendment",
+     "definition": "an amendment (which did not pass) proposed by representative James Tallmadge in 1819 that called for Missouri to be admitted as a free state and for all enslaved people there to be gradually emancipated"
+    },
+    {
+     "term": "alcalde",
+     "definition": "a Mexican official who often served as combined civil administrator, judge, and law enforcement officer"
+    },
+    {
+     "term": "empresario",
+     "definition": "a person who brought new settlers to Texas in exchange for a grant of land"
+    },
+    {
+     "term": "Tejanos",
+     "definition": "Mexican residents of Texas"
+    },
+    {
+     "term": "Californios",
+     "definition": "Mexican residents of California"
+    },
+    {
+     "term": "forty-niners",
+     "definition": "the nickname for those who traveled to California in 1849 in hopes of finding gold"
+    },
+    {
+     "term": "Mexican Cession",
+     "definition": "the lands west of the Rio Grande ceded to the United States by Mexico in 1848, including California, Arizona, New Mexico, Nevada, Utah, and parts of Wyoming and Colorado"
+    },
+    {
+     "term": "Barnburners",
+     "definition": "northern Democrats loyal to Martin Van Buren who opposed the extension of slavery into the territories and broke away from the main party when it nominated a pro-popular sovereignty candidate"
+    },
+    {
+     "term": "Compromise of 1850",
+     "definition": "five separate laws passed by Congress in September 1850 to resolve issues stemming from the Mexican Cession and the sectional crisis"
+    },
+    {
+     "term": "Free-Soil Party",
+     "definition": "a political party that sought to exclude slavery from the western territories, leaving these areas open for settlement by White farmers and ensuring that White laborers would not have to compete with enslaved labor"
+    },
+    {
+     "term": "Liberty Party",
+     "definition": "a political party formed in 1840 by those who believed political measures were the best means by which abolition could be accomplished"
+    },
+    {
+     "term": "Slave Power",
+     "definition": "a term northerners used to describe the disproportionate influence that they felt elite southern slaveholders wielded in both domestic and international affairs"
+    },
+    {
+     "term": "Wilmot Proviso",
+     "definition": "an amendment to a revenue bill that would have barred slavery from all the territory acquired from Mexico"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Cotton is King: The Antebellum South, 1800–1860",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antebellum",
+     "definition": "a term meaning “before the war” and used to describe the decades before the American Civil War began in 1861"
+    },
+    {
+     "term": "cash crop",
+     "definition": "a crop grown to be sold for profit instead of consumption by the farmer’s family"
+    },
+    {
+     "term": "cotton boom",
+     "definition": "the upswing in American cotton production during the nineteenth century"
+    },
+    {
+     "term": "cotton gin",
+     "definition": "a device, patented by Eli Whitney in 1794, that separated the seeds from raw cotton quickly and easily"
+    },
+    {
+     "term": "domestic slave trade",
+     "definition": "the trading of enslaved people within the borders of the United States"
+    },
+    {
+     "term": "paternalism",
+     "definition": "the premise that southern White slaveholders acted in the best interests of those they enslaved"
+    },
+    {
+     "term": "second middle passage",
+     "definition": "the internal forced migration of enslaved people to the South and West in the United States"
+    },
+    {
+     "term": "concurrent majority",
+     "definition": "a majority of a separate region (that would otherwise be in the minority of the nation) with the power to veto or disallow legislation put forward by a hostile majority"
+    },
+    {
+     "term": "polygenism",
+     "definition": "the idea that Black and White people come from different origins"
+    },
+    {
+     "term": "Ostend Manifesto",
+     "definition": "the secret diplomatic memo stating that if Spain refused to sell Cuba to the United States, the United States was justified in taking the island as a national security measure"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Antebellum Idealism and Reform Impulses, 1820–1860",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "millennialism",
+     "definition": "the belief that the Kingdom of God would be established on earth and that God would reign on earth for a thousand years characterized by harmony and Christian morality"
+    },
+    {
+     "term": "Second Great Awakening",
+     "definition": "a revival of evangelical Protestantism in the early nineteenth century"
+    },
+    {
+     "term": "transcendentalism",
+     "definition": "the belief that all people can attain an understanding of the world that transcends rational, sensory experience"
+    },
+    {
+     "term": "Mormons",
+     "definition": "members of an American denomination of The Church of Jesus Christ of Latter-day Saints that emphasized patriarchal leadership"
+    },
+    {
+     "term": "pietistic",
+     "definition": "the stressing of stressed transformative individual religious experience or piety over religious rituals and formality"
+    },
+    {
+     "term": "Shakers",
+     "definition": "a religious sect that emphasized communal living and celibacy"
+    },
+    {
+     "term": "phrenology",
+     "definition": "the mapping of the mind to specific human attributes, later considered pseudoscience"
+    },
+    {
+     "term": "teetotalism",
+     "definition": "complete abstinence from all alcohol"
+    },
+    {
+     "term": "temperance",
+     "definition": "a social movement encouraging moderation or self-restraint in the consumption of alcoholic beverages"
+    },
+    {
+     "term": "abolitionist",
+     "definition": "a believer in the complete elimination of slavery"
+    },
+    {
+     "term": "colonization",
+     "definition": "the strategy of moving African Americans out of the United States, usually to Africa"
+    },
+    {
+     "term": "immediatism",
+     "definition": "the moral demand to take immediate action against slavery to bring about its end"
+    },
+    {
+     "term": "moral suasion",
+     "definition": "an abolitionist technique of appealing to the consciences of the public, especially slaveholders"
+    },
+    {
+     "term": "Seneca Falls",
+     "definition": "the location of the first American conference on women’s rights and the signing of the “Declaration of Rights and Sentiments” in 1848"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Troubled Times: the Tumultuous 1850s",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Compromise of 1850",
+     "definition": "five laws passed by Congress to resolve issues stemming from the Mexican Cession and the sectional crisis"
+    },
+    {
+     "term": "Free-Soil Party",
+     "definition": "a political party committed to ensuring that White laborers would not have to compete with unpaid enslaved people in newly acquired territories"
+    },
+    {
+     "term": "popular sovereignty",
+     "definition": "the principle of letting the people residing in a territory decide whether or not to permit slavery in that area based on majority rule"
+    },
+    {
+     "term": "Underground Railroad",
+     "definition": "a network of free Black and northern White people who helped enslaved people escape bondage through a series of designated routes and safe houses"
+    },
+    {
+     "term": "American Party",
+     "definition": "also called the Know-Nothing Party, a political party that emerged in 1856 with an anti-immigration platform"
+    },
+    {
+     "term": "Bleeding Kansas",
+     "definition": "a reference to the violent clashes in Kansas between Free-Soilers and slavery supporters"
+    },
+    {
+     "term": "border ruffians",
+     "definition": "proslavery Missourians who crossed the border into Kansas to influence the legislature"
+    },
+    {
+     "term": "Republican Party",
+     "definition": "an antislavery political party formed in 1854 in response to Stephen Douglas’s Kansas-Nebraska Act"
+    },
+    {
+     "term": "Dred Scott v. Sandford",
+     "definition": "an 1857 case in which the Supreme Court ruled that Black people could not be citizens and Congress had no jurisdiction to impede the expansion of slavery"
+    },
+    {
+     "term": "Freeport Doctrine",
+     "definition": "a doctrine that emerged during the Lincoln-Douglas debates in which Douglas reaffirmed his commitment to popular sovereignty, including the right to halt the spread of slavery, despite the 1857 Dred Scott decision affirming slaveholders’ right to bring their property wherever they wished"
+    },
+    {
+     "term": "miscegenation",
+     "definition": "race-mixing through sexual relations or marriage"
+    },
+    {
+     "term": "Harpers Ferry",
+     "definition": "the site of a federal arsenal in Virginia, where radical abolitionist John Brown staged an ill-fated effort to end slavery by instigating a mass uprising among enslaved people"
+    },
+    {
+     "term": "Fire-Eaters",
+     "definition": "radical southern secessionists"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "The Civil War, 1860–1865",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Confederacy",
+     "definition": "the new nation formed by the seceding southern states, also known as the Confederate States of America (CSA)"
+    },
+    {
+     "term": "Crittenden Compromise",
+     "definition": "a compromise, suggested by Kentucky senator John Crittenden, that would restore the 36°30′ line from the Missouri Compromise and extend it to the Pacific Ocean, allowing slavery to expand into the southwestern territories"
+    },
+    {
+     "term": "Fort Sumter",
+     "definition": "a fort in the harbor of Charleston, South Carolina, where the Union garrison came under siege by Confederate forces in an attack on April 12, 1861, beginning the Civil War"
+    },
+    {
+     "term": "Army of the Potomac",
+     "definition": "the Union fighting force operating outside Washington, DC"
+    },
+    {
+     "term": "Army of the West",
+     "definition": "the Union fighting force operating in Kentucky, Tennessee, and the Mississippi River Valley"
+    },
+    {
+     "term": "general in chief",
+     "definition": "the commander of army land forces"
+    },
+    {
+     "term": "contrabands",
+     "definition": "enslaved people who escaped to the Union army’s lines"
+    },
+    {
+     "term": "Emancipation Proclamation",
+     "definition": "signed on January 1, 1863, the document with which President Lincoln transformed the Civil War into a struggle to end slavery"
+    },
+    {
+     "term": "Gettysburg Address",
+     "definition": "a speech by Abraham Lincoln dedicating the military cemetery at Gettysburg on November 19, 1863"
+    },
+    {
+     "term": "greenbacks",
+     "definition": "paper money the United States began to issue during the Civil War"
+    },
+    {
+     "term": "habeas corpus",
+     "definition": "the right of those arrested to be brought before a judge or court to determine whether there is cause to hold the prisoner"
+    },
+    {
+     "term": "total war",
+     "definition": "a state of war in which the government makes no distinction between military and civilian targets, and mobilizes all resources, extending its reach into all areas of citizens’ lives"
+    },
+    {
+     "term": "Copperheads",
+     "definition": "Democrats who opposed Lincoln in the 1864 election"
+    },
+    {
+     "term": "Sherman’s March to the Sea",
+     "definition": "the scorched-earth campaign employed in Georgia by Union general William Tecumseh Sherman"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "The Era of Reconstruction, 1865–1877",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Ironclad Oath",
+     "definition": "an oath that the Wade-Davis Bill required a majority of voters and government officials in Confederate states to take; it involved swearing that they had never supported the Confederacy"
+    },
+    {
+     "term": "Radical Republicans",
+     "definition": "northern Republicans who contested Lincoln’s treatment of Confederate states and proposed harsher punishments"
+    },
+    {
+     "term": "Reconstruction",
+     "definition": "the twelve-year period after the Civil War in which the rebel Southern states were integrated back into the Union"
+    },
+    {
+     "term": "ten percent plan",
+     "definition": "Lincoln’s Reconstruction plan, which required only 10 percent of the 1860 voters in Confederate states to take an oath of allegiance to the Union"
+    },
+    {
+     "term": "Black codes",
+     "definition": "laws some southern states designed to maintain White supremacy by keeping freed people impoverished and in debt"
+    },
+    {
+     "term": "Freedmen’s Bureau",
+     "definition": "the Bureau of Refugees, Freedmen, and Abandoned Lands, which was created in 1865 to ease Black peoples’ transition from slavery to freedom"
+    },
+    {
+     "term": "Union Leagues",
+     "definition": "fraternal groups loyal to the Union and the Republican Party that became political and civic centers for Black people in former Confederate states"
+    },
+    {
+     "term": "carpetbagger",
+     "definition": "a term used for northerners working in the South during Reconstruction; it implied that these were opportunists who came south for economic or political gain"
+    },
+    {
+     "term": "Compromise of 1877",
+     "definition": "the agreement between Republicans and Democrats, after the contested election of 1876, in which Rutherford B. Hayes was awarded the presidency in exchange for withdrawing the last of the federal troops from the South"
+    },
+    {
+     "term": "crop-lien system",
+     "definition": "a loan system in which store owners extended credit to farmers for the purchase of goods in exchange for a portion of their future crops"
+    },
+    {
+     "term": "Ku Klux Klan",
+     "definition": "a White vigilante organization that engaged in terroristic violence with the aim of stopping Reconstruction"
+    },
+    {
+     "term": "redeemers",
+     "definition": "a term used for southern White people committed to rolling back the gains of Reconstruction"
+    },
+    {
+     "term": "scalawags",
+     "definition": "a pejorative term used for southern White people who supported Reconstruction"
+    },
+    {
+     "term": "sharecropping",
+     "definition": "a crop-lien system in which people paid rent on land they farmed (but did not own) with the crops they grew"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Go West Young Man! Westward Expansion, 1840-1900",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Manifest Destiny",
+     "definition": "the phrase, coined by journalist John O’Sullivan, which came to stand for the idea that White Americans had a calling and a duty to seize and settle the American West with Protestant democratic values"
+    },
+    {
+     "term": "exodusters",
+     "definition": "a term used to describe African Americans who moved to Kansas from the Old South to escape the racism there"
+    },
+    {
+     "term": "bonanza farms",
+     "definition": "large farms owned by speculators who hired laborers to work the land; these large farms allowed their owners to benefit from economies of scale and prosper, but they did nothing to help small family farms, which continued to struggle"
+    },
+    {
+     "term": "sod house",
+     "definition": "a frontier home constructed of dirt held together by thick-rooted prairie grass that was prevalent in the Midwest; sod, cut into large rectangles, was stacked to make the walls of the structure, providing an inexpensive, yet damp, house for western settlers"
+    },
+    {
+     "term": "California Gold Rush",
+     "definition": "the period between 1848 and 1849 when prospectors found large strikes of gold in California, leading others to rush in and follow suit; this period led to a cycle of boom and bust through the area, as gold was discovered, mined, and stripped"
+    },
+    {
+     "term": "Comstock Lode",
+     "definition": "the first significant silver find in the country, discovered by Henry T. P. Comstock in 1859 in Nevada"
+    },
+    {
+     "term": "Fence Cutting War",
+     "definition": "this armed conflict between cowboys moving cattle along the trail and ranchers who wished to keep the best grazing lands for themselves occurred in Clay County, Texas, between 1883 and 1884"
+    },
+    {
+     "term": "Americanization",
+     "definition": "the policy aimed at assimilating Native Americans into a middle class, Protestant version of the American way of life through boarding schools for Native American children and land allotment for Native American households"
+    },
+    {
+     "term": "Wounded Knee Massacre",
+     "definition": "an attempt to disarm a group of Lakota people near Wounded Knee, South Dakota, which resulted in members of the Seventh Cavalry of the U.S. Army opening fire and killing over 150 Lakota"
+    },
+    {
+     "term": "Sand Creek Massacre",
+     "definition": "a militia raid led by Colonel Chivington on a Cheyenne and Arapaho peoples camp in Colorado, flying both the American flag and the white flag of surrender; over one hundred men, women, and children were killed"
+    },
+    {
+     "term": "las Gorras Blancas",
+     "definition": "the Spanish name for White Caps, the rebel group of Hispanic Americans who fought back against the appropriation of Hispanic land by White people; for a period in 1889–1890, they burned farms, homes, and crops to express their growing anger at the injustice of the situation"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Industrialization and the Rise of Big Business, 1870-1900",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "holding company",
+     "definition": "a central corporate entity that controls the operations of multiple companies by holding the majority of stock for each enterprise"
+    },
+    {
+     "term": "horizontal integration",
+     "definition": "method of growth wherein a company grows through mergers and acquisitions of similar companies"
+    },
+    {
+     "term": "monopoly",
+     "definition": "the ownership or control of all enterprises comprising an entire industry"
+    },
+    {
+     "term": "robber baron",
+     "definition": "a negative term for the big businessmen who made their fortunes in the massive railroad boom of the late nineteenth century"
+    },
+    {
+     "term": "social Darwinism",
+     "definition": "Herbert Spencer’s theory, based upon Charles Darwin’s scientific theory, which held that society developed much like plant or animal life through a process of evolution in which the most fit and capable enjoyed the greatest material and social success"
+    },
+    {
+     "term": "trust",
+     "definition": "a legal arrangement where a small group of trustees have legal ownership of a business that they operate for the benefit of other investors"
+    },
+    {
+     "term": "vertical integration",
+     "definition": "a method of growth where a company acquires other companies that include all aspects of a product’s lifecycle from the creation of the raw materials through the production process to the delivery of the final product"
+    },
+    {
+     "term": "Haymarket affair",
+     "definition": "the rally and subsequent riot in which several policemen were killed when a bomb was thrown at a peaceful workers rights rally in Chicago in 1886"
+    },
+    {
+     "term": "Molly Maguires",
+     "definition": "a secret organization made up of Pennsylvania coal miners, named for the famous Irish patriot, which worked through a series of scare tactics to bring the plight of the miners to public attention"
+    },
+    {
+     "term": "scientific management",
+     "definition": "mechanical engineer Fredrick Taylor’s management style, also called “stop-watch management,” which divided manufacturing tasks into short, repetitive segments and encouraged factory owners to seek efficiency and profitability over any benefits of personal interaction"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "The Growing Pains of Urbanization, 1870-1900",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "settlement house movement",
+     "definition": "an early progressive reform movement, largely spearheaded by women, which sought to offer services such as childcare and free healthcare to help the working poor"
+    },
+    {
+     "term": "social gospel",
+     "definition": "the belief that the church should be as concerned about the conditions of people in the secular world as it was with their afterlife"
+    },
+    {
+     "term": "Great Migration",
+     "definition": "the name for the large wave of African Americans who left the South after the Civil War, mostly moving to cities in the Northeast and Upper Midwest"
+    },
+    {
+     "term": "City Beautiful",
+     "definition": "a movement begun by Daniel Burnham and Fredrick Law Olmsted, who believed that cities should be built with three core tenets in mind: the inclusion of parks within city limits, the creation of wide boulevards, and the expansion of more suburbs"
+    },
+    {
+     "term": "graft",
+     "definition": "the financial kickback provided to city bosses in exchange for political favors"
+    },
+    {
+     "term": "machine politics",
+     "definition": "the process by which citizens of a city used their local ward alderman to work the “machine” of local politics to meet local needs within a neighborhood"
+    },
+    {
+     "term": "Social Register",
+     "definition": "a de facto directory of the wealthy socialites in each city, first published by Louis Keller in 1886"
+    },
+    {
+     "term": "Tammany Hall",
+     "definition": "a political machine in New York, run by machine boss William Tweed with assistance from George Washington Plunkitt"
+    },
+    {
+     "term": "instrumentalism",
+     "definition": "a theory promoted by John Dewey, who believed that education was key to the search for the truth about ideals and institutions"
+    },
+    {
+     "term": "naturalism",
+     "definition": "a theory of realism that states that the laws of nature and the natural world were the only relevant laws governing humanity"
+    },
+    {
+     "term": "pragmatism",
+     "definition": "a doctrine supported by philosopher William James, which held that Americans needed to experiment and find the truth behind underlying institutions, religions, and ideas in American life, rather than accepting them on faith"
+    },
+    {
+     "term": "realism",
+     "definition": "a collection of theories and ideas that sought to understand the underlying changes in the United States during the late nineteenth century"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Politics in the Gilded Age, 1870-1900",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bloody shirt campaign",
+     "definition": "the strategy of Republican candidates to stress the sacrifices that the nation had to endure in its Civil War against Democratic southern secessionists"
+    },
+    {
+     "term": "civil service",
+     "definition": "the contrast to the spoils system, where political appointments were based on merit, not favoritism"
+    },
+    {
+     "term": "Gilded Age",
+     "definition": "the period in American history during which materialism, a quest for personal gain, and corruption dominated both politics and society"
+    },
+    {
+     "term": "Half-Breeds",
+     "definition": "the group of Republicans led by James G. Blaine, named because they supported some measure of civil service reform and were thus considered to be only “half Republican”"
+    },
+    {
+     "term": "Mugwumps",
+     "definition": "a portion of the Republican Party that broke away from the Stalwart-versus-Half-Breed debate due to disgust with their candidate’s corruption"
+    },
+    {
+     "term": "Stalwarts",
+     "definition": "the group of Republicans led by Roscoe Conkling who strongly supported the continuation of the patronage system"
+    },
+    {
+     "term": "Farmers’ Alliance",
+     "definition": "a national conglomeration of different regional farmers’ alliances that joined together in 1890 with the goal of furthering farmers’ concerns in politics"
+    },
+    {
+     "term": "Grange",
+     "definition": "a farmers’ organization, launched in 1867, which grew to over 1.5 million members in less than a decade"
+    },
+    {
+     "term": "Populist Party",
+     "definition": "a political party formed in 1890 that sought to represent the rights of primarily farmers but eventually all workers in regional and federal elections"
+    },
+    {
+     "term": "subtreasury plan",
+     "definition": "a plan that called for storing crops in government warehouses for a brief period of time, during which the federal government would provide loans to farmers worth 80 percent of the current crop prices, releasing the crops for sale when prices rose"
+    },
+    {
+     "term": "Coxey’s Army",
+     "definition": "an 1894 protest, led by businessman Jacob Coxey, to advocate for public works jobs for the unemployed by marching on Washington, DC"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Leading the Way: The Progressive Movement, 1890-1920",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "muckrakers",
+     "definition": "investigative journalists and authors who wrote about social ills, from child labor to the corrupt business practices of big businesses, and urged the public to take action"
+    },
+    {
+     "term": "Progressivism",
+     "definition": "a broad movement between 1896 and 1916 led by White, middle-class professionals for legal, scientific, managerial, and institutional solutions to the ills of urbanization, industrialization, and corruption"
+    },
+    {
+     "term": "direct primary",
+     "definition": "a political reform that allowed for the nomination of candidates through a direct vote by party members, rather than by the choice of delegates at conventions; in the South, this strengthened all-White solidarity within the Democratic Party"
+    },
+    {
+     "term": "initiative",
+     "definition": "a proposed law, or initiative, placed on the ballot by public petition"
+    },
+    {
+     "term": "recall",
+     "definition": "to remove a public official from office by virtue of a petition and vote process"
+    },
+    {
+     "term": "referendum",
+     "definition": "a process that allows voters to counteract legislation by putting an existing law on the ballot for voters to either affirm or reject"
+    },
+    {
+     "term": "Taylorism",
+     "definition": "a system named for Fredrick Winslow Taylor, aimed at improving factory efficiency rates through the principle of standardization; Taylor’s model limited workers to repetitive tasks, reducing human contact and opportunities to think or collaborate"
+    },
+    {
+     "term": "Wisconsin Idea",
+     "definition": "a political system created by Robert La Follette, governor of Wisconsin, that embodied many progressive ideals; La Follette hired experts to advise him on improving conditions in his state"
+    },
+    {
+     "term": "Wobblies",
+     "definition": "a nickname for the Industrial Workers of the World, a radical Progressive group that grew out of the earlier labor movement and desired an industrial union model of labor organization"
+    },
+    {
+     "term": "Atlanta Compromise",
+     "definition": "Booker T. Washington’s speech, given at the Atlanta Exposition in 1895, where he urged African Americans to work hard and get along with others in their White communities, so as to earn the goodwill of the country"
+    },
+    {
+     "term": "NAACP",
+     "definition": "the National Association for the Advancement of Colored People, a civil rights organization formed in 1909 by an interracial coalition including W. E. B. Du Bois and Florence Kelley"
+    },
+    {
+     "term": "Niagara Movement",
+     "definition": "a campaign led by W. E. B. Du Bois and other prominent African American reformers that departed from Booker T. Washington's model of accommodation and advocated for a “Declaration of Principles” that called for immediate political, social, and economic equality for African Americans"
+    },
+    {
+     "term": "Silent Sentinels",
+     "definition": "women protesters who picketed the White House for years to protest for women’s right to vote; they went on a hunger strike after their arrest, and their force-feeding became a national scandal"
+    },
+    {
+     "term": "New Freedom",
+     "definition": "Woodrow Wilson’s campaign platform for the 1912 election that called for a small federal government to protect public interests from the evils associated with bad businesses"
+    },
+    {
+     "term": "New Nationalism",
+     "definition": "Theodore Roosevelt’s 1912 campaign platform, which called for a powerful federal government to protect the American public"
+    },
+    {
+     "term": "Progressive Party",
+     "definition": "a political party started by Roosevelt and other Progressive Republicans who were unhappy with Taft and wanted Roosevelt to run for a nonconsecutive third term in 1912"
+    },
+    {
+     "term": "Square Deal",
+     "definition": "Theodore Roosevelt’s name for the kind of involved, hands-on government he felt the country needed"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Age of Empire: American Foreign Policy, 1890-1914",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Frontier Thesis",
+     "definition": "an idea proposed by Fredrick Jackson Turner, which stated that the encounter of European traditions and a native wilderness was integral to the development of American democracy, individualism, and innovative character"
+    },
+    {
+     "term": "Seward’s Folly",
+     "definition": "the pejorative name given by the press to Secretary of State Seward’s acquisition of Alaska in 1867"
+    },
+    {
+     "term": "Anti-Imperialist League",
+     "definition": "a group of diverse and prominent Americans who banded together in 1898 to protest the idea of American empire building"
+    },
+    {
+     "term": "Rough Riders",
+     "definition": "Theodore Roosevelt’s cavalry unit, which fought in Cuba during the Spanish-American War"
+    },
+    {
+     "term": "yellow journalism",
+     "definition": "sensationalist newspapers who sought to manufacture news stories in order to sell more papers"
+    },
+    {
+     "term": "Open Door notes",
+     "definition": "the circular notes sent by Secretary of State Hay claiming that there should be “open doors” in China, allowing all countries equal and total access to all markets, ports, and railroads without any special considerations from the Chinese authorities; while ostensibly leveling the playing field, this strategy greatly benefited the United States"
+    },
+    {
+     "term": "sphere of influence",
+     "definition": "the goal of foreign countries such as Japan, Russia, France, and Germany to carve out an area of the Chinese market that they could exploit through tariff and transportation agreements"
+    },
+    {
+     "term": "Roosevelt Corollary",
+     "definition": "a statement by Theodore Roosevelt that the United States would use military force to act as an international police power and correct any chronic wrongdoing by any Latin American nation threatening the stability of the region"
+    },
+    {
+     "term": "dollar diplomacy",
+     "definition": "Taft’s foreign policy, which involved using American economic power to push for favorable foreign policies"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Americans and the Great War, 1914-1919",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "neutrality",
+     "definition": "Woodrow Wilson’s policy of maintaining commercial ties with all belligerents and insisting on open markets throughout Europe during World War I"
+    },
+    {
+     "term": "Zimmermann telegram",
+     "definition": "the telegram sent from German foreign minister Arthur Zimmermann to the German ambassador in Mexico, which invited Mexico to fight alongside Germany should the United States enter World War I on the side of the Allies"
+    },
+    {
+     "term": "clear and present danger",
+     "definition": "the expression used by Supreme Court Justice Oliver Wendell Holmes in the case of Schenck v. United States to characterize public dissent during wartime, akin to shouting “fire!” in a crowded theater"
+    },
+    {
+     "term": "liberty bonds",
+     "definition": "the name for the war bonds that the U.S. government sold, and strongly encouraged Americans to buy, as a way of raising money for the war effort"
+    },
+    {
+     "term": "Harlem Hellfighters",
+     "definition": "a nickname for the decorated, all-Black 369th Infantry, which served on the frontlines of France for six months, longer than any other American unit"
+    },
+    {
+     "term": "prohibition",
+     "definition": "the campaign for a ban on the sale and manufacturing of alcoholic beverages, which came to fruition during the war, bolstered by anti-German sentiment and a call to preserve resources for the war effort"
+    },
+    {
+     "term": "Fourteen Points",
+     "definition": "Woodrow Wilson’s postwar peace plan, which called for openness in all matters of diplomacy, including free trade, freedom of the seas, and an end to secret treaties and negotiations, among others"
+    },
+    {
+     "term": "Irreconcilables",
+     "definition": "Republicans who opposed the Treaty of Versailles on all grounds"
+    },
+    {
+     "term": "League of Nations",
+     "definition": "Woodrow Wilson’s idea for a group of countries that would promote a new world order and territorial integrity through open discussions, rather than intimidation and war"
+    },
+    {
+     "term": "Reservationists",
+     "definition": "Republicans who would support the Treaty of Versailles if sufficient amendments were introduced that could eliminate Article X"
+    },
+    {
+     "term": "Red Scare",
+     "definition": "the term used to describe the fear that Americans felt about the possibility of a Bolshevik revolution in the United States; fear over Communist infiltrators led Americans to restrict and discriminate against any forms of radical dissent, whether Communist or not"
+    },
+    {
+     "term": "Red Summer",
+     "definition": "the summer of 1919, when numerous northern cities experienced bloody race riots that killed over 250 persons, including the Chicago race riot of 1919"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "The Jazz Age: Redefining the Nation, 1919-1929",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Hollywood",
+     "definition": "a small town north of Los Angeles, California, whose reliable sunshine and cheaper production costs attracted filmmakers and producers starting in the 1910s; by the 1920s, Hollywood was the center of American movie production with five movie studios dominating the industry"
+    },
+    {
+     "term": "Model T",
+     "definition": "the first car produced by the Ford Motor Company that took advantage of the economies of scale provided by assembly-line production and was therefore affordable to a large segment of the population"
+    },
+    {
+     "term": "moving assembly line",
+     "definition": "a manufacturing process that allowed workers to stay in one place as the work came to them"
+    },
+    {
+     "term": "nativism",
+     "definition": "the rejection of outside influences in favor of local or native customs"
+    },
+    {
+     "term": "Scopes Monkey Trial",
+     "definition": "the 1925 trial of John Scopes for teaching evolution in a public school; the trial highlighted the conflict between rural traditionalists and modern urbanites"
+    },
+    {
+     "term": "Second Ku Klux Klan",
+     "definition": "unlike the secret terror group of the Reconstruction Era, the Second Ku Klux Klan was a nationwide movement that expressed racism, nativism, anti-Semitism, and anti-Catholicism"
+    },
+    {
+     "term": "bootlegging",
+     "definition": "a nineteenth-century term for the illegal transport of alcoholic beverages that became popular during prohibition"
+    },
+    {
+     "term": "expatriate",
+     "definition": "someone who lives outside of their home country"
+    },
+    {
+     "term": "flapper",
+     "definition": "a young, modern woman who embraced the new morality and fashions of the Jazz Age"
+    },
+    {
+     "term": "Lost Generation",
+     "definition": "a group of writers who came of age during World War I and expressed their disillusionment with the era"
+    },
+    {
+     "term": "Negro nationalism",
+     "definition": "the notion that African Americans had a distinct and separate national heritage that should inspire pride and a sense of community"
+    },
+    {
+     "term": "new morality",
+     "definition": "the more permissive mores adopted my many young people in the 1920s"
+    },
+    {
+     "term": "return to normalcy",
+     "definition": "the campaign promise made by Warren Harding in the presidential election of 1920"
+    },
+    {
+     "term": "Teapot Dome scandal",
+     "definition": "the bribery scandal involving Secretary of the Interior Albert B. Fall in 1923"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Brother, Can You Spare a Dime? The Great Depression, 1929-1932",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bank run",
+     "definition": "the withdrawal by a large number of individuals or investors of money from a bank due to fears of the bank’s instability, with the ironic effect of increasing the bank’s vulnerability to failure"
+    },
+    {
+     "term": "Black Tuesday",
+     "definition": "October 29, 1929, when a mass panic caused a crash in the stock market and stockholders divested over sixteen million shares, causing the overall value of the stock market to drop precipitously"
+    },
+    {
+     "term": "speculation",
+     "definition": "the practice of investing in risky financial opportunities in the hopes of a fast payout due to market fluctuations"
+    },
+    {
+     "term": "American individualism",
+     "definition": "the belief, strongly held by Herbert Hoover and others, that hard work and individual effort, absent government interference, comprised the formula for success in the U.S."
+    },
+    {
+     "term": "Bonus Army",
+     "definition": "a group of World War I veterans and affiliated groups who marched to Washington in 1932 to demand their war bonuses early, only to be refused and forcibly removed by the U.S. Army"
+    },
+    {
+     "term": "Dust Bowl",
+     "definition": "the area in the middle of the country that had been badly overfarmed in the 1920s and suffered from a terrible drought that coincided with the Great Depression; the name came from the “black blizzard” of topsoil and dust that blew through the area"
+    },
+    {
+     "term": "Scottsboro Boys",
+     "definition": "a reference to the infamous trial in Scottsboro, Alabama in 1931, where nine African American boys were falsely accused of raping two White women and sentenced to death; the extreme injustice of the trial, particularly given the age of the boys and the inadequacy of the testimony against them, garnered national and international attention"
+    },
+    {
+     "term": "Clark Memorandum",
+     "definition": "Hoover’s repudiation of the Roosevelt Corollary that justified American military intervention in Latin American affairs; this memorandum improved relations with America’s neighbors by reasserting that intervention would occur only in the event of European interference in the Western Hemisphere"
+    },
+    {
+     "term": "Smoot-Hawley Tariff",
+     "definition": "the tariff approved by Hoover to raise the tax on thousands of imported goods in the hope that it would encourage people to buy American-made products; the unintended result was that other nations raised their tariffs, further hurting American exports and exacerbating the global financial crisis"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Franklin Roosevelt and the New Deal, 1932-1941",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Brains Trust",
+     "definition": "an unofficial advisory cabinet to President Franklin Roosevelt, originally gathered while he was governor of New York, to present possible solutions to the nations’ problems; among its prominent members were Rexford Tugwell, Raymond Moley, and Adolph Berle"
+    },
+    {
+     "term": "interregnum",
+     "definition": "the period between the election and the inauguration of a new president; when economic conditions worsened significantly during the four-month lag between Roosevelt’s win and his move into the Oval Office, Congress amended the Constitution to limit this period to two months"
+    },
+    {
+     "term": "Civilian Conservation Corps",
+     "definition": "a public program for unemployed young men from relief families who were put to work on conservation and land management projects around the country"
+    },
+    {
+     "term": "Tennessee Valley Authority",
+     "definition": "a federal agency tasked with the job of planning and developing the area through flood control, reforestation, and hydroelectric power projects"
+    },
+    {
+     "term": "Social Security",
+     "definition": "a series of programs designed to help the population’s most vulnerable—the unemployed, those over age sixty-five, unwed mothers, and the disabled—through various pension, insurance, and aid programs"
+    },
+    {
+     "term": "Supreme Court Packing Plan",
+     "definition": "Roosevelt’s plan, after being reelected, to pack the Supreme Court with an additional six justices, one for every justice over seventy who refused to step down"
+    },
+    {
+     "term": "Works Progress Administration",
+     "definition": "a program run by Harry Hopkins that provided jobs for over eight million Americans from its inception to its closure in 1943"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Fighting the Good Fight in World War II, 1941-1945",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "appeasement",
+     "definition": "the policy of giving in to threats and aggression in the hopes that the aggressor will be satisfied and make no more demands"
+    },
+    {
+     "term": "Fascism",
+     "definition": "a political ideology that places a heightened focus on national unity, through dictatorial rule, and militarism"
+    },
+    {
+     "term": "materiel",
+     "definition": "equipment and supplies used by the military"
+    },
+    {
+     "term": "conscientious objectors",
+     "definition": "those who, for religious or philosophical reasons, refuse to serve in the armed forces"
+    },
+    {
+     "term": "Double V campaign",
+     "definition": "a campaign by African Americans to win victory over the enemy overseas and victory over racism at home"
+    },
+    {
+     "term": "Executive Order 9066",
+     "definition": "the order given by President Roosevelt to relocate and detain people of Japanese ancestry, including those who were American citizens"
+    },
+    {
+     "term": "internment",
+     "definition": "the forced incarceration of the West Coast Japanese and Japanese American population into ten relocation centers for the greater part of World War II"
+    },
+    {
+     "term": "Rosie the Riveter",
+     "definition": "a symbol of female workers in the defense industries"
+    },
+    {
+     "term": "zoot suit",
+     "definition": "a flamboyant outfit favored by young African American and Mexican American men"
+    },
+    {
+     "term": "Big Three",
+     "definition": "the nickname given to the leaders of the three major Allied nations: Winston Churchill, Franklin Roosevelt, and Joseph Stalin"
+    },
+    {
+     "term": "D-day",
+     "definition": "June 6, 1944, the date of the invasion of Normandy, France, by British, Canadian, and American forces, which opened a second front in Europe"
+    },
+    {
+     "term": "Enola Gay",
+     "definition": "the plane that dropped the atomic bomb on Hiroshima"
+    },
+    {
+     "term": "Manhattan Project",
+     "definition": "the code name given to the research project that developed the atomic bomb"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Post-War Prosperity and Cold War Fears, 1945-1960",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Fair Deal",
+     "definition": "President Harry Truman’s program of economic and social reform"
+    },
+    {
+     "term": "GI Bill",
+     "definition": "a program that gave substantial benefits to those who served in World War II"
+    },
+    {
+     "term": "blacklist",
+     "definition": "a list of people suspected of having Communist sympathies who were denied work as a result"
+    },
+    {
+     "term": "Cold War",
+     "definition": "the prolonged period of tension between the United States and the Soviet Union, based on ideological conflicts and competition for military, economic, social, and technological superiority, and marked by surveillance and espionage, political assassinations, an arms race, attempts to secure alliances with developing nations, and proxy wars"
+    },
+    {
+     "term": "containment",
+     "definition": "the U.S. policy that sought to limit the expansion of Communism abroad"
+    },
+    {
+     "term": "domino theory",
+     "definition": "the theory that if Communism made inroads in one nation, surrounding nations would also succumb one by one, like a chain of dominos toppling one another"
+    },
+    {
+     "term": "Iron Curtain",
+     "definition": "a term coined by Winston Churchill to refer to portions of Eastern Europe that the Soviet Union had incorporated into its sphere of influence and that no longer were free to manage their own affairs"
+    },
+    {
+     "term": "Marshall Plan",
+     "definition": "a program giving billions of dollars of U.S. aid to European countries to prevent them from turning to Communism"
+    },
+    {
+     "term": "baby boom",
+     "definition": "a marked increase in the U.S. birthrate during 1946–1964"
+    },
+    {
+     "term": "Levittowns",
+     "definition": "suburban housing developments consisting of acres of mass-produced homes"
+    },
+    {
+     "term": "massive retaliation",
+     "definition": "a defense strategy, sometimes called “mutually assured destruction” or MAD, adopted by Eisenhower that called for launching a large-scale nuclear attack on the Soviet Union in response to a first Soviet strike at the United States"
+    },
+    {
+     "term": "military-industrial complex",
+     "definition": "the matrix of relationships between officials in the Defense Department and executives in the defense industry who all benefited from increases in defense spending"
+    },
+    {
+     "term": "Sputnik",
+     "definition": "the first manmade orbital satellite, launched by the Soviet Union in October 1957"
+    },
+    {
+     "term": "rock and roll",
+     "definition": "a musical form popular among the baby boomers that encompassed styles ranging from county to blues, and embraced themes such as youthful rebellion and love"
+    },
+    {
+     "term": "desegregation",
+     "definition": "the removal of laws and policies requiring the separation of different racial or ethnic groups"
+    },
+    {
+     "term": "Little Rock Nine",
+     "definition": "the nickname for the nine African American high school students who first integrated Little Rock’s Central High School"
+    },
+    {
+     "term": "states’ rights",
+     "definition": "the political belief that states possess authority beyond federal law, which is usually seen as the supreme law of the land, and thus can act in opposition to federal law"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "title": "Contesting Futures: America in the 1960s",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "counterinsurgency",
+     "definition": "a new military strategy under the Kennedy administration to suppress nationalist independence movements and rebel groups in the developing world"
+    },
+    {
+     "term": "flexible response",
+     "definition": "a military strategy that allows for the possibility of responding to threats in a variety of ways, including counterinsurgency, conventional war, and nuclear strikes"
+    },
+    {
+     "term": "naval quarantine",
+     "definition": "Kennedy’s use of ships to prevent Soviet access to Cuba during the Cuban Missile Crisis"
+    },
+    {
+     "term": "Great Society",
+     "definition": "Lyndon Johnson’s plan to eliminate poverty and racial injustice in the United States and to improve the lives of all Americans"
+    },
+    {
+     "term": "war on poverty",
+     "definition": "Lyndon Johnson’s plan to end poverty in the United States through the extension of federal benefits, job training programs, and funding for community development"
+    },
+    {
+     "term": "Black separatism",
+     "definition": "an ideology that called upon African Americans to reject integration with the White community and, in some cases, to physically separate themselves from White people in order to create and preserve their self-determination"
+    },
+    {
+     "term": "Black Power",
+     "definition": "a political ideology encouraging African Americans to create their own institutions and develop their own economic resources independent of White people"
+    },
+    {
+     "term": "Black Pride",
+     "definition": "a cultural movement among African Americans to encourage pride in their African heritage and to substitute African and African American art forms, behaviors, and cultural products for those of White people"
+    },
+    {
+     "term": "Port Huron Statement",
+     "definition": "the political manifesto of Students for a Democratic Society that called for social reform, nonviolent protest, and greater participation in the democratic process by ordinary Americans"
+    },
+    {
+     "term": "Title VII",
+     "definition": "the section of the Civil Rights Act of 1964 that prohibited discrimination in employment on the basis of gender"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Political Storms at Home and Abroad, 1968-1980",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "counterculture",
+     "definition": "a culture that develops in opposition to the dominant culture of a society"
+    },
+    {
+     "term": "identity politics",
+     "definition": "political movements or actions intended to further the interests of a particular group membership, based on culture, race, ethnicity, religion, sex, gender, or sexual orientation"
+    },
+    {
+     "term": "détente",
+     "definition": "the relaxation of tensions between the United States and the Soviet Union"
+    },
+    {
+     "term": "Dixiecrats",
+     "definition": "conservative southern Democrats who opposed integration and the other goals of the African American civil rights movement"
+    },
+    {
+     "term": "silent majority",
+     "definition": "a majority whose political will is usually not heard—in this case, northern, White, blue-collar voters"
+    },
+    {
+     "term": "southern strategy",
+     "definition": "a political strategy that called for appealing to southern White people by resisting calls for greater advancements in civil rights"
+    },
+    {
+     "term": "stagflation",
+     "definition": "high inflation combined with high unemployment and slow economic growth"
+    },
+    {
+     "term": "Yippies",
+     "definition": "the Youth International Party, a political party formed in 1967, which called for the establishment of a New Nation consisting of cooperative institutions that would replace those currently in existence"
+    },
+    {
+     "term": "Pentagon Papers",
+     "definition": "government documents leaked to the New York Times that revealed the true nature of the conflict in Vietnam and turned many definitively against the war"
+    },
+    {
+     "term": "Vietnamization",
+     "definition": "the Nixon administration’s policy of turning over responsibility for the defense of South Vietnam to Vietnamese forces"
+    },
+    {
+     "term": "Deep Throat",
+     "definition": "the anonymous source, later revealed to be associate director of the FBI Mark Felt, who supplied reporters Bob Woodward and Carl Bernstein with information about White House involvement in the Watergate break-in"
+    },
+    {
+     "term": "executive privilege",
+     "definition": "the right of the U.S. president to refuse subpoenas requiring him to disclose private communications on the grounds that this might interfere with the functioning of the executive branch"
+    },
+    {
+     "term": "plumbers",
+     "definition": "men used by the White House to spy on and sabotage President Nixon’s opponents and stop leaks to the press"
+    },
+    {
+     "term": "Carter Doctrine",
+     "definition": "Jimmy Carter’s declaration that efforts to interfere with American interests in the Middle East would be considered an act of aggression and be met with force if necessary"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "title": "From Cold War to Culture Wars, 1980-2000",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "New Right",
+     "definition": "a loose coalition of American conservatives, consisting primarily of wealthy businesspeople and evangelical Christians, which developed in response to social changes of the 1960s and 1970s"
+    },
+    {
+     "term": "Reaganomics",
+     "definition": "Ronald Reagan’s economic policy, which suggested that lowering taxes on the upper income brackets would stimulate investment and economic growth"
+    },
+    {
+     "term": "Heritage Foundation",
+     "definition": "a professional organization conducting research and political advocacy on behalf of its values and perspectives"
+    },
+    {
+     "term": "HIV",
+     "definition": "(Human Immunodecificiency Virus) is a virus that attacks the cells that help the body fight infection; it can cause a range of illnesses and has been responsible for millions of deaths in the US and worldwide"
+    },
+    {
+     "term": "war on drugs",
+     "definition": "a nationwide political campaign to implement harsh sentences for drug crimes, which produced an explosive growth of the prison population"
+    },
+    {
+     "term": "Operation Desert Storm",
+     "definition": "the U.S. name of the war waged from January to April 1991, by coalition forces against Iraq in reaction to Iraq’s invasion of Kuwait in August 1990"
+    },
+    {
+     "term": "START",
+     "definition": "a treaty between the United States and the Soviet Union that limited the number of nuclear warheads, ballistic missiles, and strategic bombers held by both sides"
+    },
+    {
+     "term": "Vietnam Syndrome",
+     "definition": "reluctance on the part of American politicians to actively engage U.S. forces in a foreign war for fear of suffering a humiliating defeat"
+    },
+    {
+     "term": "AIDS",
+     "definition": "(Acquired Immunodeficiency Syndrome) an immune deficiency disorder caused by HIV, and formally the third stage of HIV infection; people with AIDS have a high viral load and are susceptible to other illnesses"
+    },
+    {
+     "term": "Contract with America",
+     "definition": "a list of eight specific legislative reforms or initiatives that Republicans representatives promised to enact if they gained a majority in Congress in the 1994 midterm elections"
+    },
+    {
+     "term": "gender gap",
+     "definition": "the statistical differences between the voting preferences of women and men, with women favoring Democratic candidates"
+    },
+    {
+     "term": "Green Party",
+     "definition": "a political party founded in 1984 that advocates environmentalism and grassroots democracy"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "title": "The Challenges of the Twenty-First Century",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "al-Qaeda",
+     "definition": "a militant Islamist group originally founded by Osama bin Laden"
+    },
+    {
+     "term": "Bush Doctrine",
+     "definition": "the belief that the United States has the right to protect itself from terrorist acts by engaging in pre-emptive wars or ousting hostile governments in favor of friendly, preferably democratic, regimes"
+    },
+    {
+     "term": "Taliban",
+     "definition": "a fundamentalist Muslim group that ruled Afghanistan from 1996 to 2001"
+    },
+    {
+     "term": "WMDs",
+     "definition": "weapons of mass destruction; a class of weapons capable of inflicting massive casualties and physical destruction, such as nuclear bombs or biological and chemical weapons"
+    },
+    {
+     "term": "charter schools",
+     "definition": "elementary and secondary schools that, although funded by taxpayer money, are allowed to operate independently from some rules and regulations governing public schools"
+    },
+    {
+     "term": "credit default swaps",
+     "definition": "financial instruments that pay buyers even if a purchased loan defaults; a form of insurance for risky loans"
+    },
+    {
+     "term": "Great Recession",
+     "definition": "the economic recession that began in 2008, following the collapse of the housing boom, and was driven by risky and misleading subprime mortgages and a deregulated bond market"
+    },
+    {
+     "term": "subprime mortgage",
+     "definition": "a type of mortgage offered to borrowers with lower credit ratings; subprime loans feature interest rates that are higher (often adjustable) than conventional mortgages to compensate the bank for the increased risk of default"
+    },
+    {
+     "term": "civil unions",
+     "definition": "a civil status offered to gay and lesbian couples with the goal of securing the main privileges of marriage without granting them equal status in marriage"
+    },
+    {
+     "term": "greenhouse gases",
+     "definition": "gases in the earth’s atmosphere, like carbon dioxide, that trap heat and prevent it from radiating into space"
+    },
+    {
+     "term": "Kyoto Protocol",
+     "definition": "an international agreement establishing regulations designed to reduce greenhouse gas emissions by the world’s industrialized nations"
+    },
+    {
+     "term": "boomerang generation",
+     "definition": "young people who must return to their parents' home in order to make ends meet"
+    },
+    {
+     "term": "Obamacare",
+     "definition": "the Patient Protection and Affordable Care Act"
+    },
+    {
+     "term": "Tea Party",
+     "definition": "a conservative movement focused primarily on limiting government spending and the size of the federal government"
+    }
+   ]
+  }
+ ]
+}

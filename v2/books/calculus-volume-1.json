@@ -1,0 +1,860 @@
+{
+ "slug": "calculus-volume-1",
+ "title": "Calculus Volume 1",
+ "authors": [
+  "Gilbert Strang",
+  "Joseph Lakey",
+  "Elaine A. Terry",
+  "Alfred K. Mulzet",
+  "Sheri J. Boyd",
+  "Joyati Debnath",
+  "Michelle Merriweather",
+  "David Smith",
+  "Nicoleta Virginia Bila",
+  "Valeree Falduto",
+  "Kirsten R. Messer",
+  "William Radulovich",
+  "Erica M. Rutter",
+  "David Torain",
+  "Edwin “Jed” Herman",
+  "Catherine Abbott",
+  "Julie Levandosky",
+  "David McCune"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/calculus-volume-1/pages/1-introduction",
+ "attribution": "Calculus Volume 1 by Gilbert Strang, Joseph Lakey, Elaine A. Terry, Alfred K. Mulzet, Sheri J. Boyd, Joyati Debnath, Michelle Merriweather, David Smith, Nicoleta Virginia Bila, Valeree Falduto, Kirsten R. Messer, William Radulovich, Erica M. Rutter, David Torain, Edwin “Jed” Herman, Catherine Abbott, Julie Levandosky, David McCune, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-1/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Functions and Graphs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absolute value function",
+     "definition": "\\[f(x)=\\left\\{ \\begin{array}{l} -x,x<0 \\\\ x,x\\ge 0 \\end{array} \\right.\\]"
+    },
+    {
+     "term": "composite function",
+     "definition": "given two functions f and g, a new function, denoted g∘f, such that (g∘f)(x) = g(f(x))"
+    },
+    {
+     "term": "decreasing on the interval I",
+     "definition": "a function decreasing on the interval I if, for all x₁, x₂ ∈ I, f(x₁) ≥ f(x₂) if x₁ < x₂"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "the output variable for a function"
+    },
+    {
+     "term": "domain",
+     "definition": "the set of inputs for a function"
+    },
+    {
+     "term": "even function",
+     "definition": "a function is even if f(−x) = f(x) for all x in the domain of f"
+    },
+    {
+     "term": "function",
+     "definition": "a set of inputs, a set of outputs, and a rule for mapping each input to exactly one output"
+    },
+    {
+     "term": "graph of a function",
+     "definition": "the set of points (x, y) such that x is in the domain of f and y = f(x)"
+    },
+    {
+     "term": "increasing on the interval I",
+     "definition": "a function increasing on the interval I if for all x₁, x₂ ∈ I, f(x₁) ≤ f(x₂) if x₁ < x₂"
+    },
+    {
+     "term": "independent variable",
+     "definition": "the input variable for a function"
+    },
+    {
+     "term": "odd function",
+     "definition": "a function is odd if f(−x) = −f(x) for all x in the domain of f"
+    },
+    {
+     "term": "range",
+     "definition": "the set of outputs for a function"
+    },
+    {
+     "term": "symmetry about the origin",
+     "definition": "the graph of a function f is symmetric about the origin if (−x, −y) is on the graph of f whenever (x, y) is on the graph"
+    },
+    {
+     "term": "symmetry about the y-axis",
+     "definition": "the graph of a function f is symmetric about the y-axis if (−x, y) is on the graph of f whenever (x, y) is on the graph"
+    },
+    {
+     "term": "table of values",
+     "definition": "a table containing a list of inputs and their corresponding outputs"
+    },
+    {
+     "term": "vertical line test",
+     "definition": "given the graph of a function, every vertical line intersects the graph, at most, once"
+    },
+    {
+     "term": "zeros of a function",
+     "definition": "when a real number x is a zero of a function f, f(x) = 0"
+    },
+    {
+     "term": "algebraic function",
+     "definition": "a function involving any combination of only the basic operations of addition, subtraction, multiplication, division, powers, and roots applied to an input variable x"
+    },
+    {
+     "term": "cubic function",
+     "definition": "a polynomial of degree 3; that is, a function of the form f(x) = ax³ + bx² + cx + d, where a ≠ 0"
+    },
+    {
+     "term": "degree",
+     "definition": "for a polynomial function, the value of the largest exponent of any term"
+    },
+    {
+     "term": "linear function",
+     "definition": "a function that can be written in the form f(x) = mx + b"
+    },
+    {
+     "term": "logarithmic function",
+     "definition": "a function of the form \\(f(x)={\\log}_{b}(x)\\) for some base b > 0, b ≠ 1 such that \\(y={\\log}_{b}(x)\\) if and only if bʸ = x"
+    },
+    {
+     "term": "mathematical model",
+     "definition": "A method of simulating real-life situations with mathematical equations"
+    },
+    {
+     "term": "piecewise-defined function",
+     "definition": "a function that is defined differently on different parts of its domain"
+    },
+    {
+     "term": "point-slope equation",
+     "definition": "equation of a linear function indicating its slope and a point on the graph of the function"
+    },
+    {
+     "term": "polynomial function",
+     "definition": "a function of the form f(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀"
+    },
+    {
+     "term": "power function",
+     "definition": "a function of the form f(x) = xⁿ for any positive integer n ≥ 1"
+    },
+    {
+     "term": "quadratic function",
+     "definition": "a polynomial of degree 2; that is, a function of the form f(x) = ax² + bx + c where a ≠ 0"
+    },
+    {
+     "term": "rational function",
+     "definition": "a function of the form \\(f(x)=\\frac{p(x)}{q(x)},\\) where p(x) and q(x) are polynomials"
+    },
+    {
+     "term": "root function",
+     "definition": "a function of the form \\(f(x)=x^{1\\text{/}n}\\) for any integer n ≥ 2"
+    },
+    {
+     "term": "slope",
+     "definition": "the change in y for each unit change in x"
+    },
+    {
+     "term": "slope-intercept form",
+     "definition": "equation of a linear function indicating its slope and y-intercept"
+    },
+    {
+     "term": "transcendental function",
+     "definition": "a function that cannot be expressed by a combination of basic arithmetic operations"
+    },
+    {
+     "term": "transformation of a function",
+     "definition": "a shift, scaling, or reflection of a function"
+    },
+    {
+     "term": "periodic function",
+     "definition": "a function is periodic if it has a repeating pattern as the values of x move from left to right"
+    },
+    {
+     "term": "radians",
+     "definition": "for a circular arc of length s on a circle of radius 1, the radian measure of the associated angle θ is s"
+    },
+    {
+     "term": "trigonometric functions",
+     "definition": "functions of an angle defined as ratios of the lengths of the sides of a right triangle"
+    },
+    {
+     "term": "trigonometric identity",
+     "definition": "an equation involving trigonometric functions that is true for all angles θ for which the functions in the equation are defined"
+    },
+    {
+     "term": "horizontal line test",
+     "definition": "a function f is one-to-one if and only if every horizontal line intersects the graph of f, at most, once"
+    },
+    {
+     "term": "inverse function",
+     "definition": "for a function f, the inverse function f⁻¹ satisfies f⁻¹(y) = x if f(x) = y"
+    },
+    {
+     "term": "inverse trigonometric functions",
+     "definition": "the inverses of the trigonometric functions are defined on restricted domains where they are one-to-one functions"
+    },
+    {
+     "term": "one-to-one function",
+     "definition": "a function f is one-to-one if f(x₁) ≠ f(x₂) if x₁ ≠ x₂"
+    },
+    {
+     "term": "restricted domain",
+     "definition": "a subset of the domain of a function f"
+    },
+    {
+     "term": "base",
+     "definition": "the number b in the exponential function f(x) = bˣ and the logarithmic function \\(f(x)={\\log}_{b}x\\)"
+    },
+    {
+     "term": "exponent",
+     "definition": "the value x in the expression bˣ"
+    },
+    {
+     "term": "hyperbolic functions",
+     "definition": "the functions denoted sinh, cosh, tanh, csch, sech, and coth, which involve certain combinations of eˣ and e⁻ˣ"
+    },
+    {
+     "term": "inverse hyperbolic functions",
+     "definition": "the inverses of the hyperbolic functions where cosh and sech are restricted to the domain [0, ∞); each of these functions can be expressed in terms of a composition of the natural logarithm function and an algebraic function"
+    },
+    {
+     "term": "natural exponential function",
+     "definition": "the function f(x) = eˣ"
+    },
+    {
+     "term": "natural logarithm",
+     "definition": "the function ln x = logₑ x"
+    },
+    {
+     "term": "number e",
+     "definition": "as m gets larger, the quantity \\((1+{(1\\text{/}m))}^{m}\\) gets closer to some real number; we define that real number to be e; the value of e is approximately 2.718282"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Limits",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "average velocity",
+     "definition": "the change in an object’s position divided by the length of a time period; the average velocity of an object over a time interval [t, a] (if t < a or [a, t] if t > a), with a position given by s(t), that is \\(v_{\\text{ave}}=\\frac{s(t)-s(a)}{t-a}\\)"
+    },
+    {
+     "term": "differential calculus",
+     "definition": "the field of calculus concerned with the study of derivatives and their applications"
+    },
+    {
+     "term": "instantaneous velocity",
+     "definition": "The instantaneous velocity of an object with a position function that is given by s(t) is the value that the average velocities on intervals of the form [t, a] and [a, t] approach as the values of t move closer to a, provided such a value exists"
+    },
+    {
+     "term": "integral calculus",
+     "definition": "the study of integrals and their applications"
+    },
+    {
+     "term": "limit",
+     "definition": "the process of letting x or t approach a in an expression; the limit of a function f(x) as x approaches a is the value that f(x) approaches as x approaches a"
+    },
+    {
+     "term": "multivariable calculus",
+     "definition": "the study of the calculus of functions of two or more variables"
+    },
+    {
+     "term": "secant",
+     "definition": "A secant line to a function f(x) at a is a line through the point (a, f(a)) and another point on the function; the slope of the secant line is given by \\(m_{\\sec}=\\frac{f(x)-f(a)}{x-a}\\)"
+    },
+    {
+     "term": "tangent",
+     "definition": "A tangent line to the graph of a function at a point (a, f(a)) is the line that secant lines through (a, f(a)) approach as they are taken through points on the function with x-values that approach a; the slope of the tangent line to a graph at a measures the rate of change of the function at a"
+    },
+    {
+     "term": "infinite limit",
+     "definition": "A function has an infinite limit at a point a if it either increases or decreases without bound as it approaches a"
+    },
+    {
+     "term": "intuitive definition of the limit",
+     "definition": "If all values of the function f(x) approach the real number L as the values of x( ≠ a) approach a, f(x) approaches L"
+    },
+    {
+     "term": "one-sided limit",
+     "definition": "A one-sided limit of a function is a limit taken from either the left or the right"
+    },
+    {
+     "term": "vertical asymptote",
+     "definition": "A function has a vertical asymptote at x = a if the limit as x approaches a from the right or left is infinite"
+    },
+    {
+     "term": "constant multiple law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}cf(x)=c\\cdot \\lim\\limits_{x\\to a}f(x)=cL\\)"
+    },
+    {
+     "term": "difference law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}(f(x)-g(x))=\\lim\\limits_{x\\to a}f(x)-\\lim\\limits_{x\\to a}g(x)=L-M\\)"
+    },
+    {
+     "term": "limit laws",
+     "definition": "the individual properties of limits; for each of the individual laws, let f(x) and g(x) be defined for all x ≠ a over some open interval containing a; assume that L and M are real numbers so that \\(\\lim\\limits_{x\\to a}f(x)=L\\) and \\(\\lim\\limits_{x\\to a}g(x)=M;\\) let c be a constant"
+    },
+    {
+     "term": "power law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}{(f(x))}^{n}={(\\lim\\limits_{x\\to a}f(x))}^{n}=L^{n}\\) for every positive integer n"
+    },
+    {
+     "term": "product law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}(f(x)\\cdot g(x))=\\lim\\limits_{x\\to a}f(x)\\cdot \\lim\\limits_{x\\to a}g(x)=L\\cdot M\\)"
+    },
+    {
+     "term": "quotient law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}\\frac{f(x)}{g(x)}=\\frac{\\lim\\limits_{x\\to a}f(x)}{\\lim\\limits_{x\\to a}g(x)}=\\frac{L}{M}\\) for M ≠ 0"
+    },
+    {
+     "term": "root law for limits",
+     "definition": "the limit law \\(\\lim\\limits_{x\\to a}\\sqrt[n]{f(x)}=\\sqrt[n]{\\lim\\limits_{x\\to a}f(x)}=\\sqrt[n]{L}\\) for all L if n is odd and for L ≥ 0 if n is even"
+    },
+    {
+     "term": "squeeze theorem",
+     "definition": "states that if f(x) ≤ g(x) ≤ h(x) for all x ≠ a over an open interval containing a and \\(\\lim\\limits_{x\\to a}f(x)=L=\\lim\\limits_{x\\to a}h(x)\\) where L is a real number, then \\(\\lim\\limits_{x\\to a}g(x)=L\\)"
+    },
+    {
+     "term": "sum law for limits",
+     "definition": "The limit law \\(\\lim\\limits_{x\\to a}(f(x)+g(x))=\\lim\\limits_{x\\to a}f(x)+\\lim\\limits_{x\\to a}g(x)=L+M\\)"
+    },
+    {
+     "term": "continuity at a point",
+     "definition": "A function f(x) is continuous at a point a if and only if the following three conditions are satisfied: (1) f(a) is defined, (2) \\(\\lim\\limits_{x\\to a}f(x)\\) exists, and (3) \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)"
+    },
+    {
+     "term": "continuity from the left",
+     "definition": "A function is continuous from the left at b if \\(\\lim\\limits_{x\\to b^{-}}f(x)=f(b)\\)"
+    },
+    {
+     "term": "continuity from the right",
+     "definition": "A function is continuous from the right at a if \\(\\lim\\limits_{x\\to a^{+}}f(x)=f(a)\\)"
+    },
+    {
+     "term": "continuity over an interval",
+     "definition": "a function that can be traced with a pencil without lifting the pencil; a function is continuous over an open interval if it is continuous at every point in the interval; a function f(x) is continuous over a closed interval of the form [a, b] if it is continuous at every point in (a, b), and it is continuous from the right at a and from the left at b"
+    },
+    {
+     "term": "discontinuity at a point",
+     "definition": "A function is discontinuous at a point or has a discontinuity at a point if it is not continuous at the point"
+    },
+    {
+     "term": "infinite discontinuity",
+     "definition": "An infinite discontinuity occurs at a point a if \\(\\lim\\limits_{x\\to a^{-}}f(x)=\\pm \\infty\\) or \\(\\lim\\limits_{x\\to a^{+}}f(x)=\\pm \\infty\\)"
+    },
+    {
+     "term": "Intermediate Value Theorem",
+     "definition": "Let f be continuous over a closed bounded interval [a, b]; if z is any real number between f(a) and f(b), then there is a number c in [a, b] satisfying f(c) = z"
+    },
+    {
+     "term": "jump discontinuity",
+     "definition": "A jump discontinuity occurs at a point a if \\(\\lim\\limits_{x\\to a^{-}}f(x)\\) and \\(\\lim\\limits_{x\\to a^{+}}f(x)\\) both exist, but \\(\\lim\\limits_{x\\to a^{-}}f(x)\\ne \\lim\\limits_{x\\to a^{+}}f(x)\\)"
+    },
+    {
+     "term": "removable discontinuity",
+     "definition": "A removable discontinuity occurs at a point a if f(x) is discontinuous at a, but \\(\\lim\\limits_{x\\to a}f(x)\\) exists"
+    },
+    {
+     "term": "epsilon-delta definition of the limit",
+     "definition": "\\(\\lim\\limits_{x\\to a}f(x)=L\\) if for every ε > 0, there exists a δ > 0 such that if 0 < |x − a| < δ, then |f(x) − L| < ε"
+    },
+    {
+     "term": "triangle inequality",
+     "definition": "If a and b are any real numbers, then |a + b| ≤ |a| + |b|"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Derivatives",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "derivative",
+     "definition": "the slope of the tangent line to a function at a point, calculated by taking the limit of the difference quotient, is the derivative"
+    },
+    {
+     "term": "difference quotient",
+     "definition": "of a function f(x) at a is given by \\(\\frac{f(a+h)-f(a)}{h}\\;\\text{ or }\\;\\frac{f(x)-f(a)}{x-a}\\)"
+    },
+    {
+     "term": "differentiation",
+     "definition": "the process of taking a derivative"
+    },
+    {
+     "term": "instantaneous rate of change",
+     "definition": "the rate of change of a function at any point along the function a, also called f′(a), or the derivative of the function at a"
+    },
+    {
+     "term": "derivative function",
+     "definition": "gives the derivative of a function at each point in the domain of the original function for which the derivative is defined"
+    },
+    {
+     "term": "differentiable at a",
+     "definition": "a function for which f′(a) exists is differentiable at a"
+    },
+    {
+     "term": "differentiable on S",
+     "definition": "a function for which f′(x) exists for each x in the open set S is differentiable on S"
+    },
+    {
+     "term": "differentiable function",
+     "definition": "a function for which f′(x) exists is a differentiable function"
+    },
+    {
+     "term": "higher-order derivative",
+     "definition": "a derivative of a derivative, from the second derivative to the nth derivative, is called a higher-order derivative"
+    },
+    {
+     "term": "constant multiple rule",
+     "definition": "the derivative of a constant c multiplied by a function f is the same as the constant multiplied by the derivative: \\(\\frac{d}{dx}(cf(x))=cf'(x)\\)"
+    },
+    {
+     "term": "constant rule",
+     "definition": "the derivative of a constant function is zero: \\(\\frac{d}{dx}(c)=0,\\) where c is a constant"
+    },
+    {
+     "term": "difference rule",
+     "definition": "the derivative of the difference of a function f and a function g is the same as the difference of the derivative of f and the derivative of g: \\(\\frac{d}{dx}(f(x)-g(x))=f'(x)-g'(x)\\)"
+    },
+    {
+     "term": "power rule",
+     "definition": "the derivative of a power function is a function in which the power on x becomes the coefficient of the term and the power on x in the derivative decreases by 1: If n is an integer, then \\(\\frac{d}{dx}x^{n}=nx^{n-1}\\)"
+    },
+    {
+     "term": "product rule",
+     "definition": "the derivative of a product of two functions is the derivative of the first function times the second function plus the derivative of the second function times the first function: \\(\\frac{d}{dx}(f(x)g(x))=f'(x)g(x)+g'(x)f(x)\\)"
+    },
+    {
+     "term": "quotient rule",
+     "definition": "the derivative of the quotient of two functions is the derivative of the first function times the second function minus the derivative of the second function times the first function, all divided by the square of the second function: \\(\\frac{d}{dx}(\\frac{f(x)}{g(x)})=\\frac{f'(x)g(x)-g'(x)f(x)}{{(g(x))}^{2}}\\)"
+    },
+    {
+     "term": "sum rule",
+     "definition": "the derivative of the sum of a function f and a function g is the same as the sum of the derivative of f and the derivative of g: \\(\\frac{d}{dx}(f(x)+g(x))=f'(x)+g'(x)\\)"
+    },
+    {
+     "term": "acceleration",
+     "definition": "is the rate of change of the velocity, that is, the derivative of velocity"
+    },
+    {
+     "term": "amount of change",
+     "definition": "the amount of a function f(x) over an interval [x, x + h] is f(x + h) − f(x)"
+    },
+    {
+     "term": "average rate of change",
+     "definition": "is a function f(x) over an interval [x, x + h] is \\(\\frac{f(a+h)-f(a)}{h}\\)"
+    },
+    {
+     "term": "marginal cost",
+     "definition": "is the derivative of the cost function, or the approximate cost of producing one more item"
+    },
+    {
+     "term": "marginal revenue",
+     "definition": "is the derivative of the revenue function, or the approximate revenue obtained by selling one more item"
+    },
+    {
+     "term": "marginal profit",
+     "definition": "is the derivative of the profit function, or the approximate profit obtained by producing and selling one more item"
+    },
+    {
+     "term": "population growth rate",
+     "definition": "is the derivative of the population with respect to time"
+    },
+    {
+     "term": "speed",
+     "definition": "is the absolute value of velocity, that is, |v(t)| is the speed of an object at time t whose velocity is given by v(t)"
+    },
+    {
+     "term": "chain rule",
+     "definition": "the chain rule defines the derivative of a composite function as the derivative of the outer function evaluated at the inner function times the derivative of the inner function"
+    },
+    {
+     "term": "implicit differentiation",
+     "definition": "is a technique for computing \\(\\frac{dy}{dx}\\) for a function defined by an equation, accomplished by differentiating both sides of the equation (remembering to treat the variable y as a function) and solving for \\(\\frac{dy}{dx}\\)"
+    },
+    {
+     "term": "logarithmic differentiation",
+     "definition": "is a technique that allows us to differentiate a function by first taking the natural logarithm of both sides of an equation, applying properties of logarithms to simplify the equation, and differentiating implicitly"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Applications of Derivatives",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "related rates",
+     "definition": "are rates of change associated with two or more related quantities that are changing over time"
+    },
+    {
+     "term": "differential",
+     "definition": "the differential dx is an independent variable that can be assigned any nonzero real number; the differential dy is defined to be dy = f′(x)dx"
+    },
+    {
+     "term": "differential form",
+     "definition": "given a differentiable function y = f′(x), the equation dy = f′(x)dx is the differential form of the derivative of y with respect to x"
+    },
+    {
+     "term": "linear approximation",
+     "definition": "the linear function L(x) = f(a) + f′(a)(x − a) is the linear approximation of f at x = a"
+    },
+    {
+     "term": "percentage error",
+     "definition": "the relative error expressed as a percentage"
+    },
+    {
+     "term": "propagated error",
+     "definition": "the error that results in a calculated quantity f(x) resulting from a measurement error dx"
+    },
+    {
+     "term": "relative error",
+     "definition": "given an absolute error Δq for a particular quantity, \\(\\frac{Δq}{q}\\) is the relative error."
+    },
+    {
+     "term": "tangent line approximation (linearization)",
+     "definition": "since the linear approximation of f at x = a is defined using the equation of the tangent line, the linear approximation of f at x = a is also known as the tangent line approximation to f at x = a"
+    },
+    {
+     "term": "absolute extremum",
+     "definition": "if f has an absolute maximum or absolute minimum at c, we say f has an absolute extremum at c"
+    },
+    {
+     "term": "absolute maximum",
+     "definition": "if f(c) ≥ f(x) for all x in the domain of f, we say f has an absolute maximum at c"
+    },
+    {
+     "term": "absolute minimum",
+     "definition": "if f(c) ≤ f(x) for all x in the domain of f, we say f has an absolute minimum at c"
+    },
+    {
+     "term": "critical point",
+     "definition": "the point (c, f(c)) a critical point of f"
+    },
+    {
+     "term": "critical number",
+     "definition": "if f′(c) = 0 or f′(c) is undefined, we say that c is a critical number of f"
+    },
+    {
+     "term": "extreme value theorem",
+     "definition": "if f is a continuous function over a finite, closed interval, then f has an absolute maximum and an absolute minimum"
+    },
+    {
+     "term": "Fermat’s theorem",
+     "definition": "if f has a local extremum at c, then c is a critical point of f"
+    },
+    {
+     "term": "local extremum",
+     "definition": "if f has a local maximum or local minimum at c, we say f has a local extremum at c"
+    },
+    {
+     "term": "local maximum",
+     "definition": "if there exists an interval I such that f(c) ≥ f(x) for all x ∈ I, we say f has a local maximum at c"
+    },
+    {
+     "term": "local minimum",
+     "definition": "if there exists an interval I such that f(c) ≤ f(x) for all x ∈ I, we say f has a local minimum at c"
+    },
+    {
+     "term": "mean value theorem",
+     "definition": "if f is continuous over [a, b] and differentiable over (a, b), then there exists c ∈ (a, b) such that \\(f'(c)=\\frac{f(b)-f(a)}{b-a}\\)"
+    },
+    {
+     "term": "rolle’s theorem",
+     "definition": "if f is continuous over [a, b] and differentiable over (a, b), and if f(a) = f(b), then there exists c ∈ (a, b) such that f′(c) = 0"
+    },
+    {
+     "term": "concave down",
+     "definition": "if f is differentiable over an interval I and f′ is decreasing over I, then f is concave down over I"
+    },
+    {
+     "term": "concave up",
+     "definition": "if f is differentiable over an interval I and f′ is increasing over I, then f is concave up over I"
+    },
+    {
+     "term": "concavity",
+     "definition": "the upward or downward curve of the graph of a function"
+    },
+    {
+     "term": "concavity test",
+     "definition": "suppose f is twice differentiable over an interval I; if f″ > 0 over I, then f is concave up over I; if f″ < 0 over I, then f is concave down over I"
+    },
+    {
+     "term": "first derivative test",
+     "definition": "let f be a continuous function over an interval I containing a critical point c such that f is differentiable over I except possibly at c; if f′ changes sign from positive to negative as x increases through c, then f has a local maximum at c; if f′ changes sign from negative to positive as x increases through c, then f has a local minimum at c; if f′ does not change sign as x increases through c, then f does not have a local extremum at c"
+    },
+    {
+     "term": "inflection point",
+     "definition": "if f is continuous at c and f changes concavity at c, the point (c, f(c)) is an inflection point of f"
+    },
+    {
+     "term": "second derivative test",
+     "definition": "suppose f′(c) = 0 and f″ is continuous over an interval containing c; if f″(c) > 0, then f has a local minimum at c; if f″(c) < 0, then f has a local maximum at c; if f″(c) = 0, then the test is inconclusive"
+    },
+    {
+     "term": "end behavior",
+     "definition": "the behavior of a function as x → ∞ and x → −∞"
+    },
+    {
+     "term": "horizontal asymptote",
+     "definition": "if \\(\\lim\\limits_{x\\to \\infty}f(x)=L\\) or \\(\\lim\\limits_{x\\to -\\infty}f(x)=L,\\) then y = L is a horizontal asymptote of f"
+    },
+    {
+     "term": "infinite limit at infinity",
+     "definition": "a function that becomes arbitrarily large as x becomes large"
+    },
+    {
+     "term": "limit at infinity",
+     "definition": "the limiting value, if it exists, of a function as x → ∞ or x → −∞"
+    },
+    {
+     "term": "oblique asymptote",
+     "definition": "the line y = mx + b if f(x) approaches it as x → ∞ or x → −∞"
+    },
+    {
+     "term": "optimization problems",
+     "definition": "problems that are solved by finding the maximum or minimum value of a function"
+    },
+    {
+     "term": "indeterminate forms",
+     "definition": "when evaluating a limit, the forms \\(\\frac{0}{0},\\) ∞/∞, 0·∞, ∞ − ∞, 0⁰, ∞⁰, and \\(1^{\\infty}\\) are considered indeterminate because further analysis is required to determine whether the limit exists and, if so, what its value is"
+    },
+    {
+     "term": "L’Hôpital’s rule",
+     "definition": "if f and g are differentiable functions over an interval a, except possibly at a, and \\(\\lim\\limits_{x\\to a}f(x)=0=\\lim\\limits_{x\\to a}g(x)\\) or \\(\\lim\\limits_{x\\to a}f(x)\\) and \\(\\lim\\limits_{x\\to a}g(x)\\) are infinite, then \\(\\lim\\limits_{x\\to a}\\frac{f(x)}{g(x)}=\\lim\\limits_{x\\to a}\\frac{f'(x)}{g'(x)},\\) assuming the limit on the right exists or is ∞ or −∞"
+    },
+    {
+     "term": "iterative process",
+     "definition": "process in which a list of numbers x₀, x₁, x₂, x₃… is generated by starting with a number x₀ and defining xₙ = F(xₙ₋₁) for n ≥ 1"
+    },
+    {
+     "term": "Newton’s method",
+     "definition": "method for approximating roots of f(x) = 0; using an initial guess x₀; each subsequent approximation is defined by the equation \\(x_{n}=x_{n-1}-\\frac{f(x_{n-1})}{f'(x_{n-1})}\\)"
+    },
+    {
+     "term": "antiderivative",
+     "definition": "a function F such that F′(x) = f(x) for all x in the domain of f is an antiderivative of f"
+    },
+    {
+     "term": "indefinite integral",
+     "definition": "the most general antiderivative of f(x) is the indefinite integral of f; we use the notation \\(\\int f(x)dx\\) to denote the indefinite integral of f"
+    },
+    {
+     "term": "initial value problem",
+     "definition": "a problem that requires finding a function y that satisfies the differential equation \\(\\frac{dy}{dx}=f(x)\\) together with the initial condition y(x₀) = y₀"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Integration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "left-endpoint approximation",
+     "definition": "an approximation of the area under a curve computed by using the left endpoint of each subinterval to calculate the height of the vertical sides of each rectangle"
+    },
+    {
+     "term": "lower sum",
+     "definition": "a sum obtained by using the minimum value of f(x) on each subinterval"
+    },
+    {
+     "term": "partition",
+     "definition": "a set of points that divides an interval into subintervals"
+    },
+    {
+     "term": "regular partition",
+     "definition": "a partition in which the subintervals all have the same width"
+    },
+    {
+     "term": "riemann sum",
+     "definition": "an estimate of the area under the curve of the form \\(A\\approx \\sum\\limits_{i=1}^{n}f(x_i^{*})Δx\\)"
+    },
+    {
+     "term": "right-endpoint approximation",
+     "definition": "the right-endpoint approximation is an approximation of the area of the rectangles under a curve using the right endpoint of each subinterval to construct the vertical sides of each rectangle"
+    },
+    {
+     "term": "sigma notation",
+     "definition": "(also, summation notation) the Greek letter sigma (Σ) indicates addition of the values; the values of the index above and below the sigma indicate where to begin the summation and where to end it"
+    },
+    {
+     "term": "upper sum",
+     "definition": "a sum obtained by using the maximum value of f(x) on each subinterval"
+    },
+    {
+     "term": "average value of a function",
+     "definition": "(or fₐᵥₑ) the average value of a function on an interval can be found by calculating the definite integral of the function and dividing that value by the length of the interval"
+    },
+    {
+     "term": "definite integral",
+     "definition": "a primary operation of calculus; the area between the curve and the x-axis over a given interval is a definite integral"
+    },
+    {
+     "term": "integrable function",
+     "definition": "a function is integrable if the limit defining the integral exists; in other words, if the limit of the Riemann sums as n goes to infinity exists"
+    },
+    {
+     "term": "integrand",
+     "definition": "the function to the right of the integration symbol; the integrand includes the function being integrated"
+    },
+    {
+     "term": "limits of integration",
+     "definition": "these values appear near the top and bottom of the integral sign and define the interval over which the function should be integrated"
+    },
+    {
+     "term": "net signed area",
+     "definition": "the area between a function and the x-axis such that the area below the x-axis is subtracted from the area above the x-axis; the result is the same as the definite integral of the function"
+    },
+    {
+     "term": "total area",
+     "definition": "total area between a function and the x-axis is calculated by adding the area above the x-axis and the area below the x-axis; the result is the same as the definite integral of the absolute value of the function"
+    },
+    {
+     "term": "variable of integration",
+     "definition": "indicates which variable you are integrating with respect to; if it is x, then the function in the integrand is followed by dx"
+    },
+    {
+     "term": "fundamental theorem of calculus",
+     "definition": "the theorem, central to the entire development of calculus, that establishes the relationship between differentiation and integration"
+    },
+    {
+     "term": "fundamental theorem of calculus, part 1",
+     "definition": "uses a definite integral to define an antiderivative of a function"
+    },
+    {
+     "term": "fundamental theorem of calculus, part 2",
+     "definition": "(also, evaluation theorem) we can evaluate a definite integral by evaluating the antiderivative of the integrand at the endpoints of the interval and subtracting"
+    },
+    {
+     "term": "mean value theorem for integrals",
+     "definition": "guarantees that a point c exists such that f(c) is equal to the average value of the function"
+    },
+    {
+     "term": "net change theorem",
+     "definition": "if we know the rate of change of a quantity, the net change theorem says the future quantity is equal to the initial quantity plus the integral of the rate of change of the quantity"
+    },
+    {
+     "term": "change of variables",
+     "definition": "the substitution of a variable, such as u, for an expression in the integrand"
+    },
+    {
+     "term": "integration by substitution",
+     "definition": "a technique for integration that allows integration of functions that are the result of a chain-rule derivative"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Applications of Integration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cross-section",
+     "definition": "the intersection of a plane and a solid object"
+    },
+    {
+     "term": "disk method",
+     "definition": "a special case of the slicing method used with solids of revolution when the slices are disks"
+    },
+    {
+     "term": "slicing method",
+     "definition": "a method of calculating the volume of a solid that involves cutting the solid into pieces, estimating the volume of each piece, then adding these estimates to arrive at an estimate of the total volume; as the number of slices goes to infinity, this estimate becomes an integral that gives the exact value of the volume"
+    },
+    {
+     "term": "solid of revolution",
+     "definition": "a solid generated by revolving a region in a plane around a line in that plane"
+    },
+    {
+     "term": "washer method",
+     "definition": "a special case of the slicing method used with solids of revolution when the slices are washers"
+    },
+    {
+     "term": "method of cylindrical shells",
+     "definition": "a method of calculating the volume of a solid of revolution by dividing the solid into nested cylindrical shells; this method is different from the methods of disks or washers in that we integrate with respect to the opposite variable"
+    },
+    {
+     "term": "arc length",
+     "definition": "the arc length of a curve can be thought of as the distance a person would travel along the path of the curve"
+    },
+    {
+     "term": "frustum",
+     "definition": "a portion of a cone; a frustum is constructed by cutting the cone with a plane parallel to the base"
+    },
+    {
+     "term": "surface area",
+     "definition": "the surface area of a solid is the total area of the outer layer of the object; for objects such as cubes or bricks, the surface area of the object is the sum of the areas of all of its faces"
+    },
+    {
+     "term": "density function",
+     "definition": "a density function describes how mass is distributed throughout an object; it can be a linear density, expressed in terms of mass per unit length; an area density, expressed in terms of mass per unit area; or a volume density, expressed in terms of mass per unit volume; weight-density is also used to describe weight (rather than mass) per unit volume"
+    },
+    {
+     "term": "Hooke’s law",
+     "definition": "this law states that the force required to compress (or elongate) a spring is proportional to the distance the spring has been compressed (or stretched) from equilibrium; in other words, F = kx, where k is a constant"
+    },
+    {
+     "term": "hydrostatic pressure",
+     "definition": "the pressure exerted by water on a submerged object"
+    },
+    {
+     "term": "work",
+     "definition": "the amount of energy it takes to move an object; in physics, when a force is constant, work is expressed as the product of force and distance"
+    },
+    {
+     "term": "center of mass",
+     "definition": "the point at which the total mass of the system could be concentrated without changing the moment"
+    },
+    {
+     "term": "centroid",
+     "definition": "the centroid of a region is the geometric center of the region; laminas are often represented by regions in the plane; if the lamina has a constant density, the center of mass of the lamina depends only on the shape of the corresponding planar region; in this case, the center of mass of the lamina corresponds to the centroid of the representative region"
+    },
+    {
+     "term": "lamina",
+     "definition": "a thin sheet of material; laminas are thin enough that, for mathematical purposes, they can be treated as if they are two-dimensional"
+    },
+    {
+     "term": "moment",
+     "definition": "if n masses are arranged on a number line, the moment of the system with respect to the origin is given by \\(M=\\sum\\limits_{i=1}^{n}m_{i}x_{i};\\) if, instead, we consider a region in the plane, bounded above by a function f(x) over an interval [a, b], then the moments of the region with respect to the x- and y-axes are given by \\(M_{x}=ρ\\int_a^{b}\\frac{{[f(x)]}^{2}}{2}dx\\) and \\(M_{y}=ρ\\int_a^{b}xf(x)dx,\\) respectively"
+    },
+    {
+     "term": "symmetry principle",
+     "definition": "the symmetry principle states that if a region R is symmetric about a line l, then the centroid of R lies on l"
+    },
+    {
+     "term": "theorem of Pappus for volume",
+     "definition": "this theorem states that the volume of a solid of revolution formed by revolving a region around an external axis is equal to the area of the region multiplied by the distance traveled by the centroid of the region"
+    },
+    {
+     "term": "doubling time",
+     "definition": "if a quantity grows exponentially, the doubling time is the amount of time it takes the quantity to double, and is given by (ln 2)/k"
+    },
+    {
+     "term": "exponential decay",
+     "definition": "systems that exhibit exponential decay follow a model of the form y = y₀e⁻ᵏᵗ"
+    },
+    {
+     "term": "exponential growth",
+     "definition": "systems that exhibit exponential growth follow a model of the form y = y₀eᵏᵗ"
+    },
+    {
+     "term": "half-life",
+     "definition": "if a quantity decays exponentially, the half-life is the amount of time it takes the quantity to be reduced by half. It is given by (ln 2)/k"
+    },
+    {
+     "term": "catenary",
+     "definition": "a curve in the shape of the function y = a cosh(x/a) is a catenary; a cable of uniform density suspended between two supports assumes the shape of a catenary"
+    }
+   ]
+  }
+ ]
+}

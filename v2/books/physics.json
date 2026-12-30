@@ -1,0 +1,2066 @@
+{
+ "slug": "physics",
+ "title": "Physics",
+ "authors": [
+  "Paul Peter Urone",
+  "Roger Hinrichs",
+  "Fatih Gozuacik",
+  "Denise Pattison",
+  "Catherine Tabor"
+ ],
+ "subject": "science",
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "url": "https://openstax.org/books/physics/pages/1-introduction",
+ "attribution": "Physics by Paul Peter Urone, Roger Hinrichs, Fatih Gozuacik, Denise Pattison, Catherine Tabor, OpenStax, CC BY 4.0. Access for free at https://openstax.org/books/physics/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "What is Physics?",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atom",
+     "definition": "smallest and most basic units of matter"
+    },
+    {
+     "term": "classical physics",
+     "definition": "physics, as it developed from the Renaissance to the end of the nineteenth century"
+    },
+    {
+     "term": "modern physics",
+     "definition": "physics as developed from the twentieth century to the present, involving the theories of relativity and quantum mechanics"
+    },
+    {
+     "term": "physics",
+     "definition": "science aimed at describing the fundamental aspects of our universeenergy, matter, space, motion, and time"
+    },
+    {
+     "term": "quantum mechanics",
+     "definition": "major theory of modern physics which describes the properties and nature of atoms and their subatomic particles"
+    },
+    {
+     "term": "theory of relativity",
+     "definition": "theory constructed by Albert Einstein which describes how space, time and energy are different for different observers in relative motion"
+    },
+    {
+     "term": "science",
+     "definition": "the study or knowledge of how the physical world operates, based on objective evidence determined through observation and experimentation"
+    },
+    {
+     "term": "experiment",
+     "definition": "process involved with testing a hypothesis"
+    },
+    {
+     "term": "hypothesis",
+     "definition": "testable statement that describes how something in the natural world works"
+    },
+    {
+     "term": "model",
+     "definition": "system that is analogous to the real system of interest in essential ways but more easily analyzed"
+    },
+    {
+     "term": "observation",
+     "definition": "step where a scientist observes a pattern or trend within the natural world"
+    },
+    {
+     "term": "principle",
+     "definition": "description of nature that is true in many, but not all situations"
+    },
+    {
+     "term": "scientific law",
+     "definition": "pattern in nature that is true in all circumstances studied thus far"
+    },
+    {
+     "term": "scientific methods",
+     "definition": "techniques and processes used in the constructing and testing of scientific hypotheses, laws, and theories, and in deciding issues on the basis of experiment and observation"
+    },
+    {
+     "term": "theory",
+     "definition": "explanation of patterns in nature that is supported by much scientific evidence and verified multiple times by various groups of researchers"
+    },
+    {
+     "term": "universal",
+     "definition": "applies throughout the known universe"
+    },
+    {
+     "term": "accuracy",
+     "definition": "how close a measurement is to the correct value for that measurement"
+    },
+    {
+     "term": "ampere",
+     "definition": "the SI unit for electrical current"
+    },
+    {
+     "term": "base quantity",
+     "definition": "physical quantity chosen by convention and practical considerations such that all other physical quantities can be expressed as algebraic combinations of them"
+    },
+    {
+     "term": "base unit",
+     "definition": "standard for expressing the measurement of a base quantity within a particular system of units; defined by a particular procedure used to measure the corresponding base quantity"
+    },
+    {
+     "term": "constant",
+     "definition": "a quantity that does not change"
+    },
+    {
+     "term": "conversion factor",
+     "definition": "a ratio expressing how many of one unit are equal to another unit"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "the vertical, or y-axis, variable, which changes with (or is dependent on) the value of the independent variable"
+    },
+    {
+     "term": "derived quantity",
+     "definition": "physical quantity defined using algebraic combinations of base quantities"
+    },
+    {
+     "term": "derived units",
+     "definition": "units that are derived by combining the fundamental physical units"
+    },
+    {
+     "term": "exponential relationship",
+     "definition": "relation between variables in which a constant change in the independent variable is accompanied by change in the dependent variable that is proportional to the value it already had"
+    },
+    {
+     "term": "fundamental physical units",
+     "definition": "the seven fundamental physical units in the SI system of units are length, mass, time, electric current, temperature, amount of a substance, and luminous intensity"
+    },
+    {
+     "term": "independent variable",
+     "definition": "the horizontal, or x-axis, variable, which is not influence by the second variable on the graph, the dependent variable"
+    },
+    {
+     "term": "inverse proportionality",
+     "definition": "a relation between two variables expressible by an equation of the form y = k/x where k stays constant when x and y change; the special form of inverse relationship that satisfies this equation"
+    },
+    {
+     "term": "inverse relationship",
+     "definition": "any relation between variables where one variable decreases as the other variable increases"
+    },
+    {
+     "term": "kilogram",
+     "definition": "the SI unit for mass, abbreviated (kg)"
+    },
+    {
+     "term": "linear relationships",
+     "definition": "relation between variables that produce a straight line when graphed"
+    },
+    {
+     "term": "logarithmic scale",
+     "definition": "a graphing scale in which each major tick on an axis is the previous tick multiplied by some value; minor ticks are often included at intermediate values which are logarithmically spaced"
+    },
+    {
+     "term": "log-log plot",
+     "definition": "a plot that uses a logarithmic scale in both axes"
+    },
+    {
+     "term": "meter",
+     "definition": "the SI unit for length, abbreviated (m)"
+    },
+    {
+     "term": "method of adding percents",
+     "definition": "calculating the percent uncertainty of a quantity in multiplication or division by adding the percent uncertainties in the quantities being added or divided"
+    },
+    {
+     "term": "order of magnitude",
+     "definition": "the size of a quantity in terms of its power of 10 when expressed in scientific notation"
+    },
+    {
+     "term": "precision",
+     "definition": "how well repeated measurements generate the same or closely similar results"
+    },
+    {
+     "term": "quadratic relationship",
+     "definition": "relation between variables that can be expressed in the form y = ax² + bx + c, which produces a curved line when graphed"
+    },
+    {
+     "term": "scientific notation",
+     "definition": "way of writing numbers that are too large or small to be conveniently written in simple decimal form; the measurement is multiplied by a power of 10, which indicates the number of placeholder zeros in the measurement"
+    },
+    {
+     "term": "second",
+     "definition": "the SI unit for time, abbreviated (s)"
+    },
+    {
+     "term": "semi-log plot",
+     "definition": "A plot that uses a logarithmic scale on one axis of the graph and a linear scale on the other axis."
+    },
+    {
+     "term": "significant figures",
+     "definition": "when writing a number, the digits, or number of digits, that express the precision of a measuring tool used to measure the number"
+    },
+    {
+     "term": "slope",
+     "definition": "the ratio of the change of a graph on the y axis to the change along the x-axis, the value of m in the equation of a line, y = mx + b"
+    },
+    {
+     "term": "uncertainty",
+     "definition": "a quantitative measure of how much measured values deviate from a standard or expected value"
+    },
+    {
+     "term": "y-intercept",
+     "definition": "the point where a plot line intersects the y-axis"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Motion in One Dimension",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "displacement",
+     "definition": "the change in position of an object against a fixed axis"
+    },
+    {
+     "term": "distance",
+     "definition": "the length of the path actually traveled between an initial and a final position"
+    },
+    {
+     "term": "kinematics",
+     "definition": "the study of motion without considering its causes"
+    },
+    {
+     "term": "magnitude",
+     "definition": "size or amount"
+    },
+    {
+     "term": "position",
+     "definition": "the location of an object at any particular time"
+    },
+    {
+     "term": "reference frame",
+     "definition": "a coordinate system from which the positions of objects are described"
+    },
+    {
+     "term": "scalar",
+     "definition": "a quantity that has magnitude (and possibly sign) but no direction"
+    },
+    {
+     "term": "vector",
+     "definition": "a quantity that has both magnitude and direction"
+    },
+    {
+     "term": "average speed",
+     "definition": "distance traveled divided by time during which motion occurs"
+    },
+    {
+     "term": "average velocity",
+     "definition": "displacement divided by time over which displacement occurs"
+    },
+    {
+     "term": "instantaneous speed",
+     "definition": "speed at a specific instant in time"
+    },
+    {
+     "term": "instantaneous velocity",
+     "definition": "velocity at a specific instant in time"
+    },
+    {
+     "term": "speed",
+     "definition": "rate at which an object changes its location"
+    },
+    {
+     "term": "velocity",
+     "definition": "the speed and direction of an object"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "the variable that changes as the independent variable changes"
+    },
+    {
+     "term": "independent variable",
+     "definition": "the variable, usually along the horizontal axis of a graph, that does not change based on human or experimental action; in physics this is usually time"
+    },
+    {
+     "term": "tangent",
+     "definition": "a line that touches another at exactly one point"
+    },
+    {
+     "term": "acceleration",
+     "definition": "the rate at which velocity changes"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Acceleration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "average acceleration",
+     "definition": "change in velocity divided by the time interval over which it changed"
+    },
+    {
+     "term": "instantaneous acceleration",
+     "definition": "rate of change of velocity at a specific instant in time"
+    },
+    {
+     "term": "negative acceleration",
+     "definition": "a component of acceleration in the negative direction of the component axis"
+    },
+    {
+     "term": "acceleration due to gravity",
+     "definition": "acceleration of an object that is subject only to the force of gravity; near Earth’s surface this acceleration is 9.80 m/s²"
+    },
+    {
+     "term": "constant acceleration",
+     "definition": "acceleration that does not change with respect to time"
+    },
+    {
+     "term": "kinematic equations",
+     "definition": "the five equations that describe constant acceleration motion in terms of time, displacement, velocity, and acceleration"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Forces and Newton’s Laws of Motion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "dynamics",
+     "definition": "the study of how forces affect the motion of objects and systems"
+    },
+    {
+     "term": "external force",
+     "definition": "a force acting on an object or system that originates outside of the object or system"
+    },
+    {
+     "term": "force",
+     "definition": "a push or pull on an object with a specific magnitude and direction; can be represented by vectors; can be expressed as a multiple of a standard force; the SI unit of force is the Newton (N)"
+    },
+    {
+     "term": "free-body diagram",
+     "definition": "a diagram showing all external forces acting on a body"
+    },
+    {
+     "term": "net external force",
+     "definition": "the sum of all external forces acting on an object or system"
+    },
+    {
+     "term": "net force",
+     "definition": "the sum of all forces acting on an object or system"
+    },
+    {
+     "term": "friction",
+     "definition": "an external force that acts opposite to the direction of motion or, for when there is no relative motion, in the direction needed to prevent slipping"
+    },
+    {
+     "term": "inertia",
+     "definition": "the tendency of an object at rest to remain at rest, or for a moving object to remain in motion in a straight line and at a constant speed"
+    },
+    {
+     "term": "law of inertia",
+     "definition": "Newton’s first law of motion: a body at rest remains at rest or, if in motion, remains in motion at a constant speed in a straight line, unless acted on by a net external force; also known as the law of inertia"
+    },
+    {
+     "term": "mass",
+     "definition": "the quantity of matter in a substance; the SI unit of mass is the kilogram"
+    },
+    {
+     "term": "Newton’s first law of motion",
+     "definition": "a body at rest remains at rest or, if in motion, remains in motion at a constant speed in a straight line, unless acted on by a net external force; also known as the law of inertia"
+    },
+    {
+     "term": "system",
+     "definition": "one or more objects of interest for which only the forces acting on them from the outside are considered, but not the forces acting between them or inside them"
+    },
+    {
+     "term": "rolling resistance",
+     "definition": "various forces that may impede a rolling wheel; these include axle friction, drag, and imperfectly elastic deformation of the wheel and/or surface"
+    },
+    {
+     "term": "freefall",
+     "definition": "a situation in which the only force acting on an object is the force of gravity"
+    },
+    {
+     "term": "Newton’s second law of motion",
+     "definition": "the net external force, \\({\\mathbf{F}}_{\\text{net}}\\text{,}\\) on an object is proportional to and in the same direction as the acceleration of the object, a, and also proportional to the object’s mass, m; defined mathematically as \\({\\mathbf{F}}_{\\text{net}}=m\\mathbf{a}\\) or \\(Σ\\textbf{F}=m\\textbf{a}\\text{.}\\)"
+    },
+    {
+     "term": "weight",
+     "definition": "the force of gravity, W, acting on an object of mass m; defined mathematically as W = mg, where g is the magnitude and direction of the acceleration due to gravity"
+    },
+    {
+     "term": "Newton’s third law of motion",
+     "definition": "when one body exerts a force on a second body, the first body experiences a force that is equal in magnitude and opposite in direction to the force that it exerts"
+    },
+    {
+     "term": "normal force",
+     "definition": "that component of the contact force between two objects, which acts perpendicularly to and away from their plane of contact"
+    },
+    {
+     "term": "tension",
+     "definition": "a pulling force that acts along a connecting medium, especially a stretched flexible connector, such as a rope or cable; when a rope supports the weight of an object, the force exerted on the object by the rope is called tension"
+    },
+    {
+     "term": "thrust",
+     "definition": "a force that pushes an object forward in response to the backward ejection of mass by the object; rockets and airplanes are pushed forward by a thrust reaction force in response to ejecting gases backward"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Motion in Two Dimensions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "graphical method",
+     "definition": "drawing vectors on a graph to add them using the head-to-tail method"
+    },
+    {
+     "term": "head (of a vector)",
+     "definition": "the end point of a vector; the location of the vector’s arrow; also referred to as the tip"
+    },
+    {
+     "term": "head-to-tail method",
+     "definition": "a method of adding vectors in which the tail of each vector is placed at the head of the previous vector"
+    },
+    {
+     "term": "resultant",
+     "definition": "the sum of the a collection of vectors"
+    },
+    {
+     "term": "resultant vector",
+     "definition": "the vector sum of two or more vectors"
+    },
+    {
+     "term": "tail",
+     "definition": "the starting point of a vector; the point opposite to the head or tip of the arrow"
+    },
+    {
+     "term": "vector addition",
+     "definition": "adding together two or more vectors"
+    },
+    {
+     "term": "analytical method",
+     "definition": "the method of determining the magnitude and direction of a resultant vector using the Pythagorean theorem and trigonometric identities"
+    },
+    {
+     "term": "component (of a 2-dimensional vector)",
+     "definition": "a piece of a vector that points in a particular direction, usually in the direction of one of the axes of a chosen coordinate system; every 2-d vector can be expressed as a sum of two perpendicular vector components"
+    },
+    {
+     "term": "air resistance",
+     "definition": "a frictional force that slows the motion of objects as they travel through the air; when solving basic physics problems, air resistance is assumed to be zero"
+    },
+    {
+     "term": "maximum height (of a projectile)",
+     "definition": "the highest altitude, or maximum displacement in the vertical position reached in the path of a projectile"
+    },
+    {
+     "term": "projectile",
+     "definition": "an object that travels through the air and experiences only acceleration due to gravity"
+    },
+    {
+     "term": "projectile motion",
+     "definition": "the motion of an object that is subject only to the acceleration of gravity"
+    },
+    {
+     "term": "range",
+     "definition": "the maximum horizontal distance that a projectile travels"
+    },
+    {
+     "term": "trajectory",
+     "definition": "the path of a projectile through the air"
+    },
+    {
+     "term": "kinetic friction",
+     "definition": "a force that opposes the motion of two systems that are in contact and moving relative to one another"
+    },
+    {
+     "term": "static friction",
+     "definition": "a force that prevents the relative motion of two systems that are in contact and are not moving relative to one another"
+    },
+    {
+     "term": "amplitude",
+     "definition": "the maximum displacement from the equilibrium position of an object oscillating around the equilibrium position"
+    },
+    {
+     "term": "deformation",
+     "definition": "displacement from equilibrium, or change in shape due to the application of force"
+    },
+    {
+     "term": "equilibrium position",
+     "definition": "where an object would naturally rest in the absence of a net force"
+    },
+    {
+     "term": "frequency",
+     "definition": "number of events per unit of time"
+    },
+    {
+     "term": "Hooke’s law",
+     "definition": "proportional relationship between the force F on a material and the deformation ΔL it causes, \\(\\mathbf{F}=\\mathbf{k}ΔL\\)"
+    },
+    {
+     "term": "oscillate",
+     "definition": "moving back and forth regularly between two points"
+    },
+    {
+     "term": "period",
+     "definition": "time it takes to complete one oscillation"
+    },
+    {
+     "term": "periodic motion",
+     "definition": "motion that repeats itself at regular time intervals"
+    },
+    {
+     "term": "restoring force",
+     "definition": "force acting in opposition to the force causing the deformation"
+    },
+    {
+     "term": "simple harmonic motion",
+     "definition": "the oscillatory motion in a system where the net force can be described by Hooke’s law"
+    },
+    {
+     "term": "simple pendulum",
+     "definition": "an object with a small mass suspended from a light wire or string"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Circular and Rotational Motion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angle of rotation",
+     "definition": "the ratio of the arc length to the radius of curvature of a circular path"
+    },
+    {
+     "term": "angular velocity",
+     "definition": "( \\(\\boldsymbol{ω}\\) ) the rate of change in the angular position of an object following a circular path"
+    },
+    {
+     "term": "arc length",
+     "definition": "( Δs ) the distance traveled by an object along a circular path"
+    },
+    {
+     "term": "circular motion",
+     "definition": "the motion of an object along a circular path"
+    },
+    {
+     "term": "radius of curvature",
+     "definition": "the distance between the center of a circular path and the path"
+    },
+    {
+     "term": "rotational motion",
+     "definition": "the circular motion of an object about an axis of rotation"
+    },
+    {
+     "term": "spin",
+     "definition": "rotation about an axis that goes through the center of mass of the object"
+    },
+    {
+     "term": "tangential velocity",
+     "definition": "the instantaneous linear velocity of an object in circular or rotational motion"
+    },
+    {
+     "term": "centrifugal force",
+     "definition": "a fictitious force that acts in the direction opposite the centripetal acceleration"
+    },
+    {
+     "term": "centripetal acceleration",
+     "definition": "the component of the acceleration of an object perpendicular to the velocity; an object moving in a circular path experiences centripetal acceleration directed toward the center of the circle"
+    },
+    {
+     "term": "centripetal force",
+     "definition": "the component of the net force which is perpendicular to the velocity; an object moving in a circular path does so due to a centripetal force"
+    },
+    {
+     "term": "uniform circular motion",
+     "definition": "the motion of an object in a circular path at constant speed"
+    },
+    {
+     "term": "angular acceleration",
+     "definition": "the rate of change of angular velocity with time"
+    },
+    {
+     "term": "kinematics of rotational motion",
+     "definition": "the relationships between rotation angle, angular velocity, angular acceleration, and time"
+    },
+    {
+     "term": "lever arm",
+     "definition": "the distance between the point of rotation (pivot point) and the location where force is applied"
+    },
+    {
+     "term": "tangential acceleration",
+     "definition": "the acceleration in a direction tangent to the circular path of motion and in the same direction or opposite direction as the tangential velocity"
+    },
+    {
+     "term": "torque",
+     "definition": "the effectiveness of a force to change the rotational speed of an object"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Newton's Law of Gravitation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "aphelion",
+     "definition": "the point farthest from the sun in the path of an orbiting planet (called apoapsis for other celestial bodies)"
+    },
+    {
+     "term": "Copernican model",
+     "definition": "the model of the solar system where the sun is at the center of the solar system and all the planets orbit around it; this is also called the heliocentric model"
+    },
+    {
+     "term": "eccentricity",
+     "definition": "a measure of the separation of the foci of an ellipse"
+    },
+    {
+     "term": "Kepler’s laws of planetary motion",
+     "definition": "three laws derived by Johannes Kepler that describe the properties of all orbiting satellites"
+    },
+    {
+     "term": "perihelion",
+     "definition": "closest distance between a planet and the sun (called periapsis for other celestial bodies)"
+    },
+    {
+     "term": "Ptolemaic model",
+     "definition": "the model of the solar system where Earth is at the center of the solar system and the sun and all the planets orbit around it; this is also called the geocentric model"
+    },
+    {
+     "term": "Einstein’s theory of general relativity",
+     "definition": "the theory that gravitational force results from the bending of spacetime by an object’s mass"
+    },
+    {
+     "term": "gravitational constant",
+     "definition": "the proportionality constant in Newton’s law of universal gravitation"
+    },
+    {
+     "term": "Newton’s universal law of gravitation",
+     "definition": "states that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Momentum",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "change in momentum",
+     "definition": "the difference between the final and initial values of momentum; the mass times the change in velocity"
+    },
+    {
+     "term": "impulse",
+     "definition": "average net external force multiplied by the time the force acts; equal to the change in momentum"
+    },
+    {
+     "term": "impulse–momentum theorem",
+     "definition": "the impulse, or change in momentum, is the product of the net external force and the time over which the force acts"
+    },
+    {
+     "term": "linear momentum",
+     "definition": "the product of a system's mass and velocity"
+    },
+    {
+     "term": "angular momentum",
+     "definition": "the product of the moment of inertia and angular velocity"
+    },
+    {
+     "term": "isolated system",
+     "definition": "system in which the net external force is zero"
+    },
+    {
+     "term": "law of conservation of momentum",
+     "definition": "when the net external force is zero, the total momentum of the system is conserved or constant"
+    },
+    {
+     "term": "elastic collision",
+     "definition": "collision in which objects separate after impact and kinetic energy is conserved"
+    },
+    {
+     "term": "inelastic collision",
+     "definition": "collision in which kinetic energy is not conserved"
+    },
+    {
+     "term": "perfectly inelastic collision",
+     "definition": "collision in which objects stick together after impact and kinetic energy is not conserved"
+    },
+    {
+     "term": "point masses",
+     "definition": "structureless particles that cannot rotate or spin"
+    },
+    {
+     "term": "recoil",
+     "definition": "backward movement of an object caused by the transfer of momentum from another object in a collision"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Work, Energy, and Simple Machines",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "energy",
+     "definition": "the ability to do work"
+    },
+    {
+     "term": "gravitational potential energy",
+     "definition": "energy acquired by doing work against gravity"
+    },
+    {
+     "term": "joule",
+     "definition": "the metric unit for work and energy; equal to 1 newton meter (N∙m)"
+    },
+    {
+     "term": "kinetic energy",
+     "definition": "energy of motion"
+    },
+    {
+     "term": "mechanical energy",
+     "definition": "kinetic or potential energy"
+    },
+    {
+     "term": "power",
+     "definition": "the rate at which work is done"
+    },
+    {
+     "term": "potential energy",
+     "definition": "stored energy"
+    },
+    {
+     "term": "watt",
+     "definition": "the metric unit of power; equivalent to joules per second"
+    },
+    {
+     "term": "work",
+     "definition": "force multiplied by distance"
+    },
+    {
+     "term": "work–energy theorem",
+     "definition": "states that the net work done on a system equals the change in kinetic energy"
+    },
+    {
+     "term": "law of conservation of energy",
+     "definition": "states that energy is neither created nor destroyed"
+    },
+    {
+     "term": "complex machine",
+     "definition": "a machine that combines two or more simple machines"
+    },
+    {
+     "term": "efficiency",
+     "definition": "output work divided by input work"
+    },
+    {
+     "term": "ideal mechanical advantage",
+     "definition": "the mechanical advantage of an idealized machine that loses no energy to friction"
+    },
+    {
+     "term": "inclined plane",
+     "definition": "a simple machine consisting of a slope"
+    },
+    {
+     "term": "input work",
+     "definition": "effort force multiplied by the distance over which it is applied"
+    },
+    {
+     "term": "lever",
+     "definition": "a simple machine consisting of a rigid arm that pivots on a fulcrum"
+    },
+    {
+     "term": "mechanical advantage",
+     "definition": "the number of times the input force is multiplied"
+    },
+    {
+     "term": "output work",
+     "definition": "output force multiplied by the distance over which it acts"
+    },
+    {
+     "term": "pulley",
+     "definition": "a simple machine consisting of a rope that passes over one or more grooved wheels"
+    },
+    {
+     "term": "screw",
+     "definition": "a simple machine consisting of a spiral inclined plane"
+    },
+    {
+     "term": "simple machine",
+     "definition": "a machine that makes work easier by changing the amount or direction of force required to move an object"
+    },
+    {
+     "term": "wedge",
+     "definition": "a simple machine consisting of two back-to-back inclined planes"
+    },
+    {
+     "term": "wheel and axle",
+     "definition": "a simple machine consisting of a rod fixed to the center of a wheel"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Special Relativity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "ether",
+     "definition": "scientists once believed there was a medium that carried light waves; eventually, experiments proved that ether does not exist"
+    },
+    {
+     "term": "frame of reference",
+     "definition": "the point or collection of points arbitrarily chosen, which motion is measured in relation to"
+    },
+    {
+     "term": "inertial reference frame",
+     "definition": "a frame of reference where all objects follow Newton’s first law of motion"
+    },
+    {
+     "term": "general relativity",
+     "definition": "the theory proposed to explain gravity and acceleration"
+    },
+    {
+     "term": "postulate",
+     "definition": "a statement that is assumed to be true for the purposes of reasoning in a scientific or mathematic argument"
+    },
+    {
+     "term": "relativity",
+     "definition": "the explanation of how objects move relative to one another"
+    },
+    {
+     "term": "simultaneity",
+     "definition": "the property of events that occur at the same time"
+    },
+    {
+     "term": "special relativity",
+     "definition": "the theory proposed to explain the consequences of requiring the speed of light and the laws of physics to be the same in all inertial frames"
+    },
+    {
+     "term": "binding energy",
+     "definition": "the energy equivalent of the difference between the mass of a nucleus and the masses of its nucleons"
+    },
+    {
+     "term": "length contraction",
+     "definition": "the shortening of an object as seen by an observer who is moving relative to the frame of reference of the object"
+    },
+    {
+     "term": "mass defect",
+     "definition": "the difference between the mass of a nucleus and the masses of its nucleons"
+    },
+    {
+     "term": "proper length",
+     "definition": "the length of an object within its own frame of reference, as opposed to the length observed by an observer moving relative to that frame of reference"
+    },
+    {
+     "term": "relativistic",
+     "definition": "having to do with modern relativity, such as the effects that become significant only when an object is moving close enough to the speed of light for γ to be significantly greater than 1"
+    },
+    {
+     "term": "relativistic energy",
+     "definition": "the total energy of a moving object or particle E = γmc², which includes both its rest energy mc² and its kinetic energy"
+    },
+    {
+     "term": "relativistic factor",
+     "definition": "\\(γ=\\frac{1}{\\sqrt{1-\\frac{{\\mathbf{u}}^{2}}{c^{2}}}}\\), where u is the velocity of a moving object and c is the speed of light"
+    },
+    {
+     "term": "relativistic momentum",
+     "definition": "p = γmu, where γ is the relativistic factor, m is rest mass of an object, and u is the velocity relative to an observer"
+    },
+    {
+     "term": "rest mass",
+     "definition": "the mass of an object that is motionless with respect to its frame of reference"
+    },
+    {
+     "term": "time dilation",
+     "definition": "the contraction of time as seen by an observer in a frame of reference that is moving relative to the observer"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Thermal Energy, Heat, and Work",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absolute zero",
+     "definition": "lowest possible temperature; the temperature at which all molecular motion ceases"
+    },
+    {
+     "term": "Celsius scale",
+     "definition": "temperature scale in which the freezing point of water is 0 °C and the boiling point of water is 100 °C at 1 atm of pressure"
+    },
+    {
+     "term": "degree Celsius",
+     "definition": "unit on the Celsius temperature scale"
+    },
+    {
+     "term": "degree Fahrenheit",
+     "definition": "unit on the Fahrenheit temperature scale"
+    },
+    {
+     "term": "Fahrenheit scale",
+     "definition": "temperature scale in which the freezing point of water is 32 °F and the boiling point of water is 212 °F"
+    },
+    {
+     "term": "heat",
+     "definition": "transfer of thermal (or internal) energy due to a temperature difference"
+    },
+    {
+     "term": "Kelvin",
+     "definition": "unit on the Kelvin temperature scale; note that it is never referred to in terms of “degrees” Kelvin"
+    },
+    {
+     "term": "Kelvin scale",
+     "definition": "temperature scale in which 0 K is the lowest possible temperature, representing absolute zero"
+    },
+    {
+     "term": "temperature",
+     "definition": "quantity measured by a thermometer"
+    },
+    {
+     "term": "thermal energy",
+     "definition": "average random kinetic energy of a molecule or an atom"
+    },
+    {
+     "term": "conduction",
+     "definition": "heat transfer through stationary matter by physical contact"
+    },
+    {
+     "term": "convection",
+     "definition": "heat transfer by the movement of fluid"
+    },
+    {
+     "term": "heat capacity",
+     "definition": "amount of heat necessary to change the temperature of a substance by 1.00 °C"
+    },
+    {
+     "term": "radiation",
+     "definition": "energy transferred by electromagnetic waves"
+    },
+    {
+     "term": "specific heat",
+     "definition": "amount of heat necessary to change the temperature of 1.00 kg of a substance by 1.00 °C"
+    },
+    {
+     "term": "condensation",
+     "definition": "phase change from gas to liquid"
+    },
+    {
+     "term": "freezing",
+     "definition": "phase change from liquid to solid"
+    },
+    {
+     "term": "latent heat",
+     "definition": "heat related to the phase change of a substance rather than a change of temperature"
+    },
+    {
+     "term": "latent heat of fusion",
+     "definition": "amount of heat needed to cause a phase change between solid and liquid"
+    },
+    {
+     "term": "latent heat of vaporization",
+     "definition": "amount of heat needed to cause a phase change between liquid and gas"
+    },
+    {
+     "term": "melting",
+     "definition": "phase change from solid to liquid"
+    },
+    {
+     "term": "phase change",
+     "definition": "transition between solid, liquid, or gas states of a substance"
+    },
+    {
+     "term": "plasma",
+     "definition": "ionized gas that is a combination of the negatively charged free electrons and positively charged ions"
+    },
+    {
+     "term": "sublimation",
+     "definition": "phase change from solid to gas"
+    },
+    {
+     "term": "vaporization",
+     "definition": "phase change from liquid to gas"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Thermodynamics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "thermal equilibrium",
+     "definition": "condition in which heat no longer transfers energy between two objects that are in contact; the two objects have the same temperature"
+    },
+    {
+     "term": "zeroth law of thermodynamics",
+     "definition": "states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object"
+    },
+    {
+     "term": "Boltzmann constant",
+     "definition": "constant with the value k = 1.38×10⁻²³ J/K, which is used in the ideal gas law"
+    },
+    {
+     "term": "first law of thermodynamics",
+     "definition": "states that the change in internal energy of a system equals the net energy transfer by heat into the system minus the net work done by the system"
+    },
+    {
+     "term": "ideal gas law",
+     "definition": "physical law that relates the pressure and volume of a gas to the number of gas molecules or atoms, or number of moles of gas, and the absolute temperature of the gas"
+    },
+    {
+     "term": "internal energy",
+     "definition": "sum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules)"
+    },
+    {
+     "term": "pressure",
+     "definition": "force per unit area perpendicular to the force, over which the force acts"
+    },
+    {
+     "term": "entropy",
+     "definition": "measurement of a system's disorder and how much energy is not available to do work in a system"
+    },
+    {
+     "term": "second law of thermodynamics",
+     "definition": "states that the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases"
+    },
+    {
+     "term": "cyclical process",
+     "definition": "process in which a system is brought back to its original state at the end of every cycle"
+    },
+    {
+     "term": "heat engine",
+     "definition": "machine that uses energy transfer by heat to do work"
+    },
+    {
+     "term": "heat pump",
+     "definition": "machine that generates the heat transfer of energy from cold to hot"
+    },
+    {
+     "term": "thermal efficiency",
+     "definition": "ratio of useful energy output to the energy input"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Waves and Their Properties",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "longitudinal wave",
+     "definition": "wave in which the disturbance is parallel to the direction of propagation"
+    },
+    {
+     "term": "mechanical wave",
+     "definition": "wave that requires a medium through which it can travel"
+    },
+    {
+     "term": "medium",
+     "definition": "solid, liquid, or gas material through which a wave propagates"
+    },
+    {
+     "term": "periodic wave",
+     "definition": "wave that repeats the same oscillation for several cycles and is associated with simple harmonic motion"
+    },
+    {
+     "term": "pulse wave",
+     "definition": "sudden disturbance with only one wave or a few waves generated"
+    },
+    {
+     "term": "transverse wave",
+     "definition": "wave in which the disturbance is perpendicular to the direction of propagation"
+    },
+    {
+     "term": "wave",
+     "definition": "disturbance that moves from its source and carries energy"
+    },
+    {
+     "term": "wavelength",
+     "definition": "distance between adjacent identical parts of a wave"
+    },
+    {
+     "term": "wave velocity",
+     "definition": "speed at which the disturbance moves; also called the propagation velocity or propagation speed"
+    },
+    {
+     "term": "antinode",
+     "definition": "location of maximum amplitude in standing waves"
+    },
+    {
+     "term": "constructive interference",
+     "definition": "when two waves arrive at the same point exactly in phase; that is, the crests of the two waves are precisely aligned, as are the troughs"
+    },
+    {
+     "term": "destructive interference",
+     "definition": "when two identical waves arrive at the same point exactly out of phase that is precisely aligned crest to trough"
+    },
+    {
+     "term": "inversion",
+     "definition": "vertical flipping of a wave after reflection from a fixed end"
+    },
+    {
+     "term": "nodes",
+     "definition": "points where the string does not move; more generally, points where the wave disturbance is zero in a standing wave"
+    },
+    {
+     "term": "reflection",
+     "definition": "change in direction of a wave at a boundary or fixed end"
+    },
+    {
+     "term": "refraction",
+     "definition": "bending of a wave as it passes from one medium to another medium with a different density"
+    },
+    {
+     "term": "standing wave",
+     "definition": "wave made by the superposition of two waves of the same amplitude and wavelength moving in opposite directions and which appears to vibrate in place"
+    },
+    {
+     "term": "superposition",
+     "definition": "phenomenon that occurs when two or more waves arrive at the same point"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Sound",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "rarefaction",
+     "definition": "a low-pressure region in a sound wave"
+    },
+    {
+     "term": "sound",
+     "definition": "a disturbance of matter that is transmitted from its source outward by longitudinal waves"
+    },
+    {
+     "term": "amplitude",
+     "definition": "the amount that matter is disrupted during a sound wave, as measured by the difference in height between the crests and troughs of the sound wave."
+    },
+    {
+     "term": "decibel",
+     "definition": "a unit used to describe sound intensity levels"
+    },
+    {
+     "term": "hearing",
+     "definition": "the perception of sound"
+    },
+    {
+     "term": "loudness",
+     "definition": "the perception of sound intensity"
+    },
+    {
+     "term": "pitch",
+     "definition": "the perception of the frequency of a sound"
+    },
+    {
+     "term": "sound intensity",
+     "definition": "the power per unit area carried by a sound wave"
+    },
+    {
+     "term": "sound intensity level",
+     "definition": "the level of sound relative to a fixed standard related to human hearing"
+    },
+    {
+     "term": "Doppler effect",
+     "definition": "an alteration in the observed frequency of a sound due to relative motion between the source and the observer"
+    },
+    {
+     "term": "sonic boom",
+     "definition": "a constructive interference of sound created by an object moving faster than sound"
+    },
+    {
+     "term": "beat",
+     "definition": "a phenomenon produced by the superposition of two waves with slightly different frequencies but the same amplitude"
+    },
+    {
+     "term": "beat frequency",
+     "definition": "the frequency of the amplitude fluctuations of a wave"
+    },
+    {
+     "term": "damping",
+     "definition": "the reduction in amplitude over time as the energy of an oscillation dissipates"
+    },
+    {
+     "term": "fundamental",
+     "definition": "the lowest-frequency resonance"
+    },
+    {
+     "term": "harmonics",
+     "definition": "the term used to refer to the fundamental and its overtones"
+    },
+    {
+     "term": "natural frequency",
+     "definition": "the frequency at which a system would oscillate if there were no driving and no damping forces"
+    },
+    {
+     "term": "overtones",
+     "definition": "all resonant frequencies higher than the fundamental"
+    },
+    {
+     "term": "resonance",
+     "definition": "the phenomenon of driving a system with a frequency equal to the system's natural frequency"
+    },
+    {
+     "term": "resonate",
+     "definition": "to drive a system at its natural frequency"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Light",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "electric field",
+     "definition": "a field that tells us the force per unit charge at all locations in space around a charge distribution"
+    },
+    {
+     "term": "electromagnetic radiation (EMR)",
+     "definition": "radiant energy that consists of oscillating electric and magnetic fields"
+    },
+    {
+     "term": "magnetic field",
+     "definition": "the directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force"
+    },
+    {
+     "term": "Maxwell’s equations",
+     "definition": "equations that describe the interrelationship between electric and magnetic fields, and how these fields combine to form electromagnetic radiation"
+    },
+    {
+     "term": "illuminance",
+     "definition": "number of lumens per square meter, given in units of lux (lx)"
+    },
+    {
+     "term": "interference",
+     "definition": "increased or decreased light intensity caused by the phase differences between waves"
+    },
+    {
+     "term": "lumens",
+     "definition": "unit of measure for luminous flux"
+    },
+    {
+     "term": "luminous flux",
+     "definition": "rate at which light is radiated from a source"
+    },
+    {
+     "term": "lux",
+     "definition": "unit of measure for illuminance"
+    },
+    {
+     "term": "polarized light",
+     "definition": "light whose electric field component vibrates in a specific plane"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Mirrors and Lenses",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "angle of incidence",
+     "definition": "the angle, with respect to the normal, at which a ray meets a boundary between media or a reflective surface"
+    },
+    {
+     "term": "angle of reflection",
+     "definition": "the angle, with respect to the normal, at which a ray leaves a reflective surface"
+    },
+    {
+     "term": "central axis",
+     "definition": "a line perpendicular to the center of a lens or mirror extending in both directions"
+    },
+    {
+     "term": "concave mirror",
+     "definition": "a mirror with a reflective side that is curved inward"
+    },
+    {
+     "term": "convex mirror",
+     "definition": "a mirror with a reflective side that is curved outward"
+    },
+    {
+     "term": "focal length",
+     "definition": "the distance from the focal point to the mirror"
+    },
+    {
+     "term": "focal point",
+     "definition": "the point at which rays converge or appear to converge"
+    },
+    {
+     "term": "law of reflection",
+     "definition": "the law that indicates the angle of reflection equals the angle of incidence"
+    },
+    {
+     "term": "law of refraction",
+     "definition": "the law that describes the relationship between refractive indices of materials on both sides of a boundary and the change in the path of light crossing the boundary, as given by the equation n₁ sin θ₁ = n₂ sin θ₂"
+    },
+    {
+     "term": "ray",
+     "definition": "light traveling in a straight line"
+    },
+    {
+     "term": "real image",
+     "definition": "an optical image formed when light rays converge and pass through the image, producing an image that can be projected onto a screen"
+    },
+    {
+     "term": "virtual image",
+     "definition": "the point from which light rays appear to diverge without actually doing so"
+    },
+    {
+     "term": "angle of refraction",
+     "definition": "the angle between the normal and the refracted ray"
+    },
+    {
+     "term": "critical angle",
+     "definition": "an incident angle that produces an angle of refraction of 90°"
+    },
+    {
+     "term": "dispersion",
+     "definition": "separation of white light into its component wavelengths"
+    },
+    {
+     "term": "incident ray",
+     "definition": "the incoming ray toward a medium boundary or a reflective surface"
+    },
+    {
+     "term": "index of refraction",
+     "definition": "the speed of light in a vacuum divided by the speed of light in a given material"
+    },
+    {
+     "term": "refracted ray",
+     "definition": "the light ray after it has been refracted"
+    },
+    {
+     "term": "Snell’s law",
+     "definition": "the law of refraction expressed mathematically as n₁ sin θ₁ = n₂ sin θ₂"
+    },
+    {
+     "term": "total internal reflection",
+     "definition": "reflection of light traveling through a medium with a large refractive index at a boundary of a medium with a low refractive index under conditions such that refraction cannot occur"
+    },
+    {
+     "term": "aberration",
+     "definition": "a distortion in an image produced by a lens"
+    },
+    {
+     "term": "chromatic aberration",
+     "definition": "an aberration related to color"
+    },
+    {
+     "term": "concave lens",
+     "definition": "a lens that causes light rays to diverge from the central axis"
+    },
+    {
+     "term": "converging lens",
+     "definition": "a convex lens"
+    },
+    {
+     "term": "convex lens",
+     "definition": "a lens that causes light rays to converge toward the central axis"
+    },
+    {
+     "term": "diverging lens",
+     "definition": "a concave lens"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Diffraction and Interference",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "diffraction",
+     "definition": "bending of a wave around the edges of an opening or an obstacle"
+    },
+    {
+     "term": "Huygens’s principle",
+     "definition": "Every point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets."
+    },
+    {
+     "term": "monochromatic",
+     "definition": "one color"
+    },
+    {
+     "term": "wavefront",
+     "definition": "points on a wave surface that all share an identical, constant phase"
+    },
+    {
+     "term": "diffraction grating",
+     "definition": "many of evenly spaced slits having dimensions such that they produce an interference pattern"
+    },
+    {
+     "term": "differential interference contrast (DIC)",
+     "definition": "separating a polarized light source into two beams polarized at right angles to each other and coherent with each other then, after passing through the sample, recombining and realigning the beams so they have the same plane of polarization, and then creating an interference pattern caused by the differences in their optical path and the refractive indices of the parts of the sample they passed through; the result is an image with contrast and shadowing that could not be observed with traditional optics"
+    },
+    {
+     "term": "iridescence",
+     "definition": "the effect that occurs when tiny, fingerlike structures in regular patterns act as reflection gratings, producing constructive interference that gives feathers colors not solely due to their pigmentation"
+    },
+    {
+     "term": "laser",
+     "definition": "acronym for a device that produces light amplification by stimulated emission of radiation"
+    },
+    {
+     "term": "monochromator",
+     "definition": "device that separates the various wavelengths of incoming light and allows a beam with only a specific wavelength to pass through"
+    },
+    {
+     "term": "Rayleigh criterion",
+     "definition": "two images are just resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other"
+    },
+    {
+     "term": "resolution",
+     "definition": "degree to which two images can be distinguished from one another, which is limited by diffraction"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Static Electricity",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conductor",
+     "definition": "material through which electric charge can easily move, such as metals"
+    },
+    {
+     "term": "electron",
+     "definition": "subatomic particle that carries one indivisible unit of negative electric charge"
+    },
+    {
+     "term": "induction",
+     "definition": "creating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching)"
+    },
+    {
+     "term": "insulator",
+     "definition": "material through which a charge does not move, such as rubber"
+    },
+    {
+     "term": "law of conservation of charge",
+     "definition": "states that total charge is constant in any process"
+    },
+    {
+     "term": "polarization",
+     "definition": "separation of charge induced by nearby excess charge"
+    },
+    {
+     "term": "proton",
+     "definition": "subatomic particle that carries the same magnitude charge as the electron, but its charge is positive"
+    },
+    {
+     "term": "Coulomb’s law",
+     "definition": "describes the electrostatic force between charged objects, which is proportional to the charge on each object and inversely proportional to the square of the distance between the objects"
+    },
+    {
+     "term": "inverse-square law",
+     "definition": "law that has the form of a ratio, with the denominator being the distance squared"
+    },
+    {
+     "term": "electric field",
+     "definition": "defines the force per unit charge at all locations in space around a charge distribution"
+    },
+    {
+     "term": "test charge",
+     "definition": "positive electric charge whose with a charge magnitude so small that it does not significantly perturb any nearby charge distribution"
+    },
+    {
+     "term": "electric potential",
+     "definition": "the electric potential energy per unit charge"
+    },
+    {
+     "term": "electric potential energy",
+     "definition": "the work that a charge can do by virtue of its position in an electric field"
+    },
+    {
+     "term": "capacitor",
+     "definition": "arrangement of objects that can store electrical energy by virtue of their geometry"
+    },
+    {
+     "term": "dielectric",
+     "definition": "electrically insulating material that becomes polarized in an electric field"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Electrical Circuits",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "alternating current",
+     "definition": "electric current whose direction alternates back and forth at regular intervals"
+    },
+    {
+     "term": "ampere",
+     "definition": "unit for electric current; one ampere is one coulomb per second ( 1 A = 1 C/s )"
+    },
+    {
+     "term": "conventional current",
+     "definition": "flows in the direction that a positive charge would flow if it could move"
+    },
+    {
+     "term": "direct current",
+     "definition": "electric current that flows in a single direction"
+    },
+    {
+     "term": "electric current",
+     "definition": "electric charge that is moving"
+    },
+    {
+     "term": "nonohmic",
+     "definition": "material that does not follow Ohm’s law"
+    },
+    {
+     "term": "ohmic",
+     "definition": "material that obeys Ohm’s law"
+    },
+    {
+     "term": "Ohm’s law",
+     "definition": "electric current is proportional to the voltage applied across a circuit or other path"
+    },
+    {
+     "term": "resistance",
+     "definition": "how much a circuit element opposes the passage of electric current; it appears as the constant of proportionality in Ohm’s law"
+    },
+    {
+     "term": "circuit diagram",
+     "definition": "schematic drawing of an electrical circuit including all circuit elements, such as resistors, capacitors, batteries, and so on"
+    },
+    {
+     "term": "electric circuit",
+     "definition": "physical network of paths through which electric current can flow"
+    },
+    {
+     "term": "equivalent resistor",
+     "definition": "resistance of a single resistor that is the same as the combined resistance of a group of resistors"
+    },
+    {
+     "term": "in series",
+     "definition": "when elements in a circuit are connected one after the other in the same branch of the circuit"
+    },
+    {
+     "term": "resistor",
+     "definition": "circuit element that provides a known resistance"
+    },
+    {
+     "term": "steady state",
+     "definition": "when the characteristics of a system do not change over time"
+    },
+    {
+     "term": "in parallel",
+     "definition": "when a group of resistors are connected side by side, with the top ends of the resistors connected together by a wire and the bottom ends connected together by a different wire"
+    },
+    {
+     "term": "electric power",
+     "definition": "rate at which electric energy is transferred in a circuit"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Magnetism",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Curie temperature",
+     "definition": "well-defined temperature for ferromagnetic materials above which they cannot be magnetized"
+    },
+    {
+     "term": "domain",
+     "definition": "region within a magnetic material in which the magnetic poles of individual atoms are aligned"
+    },
+    {
+     "term": "electromagnet",
+     "definition": "device that uses electric current to make a magnetic field"
+    },
+    {
+     "term": "electromagnetism",
+     "definition": "study of electric and magnetic phenomena"
+    },
+    {
+     "term": "ferromagnetic",
+     "definition": "material such as iron, cobalt, nickel, or gadolinium that exhibits strong magnetic effects"
+    },
+    {
+     "term": "magnetic dipole",
+     "definition": "term that describes magnets because they always have two poles: north and south"
+    },
+    {
+     "term": "magnetic field",
+     "definition": "directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force"
+    },
+    {
+     "term": "magnetic pole",
+     "definition": "part of a magnet that exerts the strongest force on other magnets or magnetic material"
+    },
+    {
+     "term": "magnetized",
+     "definition": "material that is induced to be magnetic or that is made into a permanent magnet"
+    },
+    {
+     "term": "north pole",
+     "definition": "part of a magnet that orients itself toward the geographic North Pole of Earth"
+    },
+    {
+     "term": "permanent magnet",
+     "definition": "material that retains its magnetic behavior for a long time, even when exposed to demagnetizing influences"
+    },
+    {
+     "term": "right-hand rule",
+     "definition": "rule involving curling the right-hand fingers from one vector to another; the direction in which the right thumb points is the direction of the resulting vector"
+    },
+    {
+     "term": "solenoid",
+     "definition": "uniform cylindrical coil of wire through which electric current is passed to produce a magnetic field"
+    },
+    {
+     "term": "south pole",
+     "definition": "part of a magnet that orients itself toward the geographic South Pole of Earth"
+    },
+    {
+     "term": "electric motor",
+     "definition": "device that transforms electrical energy into mechanical energy"
+    },
+    {
+     "term": "generator",
+     "definition": "device that transforms mechanical energy into electrical energy"
+    },
+    {
+     "term": "transformer",
+     "definition": "device that transforms voltages from one value to another"
+    },
+    {
+     "term": "emf",
+     "definition": "rate at which energy is drawn from a source per unit current flowing through a circuit"
+    },
+    {
+     "term": "induction",
+     "definition": "rate at which energy is drawn from a source per unit current flowing through a circuit"
+    },
+    {
+     "term": "magnetic flux",
+     "definition": "component of the magnetic field perpendicular to the surface area through which it passes and multiplied by the area"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "The Quantum Nature of Light",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "blackbody",
+     "definition": "object that absorbs all radiated energy that strikes it and also emits energy across all wavelengths of the electromagnetic spectrum"
+    },
+    {
+     "term": "quantized",
+     "definition": "the fact that certain physical entities exist only with particular discrete values and not every conceivable value"
+    },
+    {
+     "term": "quantum",
+     "definition": "discrete packet or bundle of a physical entity such as energy"
+    },
+    {
+     "term": "ultraviolet catastrophe",
+     "definition": "misconception that blackbodies would radiate high frequency energy at a much higher rate than energy radiated at lower frequencies"
+    },
+    {
+     "term": "electric eye",
+     "definition": "group of devices that use the photoelectric effect for detection"
+    },
+    {
+     "term": "photoelectric effect",
+     "definition": "phenomenon whereby some materials eject electrons when exposed to light"
+    },
+    {
+     "term": "photoelectron",
+     "definition": "electron that has been ejected from a material by a photon of light"
+    },
+    {
+     "term": "photon",
+     "definition": "a quantum, or particle, of electromagnetic radiation"
+    },
+    {
+     "term": "Compton effect",
+     "definition": "phenomenon whereby X-rays scattered from materials have decreased energy"
+    },
+    {
+     "term": "particle-wave duality",
+     "definition": "property of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave-like characteristics and waves have particle-like characteristics"
+    },
+    {
+     "term": "photon momentum",
+     "definition": "amount of momentum of a photon, calculated by \\(\\mathbf{p}=\\frac{h}{λ}\\)"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "The Atom",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "energy-level diagram",
+     "definition": "a diagram used to analyze the energy levels of electrons in the orbits of an atom"
+    },
+    {
+     "term": "excited state",
+     "definition": "any state beyond the n = 1 orbital in which the electron stores energy"
+    },
+    {
+     "term": "Fraunhofer lines",
+     "definition": "black lines shown on an absorption spectrum that show the wavelengths absorbed by a gas"
+    },
+    {
+     "term": "ground state",
+     "definition": "the n=1 orbital of an electron"
+    },
+    {
+     "term": "Heisenberg uncertainty principle",
+     "definition": "fundamental limit to the precision with which pairs of quantities such as momentum and position can be measured"
+    },
+    {
+     "term": "hydrogen-like atom",
+     "definition": "any atom with only a single electron"
+    },
+    {
+     "term": "planetary model of the atom",
+     "definition": "model of the atom that shows electrons orbiting like planets about a Sun-like nucleus"
+    },
+    {
+     "term": "Rutherford scattering",
+     "definition": "scattering of alpha particles by gold nuclei in the gold foil experiment"
+    },
+    {
+     "term": "Rydberg constant",
+     "definition": "a physical constant related to atomic spectra, with an established value of 1.097 × 10⁷m⁻¹"
+    },
+    {
+     "term": "alpha decay",
+     "definition": "type of radioactive decay in which an atomic nucleus emits an alpha particle"
+    },
+    {
+     "term": "atomic number",
+     "definition": "number of protons in a nucleus"
+    },
+    {
+     "term": "beta decay",
+     "definition": "type of radioactive decay in which an atomic nucleus emits a beta particle"
+    },
+    {
+     "term": "gamma decay",
+     "definition": "type of radioactive decay in which an atomic nucleus emits a gamma ray"
+    },
+    {
+     "term": "Geiger tube",
+     "definition": "very common radiation detector that usually gives an audio output"
+    },
+    {
+     "term": "isotope",
+     "definition": "nuclei having the same Z and different N’s"
+    },
+    {
+     "term": "mass number",
+     "definition": "number of nucleons in a nucleus"
+    },
+    {
+     "term": "nucleons",
+     "definition": "particles found inside nuclei"
+    },
+    {
+     "term": "radioactive",
+     "definition": "substance or object that emits nuclear radiation"
+    },
+    {
+     "term": "radioactive decay",
+     "definition": "process by which an atomic nucleus of an unstable atom loses mass and energy by emitting ionizing particles"
+    },
+    {
+     "term": "radioactivity",
+     "definition": "emission of rays from the nuclei of atoms"
+    },
+    {
+     "term": "scintillator",
+     "definition": "radiation detection method that records light produced when radiation interacts with materials"
+    },
+    {
+     "term": "strong nuclear force",
+     "definition": "attractive force that holds nucleons together within the nucleus"
+    },
+    {
+     "term": "transmutation",
+     "definition": "process of changing elemental composition"
+    },
+    {
+     "term": "activity",
+     "definition": "rate of decay for radioactive nuclides"
+    },
+    {
+     "term": "becquerel",
+     "definition": "SI unit for rate of decay of a radioactive material"
+    },
+    {
+     "term": "carbon-14 dating",
+     "definition": "radioactive dating technique based on the radioactivity of carbon-14"
+    },
+    {
+     "term": "decay constant",
+     "definition": "quantity that is inversely proportional to the half-life and that is used in the equation for number of nuclei as a function of time"
+    },
+    {
+     "term": "half-life",
+     "definition": "time in which there is a 50 percent chance that a nucleus will decay"
+    },
+    {
+     "term": "radioactive dating",
+     "definition": "application of radioactive decay in which the age of a material is determined by the amount of radioactivity of a particular type that occurs"
+    },
+    {
+     "term": "chain reaction",
+     "definition": "self-sustaining sequence of events, exemplified by the self-sustaining nature of a fission reaction at critical mass"
+    },
+    {
+     "term": "critical mass",
+     "definition": "minimum amount necessary for self-sustained fission of a given nuclide"
+    },
+    {
+     "term": "liquid drop model",
+     "definition": "model of the atomic nucleus (useful only to understand some of its features) in which nucleons in a nucleus act like atoms in a drop"
+    },
+    {
+     "term": "nuclear fission",
+     "definition": "reaction in which a nucleus splits"
+    },
+    {
+     "term": "nuclear fusion",
+     "definition": "reaction in which two nuclei are combined, or fused, to form a larger nucleus"
+    },
+    {
+     "term": "proton-proton cycle",
+     "definition": "combined reactions \\[{}^{\\text{1}}\\text{H}{+}^{1}\\text{H}\\;\\;\\to \\;{\\;}^{2}\\text{H}\\;+\\;e^{-}+v_{e}.\\] \\[{}^{\\text{1}}\\text{H}{+}^{2}\\text{H}\\;\\to \\;{\\;}^{3}\\text{He}\\;+\\;γ\\] and \\[{}^{\\text{3}}\\text{He}{+}^{3}\\text{He}\\;\\to \\;{\\;}^{4}\\text{He}\\;{+}^{1}\\text{H}\\;{+}^{1}\\text{H}\\] that begins with hydrogen and ends with helium"
+    },
+    {
+     "term": "anger camera",
+     "definition": "common medical imaging device that uses a scintillator connected to a series of photomultipliers"
+    },
+    {
+     "term": "rad",
+     "definition": "amount of ionizing energy deposited per kilogram of tissue"
+    },
+    {
+     "term": "radiopharmaceutical",
+     "definition": "compound used for medical imaging"
+    },
+    {
+     "term": "relative biological effectiveness (RBE)",
+     "definition": "number that expresses the relative amount of damage that a fixed amount of ionizing radiation of a given type can inflict on biological tissues"
+    },
+    {
+     "term": "roentgen equivalent man (rem)",
+     "definition": "dose unit more closely related to effects in biological tissue"
+    },
+    {
+     "term": "tagged",
+     "definition": "having a radioactive substance attached (to a chemical compound)"
+    },
+    {
+     "term": "therapeutic ratio",
+     "definition": "the ratio of abnormal cells killed to normal cells killed"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Particle Physics",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "carrier particle",
+     "definition": "a virtual particle exchanged in the transmission of a fundamental force"
+    },
+    {
+     "term": "colliding beam",
+     "definition": "head-on collisions between particles moving in opposite directions"
+    },
+    {
+     "term": "cyclotron",
+     "definition": "accelerator that uses fixed-frequency alternating electric fields and fixed magnets to accelerate particles in a circular spiral path"
+    },
+    {
+     "term": "Feynman diagram",
+     "definition": "a graph of time versus position that describes the exchange of virtual particles between subatomic particles"
+    },
+    {
+     "term": "graviton",
+     "definition": "hypothesized particle exchanged between two particles of mass, transmitting the gravitational force between them"
+    },
+    {
+     "term": "particle physics",
+     "definition": "the study of and the quest for those truly fundamental particles having no substructure"
+    },
+    {
+     "term": "pion",
+     "definition": "particle exchanged between nucleons, transmitting the strong nuclear force between them"
+    },
+    {
+     "term": "quantum electrodynamics",
+     "definition": "the theory of electromagnetism on the particle scale"
+    },
+    {
+     "term": "synchrotron",
+     "definition": "a version of a cyclotron in which the frequency of the alternating voltage and the magnetic field strength are increased as the beam particles are accelerated"
+    },
+    {
+     "term": "W⁻ boson",
+     "definition": "negative carrier particle of the weak nuclear force"
+    },
+    {
+     "term": "W⁺ boson",
+     "definition": "positive carrier particle of the weak nuclear force"
+    },
+    {
+     "term": "weak nuclear force",
+     "definition": "fundamental force responsible for particle decay"
+    },
+    {
+     "term": "Z⁰ boson",
+     "definition": "neutral carrier particle of the weak nuclear force"
+    },
+    {
+     "term": "annihilation",
+     "definition": "the process of destruction that occurs when a particle and antiparticle interact"
+    },
+    {
+     "term": "antimatter",
+     "definition": "matter constructed of antiparticles; antimatter shares most of the same properties of regular matter, with charge being the only difference between many particles and their antiparticle analogues"
+    },
+    {
+     "term": "baryon",
+     "definition": "hadrons that always decay to another baryon"
+    },
+    {
+     "term": "bottom quark",
+     "definition": "a quark flavor"
+    },
+    {
+     "term": "charmed quark",
+     "definition": "a quark flavor, which is the counterpart of the strange quark"
+    },
+    {
+     "term": "color",
+     "definition": "a property of quarks the relates to their interactions through the strong force"
+    },
+    {
+     "term": "down quark",
+     "definition": "the second lightest of all quarks"
+    },
+    {
+     "term": "flavor",
+     "definition": "quark type"
+    },
+    {
+     "term": "gluons",
+     "definition": "exchange particles of the nuclear strong force"
+    },
+    {
+     "term": "hadron",
+     "definition": "particles composed of quarks that feel the strong and weak nuclear force"
+    },
+    {
+     "term": "Higgs boson",
+     "definition": "a massive particle that provides mass to the weak bosons and provides validity to the theory that carrier particles are identical under certain circumstances"
+    },
+    {
+     "term": "Higgs field",
+     "definition": "the field through which all fundamental particles travel that provides them varying mass through the transport of the Higgs boson"
+    },
+    {
+     "term": "lepton",
+     "definition": "fundamental particles that do not feel the nuclear strong force"
+    },
+    {
+     "term": "meson",
+     "definition": "hadrons that can decay to leptons and leave no hadrons"
+    },
+    {
+     "term": "pair production",
+     "definition": "the creation of a particle and antiparticle, commonly an electron and positron, due to the annihilation of a photon"
+    },
+    {
+     "term": "positron",
+     "definition": "a particle of antimatter that has the properties of a positively charged electron"
+    },
+    {
+     "term": "quantum chromodynamics",
+     "definition": "the theory of color interaction between quarks that leads to understanding of the nuclear strong force"
+    },
+    {
+     "term": "quark",
+     "definition": "an elementary particle and fundamental constituent of matter that is a substructure of hadrons"
+    },
+    {
+     "term": "Standard Model",
+     "definition": "an organization of fundamental particles and forces that is a result of quantum chromodynamics and electroweak theory"
+    },
+    {
+     "term": "strange quark",
+     "definition": "the third lightest of all quarks"
+    },
+    {
+     "term": "top quark",
+     "definition": "a quark flavor"
+    },
+    {
+     "term": "up quark",
+     "definition": "the lightest of all quarks"
+    },
+    {
+     "term": "Big Bang",
+     "definition": "a gigantic explosion that threw out matter a few billion years ago"
+    },
+    {
+     "term": "Electroweak Epoch",
+     "definition": "the stage before 10⁻¹¹ back to 10⁻³⁴ seconds after the Big Bang"
+    },
+    {
+     "term": "electroweak theory",
+     "definition": "theory showing connections between EM and weak forces"
+    },
+    {
+     "term": "Grand Unification Epoch",
+     "definition": "the time period from 10⁻⁴³ to 10⁻³⁴ seconds after the Big Bang, when Grand Unification Theory, in which all forces except gravity are identical, governed the universe"
+    },
+    {
+     "term": "Grand Unified Theory",
+     "definition": "theory that shows unification of the strong and electroweak forces"
+    },
+    {
+     "term": "Inflationary Epoch",
+     "definition": "the rapid expansion of the universe by an incredible factor of 10⁻⁵⁰ for the brief time from 10⁻³⁵ to about 10⁻³² seconds"
+    },
+    {
+     "term": "Planck Epoch",
+     "definition": "the earliest era of the universe, before 10⁻⁴³ seconds after the Big Bang"
+    },
+    {
+     "term": "Quark Era",
+     "definition": "the time period from 10⁻¹¹ to 10⁻⁶ seconds at which all four fundamental forces are separated and quarks begin to exit"
+    },
+    {
+     "term": "superforce",
+     "definition": "the unification of all four fundamental forces into one force"
+    },
+    {
+     "term": "Theory of Everything",
+     "definition": "the theory that shows unification of all four fundamental forces"
+    }
+   ]
+  }
+ ]
+}

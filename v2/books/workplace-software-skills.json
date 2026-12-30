@@ -1,0 +1,1706 @@
+{
+ "slug": "workplace-software-skills",
+ "title": "Workplace Software and Skills",
+ "authors": [
+  "Tammie Bolling",
+  "Angela Mitchell",
+  "Tanya Scott",
+  "Nyrobi Wheeler",
+  "Bridget Lepore",
+  "Janine Walton",
+  "Timothy Burgoyne",
+  "Rick Arguello",
+  "Valeree Falduto"
+ ],
+ "subject": "business-economics",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
+ "attribution": "Workplace Software and Skills by Tammie Bolling, Angela Mitchell, Tanya Scott, Nyrobi Wheeler, Bridget Lepore, Janine Walton, Timothy Burgoyne, Rick Arguello, Valeree Falduto, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Technology in Everyday Life and Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Android operating system",
+     "definition": "Google software operating system used to run non-iPhone mobile phones such as Samsung’s Galaxy"
+    },
+    {
+     "term": "artificial intelligence (AI)",
+     "definition": "use of computers, robots, and machines to behave “intelligently,” engaging in autonomous decision making and behaviors"
+    },
+    {
+     "term": "augmented reality (AR)",
+     "definition": "use of digital objects or elements in a real-life picture or scene"
+    },
+    {
+     "term": "automation",
+     "definition": "use of computers or machines to do tasks that could be completed by a person"
+    },
+    {
+     "term": "binary digits",
+     "definition": "sequences of the numbers 0 and 1 used in computer programming"
+    },
+    {
+     "term": "iPhone operating system (iOS)",
+     "definition": "Apple’s software operating system, used to run iPhones, iPads, and other mobile devices"
+    },
+    {
+     "term": "machine learning",
+     "definition": "use of software applications to make computations and decisions that can inform predictions without human intervention"
+    },
+    {
+     "term": "microchip",
+     "definition": "small microprocessor unit used for programming and computer memory storage"
+    },
+    {
+     "term": "microcomputer",
+     "definition": "personal computer that was much smaller than earlier computers and operated with microprocessors"
+    },
+    {
+     "term": "nanotechnology",
+     "definition": "technology that focuses on changing individual molecules to produce different properties or attributes"
+    },
+    {
+     "term": "operating system",
+     "definition": "connection between a device’s hardware and its software"
+    },
+    {
+     "term": "robotics",
+     "definition": "use of robotic machines to perform tasks that no human could perform"
+    },
+    {
+     "term": "short message service (SMS)",
+     "definition": "technology for sending text messages through mobile phones"
+    },
+    {
+     "term": "smart space",
+     "definition": "physical space that incorporates technologies that can be controlled through the internet"
+    },
+    {
+     "term": "virtual reality (VR)",
+     "definition": "simulated environment in which users can interact as if they were physically present"
+    },
+    {
+     "term": "wearable",
+     "definition": "device that uses computing technology to collect and receive data via the internet"
+    },
+    {
+     "term": "cache",
+     "definition": "type of storage in a computer that operates in the background, holding data that can be quickly retrieved"
+    },
+    {
+     "term": "central processing unit (CPU)",
+     "definition": "unit that contains the microprocessor, or “brains” of a computer system"
+    },
+    {
+     "term": "client",
+     "definition": "device that requests and uses resources from other devices on the network"
+    },
+    {
+     "term": "computer",
+     "definition": "programmable machine that can execute predetermined lists of instructions and respond to new instructions"
+    },
+    {
+     "term": "ethernet",
+     "definition": "protocols used to connect computers in a local area network or LAN"
+    },
+    {
+     "term": "external disk drive",
+     "definition": "hard disk for information storage such as USBs, CDs, DVDs, and flash memory cards"
+    },
+    {
+     "term": "hard disk",
+     "definition": "secondary storage areas where users can save files and retrieve data and programs"
+    },
+    {
+     "term": "hardware",
+     "definition": "computer accessories such as keyboard, mouse, printer, and computer monitor"
+    },
+    {
+     "term": "hub",
+     "definition": "device that sends and receives messages to and from all network connections"
+    },
+    {
+     "term": "hypertext transfer protocol (HTTP)",
+     "definition": "rules that allow users to access information on the internet and protect confidential data such as credit card numbers"
+    },
+    {
+     "term": "HTTPS",
+     "definition": "communication protocol that is more secure than HTTP"
+    },
+    {
+     "term": "information processing cycle",
+     "definition": "sequence of events involved in processing information"
+    },
+    {
+     "term": "internal disk drive",
+     "definition": "storage space within the computer that updates and produces copies of files"
+    },
+    {
+     "term": "mainframe",
+     "definition": "computer that is capable of great processing speed and data storage for large organizations"
+    },
+    {
+     "term": "microprocessor",
+     "definition": "consists of a control and an arithmetic-logic unit, which performs math and logical operations within a computer system"
+    },
+    {
+     "term": "minicomputer",
+     "definition": "computer that is similar in power to a mainframe computer, but much smaller in size; used in mid-size organizations"
+    },
+    {
+     "term": "motherboard",
+     "definition": "controls communications for an entire computer system"
+    },
+    {
+     "term": "network",
+     "definition": "connection of two or more computer systems or devices, either by a cable or through a wireless connection"
+    },
+    {
+     "term": "personal computer (PC)",
+     "definition": "microcomputer suitable for individual use"
+    },
+    {
+     "term": "random access memory (RAM)",
+     "definition": "computer’s primary, short-term memory"
+    },
+    {
+     "term": "read-only memory (ROM)",
+     "definition": "memory not meant for storage but to process information as the computer is being used"
+    },
+    {
+     "term": "router",
+     "definition": "device that directs data traffic and allows for multiple devices to run on a network"
+    },
+    {
+     "term": "secure sockets layer (SSL)",
+     "definition": "security protocol that uses encryption to help ensure privacy of information and communications across the internet"
+    },
+    {
+     "term": "server",
+     "definition": "connects devices and allows for resource sharing across networks"
+    },
+    {
+     "term": "software",
+     "definition": "computer program or set of programs with the end goal of converting data into processes or actions"
+    },
+    {
+     "term": "supercomputer",
+     "definition": "extremely powerful computer that has the fastest processors available"
+    },
+    {
+     "term": "transmission control protocol/internet protocol (TCP/IP)",
+     "definition": "communication standard that allows data to be sent and received over a network, most notably the internet"
+    },
+    {
+     "term": "workstation",
+     "definition": "powerful single-user computer, similar to a personal computer but with more powerful microprocessors"
+    },
+    {
+     "term": "cloud",
+     "definition": "servers housed in data centers to facilitate remote storage and computer operations"
+    },
+    {
+     "term": "cloud computing",
+     "definition": "delivering computer resources such as programs and data storage through the internet rather than storing resources directly on a computer"
+    },
+    {
+     "term": "domain name system (DNS)",
+     "definition": "phone book for the internet, enabling a user to send a message using their name, the symbol @, and the location of the computer as identified by its domain name"
+    },
+    {
+     "term": "e-commerce",
+     "definition": "conducting business transactions online"
+    },
+    {
+     "term": "encryption",
+     "definition": "process of taking information transmitted through the internet and converting it into an unrecognizable code to prevent unauthorized access"
+    },
+    {
+     "term": "hyperlink",
+     "definition": "link on a page or document that, when clicked, navigates the user to that location; a connection between two web pages or documents"
+    },
+    {
+     "term": "Internet of Things (IoT)",
+     "definition": "extension of internet connectivity beyond computers, enabling the transfer of information between machines and other objects, people, and animals by connecting them to the internet in some way"
+    },
+    {
+     "term": "internet protocol address (IP address)",
+     "definition": "unique combination of characters used to identify the location of a host computer"
+    },
+    {
+     "term": "internet service provider (ISP)",
+     "definition": "company that provides individuals or organizations with access to the internet"
+    },
+    {
+     "term": "intranet",
+     "definition": "private network for internal company use; can be combined with cloud technology"
+    },
+    {
+     "term": "packet switching",
+     "definition": "technology that enabled the development of the internet; computer files are broken up into segments, which are transmitted over the network and reordered into a single file at their destination"
+    },
+    {
+     "term": "social media",
+     "definition": "digital technology that allows users (individuals and organizations) to share information about themselves such as posts, photos, and videos"
+    },
+    {
+     "term": "triangulation",
+     "definition": "research technique whereby information is verified and validated through multiple sources"
+    },
+    {
+     "term": "web browser",
+     "definition": "a program used to find content stored on the WWW"
+    },
+    {
+     "term": "biometrics",
+     "definition": "authentication that uses a person’s physical characteristics as a form of digital security"
+    },
+    {
+     "term": "computer security",
+     "definition": "protection of computer systems and information that prevents unauthorized use"
+    },
+    {
+     "term": "cookies",
+     "definition": "small data files that are deposited on user hard disks and internet sites visited"
+    },
+    {
+     "term": "cybercrime",
+     "definition": "criminal offense that involves a computer and a network"
+    },
+    {
+     "term": "data erasure",
+     "definition": "process by which information is not only deleted but overwritten as well"
+    },
+    {
+     "term": "data masking",
+     "definition": "process by which personally identifiable information is removed from data, allowing a company to make decisions without violating customer privacy"
+    },
+    {
+     "term": "data resiliency",
+     "definition": "ability to recover quickly from a data breach"
+    },
+    {
+     "term": "firewall",
+     "definition": "barrier between a network that is secured and one that is not secured"
+    },
+    {
+     "term": "hackers",
+     "definition": "individuals who gain unauthorized access to a computer system to steal someone’s information"
+    },
+    {
+     "term": "malware",
+     "definition": "software designed to damage the victim’s computer system once it gains access to it"
+    },
+    {
+     "term": "password management",
+     "definition": "set of principles and best practices for storing and managing passwords to prevent unauthorized access to the computer"
+    },
+    {
+     "term": "phishing",
+     "definition": "attempts to get users to interact with an email or website that appears to be legitimate but is fake"
+    },
+    {
+     "term": "ransomware",
+     "definition": "malicious software that encrypts computer data, rendering it useless and inaccessible, forcing the owner to exchange something of value to regain access"
+    },
+    {
+     "term": "spoofing",
+     "definition": "correspondence such as email that appears legitimate but instead is used to obtain your personal information"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Essentials of Software Applications for Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "database applications",
+     "definition": "software that organizes and manages large amounts of data, which could be textual or numeric"
+    },
+    {
+     "term": "dialog box",
+     "definition": "window that appears within a software program prompting the user to choose or enter information for a task"
+    },
+    {
+     "term": "graphical user interface (GUI)",
+     "definition": "portion of an application that allows the user to interact with the program"
+    },
+    {
+     "term": "menu bar",
+     "definition": "screen display of software commands that can be arranged in tabs and often at the top of the screen; also called a ribbon"
+    },
+    {
+     "term": "presentation application",
+     "definition": "software used to create slides that combines text and visuals to be shared in a presentation"
+    },
+    {
+     "term": "spreadsheet application",
+     "definition": "software that is used to work with data, especially numerical data"
+    },
+    {
+     "term": "status bar",
+     "definition": "feature that shows the computer’s progress in loading a website and is often found at the bottom of the software screen"
+    },
+    {
+     "term": "toolbar",
+     "definition": "bar of icons that are used in the program to perform functions; often found below the menus in the program"
+    },
+    {
+     "term": "word processing application",
+     "definition": "software that is used to create text-based documents such as memos, letters, and reports"
+    },
+    {
+     "term": "AutoSave",
+     "definition": "a function that saves continuously as you make changes to a file"
+    },
+    {
+     "term": "file",
+     "definition": "electronic system used to store data and programs"
+    },
+    {
+     "term": "file compression",
+     "definition": "process of reducing the size of one or more files by removing unnecessary data"
+    },
+    {
+     "term": "file format",
+     "definition": "way data is encoded based on the application that the computer will use to read the file"
+    },
+    {
+     "term": "folder",
+     "definition": "defined area of a computer that stores files and subfolders"
+    },
+    {
+     "term": "Portable Document Format (PDF)",
+     "definition": "file format designed for publishing documents; maintains the same text and object alignment when read in different software versions of .pdf readers"
+    },
+    {
+     "term": "Rich Text Format (RTF)",
+     "definition": "older text file format that is plainer and less sophisticated than .docx"
+    },
+    {
+     "term": "Save",
+     "definition": "way of saving a document that resaves the file with its existing name"
+    },
+    {
+     "term": "Save As",
+     "definition": "way of saving a document that enables you to rename the file or save it in another format"
+    },
+    {
+     "term": "blind carbon copy (Bcc)",
+     "definition": "recipient in email; the recipient will receive the same email as recipients in the Cc and To fields but will not be known to those recipients"
+    },
+    {
+     "term": "carbon copy (Cc)",
+     "definition": "recipient in email; the recipient who is Cc’d on the email will receive the same email as the recipient in the To field, but the Cc recipient will be known to all other recipients"
+    },
+    {
+     "term": "communication applications",
+     "definition": "software that facilitates communication between individuals or groups"
+    },
+    {
+     "term": "email",
+     "definition": "mail sent and received electronically"
+    },
+    {
+     "term": "instant chat/messaging",
+     "definition": "chat application that allows messages to be sent and received in real time"
+    },
+    {
+     "term": "videoconferencing",
+     "definition": "allows you to communicate with individuals over the internet using sound and video"
+    },
+    {
+     "term": "Backstage view",
+     "definition": "welcome screen and the File tab, where you can open or save a document, create a new document, or configure settings for the application"
+    },
+    {
+     "term": "command",
+     "definition": "process the user selects; located on the toolbar, on the ribbon, or in a menu"
+    },
+    {
+     "term": "command group",
+     "definition": "group of related commands that are placed together in one area of the ribbon"
+    },
+    {
+     "term": "ribbon",
+     "definition": "area at the top of the application window where all commands are housed; organized into tabs"
+    },
+    {
+     "term": "tabs",
+     "definition": "sections of the ribbon that refer to related processes, organized by labels"
+    },
+    {
+     "term": "template",
+     "definition": "preformatted file, designed to save the user time in document formatting"
+    },
+    {
+     "term": "Download",
+     "definition": "command in Google Docs that lets the user Save As their .gdocx file by exporting the file in another file extension"
+    },
+    {
+     "term": "Share",
+     "definition": "command that enables a document’s owner to invite others to work on it"
+    },
+    {
+     "term": "Save a Copy",
+     "definition": "command that creates a duplicate version of an existing file"
+    },
+    {
+     "term": "Version history",
+     "definition": "Google Drive feature that allows users to access past versions of the same document, created using AutoSave"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Creating and Working in Documents",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Navigation pane",
+     "definition": "Word feature that lets users view documents as thumbnail pages or outlines, or to search for specific text within a document"
+    },
+    {
+     "term": "landscape",
+     "definition": "horizontal orientation of a page so that it is wider than it is tall"
+    },
+    {
+     "term": "line spacing",
+     "definition": "spacing between lines of text in a document"
+    },
+    {
+     "term": "margin",
+     "definition": "edges of the document page that are left blank"
+    },
+    {
+     "term": "portrait",
+     "definition": "vertical orientation of a page so that it is taller than it is wide"
+    },
+    {
+     "term": "section",
+     "definition": "partition of a document used to apply different formatting to different sections of text"
+    },
+    {
+     "term": "alignment",
+     "definition": "justification of text on the left, right, or both when formatting a document"
+    },
+    {
+     "term": "heading",
+     "definition": "key term or phrase that describes the content in a section of the document; can be used to generate the table of contents"
+    },
+    {
+     "term": "sans serif",
+     "definition": "type of font that does not have short lines at the end of each part of a letter; considered easier to read in large blocks of text"
+    },
+    {
+     "term": "serif",
+     "definition": "type of font that has short lines or embellishments on the ends of the parts of each letter"
+    },
+    {
+     "term": "text wrapping",
+     "definition": "feature in Word that allows the user to insert an image or object, and have the text wrap around it in the way that the user decides"
+    },
+    {
+     "term": "comments",
+     "definition": "digital margin notes that collaborators can create, reply to, resolve, or delete"
+    },
+    {
+     "term": "Editor",
+     "definition": "virtual editing tool that reviews several aspects of your document’s writing, and can be set for different styles"
+    },
+    {
+     "term": "proofreading",
+     "definition": "process of checking a document for spelling and grammar mistakes"
+    },
+    {
+     "term": "Track Changes",
+     "definition": "feature in Word that records what changes different users make to a document, allowing a group of people to collaborate in writing and editing the same document"
+    },
+    {
+     "term": "style",
+     "definition": "tool in Microsoft Office that is used in conjunction with the Themes tool; it lets the user customize a theme’s color, font, and font size"
+    },
+    {
+     "term": "Theme",
+     "definition": "tool that lets the user change the color scheme of an entire document"
+    },
+    {
+     "term": "watermark",
+     "definition": "text or image that is placed on the background of pages"
+    },
+    {
+     "term": "action bar",
+     "definition": "toolbar, located beneath the menus, that contains the more frequently used tools in Docs"
+    },
+    {
+     "term": "Explore command",
+     "definition": "unique feature in the Google suite of programs that uses machine learning to offer suggestions and predict what information you might need as you are creating files"
+    },
+    {
+     "term": "Suggesting mode",
+     "definition": "Google Docs’s version of the Track Changes tool in Word; it records the changes made by collaborators on a document"
+    },
+    {
+     "term": "versioning",
+     "definition": "technology where programs store multiple iterations of files until they are approved and saved"
+    },
+    {
+     "term": "version restore",
+     "definition": "feature in cloud server services like Google Drive and OneDrive that allows the user to restore previous versions of their document"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Document Preparation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "footer",
+     "definition": "bottom part of the page within the bottom margin, which you can see and configure in Print Layout viewing mode"
+    },
+    {
+     "term": "formatting marks",
+     "definition": "symbols Word uses to tell the user where a space, line, or the like are in the document; these are usually hidden unless the user chooses to see them"
+    },
+    {
+     "term": "header",
+     "definition": "top part of the page within the top margin, which you can see and configure in Print Layout viewing mode"
+    },
+    {
+     "term": "multilevel list",
+     "definition": "type of list that has hierarchical levels with different bullet styles for each level"
+    },
+    {
+     "term": "page numbering",
+     "definition": "ability of Word to number your pages in documents; they can be in the header or in the footer"
+    },
+    {
+     "term": "Trust Center",
+     "definition": "part of Word’s configurable options, which lets you personalize your privacy settings"
+    },
+    {
+     "term": "drop cap",
+     "definition": "when the first letter of the first sentence in a paragraph is in a large, stylized font"
+    },
+    {
+     "term": "hierarchy chart",
+     "definition": "type of chart that visualizes the chain of command or supervision at an organization"
+    },
+    {
+     "term": "process chart",
+     "definition": "way to represent a multistep process in a document; it shows the steps in the process, the order in which to do them, and the dependencies for an outcome"
+    },
+    {
+     "term": "SmartArt",
+     "definition": "tool in Word that lets you design organizational charts or flowcharts"
+    },
+    {
+     "term": "symbol",
+     "definition": "special character not found on the keyboard such as currency symbols or Greek letters"
+    },
+    {
+     "term": "WordArt",
+     "definition": "tool in Word that lets you create artistic text"
+    },
+    {
+     "term": "bookmark",
+     "definition": "tool that lets the user connect different parts of the document using links"
+    },
+    {
+     "term": "endnote",
+     "definition": "note or citation at the end of the document"
+    },
+    {
+     "term": "footnote",
+     "definition": "note or citation at the bottom of the page"
+    },
+    {
+     "term": "Format Painter",
+     "definition": "tool in Word that lets you copy the formatting of one area of a document to another area of the same or other file"
+    },
+    {
+     "term": "reference",
+     "definition": "method of giving credit to the texts and other sources you used to furnish your document with information or data"
+    },
+    {
+     "term": "table of figures",
+     "definition": "list of graphs, tables, or images that are in the document"
+    },
+    {
+     "term": "title page",
+     "definition": "cover page of a document"
+    },
+    {
+     "term": "checklist",
+     "definition": "type of bulleted list that adds a checkbox to the beginning of each line"
+    },
+    {
+     "term": "Automatic substitution",
+     "definition": "feature in Docs that allows the user to type a word and have it automatically replaced with a predetermined symbol or special character"
+    },
+    {
+     "term": "Paragraph Styles",
+     "definition": "Google formatting tool similar to Word’s Styles; used to create headings and apply document-wide formatting so that you can generate a table of contents (and document outline)"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Advanced Document Preparation",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "business plan",
+     "definition": "document that describes a company’s plan for growth and profitability"
+    },
+    {
+     "term": "cardstock",
+     "definition": "sturdy kind of paper material, typically used for business cards"
+    },
+    {
+     "term": "invoice",
+     "definition": "bill that indicates what goods or services one party has sold to another; it usually displays the quantity, price per unit, and total"
+    },
+    {
+     "term": "letterhead",
+     "definition": "contact information and name of a person that is placed on top of letters"
+    },
+    {
+     "term": "résumé",
+     "definition": "document that displays a job seeker’s work experience and academic degrees, along with their skill set"
+    },
+    {
+     "term": "mail merge",
+     "definition": "tool in Word that lets you auto-populate certain field types, such as name and address"
+    },
+    {
+     "term": "main document",
+     "definition": "document that will have merge fields added to it; it will be auto-populated with the information from the source document when mail merged"
+    },
+    {
+     "term": "merge fields",
+     "definition": "blank fields that get auto-populated with the information imported from the source document"
+    },
+    {
+     "term": "merged document",
+     "definition": "completed mail merged document, with all information auto-populated"
+    },
+    {
+     "term": "source document",
+     "definition": "spreadsheet or other document that serves as the source file for the information that will go in the merge fields in your main document"
+    },
+    {
+     "term": "content control fields",
+     "definition": "placeholders for the type of questions that the respondent will use to respond"
+    },
+    {
+     "term": "Design Mode",
+     "definition": "tool that lets the form composer type a description of the question that instructs the survey taker how to answer"
+    },
+    {
+     "term": "Developer tab",
+     "definition": "tab that is used for forms, macros, and managing add-ons or templates; it is not one of Word’s default tabs"
+    },
+    {
+     "term": "form",
+     "definition": "document type that has blanks for the recipient to add their information"
+    },
+    {
+     "term": "add-on",
+     "definition": "third-party application that can be added to Google, which extends the basic functionality of a program with features that are not already included"
+    },
+    {
+     "term": "Submit a template",
+     "definition": "feature in Docs that lets the user submit a saved template for use in the public Template Gallery"
+    },
+    {
+     "term": "Anyone with the link",
+     "definition": "accessibility limit in Docs’s shareable links, in which the Doc can be accessed by anybody with the link, even if they do not have a Google account"
+    },
+    {
+     "term": "Comment history",
+     "definition": "feature in Docs that places all comments on a sidebar for easy viewing"
+    },
+    {
+     "term": "Publish to the web",
+     "definition": "most public way to share a Doc; publishes the document so that it is searchable by internet search engines"
+    },
+    {
+     "term": "Restricted",
+     "definition": "accessibility limit in Docs’s shareable links, which only allows users who have already been shared on the document to access it"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Preparing Presentations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "coherency",
+     "definition": "smooth and logical flow of the slideshow or slide deck within a presentation"
+    },
+    {
+     "term": "consistency",
+     "definition": "quality of always behaving or performing in a similar way, or of something always appearing or occurring in a similar way"
+    },
+    {
+     "term": "presentation",
+     "definition": "spoken or visual information delivered to an audience"
+    },
+    {
+     "term": "storyboard",
+     "definition": "visual plan that separates topics out into different scenes or sections"
+    },
+    {
+     "term": "aesthetics",
+     "definition": "study of how things look and how we perceive and respond to them; the overall look and feel of something"
+    },
+    {
+     "term": "aspect ratio",
+     "definition": "relationship of a slide’s width to its height"
+    },
+    {
+     "term": "PowerPoint template",
+     "definition": "predesigned set of slides and slide elements that can be used as a starting point for creating a presentation"
+    },
+    {
+     "term": "seven-seven rule",
+     "definition": "guideline for creating content for slides so that each slide in a presentation should contain no more than seven lines of text and that each line of text should have no more than seven words"
+    },
+    {
+     "term": "Slide Master",
+     "definition": "template of the slide that shows each part of the slide"
+    },
+    {
+     "term": "title slide",
+     "definition": "usually the first slide in presentation that includes the title of the slide as well as a subtitle such as your name or the date of the presentation"
+    },
+    {
+     "term": "variants",
+     "definition": "design elements such as colors, fonts, and backgrounds that you can change in a theme"
+    },
+    {
+     "term": "contrast",
+     "definition": "use of different elements, such as colors, fonts, or design elements, to draw attention and create visual interest"
+    },
+    {
+     "term": "proximity",
+     "definition": "distance between the audience and the subject matter being presented in a slide"
+    },
+    {
+     "term": "repetition",
+     "definition": "use of similar or identical elements, such as colors, fonts, or design elements, across multiple slides in a presentation"
+    },
+    {
+     "term": "rule of thirds",
+     "definition": "basic principle of photography and design that suggests that an image can be divided into nine equal parts by two equally spaced horizontal lines and two equally spaced vertical lines; the theory is that if you place the important elements of the image along these lines, or at the intersections of them, your photo or design will be more balanced and will have more visual interest"
+    },
+    {
+     "term": "white space",
+     "definition": "unoccupied areas of a slide that are not filled with text or other content"
+    },
+    {
+     "term": "3D model",
+     "definition": "digital representation of a three-dimensional object that can be inserted into a presentation and manipulated to show different views and perspectives"
+    },
+    {
+     "term": "equation",
+     "definition": "mathematical statement that shows the relationship between two or more quantities; equations are used to describe a wide range of physical, biological, and economic phenomena, and are central to many areas of science and engineering"
+    },
+    {
+     "term": "icon",
+     "definition": "small graphic symbol that represents a specific function, feature, or tool; icons are used in PowerPoint to provide visual cues and to make it easier to navigate the software"
+    },
+    {
+     "term": "stock image",
+     "definition": "generic image created or licensed by a stock photography company, often used in professional publications; may be copyrighted or only available through paid services"
+    },
+    {
+     "term": "table",
+     "definition": "structure for organizing and presenting data in a grid format"
+    },
+    {
+     "term": "visual hierarchy",
+     "definition": "arrangement of elements in a design according to their level of importance or emphasis; the purpose of visual hierarchy is to guide the viewer’s eye to the most important elements first, and then to less important information"
+    },
+    {
+     "term": "ecosystem",
+     "definition": "brand of software that an organization primarily uses, particularly across programs"
+    },
+    {
+     "term": "diagram",
+     "definition": "graphical representation of information or data; diagrams can be used to visually communicate complex information, ideas, or concepts in a simple and intuitive way"
+    },
+    {
+     "term": "special character",
+     "definition": "character or symbol that is not typically found on a keyboard but can be inserted into a Slides presentation to add visual interest or convey specific meaning"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Advanced Presentation Skills",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "hook",
+     "definition": "a strong opening statement to engage the audience in the content of a presentation"
+    },
+    {
+     "term": "crop",
+     "definition": "a tool used to remove portions of an image that is inserted onto a slide"
+    },
+    {
+     "term": "Designer",
+     "definition": "a feature that adds variety and interest to slides"
+    },
+    {
+     "term": "transparency",
+     "definition": "the degree of light that is allowed to pass through an image"
+    },
+    {
+     "term": "animation",
+     "definition": "a special effect added to objects and elements on a slide"
+    },
+    {
+     "term": "speaker’s notes",
+     "definition": "notes added by the presenter to the slides that are not intended for display to the audience; intended to help presenters recall important points during their presentation"
+    },
+    {
+     "term": "Timing",
+     "definition": "the way and order in which transitions and animations can be programmed to appear or occur on the screen"
+    },
+    {
+     "term": "transitions",
+     "definition": "a feature for determining how one slide moves to the next slide"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Content Management Systems and Social Media in Business",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "access controls",
+     "definition": "ability to restrict or limit user groups to viewing specific pages within a website"
+    },
+    {
+     "term": "blogging capability",
+     "definition": "feature that allows anyone in the company to add content in a thread of posts"
+    },
+    {
+     "term": "calendaring",
+     "definition": "feature that allows you to plan content by scheduling future dates and times to release information"
+    },
+    {
+     "term": "content editor",
+     "definition": "allows users to easily review the style and format of the content in a document, which provides optimal design and readability"
+    },
+    {
+     "term": "content management lifecycle",
+     "definition": "process for managing content through the seven stages of organization, creation, storage, workflow, editing/versioning, publishing, and removal/archiving"
+    },
+    {
+     "term": "content management system (CMS)",
+     "definition": "application that uses a set of processes to manage web content, allowing multiple contributors to collect, create, edit, and publish content"
+    },
+    {
+     "term": "content syndication",
+     "definition": "allowing content on one site to be hosted on another site to reach a larger audience"
+    },
+    {
+     "term": "enterprise content management",
+     "definition": "system that facilitates the life cycle of content within an organization by creating a timeline for content to be created, approved, and distributed"
+    },
+    {
+     "term": "library",
+     "definition": "where content in CMS programs are organized and stored"
+    },
+    {
+     "term": "mobile content management system (MCMS)",
+     "definition": "CMS that hosts a data store in a centralized location and allows content to be managed for multiple platforms"
+    },
+    {
+     "term": "search engine optimization (SEO)",
+     "definition": "using keywords to help content on your site reach audiences"
+    },
+    {
+     "term": "social media content management",
+     "definition": "process of creating, scheduling, publishing, and analyzing content for all your media platforms"
+    },
+    {
+     "term": "web analytics",
+     "definition": "insights or data that can be evaluated against company objectives"
+    },
+    {
+     "term": "web content management system (WCMS)",
+     "definition": "software content management system that offers website authoring, collaboration, and administration tools"
+    },
+    {
+     "term": "client side",
+     "definition": "everything that is displayed or occurs on the user’s end of a web application or device, such as text and image"
+    },
+    {
+     "term": "open-source CMS",
+     "definition": "CMS that is maintained by a community of developers and is open to the public"
+    },
+    {
+     "term": "proprietary CMS",
+     "definition": "CMS that is owned by the individual or group that created it and can be used only by those who purchase a license key"
+    },
+    {
+     "term": "Web 2.0",
+     "definition": "websites that provide two-way communication or interaction"
+    },
+    {
+     "term": "WYSIWYG (What You See Is What You Get)",
+     "definition": "editing software that allows content to be displayed in the same format it will appear when printed or shown"
+    },
+    {
+     "term": "category",
+     "definition": "method of organizing posts on a website so that visitors can sort them easily"
+    },
+    {
+     "term": "Wordpress dashboard",
+     "definition": "main screen that allows you to see the administration of a website"
+    },
+    {
+     "term": "pages",
+     "definition": "framework that makes up a website"
+    },
+    {
+     "term": "plug-in",
+     "definition": "extension or app that customizes and enhances the functionality of a website"
+    },
+    {
+     "term": "post",
+     "definition": "piece of information that can be added to your website and listed in order from oldest to newest"
+    },
+    {
+     "term": "RSS (Really Simple Syndication)",
+     "definition": "method of delivering posts to a website"
+    },
+    {
+     "term": "tag",
+     "definition": "keyword for specific content on the site that can be used to organize information"
+    },
+    {
+     "term": "widget",
+     "definition": "tool that can be used to embed consistent information, such as advertising, on headers, footers, and sidebars within a website"
+    },
+    {
+     "term": "algorithm",
+     "definition": "program used by a search engine to arrange pages in order from the most relevant to the least"
+    },
+    {
+     "term": "crawling",
+     "definition": "process by which a search engine collects data from the internet"
+    },
+    {
+     "term": "indexing",
+     "definition": "process by which search engines visit pages, analyze their content, and store the information in an index"
+    },
+    {
+     "term": "keywords",
+     "definition": "specific words and phrases in your web content that make it easy for your site to populate within search engines"
+    },
+    {
+     "term": "PageRank",
+     "definition": "algorithm used to help business owners promote online visibility by increasing the number of internet search results for a website"
+    },
+    {
+     "term": "serving",
+     "definition": "process by which a search engine determines the best results based on user language, location, device, and queries"
+    },
+    {
+     "term": "web crawler software",
+     "definition": "computer software that scans the internet for certain words, tags, and links based on a particular search term"
+    },
+    {
+     "term": "backlink",
+     "definition": "link to another website that is related to your site and is designed to increase the rank of your site"
+    },
+    {
+     "term": "content creation",
+     "definition": "development of original content for social media"
+    },
+    {
+     "term": "content curation",
+     "definition": "process of gathering information on a topic and then sharing it on social media with added value"
+    },
+    {
+     "term": "engagement",
+     "definition": "any interaction between two parties on social media platforms, such as sharing, linking, or commenting"
+    },
+    {
+     "term": "engagement management (EM)",
+     "definition": "systematic approach that begins with the sales process and ends with engagement closing"
+    },
+    {
+     "term": "hashtag",
+     "definition": "word or keyword phrase preceded by a hash symbol (#); used to pull up and filter content"
+    },
+    {
+     "term": "long-tail keyword",
+     "definition": "extended key words that are more descriptive and provide more specific internet search results"
+    },
+    {
+     "term": "social media analytics",
+     "definition": "information gathered and measured to support business decisions"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Working with Spreadsheets",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cell reference",
+     "definition": "address of a cell relative to the other cells in a worksheet"
+    },
+    {
+     "term": "formula",
+     "definition": "mathematical operation that may use constants or cell references, or a combination of constants and cell references"
+    },
+    {
+     "term": "function",
+     "definition": "mathematical or analytical operation that uses words instead of mathematical operators"
+    },
+    {
+     "term": "spreadsheet",
+     "definition": "software application type that has rows and columns in a grid pattern where you can enter data to design tables and graphs and perform data analysis"
+    },
+    {
+     "term": "workbook",
+     "definition": "file that contains one or more worksheets"
+    },
+    {
+     "term": "worksheet",
+     "definition": "tab within a workbook where you can input data and design tables and graphs that use the data"
+    },
+    {
+     "term": "data analysis",
+     "definition": "scientific discipline that uses mathematical and statistical tools to measure trends"
+    },
+    {
+     "term": "numeric data",
+     "definition": "information made of numerals that Excel reads like a calculator to perform mathematical equations"
+    },
+    {
+     "term": "text data",
+     "definition": "information made up of words, letters, numerals, or a combination"
+    },
+    {
+     "term": "conditional formatting",
+     "definition": "feature in Excel that analyzes the cell contents and applies certain preset designs or layouts based on the content"
+    },
+    {
+     "term": "formatting",
+     "definition": "applying colors, font types, and borders to cells for styling purposes"
+    },
+    {
+     "term": "freeze panes",
+     "definition": "fixing the headers on the screen while allowing users to scroll through the rest of the data"
+    },
+    {
+     "term": "header",
+     "definition": "label added to tables at the top of the columns or to the left of the rows to make the data understandable"
+    },
+    {
+     "term": "hide",
+     "definition": "temporarily remove designated rows or columns from view"
+    },
+    {
+     "term": "merge",
+     "definition": "combine content from two or more cells"
+    },
+    {
+     "term": "Wrap Text",
+     "definition": "feature that arranges the text in a cell so that it extends onto another line and increases the height of the row"
+    },
+    {
+     "term": "Ctrl+Select",
+     "definition": "command that allows you to select two or more areas that are not contiguous"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Advanced Excel Formulas, Functions, and Techniques",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "array",
+     "definition": "selection of rows or columns that do not have to be contiguous"
+    },
+    {
+     "term": "cell range",
+     "definition": "selection of rows or columns that is given a name to make it easier for the worksheet designer to find that specific group of cells later"
+    },
+    {
+     "term": "Data Table",
+     "definition": "scenario-building tool in Excel that lets users choose a set of cells on the spreadsheet, and then outputs different solutions or forecasts depending on different scenarios"
+    },
+    {
+     "term": "filter",
+     "definition": "tool in Excel that lets the user select certain criteria so that only data with that criteria is shown"
+    },
+    {
+     "term": "absolute cell reference",
+     "definition": "one in which the cell reference is fixed, regardless of where you copy the formula"
+    },
+    {
+     "term": "comparison operators",
+     "definition": "inequality symbols used in math; includes <, >, ≥, ≤, =, and <>"
+    },
+    {
+     "term": "complex formula",
+     "definition": "one that uses several operators to calculate an output"
+    },
+    {
+     "term": "mixed cell reference",
+     "definition": "one that uses a combination of both relative and absolute cell references"
+    },
+    {
+     "term": "order of operations",
+     "definition": "universal law of math used to prescribe the order of doing each calculation in an equation"
+    },
+    {
+     "term": "relative cell reference",
+     "definition": "one in which the cell reference in a formula or function updates automatically to reference an adjacent cell when you copy that formula or function to another cell"
+    },
+    {
+     "term": "average",
+     "definition": "number found by adding up a group of values, and then dividing it by the number of values you added up; also called the mean"
+    },
+    {
+     "term": "basic financial functions",
+     "definition": "main functions used for calculating loan installments, investment returns, net present value of capital investments, mortgage payment comparisons, and many more real-world applications"
+    },
+    {
+     "term": "logical functions",
+     "definition": "long formulas with embedded logical tests that often use comparison operators to search for delimited data"
+    },
+    {
+     "term": "MAX",
+     "definition": "function that finds the highest value in a dataset"
+    },
+    {
+     "term": "MIN",
+     "definition": "function that finds the lowest value in a dataset"
+    },
+    {
+     "term": "standard deviation",
+     "definition": "common statistical tool used by many data analysts that calculates the variability of the figures in a dataset from the arithmetic mean"
+    },
+    {
+     "term": "PivotTable",
+     "definition": "tool in Excel that lets users create interactive charts and tables from raw datasets"
+    },
+    {
+     "term": "auditing formulas",
+     "definition": "process of using Excel tools to monitor and fix errors in worksheets"
+    },
+    {
+     "term": "tracing dependent functions",
+     "definition": "finding the source of an error in a formula by finding any cells affected by the active cell"
+    },
+    {
+     "term": "tracing precedent functions",
+     "definition": "finding the source of an error in a formula by locating the cells that provide the data to perform the calculation in the active cell"
+    },
+    {
+     "term": "background",
+     "definition": "canvas that is displayed behind the cell contents of a worksheet"
+    },
+    {
+     "term": "Cell Style",
+     "definition": "tool that lets you select other font sizes and background colors"
+    },
+    {
+     "term": "Format Painter",
+     "definition": "tool that lets you copy a certain range’s formatting and apply it to a new range"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Advanced Excel Spreadsheets: Statistical and Data Analysis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "benchmarking",
+     "definition": "tool that checks the validity of your data with similar datasets or a set standard"
+    },
+    {
+     "term": "categorical data",
+     "definition": "data that is grouped into categories based on attributes or characteristics"
+    },
+    {
+     "term": "continuous data",
+     "definition": "information that is measured and can take on an infinite set of values"
+    },
+    {
+     "term": "data validation",
+     "definition": "process of ensuring that data values fall within a predetermined range"
+    },
+    {
+     "term": "data verification",
+     "definition": "process used to ensure that your data is accurate and reliable"
+    },
+    {
+     "term": "discrete data",
+     "definition": "information that can only take on a specific set of values"
+    },
+    {
+     "term": "numerical data",
+     "definition": "data that is quantitative and represents measures of the variables"
+    },
+    {
+     "term": "qualitative data",
+     "definition": "categorical information that does not include numbers; if it does include numbers, they do not have a true mathematical meaning"
+    },
+    {
+     "term": "quantitative data",
+     "definition": "data that involves numerical evaluations"
+    },
+    {
+     "term": "Correlation",
+     "definition": "used to analyze the relationship between two variables"
+    },
+    {
+     "term": "histogram",
+     "definition": "chart that displays the number of occurrences of data within a defined range"
+    },
+    {
+     "term": "Calculated Field",
+     "definition": "tool that allows addition of columns of calculations to a PivotTable"
+    },
+    {
+     "term": "slicer",
+     "definition": "visual, interactive way to filter data in a PivotTable"
+    },
+    {
+     "term": "bar chart",
+     "definition": "horizontal column chart"
+    },
+    {
+     "term": "clustered column chart",
+     "definition": "column chart that includes multiple variables to show the comparison between the groups"
+    },
+    {
+     "term": "combination chart",
+     "definition": "chart that combines two different chart types in one visual"
+    },
+    {
+     "term": "line chart",
+     "definition": "chart used to show changes over time"
+    },
+    {
+     "term": "scatter chart",
+     "definition": "chart used to show the relationship between two variables"
+    },
+    {
+     "term": "sparkline",
+     "definition": "small charts inserted into cells next to data that show changes over time"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Using Excel in Accounting and Financial Reporting",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accounting",
+     "definition": "process of organizing, analyzing, reporting, and communicating financial information that is used for decision making"
+    },
+    {
+     "term": "financial accounting",
+     "definition": "measures the financial performance of an organization using standard conventions to prepare financial reports used by external entities"
+    },
+    {
+     "term": "managerial accounting",
+     "definition": "process that uses both financial and nonfinancial information as a basis for making decisions within an organization"
+    },
+    {
+     "term": "depreciation",
+     "definition": "steady decrease in value of an asset over time"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Understanding and Using Databases",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "analytical database",
+     "definition": "a database used by an organization for analytics and decision-making"
+    },
+    {
+     "term": "dark data",
+     "definition": "data that is typically not used for analysis and therefore may or may not be valuable to an organization"
+    },
+    {
+     "term": "database",
+     "definition": "a structured set of data stored in a way that allows us to make use of it"
+    },
+    {
+     "term": "data lake",
+     "definition": "a place to store data that keeps raw copies of the original documents"
+    },
+    {
+     "term": "data mart",
+     "definition": "a subset of a data warehouse, optimized for specific workgroups or functions"
+    },
+    {
+     "term": "data warehouse",
+     "definition": "a large store of data within an organization, often holding historical information and used for decision-making"
+    },
+    {
+     "term": "development database",
+     "definition": "a database used for experimental testing so that problems can be found and resolved before being pushed to the production database"
+    },
+    {
+     "term": "digital database",
+     "definition": "a computerized file that stores data in a structured or organized way and also allows users to make changes to transform data"
+    },
+    {
+     "term": "digital platform",
+     "definition": "a place where users can interact with and explore the products and services offered by a company"
+    },
+    {
+     "term": "flat files",
+     "definition": "individual digital files that have a tabular structure, such as spreadsheets, tables, and lists"
+    },
+    {
+     "term": "join",
+     "definition": "a clause used to create a relationship or connection between two records in a table"
+    },
+    {
+     "term": "key field",
+     "definition": "a field in a table that serves as a unique identifier for an individual record in a table"
+    },
+    {
+     "term": "NoSQL database",
+     "definition": "database that stores large amounts of data, including documents and images, in their original format, not in tables"
+    },
+    {
+     "term": "object",
+     "definition": "an item in a relational database"
+    },
+    {
+     "term": "production database",
+     "definition": "a database that runs transactions related to an organization’s core business functions"
+    },
+    {
+     "term": "query",
+     "definition": "a structured data request"
+    },
+    {
+     "term": "relationship",
+     "definition": "the association between two or more tables based on common fields or columns. It represents the way data is related and connected across different tables within the database"
+    },
+    {
+     "term": "relational database",
+     "definition": "a database whose design and structure enable it to communicate with other systems that hold data"
+    },
+    {
+     "term": "relational database management system (RDBMS)",
+     "definition": "computer software that provides the functions for a relational database"
+    },
+    {
+     "term": "report",
+     "definition": "formatted summary of specific information in a database"
+    },
+    {
+     "term": "structured query language (SQL)",
+     "definition": "language used to create and run queries in many relational databases"
+    },
+    {
+     "term": "table",
+     "definition": "the structure that holds individual data records in a database"
+    },
+    {
+     "term": "data landscape",
+     "definition": "the entirety of data storage and sharing in an organization"
+    },
+    {
+     "term": "single point of truth (SPOT)",
+     "definition": "the idea that there is one place storing information that all business units agree is factual"
+    },
+    {
+     "term": "criteria",
+     "definition": "expressions that a database management system uses to limit the results of a query based on matching field values"
+    },
+    {
+     "term": "Datasheet View",
+     "definition": "view that shows the result of a query in table form"
+    },
+    {
+     "term": "Design View",
+     "definition": "view that shows a query in the form of a QBE (query by example) grid"
+    },
+    {
+     "term": "predefined queries",
+     "definition": "queries used to answer frequently asked questions that meet specific organizational needs"
+    },
+    {
+     "term": "SQL View",
+     "definition": "a view that shows a query in structured query language form"
+    },
+    {
+     "term": "record navigation buttons",
+     "definition": "options that open whenever records are shown, enabling users to execute commands in a database"
+    },
+    {
+     "term": "group",
+     "definition": "heading that organizes data items that have something in common"
+    },
+    {
+     "term": "page footer",
+     "definition": "the bottom section of a document page, which typically repeats across pages and contains information useful to the report reader"
+    },
+    {
+     "term": "page header",
+     "definition": "the top section of a document page, which typically repeats across pages and contains information useful to the report reader"
+    },
+    {
+     "term": "report detail",
+     "definition": "the area where data from the Access database is displayed for each record"
+    },
+    {
+     "term": "report footer",
+     "definition": "the bottom section of a report that does not typically repeat across pages and contains the name and dates of the report"
+    },
+    {
+     "term": "report header",
+     "definition": "the bottom section of a report that does not typically repeat across pages and contains the number of pages in the entire report"
+    },
+    {
+     "term": "columnar layout",
+     "definition": "a form layout that shows a single record"
+    },
+    {
+     "term": "datasheet layout",
+     "definition": "a form layout that lists all records as they would appear in a datasheet"
+    },
+    {
+     "term": "justified layout",
+     "definition": "a layout showing a record-by-record form, arranged across the screen"
+    },
+    {
+     "term": "multiple-item form",
+     "definition": "a form that displays information about more than one record or item at a time"
+    },
+    {
+     "term": "navigation form",
+     "definition": "a form that allows you to add formatting, text, and commands to act as an interface, or navigation area, for your database"
+    },
+    {
+     "term": "simple form",
+     "definition": "a form that displays and allows editing of a single record at a time"
+    },
+    {
+     "term": "split form",
+     "definition": "a form that has two functions; for example, it might display a single record as well as a view of the datasheet in which the record is held"
+    },
+    {
+     "term": "tabular layout",
+     "definition": "a form layout that shows all records listed in columns, similar to a datasheet"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Advanced Database Use",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "action query",
+     "definition": "query that specifies a particular action, such as creating a new table, deleting a row or rows from a table, updating records, or creating new records"
+    },
+    {
+     "term": "aggregate query",
+     "definition": "instruction that carries out calculations on a group of records rather than on individual records"
+    },
+    {
+     "term": "append query",
+     "definition": "query that adds records from one or more tables to the end of another table or tables"
+    },
+    {
+     "term": "arithmetic operator",
+     "definition": "used to calculate a value from two or more numbers or to change the sign of a number from positive to negative, or vice versa"
+    },
+    {
+     "term": "comparison operator",
+     "definition": "used to compare values and return a result that is true, false, or null"
+    },
+    {
+     "term": "crosstab query",
+     "definition": "instructions that calculate and restructure data for easier identification of trends or patterns"
+    },
+    {
+     "term": "delete query",
+     "definition": "query that deletes a group of records from one or more tables"
+    },
+    {
+     "term": "logical operator",
+     "definition": "used to combine two Boolean values and return a true, false, or null result; also known as Boolean operators"
+    },
+    {
+     "term": "make-table query",
+     "definition": "query that creates a new table from all or part of the data in one or more existing tables"
+    },
+    {
+     "term": "null criteria",
+     "definition": "query used to find records that have a null value in a particular field"
+    },
+    {
+     "term": "parameter query",
+     "definition": "query that allows you to prompt users whenever a query runs"
+    },
+    {
+     "term": "query criterion",
+     "definition": "expression that Access compares with query field values to determine whether to include the record that contains each value"
+    },
+    {
+     "term": "range criteria",
+     "definition": "query used to specify a range of values for a field"
+    },
+    {
+     "term": "select query",
+     "definition": "query that retrieves data from one or more tables and displays the result in a datasheet"
+    },
+    {
+     "term": "simple criteria",
+     "definition": "query that specifies an exact value or expression to filter results"
+    },
+    {
+     "term": "SQL query",
+     "definition": "query created by using a statement in SQL, a programming language designed to manage data stored in relational databases"
+    },
+    {
+     "term": "syntax",
+     "definition": "set of rules by which the words and symbols in an expression are correctly combined"
+    },
+    {
+     "term": "update query",
+     "definition": "query that makes global changes to a group of records in one or more tables"
+    },
+    {
+     "term": "wildcard",
+     "definition": "symbol used to represent an unknown character in a search string"
+    },
+    {
+     "term": "many-to-many relationship",
+     "definition": "relationship in which each record in one table can have many related records in another table, and vice versa; this type of relationship, which really consists of two one-to-many relationships, is made possible only by defining a table"
+    },
+    {
+     "term": "one-to-many relationship",
+     "definition": "relationship in which each record in one table has one or more related records in another table, but a record in the second table has only one matching record in the first table"
+    },
+    {
+     "term": "one-to-one relationship",
+     "definition": "relationship in which each record in one table has at most one related record in another table"
+    },
+    {
+     "term": "subform",
+     "definition": "form that is inserted into another form (the main form)"
+    },
+    {
+     "term": "command control",
+     "definition": "tool that is used to start an action or a set of actions"
+    },
+    {
+     "term": "Detail section",
+     "definition": "information that appears once for every row in the record source that is being referenced"
+    },
+    {
+     "term": "form control",
+     "definition": "part of a form used to enter, edit, or display data; controls can be bound, unbound, or calculated"
+    },
+    {
+     "term": "form property",
+     "definition": "option that is set in Design View on the property sheet; they control how the form looks, works, and interacts with the rest of the database"
+    },
+    {
+     "term": "tab order",
+     "definition": "helps control which section of the form the curser moves to next"
+    },
+    {
+     "term": "control source",
+     "definition": "area in the property sheet that controls which data is displayed in a particular field, as well as any updates you make to the field"
+    },
+    {
+     "term": "Group Footer",
+     "definition": "area where summary information appears at the end of each group of records"
+    },
+    {
+     "term": "Group Header",
+     "definition": "area that displays names at the beginning of each new group of records"
+    },
+    {
+     "term": "macro",
+     "definition": "tool that allows you to automate tasks and add functionality to your forms, reports, and controls"
+    },
+    {
+     "term": "message box",
+     "definition": "used to display alerts, warnings, and other useful information"
+    },
+    {
+     "term": "Visual Basic for Applications (VBA)",
+     "definition": "event-driven programming language and environment from Microsoft that provides a graphical user interface (GUI), which allows programmers to modify code by simply dragging and dropping objects and defining their behavior and appearance"
+    },
+    {
+     "term": "data validation",
+     "definition": "process of ensuring that data is entered correctly into a form by specifying a validation rule for the control in the form"
+    },
+    {
+     "term": "dashboard",
+     "definition": "allows users to view account activity at a glance and quickly find records and reports"
+    },
+    {
+     "term": "external data",
+     "definition": "data stored outside the current database"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Integrating Applications",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "collaborative workspace",
+     "definition": "a virtual environment designed to enable programs and users of those programs to work together"
+    },
+    {
+     "term": "integration",
+     "definition": "occurs when software programs that serve different purposes are able to work together to support the transfer of information from one program to another program"
+    },
+    {
+     "term": "source file",
+     "definition": "the file that contains the information that you want to put into another program"
+    },
+    {
+     "term": "Generative AI",
+     "definition": "technology that uses computer programming and machine learning to create content"
+    }
+   ]
+  }
+ ]
+}

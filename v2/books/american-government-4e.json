@@ -1,0 +1,1808 @@
+{
+ "slug": "american-government-4e",
+ "title": "American Government 4e",
+ "authors": [
+  "Glen Krutz",
+  "Sylvie Waskiewicz, PhD",
+  "Prosper Bernard, Jr.",
+  "Jennifer Danley-Scott",
+  "Ann Kordas",
+  "Christopher Lawrence",
+  "Tonya Neaves",
+  "Adam Newmark",
+  "Brooks D. Simpson",
+  "Joel Webb",
+  "Abram Trosky",
+  "Shawn Williams",
+  "Rhonda Wrzenski"
+ ],
+ "subject": "social-sciences",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/american-government-4e/pages/1-introduction",
+ "attribution": "American Government 4e by Glen Krutz, Sylvie Waskiewicz, PhD, Prosper Bernard, Jr., Jennifer Danley-Scott, Ann Kordas, Christopher Lawrence, Tonya Neaves, Adam Newmark, Brooks D. Simpson, Joel Webb, Abram Trosky, Shawn Williams, Rhonda Wrzenski, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/american-government-4e/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "American Government and Civic Engagement",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "common goods",
+     "definition": "goods that all people may use but that are of limited supply"
+    },
+    {
+     "term": "democracy",
+     "definition": "a form of government where political power rests in the hands of the people"
+    },
+    {
+     "term": "direct democracy",
+     "definition": "a form of government where people participate directly in making government decisions instead of choosing representatives to do this for them"
+    },
+    {
+     "term": "government",
+     "definition": "the means by which a society organizes itself and allocates authority in order to accomplish collective goals"
+    },
+    {
+     "term": "majority rule",
+     "definition": "a fundamental principle of democracy; the majority should have the power to make decisions binding upon the whole"
+    },
+    {
+     "term": "minority rights",
+     "definition": "protections for those who are not part of the majority"
+    },
+    {
+     "term": "monarchy",
+     "definition": "a form of government where one ruler, usually a hereditary one, holds political power"
+    },
+    {
+     "term": "oligarchy",
+     "definition": "a form of government where a handful of elite society members hold political power"
+    },
+    {
+     "term": "political power",
+     "definition": "influence over a government’s institutions, leadership, or policies"
+    },
+    {
+     "term": "politics",
+     "definition": "the process by which we decide how resources will be allocated and which policies government will pursue"
+    },
+    {
+     "term": "private goods",
+     "definition": "goods provided by private businesses that can be used only by those who pay for them"
+    },
+    {
+     "term": "public goods",
+     "definition": "goods provided by government that anyone can use and that are available to all without charge"
+    },
+    {
+     "term": "representative democracy",
+     "definition": "a form of government where voters elect representatives to make decisions and pass laws on behalf of all the people instead of allowing people to vote directly on laws"
+    },
+    {
+     "term": "toll good",
+     "definition": "a good that is available to many people but is used only by those who can pay the price to do so"
+    },
+    {
+     "term": "totalitarianism",
+     "definition": "a form of government where government is all-powerful and citizens have no rights"
+    },
+    {
+     "term": "elite theory",
+     "definition": "claims political power rests in the hands of a small, elite group of people"
+    },
+    {
+     "term": "pluralist theory",
+     "definition": "claims political power rests in the hands of groups of people"
+    },
+    {
+     "term": "ideology",
+     "definition": "the beliefs and ideals that help to shape political opinion and eventually policy"
+    },
+    {
+     "term": "intense preferences",
+     "definition": "beliefs and preferences based on strong feelings regarding an issue that someone adheres to over time"
+    },
+    {
+     "term": "latent preferences",
+     "definition": "beliefs and preferences people are not deeply committed to and that change over time"
+    },
+    {
+     "term": "partisanship",
+     "definition": "strong support, or even blind allegiance, for a particular political party"
+    },
+    {
+     "term": "social capital",
+     "definition": "connections with others and the willingness to interact and aid them"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "The Constitution and Its Origins",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Declaration of Independence",
+     "definition": "a document written in 1776 in which the American colonists proclaimed their independence from Great Britain and listed their grievances against the British king"
+    },
+    {
+     "term": "natural rights",
+     "definition": "the right to life, liberty, and property; believed to be given by God; no government may take away"
+    },
+    {
+     "term": "social contract",
+     "definition": "an agreement between people and government in which citizens consent to be governed so long as the government protects their natural rights"
+    },
+    {
+     "term": "Articles of Confederation",
+     "definition": "the first basis for the new nation’s government; adopted in 1781; created an alliance of sovereign states held together by a weak central government"
+    },
+    {
+     "term": "confederation",
+     "definition": "a highly decentralized form of government; sovereign states form a union for purposes such as mutual defense"
+    },
+    {
+     "term": "republic",
+     "definition": "a form of government in which political power rests in the hands of the people, not a monarch, and is exercised by elected representatives"
+    },
+    {
+     "term": "bicameral legislature",
+     "definition": "a legislature with two houses, such as the U.S. Congress"
+    },
+    {
+     "term": "checks and balances",
+     "definition": "a system that allows one branch of government to limit the exercise of power by another branch; requires the different parts of government to work together"
+    },
+    {
+     "term": "enumerated powers",
+     "definition": "the powers given explicitly to the federal government by the Constitution (Article I, Section 8); power to regulate interstate and foreign commerce, raise and support armies, declare war, coin money, and conduct foreign affairs"
+    },
+    {
+     "term": "federal system",
+     "definition": "a form of government in which power is divided between state governments and a national government"
+    },
+    {
+     "term": "Great Compromise",
+     "definition": "a compromise between the Virginia Plan and the New Jersey Plan that created a two-house Congress; representation based on population in the House of Representatives and equal representation of states in the Senate"
+    },
+    {
+     "term": "New Jersey Plan",
+     "definition": "a plan that called for a one-house national legislature; each state would receive one vote"
+    },
+    {
+     "term": "reserved powers",
+     "definition": "any powers not prohibited by the Constitution or delegated to the national government; powers reserved to the states and denied to the federal government"
+    },
+    {
+     "term": "separation of powers",
+     "definition": "the sharing of powers among three separate branches of government"
+    },
+    {
+     "term": "supremacy clause",
+     "definition": "the statement in Article VI of the Constitution that federal law is superior to laws passed by state legislatures"
+    },
+    {
+     "term": "Three-Fifths Compromise",
+     "definition": "a compromise between northern and southern states that called for counting of all a state’s free population and 60 percent of its enslaved population for both federal taxation and representation in Congress"
+    },
+    {
+     "term": "unicameral legislature",
+     "definition": "a legislature with only one house, like the Confederation Congress or the legislature proposed by the New Jersey Plan"
+    },
+    {
+     "term": "veto",
+     "definition": "the power of the president to reject a law proposed by Congress"
+    },
+    {
+     "term": "Virginia Plan",
+     "definition": "a plan for a two-house legislature; representatives would be elected to the lower house based on each state’s population; representatives for the upper house would be chosen by the lower house"
+    },
+    {
+     "term": "Anti-Federalists",
+     "definition": "those who did not support ratification of the Constitution"
+    },
+    {
+     "term": "Federalists",
+     "definition": "those who supported ratification of the Constitution"
+    },
+    {
+     "term": "The Federalist Papers",
+     "definition": "a collection of eighty-five essays written by Alexander Hamilton, James Madison, and John Jay in support of ratification of the Constitution"
+    },
+    {
+     "term": "Bill of Rights",
+     "definition": "the first ten amendments to the U.S. Constitution; most were designed to protect fundamental rights and liberties"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "American Federalism",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bill of attainder",
+     "definition": "a legislative action declaring someone guilty without a trial; prohibited under the Constitution"
+    },
+    {
+     "term": "concurrent powers",
+     "definition": "shared state and federal powers that range from taxing, borrowing, and making and enforcing laws to establishing court systems"
+    },
+    {
+     "term": "devolution",
+     "definition": "a process in which powers from the central government in a unitary system are delegated to subnational units"
+    },
+    {
+     "term": "elastic clause",
+     "definition": "the last clause of Article I, Section 8, which enables the national government “to make all Laws which shall be necessary and proper for carrying” out all its constitutional responsibilities"
+    },
+    {
+     "term": "ex post facto law",
+     "definition": "a law that criminalizes an act retroactively; prohibited under the Constitution"
+    },
+    {
+     "term": "federalism",
+     "definition": "an institutional arrangement that creates two relatively autonomous levels of government, each possessing the capacity to act directly on the people with authority granted by the national constitution"
+    },
+    {
+     "term": "full faith and credit clause",
+     "definition": "found in Article IV, Section 1, of the Constitution, this clause requires states to accept court decisions, public acts, and contracts of other states"
+    },
+    {
+     "term": "privileges and immunities clause",
+     "definition": "found in Article IV, Section 2, of the Constitution, this clause prohibits states from discriminating against out-of-staters by denying such guarantees as access to courts, legal protection, and property and travel rights; also referred to as the comity provision"
+    },
+    {
+     "term": "unitary system",
+     "definition": "a centralized system of government in which the subnational government is dependent on the central government, where substantial authority is concentrated"
+    },
+    {
+     "term": "writ of habeas corpus",
+     "definition": "a petition that enables someone in custody to petition a judge to determine whether that person’s detention is legal"
+    },
+    {
+     "term": "cooperative federalism",
+     "definition": "a style of federalism in which both levels of government coordinate their actions to solve national problems, leading to the blending of layers as in a marble cake"
+    },
+    {
+     "term": "dual federalism",
+     "definition": "a style of federalism in which the states and national government exercise exclusive authority in distinctly delineated spheres of jurisdiction, creating a layer-cake view of federalism"
+    },
+    {
+     "term": "general revenue sharing",
+     "definition": "a type of federal grant that places minimal restrictions on how state and local governments spend the money"
+    },
+    {
+     "term": "new federalism",
+     "definition": "a style of federalism premised on the idea that the decentralization of policies enhances administrative efficiency, reduces overall public spending, and improves outcomes"
+    },
+    {
+     "term": "nullification",
+     "definition": "a doctrine promoted by John Calhoun of South Carolina in the 1830s, asserting that if a state deems a federal law unconstitutional, it can nullify it within its borders"
+    },
+    {
+     "term": "block grant",
+     "definition": "a type of grant that comes with less stringent federal administrative conditions and provide recipients more latitude over how to spend grant funds"
+    },
+    {
+     "term": "categorical grant",
+     "definition": "a federal transfer formulated to limit recipients’ discretion in the use of funds and subject them to strict administrative criteria"
+    },
+    {
+     "term": "creeping categorization",
+     "definition": "a process in which the national government attaches new administrative requirements to block grants or supplants them with new categorical grants"
+    },
+    {
+     "term": "unfunded mandates",
+     "definition": "federal laws and regulations that impose obligations on state and local governments without fully compensating them for the costs of implementation"
+    },
+    {
+     "term": "immigration federalism",
+     "definition": "the gradual movement of states into the immigration policy domain traditionally handled by the federal government"
+    },
+    {
+     "term": "venue shopping",
+     "definition": "a strategy in which interest groups select the level and branch of government they calculate will be most receptive to their policy goals"
+    },
+    {
+     "term": "race-to-the-bottom",
+     "definition": "a dynamic in which states compete to attract business by lowering taxes and regulations, often to workers’ detriment"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Civil Liberties",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "civil liberties",
+     "definition": "limitations on the power of government, designed to ensure personal freedoms"
+    },
+    {
+     "term": "civil rights",
+     "definition": "guarantees of equal treatment by government authorities"
+    },
+    {
+     "term": "due process clause",
+     "definition": "provisions of the Fifth and Fourteenth Amendments that limit government power to deny people “life, liberty, or property” on an unfair basis"
+    },
+    {
+     "term": "selective incorporation",
+     "definition": "the gradual process of making some guarantees of the Bill of Rights (so far) apply to state governments and the national government"
+    },
+    {
+     "term": "blue law",
+     "definition": "a law originally created to uphold a religious or moral standard, such as a prohibition against selling alcohol on Sundays"
+    },
+    {
+     "term": "common-law right",
+     "definition": "a right of the people rooted in legal tradition and past court rulings, rather than the Constitution"
+    },
+    {
+     "term": "conscientious objector",
+     "definition": "a person who claims the right to refuse to perform military service on the grounds of freedom of thought, conscience, or religion"
+    },
+    {
+     "term": "establishment clause",
+     "definition": "the provision of the First Amendment that prohibits the government from endorsing a state-sponsored religion; interpreted as preventing government from favoring some religious beliefs over others or religion over non-religion"
+    },
+    {
+     "term": "exclusionary rule",
+     "definition": "a requirement, from Supreme Court case Mapp v. Ohio, that evidence obtained as a result of an illegal search or seizure cannot be used to try someone for a crime"
+    },
+    {
+     "term": "free exercise clause",
+     "definition": "the provision of the First Amendment that prohibits the government from regulating religious beliefs and practices"
+    },
+    {
+     "term": "obscenity",
+     "definition": "acts or statements that are extremely offensive by contemporary standards"
+    },
+    {
+     "term": "prior restraint",
+     "definition": "a government action that stops someone from doing something before they are able to do it (e.g., forbidding people to publish a book they plan to release)"
+    },
+    {
+     "term": "probable cause",
+     "definition": "legal standard for determining whether a search or seizure is constitutional or a crime has been committed; a lower threshold than the standard of proof needed at a criminal trial"
+    },
+    {
+     "term": "search warrant",
+     "definition": "a legal document, signed by a judge, allowing police to search and/or seize persons or property"
+    },
+    {
+     "term": "Sherbert test",
+     "definition": "a standard for deciding whether a law violates the free exercise clause; a law will be struck down unless there is a “compelling governmental interest” at stake and it accomplishes its goal by the “least restrictive means” possible"
+    },
+    {
+     "term": "symbolic speech",
+     "definition": "a form of expression that does not use writing or speech but nonetheless communicates an idea (e.g., wearing an article of clothing to show solidarity with a group)"
+    },
+    {
+     "term": "double jeopardy",
+     "definition": "a prosecution pursued twice at the same level of government for the same criminal action"
+    },
+    {
+     "term": "economic liberty",
+     "definition": "the right of individuals to obtain, use, and trade things of value for their own benefit"
+    },
+    {
+     "term": "eminent domain",
+     "definition": "the power of government to take or use property for a public purpose after compensating its owner; also known as the takings clause of the Fifth Amendment"
+    },
+    {
+     "term": "Miranda warning",
+     "definition": "a statement by law enforcement officers informing a person arrested, or subject to interrogation, of that person's rights"
+    },
+    {
+     "term": "plea bargain",
+     "definition": "an agreement between the defendant and the prosecutor in which the defendant pleads guilty to the charge(s) in question or perhaps to less serious charges, in exchange for more lenient punishment than if convicted after a full trial"
+    },
+    {
+     "term": "self-incrimination",
+     "definition": "an action or statement that admits guilt or responsibility for a crime"
+    },
+    {
+     "term": "Patriot Act",
+     "definition": "a law passed by Congress in the wake of the 9/11 attacks that broadened federal powers to monitor electronic communications; the full name is the USA PATRIOT Act (Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act)"
+    },
+    {
+     "term": "right to privacy",
+     "definition": "the right to be free of government intrusion"
+    },
+    {
+     "term": "undue burden test",
+     "definition": "a means of deciding whether a law that makes it harder for women to seek abortions is constitutional"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Civil Rights",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "affirmative action",
+     "definition": "the use of programs and policies designed to assist groups that have historically been subject to discrimination"
+    },
+    {
+     "term": "Black codes",
+     "definition": "laws passed immediately after the Civil War that discriminated against freed people and other African Americans and deprived them of their rights"
+    },
+    {
+     "term": "equal protection clause",
+     "definition": "a provision of the Fourteenth Amendment that requires the states to treat all residents equally under the law"
+    },
+    {
+     "term": "intermediate scrutiny",
+     "definition": "the standard used by the courts to decide cases of discrimination based on gender and sex; burden of proof is on the government to demonstrate an important governmental interest is at stake in treating men differently from women"
+    },
+    {
+     "term": "rational basis test",
+     "definition": "the standard used by the courts to decide most forms of discrimination; the burden of proof is on those challenging the law or action to demonstrate there is no good reason for treating them differently from other citizens"
+    },
+    {
+     "term": "strict scrutiny",
+     "definition": "the standard used by the courts to decide cases of discrimination based on race, ethnicity, national origin, or religion; burden of proof is on the government to demonstrate a compelling governmental interest is at stake and no alternative means are available to accomplish its goals"
+    },
+    {
+     "term": "Brown v. Board of Education",
+     "definition": "the 1954 Supreme Court ruling that struck down Plessy v. Ferguson and declared segregation and “separate but equal” to be unconstitutional in public education"
+    },
+    {
+     "term": "civil disobedience",
+     "definition": "an action taken in violation of the letter of the law to demonstrate that the law is unjust"
+    },
+    {
+     "term": "de facto segregation",
+     "definition": "segregation that results from the private choices of individuals"
+    },
+    {
+     "term": "de jure segregation",
+     "definition": "segregation that results from government discrimination"
+    },
+    {
+     "term": "direct action",
+     "definition": "civil rights campaigns that directly confronted segregationist practices through public demonstrations"
+    },
+    {
+     "term": "disenfranchisement",
+     "definition": "the revocation of someone’s right to vote"
+    },
+    {
+     "term": "grandfather clause",
+     "definition": "the provision in some southern states that allowed illiterate White people to vote because their ancestors had been able to vote before the Fifteenth Amendment was ratified"
+    },
+    {
+     "term": "Jim Crow laws",
+     "definition": "state and local laws that promoted racial segregation and undermined Black voting rights in the south after Reconstruction"
+    },
+    {
+     "term": "literacy tests",
+     "definition": "tests that required the prospective voter in some states to be able to read a passage of text and answer questions about it; often used as a way to disenfranchise racial or ethnic minorities"
+    },
+    {
+     "term": "Plessy v. Ferguson",
+     "definition": "the 1896 Supreme Court ruling that allowed “separate but equal” racial segregation under the equal protection clause of the Fourteenth Amendment"
+    },
+    {
+     "term": "poll tax",
+     "definition": "annual tax imposed by some states before a person was allowed to vote"
+    },
+    {
+     "term": "Reconstruction",
+     "definition": "the period from 1865 to 1877 during which the governments of Confederate states were reorganized prior to being readmitted to the Union"
+    },
+    {
+     "term": "understanding tests",
+     "definition": "tests requiring prospective voters in some states to be able to explain the meaning of a passage of text or to answer questions related to citizenship; often used as a way to disenfranchise Black voters"
+    },
+    {
+     "term": "white primary",
+     "definition": "a primary election in which only White people are allowed to vote"
+    },
+    {
+     "term": "comparable worth",
+     "definition": "a doctrine calling for the same pay for workers whose jobs require the same level of education, responsibility, training, or working conditions"
+    },
+    {
+     "term": "coverture",
+     "definition": "a legal status of married women in which their separate legal identities were erased"
+    },
+    {
+     "term": "Equal Rights Amendment (ERA)",
+     "definition": "the proposed amendment to the Constitution that would have prohibited all discrimination based on sex"
+    },
+    {
+     "term": "glass ceiling",
+     "definition": "an invisible barrier caused by discrimination that prevents women from rising to the highest levels of an organization—including corporations, governments, academic institutions, and religious organizations"
+    },
+    {
+     "term": "Title IX",
+     "definition": "the section of the U.S. Education Amendments of 1972 that prohibits discrimination in education on the basis of sex"
+    },
+    {
+     "term": "American Indian Movement (AIM)",
+     "definition": "the Native American civil rights group responsible for the occupation of Wounded Knee, South Dakota, in 1973"
+    },
+    {
+     "term": "Trail of Tears",
+     "definition": "the name given to the forced migration of the Cherokees from Georgia to Oklahoma in 1838–1839"
+    },
+    {
+     "term": "Chicano",
+     "definition": "a term adopted by some Mexican American civil rights activists to describe themselves and those like them"
+    },
+    {
+     "term": "hate crime",
+     "definition": "harassment, bullying, or other criminal acts directed against someone because of bias against that person’s sex, gender, sexual orientation, religion, race, ethnicity, or disability"
+    },
+    {
+     "term": "Stonewall Inn",
+     "definition": "a bar in Greenwich Village, New York, where the modern Gay Pride movement began after rioters protested the police treatment of the LGBTQ community there"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "The Politics of Public Opinion",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agent of political socialization",
+     "definition": "a person or entity that teaches and influences others about politics through use of information"
+    },
+    {
+     "term": "classical liberalism",
+     "definition": "a political ideology based on belief in individual liberties and rights and the idea of free will, with little role for government"
+    },
+    {
+     "term": "communism",
+     "definition": "a political and economic system in which, in theory, government promotes common ownership of all property, means of production, and materials to prevent the exploitation of workers while creating an equal society; in practice, most communist governments have used force to maintain control"
+    },
+    {
+     "term": "covert content",
+     "definition": "ideologically slanted information presented as unbiased information in order to influence public opinion"
+    },
+    {
+     "term": "diffuse support",
+     "definition": "the widespread belief that a country and its legal system are legitimate"
+    },
+    {
+     "term": "fascism",
+     "definition": "a political system of total control by the ruling party or political leader over the economy, the military, society, and culture and often the private lives of citizens"
+    },
+    {
+     "term": "modern conservatism",
+     "definition": "a political ideology that prioritizes individual liberties, preferring a smaller government that stays out of the economy"
+    },
+    {
+     "term": "modern liberalism",
+     "definition": "a political ideology focused on equality and supporting government intervention in society and the economy if it promotes equality"
+    },
+    {
+     "term": "overt content",
+     "definition": "political information whose author makes clear that only one side is presented"
+    },
+    {
+     "term": "political socialization",
+     "definition": "the process of learning the norms and practices of a political system through others and societal institutions"
+    },
+    {
+     "term": "public opinion",
+     "definition": "a collection of opinions of an individual or a group of individuals on a topic, person, or event"
+    },
+    {
+     "term": "socialism",
+     "definition": "a political and economic system in which government uses its authority to promote social and economic equality, providing everyone with basic services and equal opportunities and requiring citizens with more wealth to contribute more"
+    },
+    {
+     "term": "traditional conservatism",
+     "definition": "a political ideology supporting the authority of the monarchy and the church in the belief that government provides the rule of law"
+    },
+    {
+     "term": "Bradley effect",
+     "definition": "the difference between a poll result and an election result in which voters gave a socially desirable poll response rather than a true response that might be perceived as racist"
+    },
+    {
+     "term": "exit poll",
+     "definition": "an election poll taken by interviewing voters as they leave a polling place"
+    },
+    {
+     "term": "leading question",
+     "definition": "a question worded to lead a respondent to give a desired answer"
+    },
+    {
+     "term": "margin of error",
+     "definition": "a number that states how far the poll results may be from the actual preferences of the total population of citizens"
+    },
+    {
+     "term": "push poll",
+     "definition": "politically biased campaign information presented as a poll in order to change minds"
+    },
+    {
+     "term": "random sample",
+     "definition": "a limited number of people from the overall population selected in such a way that each has an equal chance of being chosen"
+    },
+    {
+     "term": "representative sample",
+     "definition": "a group of respondents demographically similar to the population of interest"
+    },
+    {
+     "term": "straw poll",
+     "definition": "an informal and unofficial election poll conducted with a non-random population"
+    },
+    {
+     "term": "heuristics",
+     "definition": "shortcuts or generalizations for decision making"
+    },
+    {
+     "term": "political culture",
+     "definition": "the prevailing political attitudes and beliefs within a society or region"
+    },
+    {
+     "term": "political elite",
+     "definition": "a political opinion leader who alerts the public to changes or problems"
+    },
+    {
+     "term": "bandwagon effect",
+     "definition": "increased media coverage of candidates who poll high"
+    },
+    {
+     "term": "favorability poll",
+     "definition": "a public opinion poll that measures a public’s positive feelings about a candidate or politician"
+    },
+    {
+     "term": "horserace coverage",
+     "definition": "day-to-day media coverage of candidate performance in the election"
+    },
+    {
+     "term": "theory of delegate representation",
+     "definition": "a theory that assumes the politician is in office to be the voice of the people and to vote only as the people want"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Voting and Elections",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "residency requirement",
+     "definition": "the stipulation that citizen must live in a state for a determined period of time before a citizen can register to vote as a resident of that state"
+    },
+    {
+     "term": "chronic minority",
+     "definition": "voters who belong to political parties that tend not to be competitive in national elections because they are too small to become a majority or because of the Electoral College system distribution in their state"
+    },
+    {
+     "term": "early voting",
+     "definition": "an accommodation that allows voting up to two weeks before Election Day"
+    },
+    {
+     "term": "voter fatigue",
+     "definition": "the result when voters grow tired of voting and stay home from the polls"
+    },
+    {
+     "term": "voting-age population",
+     "definition": "the number of citizens over eighteen"
+    },
+    {
+     "term": "voting-eligible population",
+     "definition": "the number of citizens eligible to vote"
+    },
+    {
+     "term": "caucus",
+     "definition": "a form of candidate nomination that occurs in a town-hall style format rather than a day-long election; usually reserved for presidential elections"
+    },
+    {
+     "term": "closed primary",
+     "definition": "an election in which only voters registered with a party may vote for that party’s candidates"
+    },
+    {
+     "term": "coattail effect",
+     "definition": "the result when a popular presidential candidate helps candidates from the same party win their own elections"
+    },
+    {
+     "term": "delegates",
+     "definition": "party members who are chosen to represent a particular candidate at the party’s state- or national-level nominating convention"
+    },
+    {
+     "term": "district system",
+     "definition": "the means by which electoral votes are divided between candidates based on who wins districts and/or the state"
+    },
+    {
+     "term": "Electoral College",
+     "definition": "the constitutionally created group of individuals, chosen by the states, with the responsibility of formally selecting the next U.S. president"
+    },
+    {
+     "term": "incumbent",
+     "definition": "the current holder of a political office"
+    },
+    {
+     "term": "midterm elections",
+     "definition": "the congressional elections that occur in the even-numbered years between presidential election years, in the middle of the president’s term"
+    },
+    {
+     "term": "open primary",
+     "definition": "an election in which any registered voter may vote in any party’s primary or caucus"
+    },
+    {
+     "term": "platform",
+     "definition": "the set of issues important to the political party and the party delegates"
+    },
+    {
+     "term": "political action committees (PACs)",
+     "definition": "organizations created to raise money for political campaigns and spend money to influence policy and politics"
+    },
+    {
+     "term": "super PACs",
+     "definition": "officially known as Independent Expenditure-Only Committees; organizations that can fundraise and spend as they please to support or attack a candidate but not contribute directly to a candidate or strategize with a candidate’s campaign"
+    },
+    {
+     "term": "top-two primary",
+     "definition": "a primary election in which the two candidates with the most votes, regardless of party, become the nominees for the general election"
+    },
+    {
+     "term": "winner-take-all system",
+     "definition": "all electoral votes for a state are given to the candidate who wins the most votes in that state"
+    },
+    {
+     "term": "ballot fatigue",
+     "definition": "the result when a voter stops voting for offices and initiatives at the bottom of a long ballot"
+    },
+    {
+     "term": "incumbency advantage",
+     "definition": "the advantage held by officeholders that allows them to often win reelection"
+    },
+    {
+     "term": "shadow campaign",
+     "definition": "a campaign run by political action committees and other organizations without the coordination of the candidate"
+    },
+    {
+     "term": "straight-ticket voting",
+     "definition": "the practice of voting only for candidates from the same party"
+    },
+    {
+     "term": "initiative",
+     "definition": "law or constitutional amendment proposed and passed by the voters and subject to review by the state courts; also called a proposition"
+    },
+    {
+     "term": "recall",
+     "definition": "the removal of a politician or government official by the voters"
+    },
+    {
+     "term": "referendum",
+     "definition": "a yes or no vote by citizens on a law or candidate proposed by the state government"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "The Media",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "agenda setting",
+     "definition": "the media’s ability to choose which issues or topics get attention"
+    },
+    {
+     "term": "mass media",
+     "definition": "the collection of all media forms that communicate information to the general public"
+    },
+    {
+     "term": "public relations",
+     "definition": "biased communication intended to improve the image of people, companies, or organizations"
+    },
+    {
+     "term": "citizen journalism",
+     "definition": "video and print news posted to the Internet or social media by citizens rather than the news media"
+    },
+    {
+     "term": "digital paywall",
+     "definition": "the need for a paid subscription to access published online material"
+    },
+    {
+     "term": "muckraking",
+     "definition": "news coverage focusing on exposing corrupt business and government practices"
+    },
+    {
+     "term": "party press era",
+     "definition": "period during the 1780s in which newspaper content was biased by political partisanship"
+    },
+    {
+     "term": "soft news",
+     "definition": "news presented in an entertaining style"
+    },
+    {
+     "term": "yellow journalism",
+     "definition": "sensationalized coverage of scandals and human interest stories"
+    },
+    {
+     "term": "equal-time rule",
+     "definition": "an FCC policy that all candidates running for office must be given the same radio and television airtime opportunities"
+    },
+    {
+     "term": "fairness doctrine",
+     "definition": "a 1949 Federal Communications Commission (FCC) policy, now defunct, that required holders of broadcast licenses to cover controversial issues in a balanced manner"
+    },
+    {
+     "term": "Freedom of Information Act (FOIA)",
+     "definition": "a federal statute that requires public agencies to provide certain types of information requested by citizens"
+    },
+    {
+     "term": "indecency regulations",
+     "definition": "laws that limit indecent and obscene material on public airwaves"
+    },
+    {
+     "term": "libel",
+     "definition": "printed information about a person or organization that is not true and harms the reputation of the person or organization"
+    },
+    {
+     "term": "prior restraint",
+     "definition": "a government action that stops someone from doing something before they are able to do it (e.g., forbidding someone to publish a book they plan to release)"
+    },
+    {
+     "term": "reporter’s privilege",
+     "definition": "the right of a journalist to keep a source confidential"
+    },
+    {
+     "term": "slander",
+     "definition": "spoken information about a person or organization that is not true and harms the reputation of the person or organization"
+    },
+    {
+     "term": "sunshine laws",
+     "definition": "laws that require government documents and proceedings to be made public"
+    },
+    {
+     "term": "beat",
+     "definition": "the coverage area assigned to journalists for news or stories"
+    },
+    {
+     "term": "cultivation theory",
+     "definition": "the idea that media affect a citizen’s worldview through the information presented"
+    },
+    {
+     "term": "framing",
+     "definition": "the process of giving a news story a specific context or background"
+    },
+    {
+     "term": "hypodermic theory",
+     "definition": "the idea that information is placed in a citizen’s brain and accepted"
+    },
+    {
+     "term": "minimal effects theory",
+     "definition": "the idea that the media have little effect on citizens"
+    },
+    {
+     "term": "priming",
+     "definition": "the process of predisposing readers or viewers to think a particular way"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Political Parties",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "party platform",
+     "definition": "the collection of a party’s positions on issues it considers politically important"
+    },
+    {
+     "term": "personal politics",
+     "definition": "a political style that focuses on building direct relationships with voters rather than on promoting specific issues"
+    },
+    {
+     "term": "political machine",
+     "definition": "an organization that secures votes for a party’s candidates or supports the party in other ways, usually in exchange for political favors such as a job in government"
+    },
+    {
+     "term": "political parties",
+     "definition": "organizations made up of groups of people with similar interests that try to directly influence public policy through their members who seek and hold public office"
+    },
+    {
+     "term": "third parties",
+     "definition": "political parties formed as an alternative to the Republican and Democratic parties, also known as minor parties"
+    },
+    {
+     "term": "critical election",
+     "definition": "an election that represents a sudden, clear, and long-term shift in voter allegiances"
+    },
+    {
+     "term": "first-past-the-post",
+     "definition": "a system in which the winner of an election is the candidate who wins the greatest number of votes cast, also known as plurality voting"
+    },
+    {
+     "term": "majoritarian voting",
+     "definition": "a type of election in which the winning candidate must receive at least 50 percent of the votes, even if a run-off election is required"
+    },
+    {
+     "term": "party realignment",
+     "definition": "a shifting of party alliances within the electorate"
+    },
+    {
+     "term": "plurality voting",
+     "definition": "the election rule by which the candidate with the most votes wins, regardless of vote share"
+    },
+    {
+     "term": "proportional representation",
+     "definition": "a party-based election rule in which the number of seats a party receives is a function of the share of votes it receives in an election"
+    },
+    {
+     "term": "two-party system",
+     "definition": "a system in which two major parties win all or almost all elections"
+    },
+    {
+     "term": "majority party",
+     "definition": "the legislative party with over half the seats in a legislative body, and thus significant power to control the agenda"
+    },
+    {
+     "term": "minority party",
+     "definition": "the legislative party with less than half the seats in a legislative body"
+    },
+    {
+     "term": "party identifiers",
+     "definition": "individuals who represent themselves in public as being part of a party"
+    },
+    {
+     "term": "party-in-government",
+     "definition": "party identifiers who have been elected to office and are responsible for fulfilling the party’s promises"
+    },
+    {
+     "term": "party-in-the-electorate",
+     "definition": "members of the voting public who consider themselves part of a political party or who consistently prefer the candidates of one party over the other"
+    },
+    {
+     "term": "party organization",
+     "definition": "the formal structure of the political party and the active members responsible for coordinating party behavior and supporting party candidates"
+    },
+    {
+     "term": "precinct",
+     "definition": "the lowest level of party organization, usually organized around neighborhoods"
+    },
+    {
+     "term": "bipartisanship",
+     "definition": "a process of cooperation through compromise"
+    },
+    {
+     "term": "divided government",
+     "definition": "a condition in which one or more houses of the legislature is controlled by the party in opposition to the executive"
+    },
+    {
+     "term": "gerrymandering",
+     "definition": "the manipulation of legislative districts in an attempt to favor a particular candidate"
+    },
+    {
+     "term": "moderate",
+     "definition": "an individual who falls in the middle of the ideological spectrum"
+    },
+    {
+     "term": "party polarization",
+     "definition": "the shift of party positions from moderate towards ideological extremes"
+    },
+    {
+     "term": "reapportionment",
+     "definition": "the reallocation of House seats between the states to account for population changes"
+    },
+    {
+     "term": "redistricting",
+     "definition": "the redrawing of electoral maps"
+    },
+    {
+     "term": "safe seat",
+     "definition": "a district drawn so members of a party can be assured of winning by a comfortable margin"
+    },
+    {
+     "term": "sorting",
+     "definition": "the process in which voters change party allegiances in response to shifts in party position"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Interest Groups and Lobbying",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "association",
+     "definition": "groups of companies or institutions that organize around a common set of concerns, often within a given industry or trade"
+    },
+    {
+     "term": "collective good",
+     "definition": "a good such as public safety or clean air, often produced by government, that is generally available to the population as a whole"
+    },
+    {
+     "term": "contract lobbyist",
+     "definition": "a lobbyist who works for a contract lobbying firm that represents clients before government"
+    },
+    {
+     "term": "in-house lobbyist",
+     "definition": "an employee or executive within an organization who works as a lobbyist on behalf of the organization"
+    },
+    {
+     "term": "inside lobbying",
+     "definition": "the act of contacting and taking the organization’s message directly to lawmakers in an attempt to influence policy"
+    },
+    {
+     "term": "legislative liaison",
+     "definition": "a person employed by a governmental entity such as a local government, executive department, or university to represent the organization before the legislature"
+    },
+    {
+     "term": "lobbyist",
+     "definition": "a person who represents an organization before government in an attempt to influence policy"
+    },
+    {
+     "term": "membership organization",
+     "definition": "an interest group that usually consists of dues-paying members who organize around a particular cause or issue"
+    },
+    {
+     "term": "outside lobbying",
+     "definition": "the act of lobbying indirectly by taking the organization’s message to the public, often through the use of the media and/or by issue press releases, in hopes that the public will then put pressure on lawmakers"
+    },
+    {
+     "term": "particularized benefit",
+     "definition": "a benefit that generally accrues to a narrow segment of society"
+    },
+    {
+     "term": "public interest group",
+     "definition": "an interest group that seeks a public good, which is something that accrues to all"
+    },
+    {
+     "term": "disturbance theory",
+     "definition": "the theory that an external event can lead to interest group mobilization"
+    },
+    {
+     "term": "free rider problem",
+     "definition": "the situation that occurs when some individuals receive benefits (get a free ride) without helping to bear the cost"
+    },
+    {
+     "term": "material incentives",
+     "definition": "substantive monetary or physical benefits given to group members to help overcome collective action problems"
+    },
+    {
+     "term": "purposive incentives",
+     "definition": "benefits to overcome collective action problems that appeal to people’s support of the issue or cause"
+    },
+    {
+     "term": "solidary incentives",
+     "definition": "benefits based on the concept that people like to associate with those who are similar to them"
+    },
+    {
+     "term": "astroturf movement",
+     "definition": "a political movement that resembles a grassroots movement but is often supported or facilitated by wealthy interests and/or elites"
+    },
+    {
+     "term": "efficacy",
+     "definition": "the belief that you make a difference and that government cares about you and your views"
+    },
+    {
+     "term": "elite critique",
+     "definition": "the proposition that wealthy and elite interests are advantaged over those without resources"
+    },
+    {
+     "term": "fragmentation",
+     "definition": "the result when a large interest group develops diverging needs"
+    },
+    {
+     "term": "grassroots movement",
+     "definition": "a political movement that often begins from the bottom up, inspired by average citizens concerned about a given issue"
+    },
+    {
+     "term": "iron triangle",
+     "definition": "three-way relationship among congressional committees, interests groups, and the bureaucracy"
+    },
+    {
+     "term": "issue network",
+     "definition": "a group of interest groups and people who work together to support a particular issue or policy"
+    },
+    {
+     "term": "neopluralist",
+     "definition": "a person who suggests that all groups’ access and influence depend on the political environment"
+    },
+    {
+     "term": "pluralist",
+     "definition": "a person who believes many groups healthily compete for access to decision-makers"
+    },
+    {
+     "term": "voting cues",
+     "definition": "sources—including fellow lawmakers, constituents, and interest groups—that lawmakers often use to help them decide how to vote, especially on unfamiliar issues"
+    },
+    {
+     "term": "Citizens United",
+     "definition": "Citizens United v. Federal Election Commission was a 2010 Supreme Court case that granted corporations and unions the right to spend unlimited amounts of money on elections"
+    },
+    {
+     "term": "revolving door laws",
+     "definition": "laws that require a cooling-off period before government officials can register to lobby after leaving office"
+    },
+    {
+     "term": "soft money",
+     "definition": "money that interests can spend on behalf of candidates without being restricted by federal law"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Congress",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "apportionment",
+     "definition": "the process by which seats in the House of Representatives are distributed among the fifty states"
+    },
+    {
+     "term": "bicameralism",
+     "definition": "the political process that results from dividing a legislature into two separate assemblies"
+    },
+    {
+     "term": "bill",
+     "definition": "proposed legislation under consideration by a legislature"
+    },
+    {
+     "term": "constituency",
+     "definition": "the body of voters, or constituents, represented by a particular politician"
+    },
+    {
+     "term": "enumerated powers",
+     "definition": "the powers given explicitly to the federal government by the Constitution to regulate interstate and foreign commerce, raise and support armies, declare war, coin money, and conduct foreign affairs"
+    },
+    {
+     "term": "implied powers",
+     "definition": "the powers not specifically detailed in the U.S. Constitution but inferred as necessary to achieve the objectives of the national government"
+    },
+    {
+     "term": "inherent powers",
+     "definition": "the powers neither enumerated nor implied but assumed to exist as a direct result of the country’s existence"
+    },
+    {
+     "term": "oversight",
+     "definition": "the right to review and monitor other bodies such as the executive branch"
+    },
+    {
+     "term": "surge-and-decline theory",
+     "definition": "a theory proposing that the surge of stimulation occurring during presidential elections subsides during midterm elections, accounting for the differences we observe in turnouts and results"
+    },
+    {
+     "term": "collective representation",
+     "definition": "the relationship between Congress and the United States as a whole, and whether the institution itself represents the American people"
+    },
+    {
+     "term": "delegate model of representation",
+     "definition": "a model of representation in which representatives feel compelled to act on the specific stated wishes of their constituents"
+    },
+    {
+     "term": "descriptive representation",
+     "definition": "the extent to which a body of representatives represents the descriptive characteristics of their constituencies, such as class, race, ethnicity, and gender"
+    },
+    {
+     "term": "politico model of representation",
+     "definition": "a model of representation in which members of Congress act as either trustee or delegate, based on rational political calculations about who is best served, the constituency or the nation"
+    },
+    {
+     "term": "pork-barrel politics",
+     "definition": "federal spending intended to benefit a particular district or set of constituents"
+    },
+    {
+     "term": "representation",
+     "definition": "an elected leader’s looking out for constituents while carrying out the duties of the office"
+    },
+    {
+     "term": "trustee model of representation",
+     "definition": "a model of representation in which representatives feel at liberty to act in the way they believe is best for their constituents"
+    },
+    {
+     "term": "conference committee",
+     "definition": "a special type of joint committee that reconciles different bills passed in the House and Senate so a single bill results"
+    },
+    {
+     "term": "joint committee",
+     "definition": "a legislative committee consisting of members from both chambers that investigates certain topics but lacks bill referral authority"
+    },
+    {
+     "term": "majority leader",
+     "definition": "the leader of the majority party in either the House or Senate; in the House, the majority leader serves under the Speaker of the House, in the Senate, the majority leader is the functional leader and chief spokesperson for the majority party"
+    },
+    {
+     "term": "minority leader",
+     "definition": "the party member who directs the activities of the minority party on the floor of either the House or the Senate"
+    },
+    {
+     "term": "president pro tempore",
+     "definition": "the senator who acts in the absence of the actual president of the Senate, who is also the vice president of the United States; the president pro tempore is usually the most senior senator of the majority party"
+    },
+    {
+     "term": "select committee",
+     "definition": "a small legislative committee created to fulfill a specific purpose and then disbanded; also called an ad hoc, or special, committee"
+    },
+    {
+     "term": "Speaker of the House",
+     "definition": "the presiding officer of the House of Representatives and the leader of the majority party; the Speaker is second in the presidential line of succession, after the vice president"
+    },
+    {
+     "term": "standing committee",
+     "definition": "a permanent legislative committee that meets regularly"
+    },
+    {
+     "term": "whip",
+     "definition": "in the House and in the Senate, a high leadership position whose primary duty is to enforce voting discipline in the chambers and conferences"
+    },
+    {
+     "term": "cloture",
+     "definition": "a parliamentary process to end a debate in the Senate, as a measure against the filibuster; invoked when three-fifths of senators vote for the motion"
+    },
+    {
+     "term": "filibuster",
+     "definition": "a parliamentary maneuver used in the Senate to extend debate on a piece of legislation as long as possible, typically with the intended purpose of obstructing or killing it"
+    },
+    {
+     "term": "markup",
+     "definition": "the amending and voting process in a congressional committee"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "The Presidency",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cabinet",
+     "definition": "a group of advisors to the president, consisting of the most senior appointed officers of the executive branch who head the fifteen executive departments"
+    },
+    {
+     "term": "executive agreement",
+     "definition": "an international agreement between the president and another country made by the executive branch and without formal consent by the Senate"
+    },
+    {
+     "term": "executive order",
+     "definition": "a rule or order issued by the president without the cooperation of Congress and having the force of law"
+    },
+    {
+     "term": "executive privilege",
+     "definition": "the president’s right to withhold information from Congress, the judiciary, or the public"
+    },
+    {
+     "term": "impeachment",
+     "definition": "the act of charging a government official with serious wrongdoing, which in some cases may lead to the removal of that official from office"
+    },
+    {
+     "term": "king caucus",
+     "definition": "an informal meeting held in the nineteenth century, sometimes called a congressional caucus, made up of legislators in the Congress who met to decide on presidential nominees for their respective parties"
+    },
+    {
+     "term": "Office of Management and Budget",
+     "definition": "an office within the Executive Office of the President charged with producing the president’s budget, overseeing its implementation, and overseeing the executive bureaucracy"
+    },
+    {
+     "term": "Executive Office of the President",
+     "definition": "the administrative organization that reports directly to the president and made up of important offices, units, and staff of the current president and headed by the White House chief of staff"
+    },
+    {
+     "term": "bully pulpit",
+     "definition": "Theodore Roosevelt’s notion of the presidency as a platform from which the president could push an agenda"
+    },
+    {
+     "term": "going public",
+     "definition": "a term for when the president delivers a major television address in the hope that public pressure will result in legislators supporting the president on a major piece of legislation"
+    },
+    {
+     "term": "line-item veto",
+     "definition": "a power created through law in 1996 and overturned by the Supreme Court in 1998 that allowed the president to veto specific aspects of bills passed by Congress while signing into law what remained"
+    },
+    {
+     "term": "rally around the flag effect",
+     "definition": "a spike in presidential popularity during international crises"
+    },
+    {
+     "term": "signing statement",
+     "definition": "a statement a president issues with the intent to influence the way a specific bill the president signs should be enforced"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "The Courts",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "appellate jurisdiction",
+     "definition": "the power of a court to hear a case on appeal from a lower court and possibly change the lower court’s decision"
+    },
+    {
+     "term": "common law",
+     "definition": "the pattern of law developed by judges through case decisions largely based on precedent"
+    },
+    {
+     "term": "judicial review",
+     "definition": "the power of the courts to review actions taken by the other branches of government and the states and to rule on whether those actions are constitutional"
+    },
+    {
+     "term": "Marbury v. Madison",
+     "definition": "the 1803 Supreme Court case that established the courts’ power of judicial review and the first time the Supreme Court ruled an act of Congress to be unconstitutional"
+    },
+    {
+     "term": "original jurisdiction",
+     "definition": "the power of a court to hear a case for the first time"
+    },
+    {
+     "term": "appellate court",
+     "definition": "a court that reviews cases already decided by a lower or trial court and that may change the lower court’s decision"
+    },
+    {
+     "term": "civil law",
+     "definition": "a non-criminal law defining private rights and remedies"
+    },
+    {
+     "term": "criminal law",
+     "definition": "a law that prohibits actions that could harm or endanger others, and establishes punishment for those actions"
+    },
+    {
+     "term": "dual court system",
+     "definition": "the division of the courts into two separate systems, one federal and one state, with each of the fifty states having its own courts"
+    },
+    {
+     "term": "trial court",
+     "definition": "the level of court in which a case starts or is first tried"
+    },
+    {
+     "term": "circuit courts",
+     "definition": "the appeals (appellate) courts of the federal court system that review decisions of the lower (district) courts; also called courts of appeals"
+    },
+    {
+     "term": "courts of appeals",
+     "definition": "the appellate courts of the federal court system that review decisions of the lower (district) courts; also called circuit courts"
+    },
+    {
+     "term": "district courts",
+     "definition": "the trial courts of the federal court system where cases are tried, evidence is presented, and witness testimony is heard"
+    },
+    {
+     "term": "precedent",
+     "definition": "the principles or guidelines established by courts in earlier cases that frame the ongoing operation of the courts, steering the direction of the entire system"
+    },
+    {
+     "term": "senatorial courtesy",
+     "definition": "an unwritten custom by which the president consults the senators in the state before nominating a candidate for a federal vacancy there, particularly for court positions"
+    },
+    {
+     "term": "stare decisis",
+     "definition": "the principle by which courts rely on past decisions and their precedents when making decisions in new cases"
+    },
+    {
+     "term": "amicus curiae",
+     "definition": "literally a “friend of the court” and used for a brief filed by someone who is interested in but not party to a case"
+    },
+    {
+     "term": "associate justice",
+     "definition": "a member of the Supreme Court who is not the chief justice"
+    },
+    {
+     "term": "brief",
+     "definition": "a written legal argument presented to a court by one of the parties in a case"
+    },
+    {
+     "term": "chief justice",
+     "definition": "the highest-ranking justice on the Supreme Court"
+    },
+    {
+     "term": "conference",
+     "definition": "closed meeting of the justices to discuss cases on the docket and take an initial vote"
+    },
+    {
+     "term": "docket",
+     "definition": "the list of cases pending on a court’s calendar"
+    },
+    {
+     "term": "oral argument",
+     "definition": "words spoken before the Supreme Court (usually by lawyers) explaining the legal reasons behind their position in a case and why it should prevail"
+    },
+    {
+     "term": "Rule of Four",
+     "definition": "a Supreme Court custom in which a case will be heard when four justices decide to do so"
+    },
+    {
+     "term": "solicitor general",
+     "definition": "the lawyer who represents the federal government and argues some cases before the Supreme Court"
+    },
+    {
+     "term": "writ of certiorari",
+     "definition": "an order of the Supreme Court calling up the records of the lower court so a case may be reviewed; sometimes abbreviated cert."
+    },
+    {
+     "term": "concurring opinion",
+     "definition": "an opinion written by a justice who agrees with the Court’s majority opinion but has different reasons for doing so"
+    },
+    {
+     "term": "dissenting opinion",
+     "definition": "an opinion written by a justice who disagrees with the majority opinion of the Court"
+    },
+    {
+     "term": "judicial activism",
+     "definition": "a judicial philosophy in which a justice is more likely to overturn decisions or rule actions by the other branches unconstitutional, especially in an attempt to broaden individual rights and liberties"
+    },
+    {
+     "term": "judicial restraint",
+     "definition": "a judicial philosophy in which a justice is more likely to let stand the decisions or actions of the other branches of government"
+    },
+    {
+     "term": "majority opinion",
+     "definition": "an opinion of the Court with which more than half the nine justices agree"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "State and Local Government",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "charter",
+     "definition": "a document that provides a framework and detailed account of local government responsibilities and areas of authority"
+    },
+    {
+     "term": "Dillon’s Rule",
+     "definition": "a legal principle that holds state power and actions above those of local governments and declares state governments to be sovereign relative to local governments"
+    },
+    {
+     "term": "expressed powers",
+     "definition": "those powers specifically provided to the Congress and the president in the U.S. Constitution"
+    },
+    {
+     "term": "home rule",
+     "definition": "principle that provides local governments some degree of independence from the state government, typically detailed in a charter"
+    },
+    {
+     "term": "implied powers",
+     "definition": "those powers not specifically detailed in the U.S. Constitution but inferred as necessary to achieve the objectives of the national government"
+    },
+    {
+     "term": "individualistic political culture",
+     "definition": "a culture that views the government as a mechanism for addressing issues that matter to individual citizens and for pursuing individual goals"
+    },
+    {
+     "term": "moralistic political culture",
+     "definition": "a culture that views the government as a means to better society and promote the general welfare"
+    },
+    {
+     "term": "traditionalistic political culture",
+     "definition": "a culture that views the government as necessary to maintaining the existing social order or the status quo"
+    },
+    {
+     "term": "amendatory veto",
+     "definition": "a veto that allows a governor to send a bill back to the legislature with a message requesting a specific amendment"
+    },
+    {
+     "term": "delegate legislator",
+     "definition": "a legislator who represents the will of those who elected the legislator to office and acts in their expressed interest, even when it goes against a personal belief about what is ultimately in the constituency’s best interest"
+    },
+    {
+     "term": "formal powers",
+     "definition": "those powers a governor may exercise that are specifically outlined in the state constitution or state law"
+    },
+    {
+     "term": "line-item veto",
+     "definition": "a state governor’s ability to strike out a line or individual portions of a bill while letting the remainder pass into law"
+    },
+    {
+     "term": "pardon",
+     "definition": "a governor’s action to absolve someone of blame for a crime and secure their release from prison"
+    },
+    {
+     "term": "reduction veto",
+     "definition": "a governor’s authority to reduce the amount budgeted in a piece of legislation"
+    },
+    {
+     "term": "trustee",
+     "definition": "an officeholder who believes they were elected to exercise judgment and to know best by virtue of having the time and expertise to study and understand an issue"
+    },
+    {
+     "term": "consecutive term limits",
+     "definition": "caps allowing a member of the legislature to serve for only a specified period of time in either the state house or senate and forcing a wait before the member can run again"
+    },
+    {
+     "term": "lifetime ban",
+     "definition": "a rule that members can serve only one time in the state legislature for the number of years allotted and may not run again"
+    },
+    {
+     "term": "term limits",
+     "definition": "rules that restrict the length of time a member can serve in the state legislature"
+    },
+    {
+     "term": "commission system",
+     "definition": "an elected commission that serves as the governing body within a given county"
+    },
+    {
+     "term": "council-administrator system",
+     "definition": "an elected council that appoints an administrator to oversee the operation of the county government"
+    },
+    {
+     "term": "council-elected executive system",
+     "definition": "a county government in which voters elect both the members of the council and the executive"
+    },
+    {
+     "term": "council-manager system",
+     "definition": "a structure of government in which elected members of the city council appoint a city manager to carry out administrative functions"
+    },
+    {
+     "term": "mayor-council system",
+     "definition": "a structure of government in which both city council members and the mayor are elected by voters"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "The Bureaucracy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "bureaucracy",
+     "definition": "an administrative group of nonelected officials charged with carrying out functions connected to a series of policies and programs"
+    },
+    {
+     "term": "bureaucrats",
+     "definition": "the civil servants or political appointees who fill nonelected positions in government and make up the bureaucracy"
+    },
+    {
+     "term": "civil servants",
+     "definition": "the individuals who fill nonelected positions in government and make up the bureaucracy; also known as bureaucrats"
+    },
+    {
+     "term": "merit system",
+     "definition": "a system of filling civil service positions by using competitive examinations to value experience and competence over political loyalties"
+    },
+    {
+     "term": "patronage",
+     "definition": "the use of government positions to reward individuals for their political support"
+    },
+    {
+     "term": "public administration",
+     "definition": "the implementation of public policy as well as the academic study that prepares civil servants to work in government"
+    },
+    {
+     "term": "spoils system",
+     "definition": "a system that rewards political loyalties or party support during elections with bureaucratic appointments after victory"
+    },
+    {
+     "term": "pay schedule",
+     "definition": "a chart that shows salary ranges for different levels of positions vertically and for different ranks of seniority horizontally"
+    },
+    {
+     "term": "government corporation",
+     "definition": "a corporation that fulfills an important public interest and is therefore overseen by government authorities to a much larger degree than private businesses"
+    },
+    {
+     "term": "red tape",
+     "definition": "the mechanisms, procedures, and rules that must be followed to get something done"
+    },
+    {
+     "term": "negotiated rulemaking",
+     "definition": "a rulemaking process in which neutral advisors convene a committee of those who have vested interests in the proposed rules and help the committee reach a consensus on them"
+    },
+    {
+     "term": "privatization",
+     "definition": "measures that incorporate the market forces of the private sector into the function of government to varying degrees"
+    },
+    {
+     "term": "whistleblower",
+     "definition": "a person who publicizes misdeeds committed within a bureaucracy or other organization"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Domestic Policy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "public policy",
+     "definition": "the broad strategy government uses to do its job; the relatively stable set of purposive governmental behaviors that address matters of concern to some part of society"
+    },
+    {
+     "term": "distributive policy",
+     "definition": "a policy that collect payments or resources broadly but concentrates direct benefits on relatively few"
+    },
+    {
+     "term": "free-market economics",
+     "definition": "a school of thought that believes the forces of supply and demand, working without any government intervention, are the most effective way for markets to operate"
+    },
+    {
+     "term": "libertarians",
+     "definition": "people who believe that government almost always operates less efficiently than the private sector and that its actions should be kept to a minimum"
+    },
+    {
+     "term": "redistributive policy",
+     "definition": "a policy in which costs are born by a relatively small number of groups or individuals, but benefits are expected to be enjoyed by a different group in society"
+    },
+    {
+     "term": "regulatory policy",
+     "definition": "a policy that regulates companies and organizations in a way that protects the public"
+    },
+    {
+     "term": "entitlement",
+     "definition": "a program that guarantees benefits to members of a specific group or segment of the population"
+    },
+    {
+     "term": "Medicaid",
+     "definition": "a health insurance program for low-income citizens"
+    },
+    {
+     "term": "Medicare",
+     "definition": "an entitlement health insurance program for older people and retirees who no longer get health insurance through their work"
+    },
+    {
+     "term": "safety net",
+     "definition": "a way to provide for members of society experiencing economic hardship"
+    },
+    {
+     "term": "Social Security",
+     "definition": "a social welfare policy for people who no longer receive an income from employment"
+    },
+    {
+     "term": "bottom-up implementation",
+     "definition": "a strategy in which the federal government allows local areas some flexibility to meet their specific challenges and needs in implementing policy"
+    },
+    {
+     "term": "Congressional Budget Office",
+     "definition": "the congressional office that scores the spending or revenue impact of all proposed legislation to assess its net effect on the budget"
+    },
+    {
+     "term": "policy advocates",
+     "definition": "people who actively work to propose or maintain public policy"
+    },
+    {
+     "term": "policy analysts",
+     "definition": "people who identify all possible choices available to a decision maker and assess the potential impact of each"
+    },
+    {
+     "term": "top-down implementation",
+     "definition": "a strategy in which the federal government dictates the specifics of public policy and each state implements it the same exact way"
+    },
+    {
+     "term": "debt",
+     "definition": "the total amount the government owes across all years"
+    },
+    {
+     "term": "deficit",
+     "definition": "the annual amount by which expenditures are greater than revenues"
+    },
+    {
+     "term": "discretionary spending",
+     "definition": "government spending that Congress must pass legislation to authorize each year"
+    },
+    {
+     "term": "excise taxes",
+     "definition": "taxes applied to specific goods or services as a source of revenue"
+    },
+    {
+     "term": "Keynesian economics",
+     "definition": "an economic policy based on the idea that economic growth is closely tied to the ability of individuals to consume goods"
+    },
+    {
+     "term": "laissez-faire",
+     "definition": "an economic policy that assumes the key to economic growth and development is for the government to allow private markets to operate efficiently without interference"
+    },
+    {
+     "term": "mandatory spending",
+     "definition": "government spending earmarked for entitlement programs guaranteeing support to those who meet certain qualifications"
+    },
+    {
+     "term": "progressive tax",
+     "definition": "a tax that tends to increase the effective tax rate as the wealth or income of the tax payer increases"
+    },
+    {
+     "term": "recession",
+     "definition": "a temporary contraction of the economy in which there is no economic growth for two consecutive quarters"
+    },
+    {
+     "term": "regressive tax",
+     "definition": "a tax applied at a lower overall rate as individuals’ income rises"
+    },
+    {
+     "term": "supply-side economics",
+     "definition": "an economic policy that assumes economic growth is largely a function of a country’s productive capacity"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Foreign Policy",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "balance of power",
+     "definition": "a situation in which no one nation or region is much more powerful militarily than any other in the world"
+    },
+    {
+     "term": "balance of trade",
+     "definition": "the relationship between a country’s inflow and outflow of goods"
+    },
+    {
+     "term": "Cold War",
+     "definition": "the period from shortly after World War II until approximately 1989–1990 when advanced industrial democracies divided behind the two superpowers (East: Soviet Union, West: United States) and the fear of nuclear war abounded"
+    },
+    {
+     "term": "diplomacy",
+     "definition": "the establishment and maintenance of a formal relationship between countries"
+    },
+    {
+     "term": "economic sanction",
+     "definition": "a situation in which a country or multiple countries suspend trade or other financial relationships with another country in order to signal their displeasure with the behavior of the other country"
+    },
+    {
+     "term": "foreign policy",
+     "definition": "a government’s goals in dealing with other countries or regions and the strategy used to achieve them"
+    },
+    {
+     "term": "free trade",
+     "definition": "a policy in which a country allows the unfettered flow of goods and services between itself and other countries"
+    },
+    {
+     "term": "hard power",
+     "definition": "the use or threat of military power to influence the behavior of another country"
+    },
+    {
+     "term": "North Atlantic Treaty Organization (NATO)",
+     "definition": "a cross-national military organization with bases in Belgium and Germany formed to maintain stability in Europe"
+    },
+    {
+     "term": "protectionism",
+     "definition": "a policy in which a country does not permit other countries to sell goods and services within its borders or charges them very high tariffs (import taxes) to do so"
+    },
+    {
+     "term": "soft power",
+     "definition": "nonmilitary tools used to influence another country, such as economic sanctions"
+    },
+    {
+     "term": "United Nations (UN)",
+     "definition": "an international organization of nation-states that seeks to promote peace, international relations, and economic and environmental programs"
+    },
+    {
+     "term": "congressional executive agreement",
+     "definition": "an international agreement that is not a treaty and that is negotiated by the president and approved by a simple majority of the House and Senate"
+    },
+    {
+     "term": "sole executive agreement",
+     "definition": "an international agreement that is not a treaty and that is negotiated and approved by the president acting alone"
+    },
+    {
+     "term": "treaty",
+     "definition": "an international agreement entered by the United States that requires presidential negotiation with other nation(s), consent by two-thirds of the Senate, and final ratification by the president"
+    },
+    {
+     "term": "two presidencies thesis",
+     "definition": "the thesis by Wildavsky that there are two distinct presidencies, one for foreign and one for domestic policy, and that presidents are more successful in foreign than domestic policy"
+    },
+    {
+     "term": "containment",
+     "definition": "the effort by the United States and Western European allies, begun during the Cold War, to prevent the spread of communism"
+    },
+    {
+     "term": "isolationism",
+     "definition": "a foreign policy approach that advocates a nation’s staying out of foreign entanglements and keeping to itself"
+    },
+    {
+     "term": "liberal internationalism",
+     "definition": "a foreign policy approach of becoming proactively engaged in world affairs by cooperating in a community of nations"
+    },
+    {
+     "term": "neoconservatism",
+     "definition": "the belief that, rather than exercising restraint, the United States should aggressively use its might to promote its values and ideals around the world"
+    },
+    {
+     "term": "neo-isolationism",
+     "definition": "a policy of distancing the United States from the United Nations and other international organizations, while still participating in the world economy"
+    },
+    {
+     "term": "selective engagement",
+     "definition": "a policy of retaining a strong military presence and remaining engaged across the world"
+    }
+   ]
+  }
+ ]
+}

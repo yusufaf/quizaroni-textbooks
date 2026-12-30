@@ -1,4 +1,5 @@
 import { isDocument, isTag, isText, type AnyNode, type Element } from 'domhandler';
+import { latexMath, latexScript } from './latex.ts';
 import { plainMath } from './math.ts';
 
 /** The card can't be shown as plain text without changing what it says. */
@@ -59,15 +60,46 @@ const apart = ({ prev, next }: Element, text: string): string => {
 const apartBefore = (before: string) =>
     /[\p{L}\d]$/u.test(before) ? ' ' : '';
 
-const render = (node: AnyNode): string => {
+type Style = {
+    math: (element: Element) => string;
+    script: (text: string, isUp: boolean) => string;
+};
+
+const PLAIN: Style = {
+    math: (element) => plainMath(element),
+    script: (text, isUp) => (isUp ? shiftUp : shiftDown)(text),
+};
+
+/** Keeps to plain text where it can. */
+const orElse =
+    <T extends unknown[]>(
+        first: (...args: T) => string,
+        second: (...args: T) => string
+    ) =>
+    (...args: T): string => {
+        try {
+            return first(...args);
+        } catch (error) {
+            if (!(error instanceof NotPlainText)) throw error;
+            return second(...args);
+        }
+    };
+
+const WITH_LATEX: Style = {
+    math: orElse(PLAIN.math, (element) => latexMath(element)),
+    script: orElse(PLAIN.script, (text, isUp) => latexScript(text, isUp)),
+};
+
+const render = (node: AnyNode, style: Style): string => {
     if (isText(node)) return node.data;
-    if (isDocument(node)) return node.children.map(render).join('');
+    if (isDocument(node)) return node.children.map((child) => render(child, style)).join('');
     if (!isTag(node)) return '';
-    const inner = () => node.children.map(render).join('');
+    const inner = () =>
+        node.children.map((child) => render(child, style)).join('');
     if ('data-math' in node.attribs) throw new NotPlainText('math');
     switch (localName(node)) {
         case 'math':
-            return apart(node, plainMath(node));
+            return apart(node, style.math(node));
         case 'media':
         case 'image':
         case 'img':
@@ -75,10 +107,12 @@ const render = (node: AnyNode): string => {
             throw new NotPlainText('media');
         case 'sup': {
             const text = inner().trim();
-            return PLAIN_SUPERSCRIPT.test(text) ? text : shiftUp(text);
+            return PLAIN_SUPERSCRIPT.test(text)
+                ? text
+                : style.script(text, true);
         }
         case 'sub':
-            return shiftDown(inner());
+            return style.script(inner(), false);
         // CNXML writes "Figure 4.2" as an empty link and numbers it later.
         case 'link': {
             const text = inner();
@@ -93,7 +127,7 @@ const render = (node: AnyNode): string => {
         case 'ul':
         case 'ol':
             return ` ${node.children
-                .map((child) => render(child).trim())
+                .map((child) => render(child, style).trim())
                 .filter(Boolean)
                 .join('; ')} `;
         case 'para':
@@ -108,9 +142,15 @@ const render = (node: AnyNode): string => {
 };
 
 /** One line of text. Throws NotPlainText when the content needs more. */
-export const plainText = (node: AnyNode): string =>
-    render(node)
+export const plainText = (
+    node: AnyNode,
+    style: Style = PLAIN
+): string =>
+    render(node, style)
         .normalize('NFC')
         .replace(/\uE000\s*/g, '')
         .replace(/\s+/g, ' ')
         .trim();
+
+/** Like plainText, but with LaTeX for the formulas that need more. */
+export const mathText = (node: AnyNode): string => plainText(node, WITH_LATEX);

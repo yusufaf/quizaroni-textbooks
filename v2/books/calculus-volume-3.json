@@ -1,0 +1,983 @@
+{
+ "slug": "calculus-volume-3",
+ "title": "Calculus Volume 3",
+ "authors": [
+  "Gilbert Strang",
+  "Nicoleta Virginia Bila",
+  "Sheri J. Boyd",
+  "David Smith",
+  "Elaine A. Terry",
+  "David Torain",
+  "Edwin “Jed” Herman",
+  "Kirsten R. Messer",
+  "Alfred K. Mulzet",
+  "William Radulovich",
+  "Erica M. Rutter",
+  "David McCune",
+  "Michelle Merriweather",
+  "Joseph Lakey",
+  "Julie Levandosky",
+  "Valeree Falduto",
+  "Catherine Abbott",
+  "Joyati Debnath"
+ ],
+ "subject": "math",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/calculus-volume-3/pages/1-introduction",
+ "attribution": "Calculus Volume 3 by Gilbert Strang, Nicoleta Virginia Bila, Sheri J. Boyd, David Smith, Elaine A. Terry, David Torain, Edwin “Jed” Herman, Kirsten R. Messer, Alfred K. Mulzet, William Radulovich, Erica M. Rutter, David McCune, Michelle Merriweather, Joseph Lakey, Julie Levandosky, Valeree Falduto, Catherine Abbott, Joyati Debnath, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-3/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Parametric Equations and Polar Coordinates",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cycloid",
+     "definition": "the curve traced by a point on the rim of a circular wheel as the wheel rolls along a straight line without slippage"
+    },
+    {
+     "term": "cusp",
+     "definition": "a pointed end or part where two curves meet"
+    },
+    {
+     "term": "orientation",
+     "definition": "the direction that a point moves on a graph as the parameter increases"
+    },
+    {
+     "term": "parameter",
+     "definition": "an independent variable that both x and y depend on in a parametric curve; usually represented by the variable t"
+    },
+    {
+     "term": "parametric curve",
+     "definition": "the graph of the parametric equations x(t) and y(t) over an interval a ≤ t ≤ b combined with the equations"
+    },
+    {
+     "term": "parametric equations",
+     "definition": "the equations x = x(t) and y = y(t) that define a parametric curve"
+    },
+    {
+     "term": "parameterization of a curve",
+     "definition": "rewriting the equation of a curve defined by a function y = f(x) as parametric equations"
+    },
+    {
+     "term": "angular coordinate",
+     "definition": "θ the angle formed by a line segment connecting the origin to a point in the polar coordinate system with the positive radial (x) axis, measured counterclockwise"
+    },
+    {
+     "term": "cardioid",
+     "definition": "a plane curve traced by a point on the perimeter of a circle that is rolling around a fixed circle of the same radius; the equation of a cardioid is r = a(1 + sin θ) or r = a(1 + cos θ)"
+    },
+    {
+     "term": "limaçon",
+     "definition": "the graph of the equation r = a + b sin θ or r = a + b cos θ. If a = b then the graph is a cardioid"
+    },
+    {
+     "term": "polar axis",
+     "definition": "the horizontal axis in the polar coordinate system corresponding to r ≥ 0"
+    },
+    {
+     "term": "polar coordinate system",
+     "definition": "a system for locating points in the plane. The coordinates are r, the radial coordinate, and θ, the angular coordinate"
+    },
+    {
+     "term": "polar equation",
+     "definition": "an equation or function relating the radial coordinate to the angular coordinate in the polar coordinate system"
+    },
+    {
+     "term": "pole",
+     "definition": "the central point of the polar coordinate system, equivalent to the origin of a Cartesian system"
+    },
+    {
+     "term": "radial coordinate",
+     "definition": "r the coordinate in the polar coordinate system that measures the distance from a point in the plane to the pole"
+    },
+    {
+     "term": "rose",
+     "definition": "graph of the polar equation r = a cos 2θ or r = a sin 2θ for a positive constant a"
+    },
+    {
+     "term": "space-filling curve",
+     "definition": "a curve that completely occupies a two-dimensional subset of the real plane"
+    },
+    {
+     "term": "conic section",
+     "definition": "a conic section is any curve formed by the intersection of a plane with a cone of two nappes"
+    },
+    {
+     "term": "directrix",
+     "definition": "a directrix (plural: directrices) is a line used to construct and define a conic section; a parabola has one directrix; ellipses and hyperbolas have two"
+    },
+    {
+     "term": "discriminant",
+     "definition": "the value 4AC − B², which is used to identify a conic when the equation contains a term involving xy, is called a discriminant"
+    },
+    {
+     "term": "focus",
+     "definition": "a focus (plural: foci) is a point used to construct and define a conic section; a parabola has one focus; an ellipse and a hyperbola have two"
+    },
+    {
+     "term": "eccentricity",
+     "definition": "the eccentricity is defined as the distance from any point on the conic section to its focus divided by the perpendicular distance from that point to the nearest directrix"
+    },
+    {
+     "term": "focal parameter",
+     "definition": "the focal parameter is the distance from a focus of a conic section to the nearest directrix"
+    },
+    {
+     "term": "general form",
+     "definition": "an equation of a conic section written as a general second-degree equation"
+    },
+    {
+     "term": "major axis",
+     "definition": "the major axis of a conic section passes through the vertex in the case of a parabola or through the two vertices in the case of an ellipse or hyperbola; it is also an axis of symmetry of the conic; also called the transverse axis"
+    },
+    {
+     "term": "minor axis",
+     "definition": "the minor axis is perpendicular to the major axis and intersects the major axis at the center of the conic, or at the vertex in the case of the parabola; also called the conjugate axis"
+    },
+    {
+     "term": "nappe",
+     "definition": "a nappe is one half of a double cone"
+    },
+    {
+     "term": "standard form",
+     "definition": "an equation of a conic section showing its properties, such as location of the vertex or lengths of major and minor axes"
+    },
+    {
+     "term": "vertex",
+     "definition": "a vertex is an extreme point on a conic section; a parabola has one vertex at its turning point. An ellipse has two vertices, one at each end of the major axis; a hyperbola has two vertices, one at the turning point of each branch"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Vectors in Space",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "component",
+     "definition": "a scalar that describes either the vertical or horizontal direction of a vector"
+    },
+    {
+     "term": "equivalent vectors",
+     "definition": "vectors that have the same magnitude and the same direction"
+    },
+    {
+     "term": "initial point",
+     "definition": "the starting point of a vector"
+    },
+    {
+     "term": "magnitude",
+     "definition": "the length of a vector"
+    },
+    {
+     "term": "normalization",
+     "definition": "using scalar multiplication to find a unit vector with a given direction"
+    },
+    {
+     "term": "parallelogram method",
+     "definition": "a method for finding the sum of two vectors; position the vectors so they share the same initial point; the vectors then form two adjacent sides of a parallelogram; the sum of the vectors is the diagonal of that parallelogram"
+    },
+    {
+     "term": "scalar",
+     "definition": "a real number"
+    },
+    {
+     "term": "scalar multiplication",
+     "definition": "a vector operation that defines the product of a scalar and a vector"
+    },
+    {
+     "term": "standard-position vector",
+     "definition": "a vector with initial point (0, 0)"
+    },
+    {
+     "term": "standard unit vectors",
+     "definition": "unit vectors along the coordinate axes: \\(\\textbf{i}=\\langle 1,0\\rangle ,\\textbf{j}=\\langle 0,1\\rangle\\)"
+    },
+    {
+     "term": "terminal point",
+     "definition": "the endpoint of a vector"
+    },
+    {
+     "term": "triangle inequality",
+     "definition": "the length of any side of a triangle is less than the sum of the lengths of the other two sides"
+    },
+    {
+     "term": "triangle method",
+     "definition": "a method for finding the sum of two vectors; position the vectors so the terminal point of one vector is the initial point of the other; these vectors then form two sides of a triangle; the sum of the vectors is the vector that forms the third side; the initial point of the sum is the initial point of the first vector; the terminal point of the sum is the terminal point of the second vector"
+    },
+    {
+     "term": "unit vector",
+     "definition": "a vector with margnitude 1"
+    },
+    {
+     "term": "vector",
+     "definition": "a mathematical object that has both magnitude and direction"
+    },
+    {
+     "term": "vector addition",
+     "definition": "a vector operation that defines the sum of two vectors"
+    },
+    {
+     "term": "vector difference",
+     "definition": "the vector difference \\(\\textbf{v}-\\textbf{w}\\) is defined as \\(\\mathbf{v+}(-\\textbf{w})=\\mathbf{v+}(-1)\\textbf{w}\\)"
+    },
+    {
+     "term": "vector sum",
+     "definition": "the sum of two vectors, \\(\\textbf{v}\\) and \\(\\textbf{w},\\) can be constructed graphically by placing the initial point of \\(\\textbf{w}\\) at the terminal point of \\(\\textbf{v};\\) then the vector sum \\(\\mathbf{v+w}\\) is the vector with an initial point that coincides with the initial point of \\(\\textbf{v},\\) and with a terminal point that coincides with the terminal point of \\(\\textbf{w}\\)"
+    },
+    {
+     "term": "zero vector",
+     "definition": "the vector with both initial point and terminal point (0, 0)"
+    },
+    {
+     "term": "coordinate plane",
+     "definition": "a plane containing two of the three coordinate axes in the three-dimensional coordinate system, named by the axes it contains: the xy-plane, xz-plane, or the yz-plane"
+    },
+    {
+     "term": "right-hand rule",
+     "definition": "a common way to define the orientation of the three-dimensional coordinate system; when the right hand is curved around the z-axis in such a way that the fingers curl from the positive x-axis to the positive y-axis, the thumb points in the direction of the positive z-axis"
+    },
+    {
+     "term": "octants",
+     "definition": "the eight regions of space created by the coordinate planes"
+    },
+    {
+     "term": "sphere",
+     "definition": "the set of all points equidistant from a given point known as the center"
+    },
+    {
+     "term": "standard equation of a sphere",
+     "definition": "(x − a)² + (y − b)² + (z − c)² = r² describes a sphere with center (a, b, c) and radius r"
+    },
+    {
+     "term": "three-dimensional rectangular coordinate system",
+     "definition": "a coordinate system defined by three lines that intersect at right angles; every point in space is described by an ordered triple (x, y, z) that plots its location relative to the defining axes"
+    },
+    {
+     "term": "direction angles",
+     "definition": "the angles formed by a nonzero vector and the coordinate axes"
+    },
+    {
+     "term": "direction cosines",
+     "definition": "the cosines of the angles formed by a nonzero vector and the coordinate axes"
+    },
+    {
+     "term": "dot product or scalar product",
+     "definition": "\\(\\textbf{u}\\cdot \\textbf{v}=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}\\) where \\(\\textbf{u}=\\langle u_{1},u_{2},u_{3}\\rangle\\) and \\(\\textbf{v}=\\langle v_{1},v_{2},v_{3}\\rangle\\)"
+    },
+    {
+     "term": "scalar projection",
+     "definition": "the magnitude of the vector projection of a vector"
+    },
+    {
+     "term": "orthogonal vectors",
+     "definition": "vectors that form a right angle when placed in standard position"
+    },
+    {
+     "term": "vector projection",
+     "definition": "the component of a vector that follows a given direction"
+    },
+    {
+     "term": "work done by a force",
+     "definition": "work is generally thought of as the amount of energy it takes to move an object; if we represent an applied force by a vector F and the displacement of an object by a vector s, then the work done by the force is the dot product of F and s."
+    },
+    {
+     "term": "cross product",
+     "definition": "\\(\\textbf{u}\\;\\times \\;\\textbf{v}=(u_{2}v_{3}-u_{3}v_{2})\\textbf{i}-(u_{1}v_{3}-u_{3}v_{1})\\textbf{j}+(u_{1}v_{2}-u_{2}v_{1})\\textbf{k},\\) where \\(\\textbf{u}=\\langle u_{1},u_{2},u_{3}\\rangle\\) and \\(\\textbf{v}=\\langle v_{1},v_{2},v_{3}\\rangle\\)"
+    },
+    {
+     "term": "determinant",
+     "definition": "a real number associated with a square matrix"
+    },
+    {
+     "term": "parallelepiped",
+     "definition": "a three-dimensional prism with six faces that are parallelograms"
+    },
+    {
+     "term": "torque",
+     "definition": "the effect of a force that causes an object to rotate"
+    },
+    {
+     "term": "triple scalar product",
+     "definition": "the dot product of a vector with the cross product of two other vectors: \\(\\textbf{u}\\cdot (\\textbf{v}\\;\\times \\;\\textbf{w})\\)"
+    },
+    {
+     "term": "vector product",
+     "definition": "the cross product of two vectors"
+    },
+    {
+     "term": "direction vector",
+     "definition": "a vector parallel to a line that is used to describe the direction, or orientation, of the line in space"
+    },
+    {
+     "term": "general form of the equation of a plane",
+     "definition": "an equation in the form ax + by + cz + d = 0, where \\(\\textbf{n}=\\langle a,b,c\\rangle\\) is a normal vector of the plane, P = (x₀, y₀, z₀) is a point on the plane, and d = −ax₀ − by₀ − cz₀"
+    },
+    {
+     "term": "normal vector",
+     "definition": "a vector perpendicular to a plane"
+    },
+    {
+     "term": "parametric equations of a line",
+     "definition": "the set of equations x = x₀ + ta, y = y₀ + tb, and z = z₀ + tc describing the line with direction vector \\(\\textbf{v}=\\langle a,b,c\\rangle\\) passing through point (x₀, y₀, z₀)"
+    },
+    {
+     "term": "scalar equation of a plane",
+     "definition": "the equation a(x − x₀) + b(y − y₀) + c(z − z₀) = 0 used to describe a plane containing point P = (x₀, y₀, z₀) with normal vector \\(\\textbf{n}=\\langle a,b,c\\rangle\\) or its alternate form ax + by + cz + d = 0, where d = −ax₀ − by₀ − cz₀"
+    },
+    {
+     "term": "skew lines",
+     "definition": "two lines that are not parallel but do not intersect"
+    },
+    {
+     "term": "symmetric equations of \\(\\textbf{a}\\) line",
+     "definition": "the equations \\(\\frac{x-x_{0}}{a}=\\frac{y-y_{0}}{b}=\\frac{z-z_{0}}{c}\\) describing the line with direction vector \\(\\textbf{v}=\\langle a,b,c\\rangle\\) passing through point (x₀, y₀, z₀)"
+    },
+    {
+     "term": "vector equation of a line",
+     "definition": "the equation \\(\\textbf{r}={\\textbf{r}}_{0}+t\\textbf{v}\\) used to describe a line with direction vector \\(\\textbf{v}=\\langle a,b,c\\rangle\\) passing through point P = (x₀, y₀, z₀), where \\({\\textbf{r}}_{0}=\\langle x_{0},y_{0},z_{0}\\rangle ,\\) is the position vector of point P"
+    },
+    {
+     "term": "vector equation of a plane",
+     "definition": "the equation \\(\\textbf{n}\\cdot \\overrightarrow{PQ}=0,\\) where P is a given point in the plane, Q is any point in the plane, and \\(\\textbf{n}\\) is a normal vector of the plane"
+    },
+    {
+     "term": "cylinder",
+     "definition": "a set of lines parallel to a given line passing through a given curve"
+    },
+    {
+     "term": "ellipsoid",
+     "definition": "a three-dimensional surface described by an equation of the form \\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}+\\frac{z^{2}}{c^{2}}=1;\\) all traces of this surface are ellipses"
+    },
+    {
+     "term": "elliptic cone",
+     "definition": "a three-dimensional surface described by an equation of the form \\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}-\\frac{z^{2}}{c^{2}}=0;\\) traces of this surface include ellipses and intersecting lines"
+    },
+    {
+     "term": "elliptic paraboloid",
+     "definition": "a three-dimensional surface described by an equation of the form \\(z=\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}};\\) traces of this surface include ellipses and parabolas"
+    },
+    {
+     "term": "hyperboloid of one sheet",
+     "definition": "a three-dimensional surface described by an equation of the form \\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}-\\frac{z^{2}}{c^{2}}=1;\\) traces of this surface include ellipses and hyperbolas"
+    },
+    {
+     "term": "hyperboloid of two sheets",
+     "definition": "a three-dimensional surface described by an equation of the form \\(\\frac{z^{2}}{c^{2}}-\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1;\\) traces of this surface include ellipses and hyperbolas"
+    },
+    {
+     "term": "quadric surfaces",
+     "definition": "surfaces in three dimensions having the property that the traces of the surface are conic sections (ellipses, hyperbolas, and parabolas)"
+    },
+    {
+     "term": "rulings",
+     "definition": "parallel lines that make up a cylindrical surface"
+    },
+    {
+     "term": "trace",
+     "definition": "the intersection of a three-dimensional surface with a coordinate plane"
+    },
+    {
+     "term": "cylindrical coordinate system",
+     "definition": "a way to describe a location in space with an ordered triple (r, θ, z), where (r, θ) represents the polar coordinates of the point’s projection in the xy-plane, and z represents the point’s projection onto the z-axis"
+    },
+    {
+     "term": "spherical coordinate system",
+     "definition": "a way to describe a location in space with an ordered triple (ρ, θ, φ), where ρ is the distance between P and the origin (ρ ≠ 0), θ is the same angle used to describe the location in cylindrical coordinates, and φ is the angle formed by the positive z-axis and line segment \\(\\overline{OP},\\) where O is the origin and 0 ≤ φ ≤ π"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Vector-Valued Functions",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "component functions",
+     "definition": "the component functions of the vector-valued function \\(\\textbf{r}(t)=f(t)\\;\\textbf{i}+g(t)\\;\\textbf{j}\\) are f(t) and g(t), and the component functions of the vector-valued function \\(\\textbf{r}(t)=f(t)\\;\\textbf{i}+g(t)\\;\\textbf{j}+h(t)\\;\\textbf{k}\\) are f(t), g(t) and h(t)"
+    },
+    {
+     "term": "helix",
+     "definition": "a three-dimensional curve in the shape of a spiral"
+    },
+    {
+     "term": "limit of a vector-valued function",
+     "definition": "a vector-valued function \\(\\textbf{r}(t)\\) has a limit L as t approaches a if \\(\\lim\\limits_{t\\to a}|\\;\\textbf{r}(t)-\\textbf{L}|=0\\)"
+    },
+    {
+     "term": "plane curve",
+     "definition": "the set of ordered pairs (f(t), g(t)) together with their defining parametric equations x = f(t) and y = g(t)"
+    },
+    {
+     "term": "reparameterization",
+     "definition": "an alternative parameterization of a given vector-valued function"
+    },
+    {
+     "term": "space curve",
+     "definition": "the set of ordered triples (f(t), g(t), h(t)) together with their defining parametric equations x = f(t), y = g(t) and z = h(t)"
+    },
+    {
+     "term": "vector parameterization",
+     "definition": "any representation of a plane or space curve using a vector-valued function"
+    },
+    {
+     "term": "vector-valued function",
+     "definition": "a function of the form \\(\\textbf{r}(t)=f(t)\\;\\textbf{i}+g(t)\\;\\textbf{j}\\) or \\(\\textbf{r}(t)=f(t)\\;\\textbf{i}+g(t)\\;\\textbf{j}+h(t)\\;\\textbf{k},\\) where the component functions f, g, and h are real-valued functions of the parameter t"
+    },
+    {
+     "term": "definite integral of a vector-valued function",
+     "definition": "the vector obtained by calculating the definite integral of each of the component functions of a given vector-valued function, then using the results as the components of the resulting function"
+    },
+    {
+     "term": "derivative of a vector-valued function",
+     "definition": "the derivative of a vector-valued function \\(\\textbf{r}(t)\\) is \\(\\mathbf{r'}(t)=\\lim\\limits_{Δt\\to 0}\\frac{\\textbf{r}(t+Δt)-\\textbf{r}(t)}{Δt},\\) provided the limit exists"
+    },
+    {
+     "term": "indefinite integral of a vector-valued function",
+     "definition": "a vector-valued function with a derivative that is equal to a given vector-valued function"
+    },
+    {
+     "term": "principal unit tangent vector",
+     "definition": "a unit vector tangent to a curve C"
+    },
+    {
+     "term": "tangent vector",
+     "definition": "to \\(\\textbf{r}(t)\\) at t = t₀ any vector v such that, when the tail of the vector is placed at point \\(\\textbf{r}(t_{0})\\) on the graph, vector v is tangent to curve C"
+    },
+    {
+     "term": "arc-length function",
+     "definition": "a function s(t) that describes the arc length of curve C as a function of t"
+    },
+    {
+     "term": "arc-length parameterization",
+     "definition": "a reparameterization of a vector-valued function in which the parameter is equal to the arc length"
+    },
+    {
+     "term": "binormal vector",
+     "definition": "a unit vector orthogonal to the unit tangent vector and the unit normal vector"
+    },
+    {
+     "term": "curvature",
+     "definition": "the derivative of the unit tangent vector with respect to the arc-length parameter"
+    },
+    {
+     "term": "Frenet frame of reference",
+     "definition": "(TNB frame) a frame of reference in three-dimensional space formed by the unit tangent vector, the unit normal vector, and the binormal vector"
+    },
+    {
+     "term": "normal plane",
+     "definition": "a plane that is perpendicular to a curve at any point on the curve"
+    },
+    {
+     "term": "osculating circle",
+     "definition": "a circle that is tangent to a curve C at a point P and that shares the same curvature"
+    },
+    {
+     "term": "osculating plane",
+     "definition": "the plane determined by the unit tangent and the unit normal vector"
+    },
+    {
+     "term": "principal unit normal vector",
+     "definition": "a vector orthogonal to the unit tangent vector, given by the formula \\(\\frac{\\mathbf{T'}(t)}{\\|\\mathbf{T'}(t)\\|}\\)"
+    },
+    {
+     "term": "radius of curvature",
+     "definition": "the reciprocal of the curvature"
+    },
+    {
+     "term": "smooth",
+     "definition": "curves where the vector-valued function \\(\\textbf{r}(t)\\) is differentiable with a non-zero derivative"
+    },
+    {
+     "term": "acceleration vector",
+     "definition": "the second derivative of the position vector"
+    },
+    {
+     "term": "Kepler’s laws of planetary motion",
+     "definition": "three laws governing the motion of planets, asteroids, and comets in orbit around the Sun"
+    },
+    {
+     "term": "normal component of acceleration",
+     "definition": "the coefficient of the unit normal vector N when the acceleration vector is written as a linear combination of \\(\\textbf{T}\\) and \\(\\textbf{N}\\)"
+    },
+    {
+     "term": "projectile motion",
+     "definition": "motion of an object with an initial velocity but no force acting on it other than gravity"
+    },
+    {
+     "term": "tangential component of acceleration",
+     "definition": "the coefficient of the unit tangent vector T when the acceleration vector is written as a linear combination of \\(\\textbf{T}\\) and \\(\\textbf{N}\\)"
+    },
+    {
+     "term": "velocity vector",
+     "definition": "the derivative of the position vector"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Differentiation of Functions of Several Variables",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "contour map",
+     "definition": "a plot of the various level curves of a given function f(x, y)"
+    },
+    {
+     "term": "function of two variables",
+     "definition": "a function z = f(x, y) that maps each ordered pair (x, y) in a subset D of ℝ² to a unique real number z"
+    },
+    {
+     "term": "graph of a function of two variables",
+     "definition": "a set of ordered triples (x, y, z) that satisfies the equation z = f(x, y) plotted in three-dimensional Cartesian space"
+    },
+    {
+     "term": "level curve of a function of two variables",
+     "definition": "the set of points satisfying the equation f(x, y) = c for some real number c in the range of f"
+    },
+    {
+     "term": "level surface of a function of three variables",
+     "definition": "the set of points satisfying the equation f(x, y, z) = c for some real number c in the range of f"
+    },
+    {
+     "term": "surface",
+     "definition": "the graph of a function of two variables, z = f(x, y)"
+    },
+    {
+     "term": "vertical trace",
+     "definition": "the set of ordered triples (c, y, z) that solves the equation f(c, y) = z for a given constant x = c or the set of ordered triples (x, d, z) that solves the equation f(x, d) = z for a given constant y = d"
+    },
+    {
+     "term": "boundary point",
+     "definition": "a point P₀ of R is a boundary point if every δ disk centered around P₀ contains points both inside and outside R"
+    },
+    {
+     "term": "closed set",
+     "definition": "a set S that contains all its boundary points"
+    },
+    {
+     "term": "connected set",
+     "definition": "an open set S that cannot be represented as the union of two or more disjoint, nonempty open subsets"
+    },
+    {
+     "term": "δ disk",
+     "definition": "an open disk of radius δ centered at point (a, b)"
+    },
+    {
+     "term": "δ ball",
+     "definition": "all points in ℝ³ lying at a distance of less than δ from (x₀, y₀, z₀)"
+    },
+    {
+     "term": "interior point",
+     "definition": "a point P₀ of R is a boundary point if there is a δ disk centered around P₀ contained completely in R"
+    },
+    {
+     "term": "open set",
+     "definition": "a set S that contains none of its boundary points"
+    },
+    {
+     "term": "region",
+     "definition": "an open, connected, nonempty subset of ℝ²"
+    },
+    {
+     "term": "higher-order partial derivatives",
+     "definition": "second-order or higher partial derivatives, regardless of whether they are mixed partial derivatives"
+    },
+    {
+     "term": "mixed partial derivatives",
+     "definition": "second-order or higher partial derivatives, in which at least two of the differentiations are with respect to different variables"
+    },
+    {
+     "term": "partial derivative",
+     "definition": "a derivative of a function of more than one independent variable in which all the variables but one are held constant"
+    },
+    {
+     "term": "partial differential equation",
+     "definition": "an equation that involves an unknown function of more than one independent variable and one or more of its partial derivatives"
+    },
+    {
+     "term": "differentiable",
+     "definition": "a function f(x, y, z) is differentiable at (x₀, y₀) if f(x, y) can be expressed in the form \\(f(x,y)=f(x_{0},y_{0})+f_{x}(x_{0},y_{0})(x-x_{0})+f_{y}(x_{0},y_{0})(y-y_{0})+E(x,y),\\) where the error term E(x, y) satisfies \\(\\lim\\limits_{(x,y)\\to (x_{0},y_{0})}\\frac{E(x,y)}{\\sqrt{{(x-x_{0})}^{2}+{(y-y_{0})}^{2}}}=0\\)"
+    },
+    {
+     "term": "linear approximation",
+     "definition": "given a function f(x, y) and a tangent plane to the function at a point (x₀, y₀), we can approximate f(x, y) for points near (x₀, y₀) using the tangent plane formula"
+    },
+    {
+     "term": "tangent plane",
+     "definition": "given a function f(x, y) that is differentiable at a point (x₀, y₀), the equation of the tangent plane to the surface z = f(x, y) is given by \\(z=f(x_{0},y_{0})+f_{x}(x_{0},y_{0})(x-x_{0})+f_{y}(x_{0},y_{0})(y-y_{0})\\)"
+    },
+    {
+     "term": "total differential",
+     "definition": "the total differential of the function f(x, y) at (x₀, y₀) is given by the formula \\(dz=f_{x}(x_{0},y_{0})dx+f_{y}(x_{0},y_{0})dy\\)"
+    },
+    {
+     "term": "generalized chain rule",
+     "definition": "the chain rule extended to functions of more than one independent variable, in which each independent variable may depend on one or more other variables"
+    },
+    {
+     "term": "intermediate variable",
+     "definition": "given a composition of functions (e.g., f(x(t), y(t))), the intermediate variables are the variables that are independent in the outer function but dependent on other variables as well; in the function f(x(t), y(t)), the variables x and y are examples of intermediate variables"
+    },
+    {
+     "term": "tree diagram",
+     "definition": "illustrates and derives formulas for the generalized chain rule, in which each independent variable is accounted for"
+    },
+    {
+     "term": "directional derivative",
+     "definition": "the derivative of a function in the direction of a given unit vector"
+    },
+    {
+     "term": "gradient",
+     "definition": "the gradient of the function f(x, y) is defined to be \\(\\nabla f(x,y)=(\\partial f\\text{/}\\partial x)\\mathbf{i}+(\\partial f\\text{/}\\partial y)\\mathbf{j},\\) which can be generalized to a function of any number of independent variables"
+    },
+    {
+     "term": "critical point of a function of two variables",
+     "definition": "the point (x₀, y₀) is called a critical point of f(x, y) if one of the two following conditions holds: \\(f_{x}(x_{0},y_{0})=f_{y}(x_{0},y_{0})=0\\); At least one of fₓ(x₀, y₀) and \\(f_{y}(x_{0},y_{0})\\) do not exist"
+    },
+    {
+     "term": "discriminant",
+     "definition": "the discriminant of the function f(x, y) is given by the formula \\(D=f_{xx}(x_{0},y_{0})f_{yy}(x_{0},y_{0})-{(f_{xy}(x_{0},y_{0}))}^{2}\\)"
+    },
+    {
+     "term": "saddle point",
+     "definition": "given the function z = f(x, y), the point (x₀, y₀, f(x₀, y₀)) is a saddle point if both fₓ(x₀, y₀) = 0 and \\(f_{y}(x_{0},y_{0})=0,\\) but f does not have a local extremum at (x₀, y₀)"
+    },
+    {
+     "term": "constraint",
+     "definition": "an inequality or equation involving one or more variables that is used in an optimization problem; the constraint enforces a limit on the possible solutions for the problem"
+    },
+    {
+     "term": "Lagrange multiplier",
+     "definition": "the constant (or constants) used in the method of Lagrange multipliers; in the case of one constant, it is represented by the variable λ"
+    },
+    {
+     "term": "method of Lagrange multipliers",
+     "definition": "a method of solving an optimization problem subject to one or more constraints"
+    },
+    {
+     "term": "objective function",
+     "definition": "the function that is to be maximized or minimized in an optimization problem"
+    },
+    {
+     "term": "optimization problem",
+     "definition": "calculation of a maximum or minimum value of a function of several variables, often using Lagrange multipliers"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Multiple Integration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "double integral",
+     "definition": "of the function f(x, y) over the region R in the xy-plane is defined as the limit of a double Riemann sum, \\(\\iint\\limits_{R}f(x,y)dA=\\lim\\limits_{m,n\\to \\infty}\\sum\\limits_{i=1}^{m}\\sum\\limits_{j=1}^{n}f(x_{ij}^{*},y_{ij}^{*})ΔA.\\)"
+    },
+    {
+     "term": "double Riemann sum",
+     "definition": "of the function f(x, y) over a rectangular region R is \\(\\sum\\limits_{i=1}^{m}\\sum\\limits_{j=1}^{n}f(x_{ij}^{*},y_{ij}^{*})ΔA\\) where R is divided into smaller subrectangles Rᵢⱼ and \\((x_{ij}^{*},y_{ij}^{*})\\) is an arbitrary point in Rᵢⱼ"
+    },
+    {
+     "term": "Fubini’s theorem",
+     "definition": "if f(x, y) is a function of two variables that is continuous over a rectangular region R = {(x, y) ∈ ℝ²|a ≤ x ≤ b, c ≤ y ≤ d}, then the double integral of f over the region equals an iterated integral, \\(\\iint\\limits_{R}f(x,y)dy\\;dx=\\int_a^{b}\\int_c^{d}f(x,y)dx\\;dy=\\int_c^{d}\\int_a^{b}f(x,y)dx\\;dy\\)"
+    },
+    {
+     "term": "iterated integral",
+     "definition": "for a function f(x, y) over the region R is \\(\\int_a^{b}\\int_c^{d}f(x,y)dx\\;dy=\\int_a^{b}[\\int_c^{d}f(x,y)dy]dx,\\); \\(\\int_c^{d}\\int_b^{a}f(x,y)dx\\;dy=\\int_c^{d}[\\int_a^{b}f(x,y)dx]dy,\\) where a, b, c, and d are any real numbers and R = [a, b] × [c, d]"
+    },
+    {
+     "term": "improper double integral",
+     "definition": "a double integral over an unbounded region or of an unbounded function"
+    },
+    {
+     "term": "Type I",
+     "definition": "a region D in the xy-plane is Type I if it lies between two vertical lines and the graphs of two continuous functions g₁(x) and g₂(x)"
+    },
+    {
+     "term": "Type II",
+     "definition": "a region D in the xy-plane is Type II if it lies between two horizontal lines and the graphs of two continuous functions h₁(y) and h₂(y)"
+    },
+    {
+     "term": "polar rectangle",
+     "definition": "the region enclosed between the circles r = a and r = b and the angles θ = α and θ = β; it is described as R = {(r, θ)|a ≤ r ≤ b, α ≤ θ ≤ β}"
+    },
+    {
+     "term": "triple integral",
+     "definition": "the triple integral of a continuous function f(x, y, z) over a rectangular solid box B is the limit of a Riemann sum for a function of three variables, if this limit exists"
+    },
+    {
+     "term": "triple integral in cylindrical coordinates",
+     "definition": "the limit of a triple Riemann sum, provided the following limit exists: \\(\\lim\\limits_{l,m,n\\to \\infty}\\sum\\limits_{i=1}^{l}\\sum\\limits_{j=1}^{m}\\sum\\limits_{k=1}^{n}f(r_{ijk}^{*},θ_{ijk}^{*},z_{ijk}^{*})r_{ijk}^{*}ΔrΔθΔz\\)"
+    },
+    {
+     "term": "triple integral in spherical coordinates",
+     "definition": "the limit of a triple Riemann sum, provided the following limit exists: \\(\\lim\\limits_{l,m,n\\to \\infty}\\sum\\limits_{i=1}^{l}\\sum\\limits_{j=1}^{m}\\sum\\limits_{k=1}^{n}f(ρ_{ijk}^{*},θ_{ijk}^{*},φ_{ijk}^{*}){(ρ_{ijk}^{*})}^{2}\\sin \\;φΔρΔθΔφ\\)"
+    },
+    {
+     "term": "radius of gyration",
+     "definition": "the distance between the rotational axis of the object and the point where the entire mass of the object can be concentrated and have the same moment of inertia"
+    },
+    {
+     "term": "Jacobian",
+     "definition": "the Jacobian J(u, v) in two variables is a 2 × 2 determinant: \\[J(u,v)=\\left|\\begin{array}{lll} \\frac{\\partial x}{\\partial u} & & \\frac{\\partial y}{\\partial u} \\\\ \\frac{\\partial x}{\\partial v} & & \\frac{\\partial y}{\\partial v} \\end{array}\\right|;\\] the Jacobian J(u, v, w) in three variables is a 3 × 3 determinant: \\[J(u,v,w)=\\left|\\begin{array}{lllll} \\frac{\\partial x}{\\partial u} & & \\frac{\\partial y}{\\partial u} & & \\frac{\\partial z}{\\partial u} \\\\ \\frac{\\partial x}{\\partial v} & & \\frac{\\partial y}{\\partial v} & & \\frac{\\partial z}{\\partial v} \\\\ \\frac{\\partial x}{\\partial w} & & \\frac{\\partial y}{\\partial w} & & \\frac{\\partial z}{\\partial w} \\end{array}\\right|\\]"
+    },
+    {
+     "term": "one-to-one transformation",
+     "definition": "a transformation T:G → R defined as T(u, v) = (x, y) is said to be one-to-one if no two points map to the same image point"
+    },
+    {
+     "term": "planar transformation",
+     "definition": "a function T that transforms a region G in one plane into a region R in another plane by a change of variables"
+    },
+    {
+     "term": "transformation",
+     "definition": "a function that transforms a region G in one plane into a region R in another plane by a change of variables"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Vector Calculus",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "conservative field",
+     "definition": "a vector field for which there exists a scalar function f such that \\(\\nabla f=\\textbf{F}\\)"
+    },
+    {
+     "term": "gradient field",
+     "definition": "a vector field \\(\\textbf{F}\\) for which there exists a scalar function f such that \\(\\nabla f=\\textbf{F};\\) in other words, a vector field that is the gradient of a function; such vector fields are also called conservative"
+    },
+    {
+     "term": "potential function",
+     "definition": "a scalar function f such that \\(\\nabla f=\\textbf{F}\\)"
+    },
+    {
+     "term": "radial field",
+     "definition": "a vector field in which all vectors either point directly toward or directly away from the origin; the magnitude of any vector depends only on its distance from the origin"
+    },
+    {
+     "term": "rotational field",
+     "definition": "a vector field in which the vector at point (x, y) is tangent to a circle with radius \\(r=\\sqrt{x^{2}+y^{2}};\\) in a rotational field, all vectors flow either clockwise or counterclockwise, and the magnitude of a vector depends only on its distance from the origin"
+    },
+    {
+     "term": "unit vector field",
+     "definition": "a vector field in which the magnitude of every vector is 1"
+    },
+    {
+     "term": "vector field",
+     "definition": "measured in ℝ², an assignment of a vector \\(\\textbf{F}(x,y)\\) to each point (x, y) of a subset D of ℝ²; in ℝ³, an assignment of a vector \\(\\textbf{F}(x,y,z)\\) to each point (x, y, z) of a subset D of ℝ³"
+    },
+    {
+     "term": "circulation",
+     "definition": "the tendency of a fluid to move in the direction of curve C. If C is a closed curve, then the circulation of F along C is line integral \\(\\int_{C}\\textbf{F}\\cdot \\textbf{T}ds,\\) which we also denote \\(\\int_{C}\\textbf{F}\\cdot \\textbf{T}ds\\)"
+    },
+    {
+     "term": "closed curve",
+     "definition": "a curve for which there exists a parameterization \\(\\textbf{r}(t),\\) a ≤ t ≤ b, such that \\(\\textbf{r}(a)=\\textbf{r}(b),\\) and the curve is traversed exactly once"
+    },
+    {
+     "term": "flux",
+     "definition": "the rate of a fluid flowing across a curve in a vector field; the flux of vector field F across plane curve C is line integral \\(\\int_{C}\\textbf{F}\\cdot \\frac{\\textbf{n}(t)}{\\|\\textbf{n}(t)\\|}\\;ds\\)"
+    },
+    {
+     "term": "line integral",
+     "definition": "the integral of a function along a curve in a plane or in space"
+    },
+    {
+     "term": "orientation of a curve",
+     "definition": "the orientation of a curve C is a specified direction of C"
+    },
+    {
+     "term": "piecewise smooth curve",
+     "definition": "an oriented curve that is not smooth, but can be written as the union of finitely many smooth curves"
+    },
+    {
+     "term": "scalar line integral",
+     "definition": "the scalar line integral of a function f along a curve C with respect to arc length is the integral \\(\\int_{C}fds,\\) it is the integral of a scalar function f along a curve in a plane or in space; such an integral is defined in terms of a Riemann sum, as is a single-variable integral"
+    },
+    {
+     "term": "vector line integral",
+     "definition": "the vector line integral of vector field F along curve C is the integral of the dot product of F with unit tangent vector T of C with respect to arc length, \\(\\int_{C}\\textbf{F}\\cdot \\textbf{T}ds;\\) such an integral is defined in terms of a Riemann sum, similar to a single-variable integral"
+    },
+    {
+     "term": "closed curve",
+     "definition": "a curve that begins and ends at the same point"
+    },
+    {
+     "term": "connected region",
+     "definition": "a region in which any two points can be connected by a path with a trace contained entirely inside the region"
+    },
+    {
+     "term": "Fundamental Theorem for Line Integrals",
+     "definition": "the value of line integral \\(\\int_{C}\\nabla f\\cdot d\\textbf{r}\\) depends only on the value of f at the endpoints of C: \\(\\int_{C}\\nabla f\\cdot d\\textbf{r}=f(\\textbf{r}(b))-f(\\textbf{r}(a))\\)"
+    },
+    {
+     "term": "independence of path",
+     "definition": "a vector field F has path independence if \\(\\int_{C_{1}}\\textbf{F}\\cdot d\\textbf{r}=\\int_{C_{2}}\\textbf{F}\\cdot d\\textbf{r}\\) for any curves C₁ and C₂ in the domain of F with the same initial points and terminal points"
+    },
+    {
+     "term": "simple curve",
+     "definition": "a curve that does not cross itself"
+    },
+    {
+     "term": "simply connected region",
+     "definition": "a region that is connected and has the property that any closed curve that lies entirely inside the region encompasses points that are entirely inside the region"
+    },
+    {
+     "term": "Green’s theorem",
+     "definition": "relates the integral over a connected region to an integral over the boundary of the region"
+    },
+    {
+     "term": "stream function",
+     "definition": "if \\(\\textbf{F}=\\langle P,Q\\rangle\\) is a source-free vector field, then stream function g is a function such that \\(P=g_{y}\\) and Q = −gₓ"
+    },
+    {
+     "term": "curl",
+     "definition": "the curl of vector field \\(\\textbf{F}=\\langle P,Q,R\\rangle ,\\) denoted \\(\\nabla \\;\\times \\;\\textbf{F},\\) is the “determinant” of the matrix \\[\\left|\\begin{array}{lll} \\textbf{i} & \\textbf{j} & \\textbf{k} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ P & Q & R \\end{array}\\right|\\] and is given by the expression \\((R_{y}-Q_{z})\\textbf{i}+(P_{z}-R_{x})\\textbf{j}+(Q_{x}-P_{y})\\textbf{k};\\) it measures the tendency of particles at a point to rotate about the axis that points in the direction of the curl at the point"
+    },
+    {
+     "term": "divergence",
+     "definition": "the divergence of a vector field \\(\\textbf{F}=\\langle P,Q,R\\rangle ,\\) denoted \\(\\nabla \\;\\cdot \\;\\textbf{F},\\) is \\(P_{x}+Q_{y}+R_{z};\\) it measures the “outflowing-ness” of a vector field"
+    },
+    {
+     "term": "flux integral",
+     "definition": "another name for a surface integral of a vector field; the preferred term in physics and engineering"
+    },
+    {
+     "term": "grid curves",
+     "definition": "curves on a surface that are parallel to grid lines in a coordinate plane"
+    },
+    {
+     "term": "heat flow",
+     "definition": "a vector field proportional to the negative temperature gradient in an object"
+    },
+    {
+     "term": "mass flux",
+     "definition": "the rate of mass flow of a fluid per unit area, measured in mass per unit time per unit area"
+    },
+    {
+     "term": "orientation of a surface",
+     "definition": "if a surface has an “inner” side and an “outer” side, then an orientation is a choice of the inner or the outer side; the surface could also have “upward” and “downward” orientations"
+    },
+    {
+     "term": "parameter domain (parameter space)",
+     "definition": "the region of the uv plane over which the parameters u and v vary for parameterization \\(\\textbf{r}(u,v)=\\langle x(u,v),y(u,v),z(u,v)\\rangle\\)"
+    },
+    {
+     "term": "parameterized surface (parametric surface)",
+     "definition": "a surface given by a description of the form \\(\\textbf{r}(u,v)=\\langle x(u,v),y(u,v),z(u,v)\\rangle ,\\) where the parameters u and v vary over a parameter domain in the uv-plane"
+    },
+    {
+     "term": "regular parameterization",
+     "definition": "parameterization \\(\\textbf{r}(u,v)=\\langle x(u,v),y(u,v),z(u,v)\\rangle\\) such that \\({\\textbf{r}}_{u}\\;\\times \\;{\\textbf{r}}_{v}\\) is not zero for any point (u, v) in the parameter domain"
+    },
+    {
+     "term": "surface area",
+     "definition": "the area of surface S given by the surface integral \\(\\int \\int_{S}dS\\)"
+    },
+    {
+     "term": "surface integral",
+     "definition": "an integral of a function over a surface"
+    },
+    {
+     "term": "surface integral of a scalar-valued function",
+     "definition": "a surface integral in which the integrand is a scalar function"
+    },
+    {
+     "term": "surface integral of a vector field",
+     "definition": "a surface integral in which the integrand is a vector field"
+    },
+    {
+     "term": "Stokes’ theorem",
+     "definition": "relates the flux integral over a surface S to a line integral around the boundary C of the surface S"
+    },
+    {
+     "term": "surface independent",
+     "definition": "flux integrals of curl vector fields are surface independent if their evaluation does not depend on the surface but only on the boundary of the surface"
+    },
+    {
+     "term": "divergence theorem",
+     "definition": "a theorem used to transform a difficult flux integral into an easier triple integral and vice versa"
+    },
+    {
+     "term": "Gauss’ law",
+     "definition": "if S is a piecewise, smooth closed surface in a vacuum and Q is the total stationary charge inside of S, then the flux of electrostatic field E across S is Q/ε₀"
+    },
+    {
+     "term": "inverse-square law",
+     "definition": "the electrostatic force at a given point is inversely proportional to the square of the distance from the source of the charge"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Second-Order Differential Equations",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "boundary conditions",
+     "definition": "the conditions that give the state of a system at different times, such as the position of a spring-mass system at two different times"
+    },
+    {
+     "term": "boundary-value problem",
+     "definition": "a differential equation with associated boundary conditions"
+    },
+    {
+     "term": "characteristic equation",
+     "definition": "the equation aλ² + bλ + c = 0 for the differential equation ay″ + by′ + cy = 0"
+    },
+    {
+     "term": "homogeneous linear equation",
+     "definition": "a second-order differential equation that can be written in the form a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), but r(x) = 0 for every value of x"
+    },
+    {
+     "term": "nonhomogeneous linear equation",
+     "definition": "a second-order differential equation that can be written in the form a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), but r(x) ≠ 0 for some value of x"
+    },
+    {
+     "term": "linearly dependent",
+     "definition": "a set of functions f₁(x), f₂(x), …, fₙ(x) for which there are constants c₁, c₂, …cₙ, not all zero, such that c₁f₁(x) + c₂f₂(x) + … + cₙfₙ(x) = 0 for all x in the interval of interest"
+    },
+    {
+     "term": "linearly independent",
+     "definition": "a set of functions f₁(x), f₂(x), …, fₙ(x) for which there are no constants c₁, c₂, …cₙ, such that c₁f₁(x) + c₂f₂(x) + … + cₙfₙ(x) = 0 for all x in the interval of interest"
+    },
+    {
+     "term": "complementary equation",
+     "definition": "for the nonhomogeneous linear differential equation a₂(x)y″ + a₁(x)y′ + a₀(x)y = r(x), the associated homogeneous equation, called the complementary equation, is a₂(x)y″ + a₁(x)y′ + a₀(x)y = 0"
+    },
+    {
+     "term": "method of undetermined coefficients",
+     "definition": "a method that involves making a guess about the form of the particular solution, then solving for the coefficients in the guess"
+    },
+    {
+     "term": "method of variation of parameters",
+     "definition": "a method that involves looking for particular solutions in the form yₚ(x) = u(x)y₁(x) + v(x)y₂(x), where y₁ and y₂ are linearly independent solutions to the complementary equations, and then solving a system of equations to find u(x) and v(x)"
+    },
+    {
+     "term": "particular solution",
+     "definition": "a solution yₚ(x) of a differential equation that contains no arbitrary constants"
+    },
+    {
+     "term": "RLC series circuit",
+     "definition": "a complete electrical path consisting of a resistor, an inductor, and a capacitor; a second-order, constant-coefficient differential equation can be used to model the charge on the capacitor in an RLC series circuit"
+    },
+    {
+     "term": "simple harmonic motion",
+     "definition": "motion described by the equation x(t) = c₁ cos(ωt) + c₂ sin(ωt), as exhibited by an undamped spring-mass system in which the mass continues to oscillate indefinitely"
+    },
+    {
+     "term": "steady-state solution",
+     "definition": "a solution to a nonhomogeneous differential equation related to the forcing function; in the long term, the solution approaches the steady-state solution"
+    }
+   ]
+  }
+ ]
+}

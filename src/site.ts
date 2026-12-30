@@ -1,7 +1,7 @@
 import type { Element } from 'domhandler';
 import { getElementsByTagName, nextElementSibling } from 'domutils';
 import { parseDocument } from 'htmlparser2';
-import { buildGlossary, type Chapter, type Glossary } from './glossary.ts';
+import { buildGlossaries, type Chapter, type Glossaries } from './glossary.ts';
 import { plainText } from './text.ts';
 
 type TocNode = {
@@ -46,8 +46,8 @@ const slugsOf = (node: TocNode): string[] => [
     ...(node.contents ?? []).flatMap(slugsOf),
 ];
 
-export const readPageGlossary = (html: string): Glossary =>
-    buildGlossary(
+export const readPageGlossary = (html: string): Glossaries =>
+    buildGlossaries(
         getElementsByTagName('dt', parseDocument(html)).map((term) => {
             const meanings: Element[] = [];
             let next = nextElementSibling(term);

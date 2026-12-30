@@ -1,0 +1,4057 @@
+{
+ "slug": "pharmacology",
+ "title": "Pharmacology for Nurses",
+ "authors": [
+  "Tina Barbour-Taylor",
+  "Leah Mueller (Sabato)",
+  "Donna Paris",
+  "Dorie Weaver",
+  "Stacey Amick",
+  "Patty Bartzak",
+  "Amy B. Britt",
+  "Brenda Brown",
+  "Jake Bush",
+  "Denise E. King",
+  "Jennifer Richter",
+  "Marjorie G. Webb",
+  "Adam Wood"
+ ],
+ "subject": "medicine-health",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "url": "https://openstax.org/books/pharmacology/pages/1-introduction",
+ "attribution": "Pharmacology for Nurses by Tina Barbour-Taylor, Leah Mueller (Sabato), Donna Paris, Dorie Weaver, Stacey Amick, Patty Bartzak, Amy B. Britt, Brenda Brown, Jake Bush, Denise E. King, Jennifer Richter, Marjorie G. Webb, Adam Wood, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/pharmacology/pages/1-introduction",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line, and others in LaTeX. Entries with images, or with formatting that plain text can't show, are left out.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Pharmacology",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adverse drug event",
+     "definition": "when an individual is harmed by a drug"
+    },
+    {
+     "term": "drug",
+     "definition": "a chemical that exerts an effect on the living body; a compound used in the prevention, treatment, diagnosis, or cure of a condition or disease"
+    },
+    {
+     "term": "pharmacology",
+     "definition": "the study of medicines (or drugs) or the study of the biological effects of chemicals on the body"
+    },
+    {
+     "term": "side effect",
+     "definition": "an effect of a drug that is undesired"
+    },
+    {
+     "term": "therapeutic effects",
+     "definition": "the effects that are expected and desired from a particular medication"
+    },
+    {
+     "term": "biologic",
+     "definition": "a drug isolated from natural resources and developed through biomolecular science, immunology, and genetic engineering and produced through biotechnological processes"
+    },
+    {
+     "term": "biosimilar",
+     "definition": "a drug that is synthetically produced and has similar properties to a specific biologic; although it does go through testing, it does not go through the same rigorous testing that a biologic does"
+    },
+    {
+     "term": "brand name",
+     "definition": "the unique identifier of a drug assigned by the drug company and marketed to consumers; also known as a trade name"
+    },
+    {
+     "term": "chemical name",
+     "definition": "a method for identifying drugs built around the drug’s specific chemical structure or composition; often of most use to the chemist or pharmacist"
+    },
+    {
+     "term": "complementary and alternative medicine (CAM)",
+     "definition": "alternative medicine refers to using a treatment instead of mainstream conventional medicine. Complementary therapy refers to using both alternative and conventional medicine together. Treatments may include massage, acupuncture, acupressure, mind–body interventions, herbs, vitamins, or dietary supplements."
+    },
+    {
+     "term": "counterfeit drug",
+     "definition": "a product that is illegally manufactured or mislabeled regarding the identity or source and appears to be a genuine product; may be harmful to the client"
+    },
+    {
+     "term": "enteral administration",
+     "definition": "the administration of medications into the gastrointestinal (GI) tract"
+    },
+    {
+     "term": "generic name",
+     "definition": "the name of a drug, usually derived from the chemical name, that uniquely identifies the drug"
+    },
+    {
+     "term": "intramuscular injection",
+     "definition": "the administration of medication into the muscle of a client (usually deltoid or ventrogluteal in an adult and the vastus lateralis in an infant under age 2)"
+    },
+    {
+     "term": "intravenous",
+     "definition": "the administration of a medication directly into the bloodstream through a vein"
+    },
+    {
+     "term": "over-the-counter (OTC) drug",
+     "definition": "a drug or medication available without prescription"
+    },
+    {
+     "term": "parenteral administration",
+     "definition": "the administration of medication elsewhere besides the enteral (GI) route"
+    },
+    {
+     "term": "percutaneous administration",
+     "definition": "the application of drugs to the skin or mucous membranes"
+    },
+    {
+     "term": "subcutaneous injection",
+     "definition": "the administration of a medication into adipose tissue"
+    },
+    {
+     "term": "synthetic drug",
+     "definition": "a chemical compound produced in a laboratory by a drug manufacturer or illegally by individuals for illicit purposes"
+    },
+    {
+     "term": "teratogenic",
+     "definition": "harmful to a fetus by causing severe malformations or death"
+    },
+    {
+     "term": "drug prototype",
+     "definition": "use of one drug within a class to represent all other drugs within the class—a “class representative”"
+    },
+    {
+     "term": "pharmacologic classification",
+     "definition": "refers to how a group of drugs can be organized by how they work in the body—the mechanism of action"
+    },
+    {
+     "term": "therapeutic classification",
+     "definition": "refers to how a group of drugs can be organized by the diagnosis or disease being treated"
+    },
+    {
+     "term": "adverse effect",
+     "definition": "an effect of a drug that is undesired"
+    },
+    {
+     "term": "drug formulary",
+     "definition": "the list of prescription drugs that are covered by an insurance plan or carried by a medical institution"
+    },
+    {
+     "term": "pharmacogenetics",
+     "definition": "the study of the body’s hereditary response to drugs"
+    },
+    {
+     "term": "pharmacokinetics",
+     "definition": "the movement of a drug through the body, or “what the body does to the drug”"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Drug Administration",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "health literacy",
+     "definition": "an individual’s ability to obtain, understand, and make appropriate decisions based on information to promote their health and wellness"
+    },
+    {
+     "term": "indication",
+     "definition": "the reason why a drug might be given"
+    },
+    {
+     "term": "medication reconciliation",
+     "definition": "the process of identifying and verifying the most accurate list of medications that a client is taking, including the drug name, dosage, frequency, and route that the client is taking"
+    },
+    {
+     "term": "therapeutic effectiveness",
+     "definition": "the drug is doing what the drug is supposed to do—the most important quality a drug should have"
+    },
+    {
+     "term": "absorption",
+     "definition": "the transmission of a drug from the site of administration to the bloodstream"
+    },
+    {
+     "term": "adverse drug reaction",
+     "definition": "an undesirable, unexpected, and potentially dangerous response to a drug that occurs at therapeutic drug dosages"
+    },
+    {
+     "term": "affinity",
+     "definition": "the strength of attraction of a drug to a receptor site; drugs with high affinity have a strong attraction to the receptor"
+    },
+    {
+     "term": "agonist",
+     "definition": "a drug that interacts with a receptor, causing a response"
+    },
+    {
+     "term": "antagonist",
+     "definition": "a drug that blocks a receptor, thus blocking an agonist from binding to the receptor and activating it"
+    },
+    {
+     "term": "bioavailability",
+     "definition": "the drug concentration available to bind to receptors at its target tissue or site of action; a subcategory of absorption"
+    },
+    {
+     "term": "dependence",
+     "definition": "when the body has a physiological or psychological need for a drug"
+    },
+    {
+     "term": "distribution",
+     "definition": "the transportation of medication to the sites of action via bodily fluids; it is influenced by the ability to travel to the site of action through the bloodstream"
+    },
+    {
+     "term": "duration of action",
+     "definition": "the length of time that a drug’s concentration is sufficient to cause a therapeutic response"
+    },
+    {
+     "term": "excretion",
+     "definition": "the elimination of drugs from the body, primarily through the kidneys"
+    },
+    {
+     "term": "first-pass effect",
+     "definition": "a phenomenon in which an oral drug gets metabolized at a specific location in the body that results in a reduced concentration of the active drug upon reaching its site of action"
+    },
+    {
+     "term": "half-life",
+     "definition": "the time it takes for the serum drug concentration to be reduced by 50%"
+    },
+    {
+     "term": "intramuscular",
+     "definition": "the administration of a drug into a muscle"
+    },
+    {
+     "term": "intravenous (IV)",
+     "definition": "the administration of a drug directly into a vein"
+    },
+    {
+     "term": "intrinsic activity",
+     "definition": "the maximal effect that can be produced by a drug"
+    },
+    {
+     "term": "ligand",
+     "definition": "a molecule that binds to a receiving protein molecule or receptor"
+    },
+    {
+     "term": "mechanism of action",
+     "definition": "the way a drug produces its effects on the body, or the way a drug works"
+    },
+    {
+     "term": "metabolism",
+     "definition": "where a drug is changed into a less active or an inactive form by the action of enzymes—usually in the liver—and then is excreted in the stool or urine; metabolism prepares a drug for excretion from the body"
+    },
+    {
+     "term": "minimum effective concentration (MEC)",
+     "definition": "the minimum concentration of a drug that produces an intended therapeutic effect"
+    },
+    {
+     "term": "onset of action",
+     "definition": "the time at which a drug produces a therapeutic effect after drug administration"
+    },
+    {
+     "term": "partial agonist",
+     "definition": "drugs that function as either agonists or antagonists depending upon the level of the surrounding full agonist"
+    },
+    {
+     "term": "peak",
+     "definition": "the time during which a drug has the maximum serum concentration"
+    },
+    {
+     "term": "pharmacodynamics",
+     "definition": "the way a drug interacts with receptors, target cells, body systems, and organs to produce effects, or what the drug does to the body"
+    },
+    {
+     "term": "pharmacokinetics",
+     "definition": "the movement of a drug through the body, or what the body does to the drug"
+    },
+    {
+     "term": "receptor",
+     "definition": "a reactive site on the surface or inside of a cell; often what happens with a drug is that it attaches itself to a receptor to elicit a therapeutic response"
+    },
+    {
+     "term": "side effect",
+     "definition": "secondary effects produced by a drug at therapeutic doses"
+    },
+    {
+     "term": "subcutaneous",
+     "definition": "the administration of a drug into the adipose (fat) tissue"
+    },
+    {
+     "term": "therapeutic index",
+     "definition": "the ratio of the dose of a drug that produces a therapeutic effect to the dose that causes toxicity; sometimes known as the therapeutic window"
+    },
+    {
+     "term": "tolerance",
+     "definition": "a condition where the body adapts to a substance (drug) after repeated administration, and gradually, over time, the body requires higher doses to achieve the same initial effect (often seen in opioid use)"
+    },
+    {
+     "term": "toxicity",
+     "definition": "excessive amounts of a serum drug level in the body, usually seen when the body’s normal mechanism for metabolizing or excreting a drug is compromised"
+    },
+    {
+     "term": "cutaneous",
+     "definition": "relating to the skin"
+    },
+    {
+     "term": "deltoid",
+     "definition": "a muscular area located above the armpit and 2 to 3 fingerbreadths below the acromion process used for small intramuscular injections (less than 1 mL of medication)"
+    },
+    {
+     "term": "enteral",
+     "definition": "the administration of medication via the gastrointestinal (GI) tract"
+    },
+    {
+     "term": "parenteral",
+     "definition": "the administration of medication anywhere other than the gastrointestinal (GI) tract"
+    },
+    {
+     "term": "transdermal",
+     "definition": "topical administration of a drug through a patch on the skin"
+    },
+    {
+     "term": "ventrogluteal",
+     "definition": "a muscular area below the iliac crest on the lateral aspect of the thigh considered to be the safest, most preferred site for intramuscular injections"
+    },
+    {
+     "term": "body surface area",
+     "definition": "the total surface area of the human body; to be used as a tool in the calculation of dosing medications"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Ethics, Legal Considerations, and Safety",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "confidentiality",
+     "definition": "the assurance that the client will not have their personal health information (PHI) disclosed without their consent"
+    },
+    {
+     "term": "Health Information Technology for Economic and Clinical Health (HITECH) Act",
+     "definition": "a law enacted to improve the efficiency and quality of care through the adoption of electronic health records"
+    },
+    {
+     "term": "Health Insurance Portability and Accountability Act (HIPAA)",
+     "definition": "a law that protects the privacy and confidentiality of an individual and prevents insurance companies from refusing to cover those with preexisting conditions"
+    },
+    {
+     "term": "Affordable Care Act (ACA)",
+     "definition": "a law enacted in 2010 to make health insurance available to more Americans"
+    },
+    {
+     "term": "protected health information (PHI)",
+     "definition": "any information by which an individual can be identified (name, date of birth, Social Security number, phone number, address, etc.) as it relates to their health condition, provision of care, or payment"
+    },
+    {
+     "term": "adverse drug event (ADE)",
+     "definition": "any harm to a client that occurs from exposure to a drug"
+    },
+    {
+     "term": "adverse drug reaction (ADR)",
+     "definition": "a noxious, unintended, and undesired effect that occurs at normal doses of the drug"
+    },
+    {
+     "term": "justice",
+     "definition": "an ethical principle relating to clients’ fair and equitable treatment"
+    },
+    {
+     "term": "medication error",
+     "definition": "any preventable event that may cause or lead to inappropriate medication use or client harm while the medication is in the control of the health care professional, client, or consumer"
+    },
+    {
+     "term": "nonmaleficence",
+     "definition": "an ethical principle that holds that individuals have an obligation to do no harm to others"
+    },
+    {
+     "term": "allergic reaction",
+     "definition": "an immune response due to sensitivity to a substance that may cause itching and rash"
+    },
+    {
+     "term": "anaphylaxis",
+     "definition": "a severe, life-threatening reaction causing serious bronchospasm and hypotension"
+    },
+    {
+     "term": "autonomy",
+     "definition": "being independent and having the freedom to choose"
+    },
+    {
+     "term": "beneficence",
+     "definition": "an ethical principle requiring an individual to “do good” to others"
+    },
+    {
+     "term": "side effects",
+     "definition": "secondary drug effects at the therapeutic drug level (e.g., sedation that occurs with a benzodiazepine or opioid)"
+    },
+    {
+     "term": "veracity",
+     "definition": "an ethical principle requiring an individual to tell the truth"
+    },
+    {
+     "term": "computerized prescriber order entry (CPOE)",
+     "definition": "the prescription or ordering of drugs through the electronic health record (EHR)"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Introduction to Homeostasis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "active transport",
+     "definition": "the process of moving molecules across a cellular membrane through the use of cellular energy"
+    },
+    {
+     "term": "anions",
+     "definition": "negatively charged ions"
+    },
+    {
+     "term": "cations",
+     "definition": "positively charged ions"
+    },
+    {
+     "term": "cytoplasm",
+     "definition": "fluid inside a cell but outside the nucleus"
+    },
+    {
+     "term": "effector",
+     "definition": "an organ or tissue that receives information from the control center and acts to bring about the changes needed for homeostasis"
+    },
+    {
+     "term": "extracellular fluid",
+     "definition": "the fluid that surrounds the cells of the body"
+    },
+    {
+     "term": "feedback loop",
+     "definition": "a part of homeostasis that provides a mechanism for the body to maintain stability"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "a state of balance"
+    },
+    {
+     "term": "interstitial compartment",
+     "definition": "fluid that surrounds tissue cells"
+    },
+    {
+     "term": "intracellular fluid",
+     "definition": "fluid that is contained within the cells of the body"
+    },
+    {
+     "term": "intravascular compartment",
+     "definition": "fluid inside the blood cells and plasma"
+    },
+    {
+     "term": "ions",
+     "definition": "atoms or groups of atoms that have one or more positive or negative electrical charges"
+    },
+    {
+     "term": "osmosis",
+     "definition": "the movement of water molecules from a solution with a high concentration of water molecules to a solution with a lower concentration of water molecules, through a cell’s semipermeable membrane"
+    },
+    {
+     "term": "osmotic pressure",
+     "definition": "the minimum pressure that must be applied to a solution to halt the flow of solvent molecules through a semipermeable membrane"
+    },
+    {
+     "term": "receptor",
+     "definition": "part of the homeostatic system that receives information regarding balance within the body"
+    },
+    {
+     "term": "solutes",
+     "definition": "dissolved substances"
+    },
+    {
+     "term": "transient change",
+     "definition": "a temporary change that can occur before the body returns to a steady state of homeostasis"
+    },
+    {
+     "term": "transcellular compartment",
+     "definition": "a small volume of fluid that is contained within certain body cavities and structures, also known as third space"
+    },
+    {
+     "term": "hyperosmolality",
+     "definition": "a condition in which the concentration of solutes in a solution is higher than normal"
+    },
+    {
+     "term": "hypertonicity",
+     "definition": "a condition in which the tonicity of a solution is higher than that of the cytoplasm of a cell"
+    },
+    {
+     "term": "hypoosmolality",
+     "definition": "a state in which the concentration of solutes in a solution is lower than normal"
+    },
+    {
+     "term": "hypotonicity",
+     "definition": "a state in which the tonicity of a solution is lower than that of the cytoplasm of a cell"
+    },
+    {
+     "term": "iso-osmolality",
+     "definition": "a state in which the concentration of solutes in a solution is equal"
+    },
+    {
+     "term": "isotonicity",
+     "definition": "a state in which the tonicity of a solution is equal to that of the cytoplasm of a cell"
+    },
+    {
+     "term": "osmolality",
+     "definition": "the number of solute particles per kilogram of solvent"
+    },
+    {
+     "term": "osmole",
+     "definition": "a unit of osmotic concentration"
+    },
+    {
+     "term": "tonicity",
+     "definition": "the ability of a solution to cause a cell to gain or lose water; it is relative to the cytoplasm of a cell"
+    },
+    {
+     "term": "homeostatic mechanism",
+     "definition": "a process that maintains the stability of the internal environment in response to fluctuations to external environmental conditions"
+    },
+    {
+     "term": "hydrostatic pressure",
+     "definition": "the pressure that any fluid in a confined space exerts"
+    },
+    {
+     "term": "Na⁺K⁺ATPase pump",
+     "definition": "a protein pump that acts to transport sodium and potassium ions across the cell membrane by using adenosine 5-triphosphate (ATP)"
+    },
+    {
+     "term": "osmotic equilibrium",
+     "definition": "a state when the concentration of a solute in water is the same on both sides of a semipermeable membrane"
+    },
+    {
+     "term": "semipermeable membrane",
+     "definition": "a membrane that allows certain molecules or ions to pass through it by diffusion or active transport"
+    },
+    {
+     "term": "adenosine 5-triphosphate (ATP)",
+     "definition": "a coenzyme that works with enzymes to transfer energy by releasing phosphate groups"
+    },
+    {
+     "term": "homeostatic response system",
+     "definition": "a self-regulating process in which the body maintains stability"
+    },
+    {
+     "term": "negative feedback",
+     "definition": "a homeostatic process that counteracts a change, bringing the parameter back toward its set point"
+    },
+    {
+     "term": "positive feedback",
+     "definition": "feedback that amplifies or magnifies a change"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Fluids and Electrolytes, Vitamins, Minerals, and Alternative Therapies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "blood products",
+     "definition": "substances derived from human blood"
+    },
+    {
+     "term": "extracellular fluid (ECF)",
+     "definition": "fluid outside of the cell"
+    },
+    {
+     "term": "fluid volume",
+     "definition": "the volume of intracellular and extracellular fluids in the body"
+    },
+    {
+     "term": "fluid volume deficit",
+     "definition": "a condition where fluid output exceeds fluid intake"
+    },
+    {
+     "term": "fluid volume excess",
+     "definition": "a condition where the body retains more fluid than it excretes"
+    },
+    {
+     "term": "hypervolemia",
+     "definition": "the condition of fluid volume excess"
+    },
+    {
+     "term": "hypovolemia",
+     "definition": "the condition of fluid volume deficit"
+    },
+    {
+     "term": "intracellular fluid (ICF)",
+     "definition": "fluid inside the cell"
+    },
+    {
+     "term": "shock",
+     "definition": "a condition caused by a sudden decrease in blood flow"
+    },
+    {
+     "term": "electrolytes",
+     "definition": "essential minerals that carry an electric charge and are crucial for functions like nerve signaling, muscle contraction, and fluid balance in the body"
+    },
+    {
+     "term": "glycolysis",
+     "definition": "the process of converting glucose into pyruvate, an important metabolic product for energy"
+    },
+    {
+     "term": "sodium-potassium-ATPase pump (Na⁺K⁺ATPase pump)",
+     "definition": "responsible for the transport of sodium ions out of cells and potassium ions into cells against their concentration gradients"
+    },
+    {
+     "term": "agglutination",
+     "definition": "the clumping of particles"
+    },
+    {
+     "term": "blood fractionation",
+     "definition": "the process of separating blood into its component parts"
+    },
+    {
+     "term": "colloid solutions",
+     "definition": "a solute in a solution of molecules or ions"
+    },
+    {
+     "term": "colloidal oncotic pressure",
+     "definition": "osmotic pressure that causes fluid to pull back into the capillary by large molecules such as proteins"
+    },
+    {
+     "term": "cryoprecipitated anti-hemophilic factor (cryo)",
+     "definition": "a portion of plasma that is rich in clotting factors"
+    },
+    {
+     "term": "crystalloid solutions",
+     "definition": "a solute in a solution that lacks proteins and insoluble molecules"
+    },
+    {
+     "term": "Factor VIII",
+     "definition": "a blood clotting factor that when deficient causes bleeding"
+    },
+    {
+     "term": "fat emulsions",
+     "definition": "a liquid composed of fat and water"
+    },
+    {
+     "term": "fibrinogen",
+     "definition": "a protein that assists with forming blood clots"
+    },
+    {
+     "term": "hypertonic solutions",
+     "definition": "a solution with a high solute concentration and a low water concentration"
+    },
+    {
+     "term": "hypotonic solutions",
+     "definition": "a solution with a low solute concentration and a high water concentration"
+    },
+    {
+     "term": "intravenous (IV) fluid therapy",
+     "definition": "the process of administering fluids through a vein"
+    },
+    {
+     "term": "isotonic solutions",
+     "definition": "a solution that has the same solute and water concentrations as the cytoplasm of the cell"
+    },
+    {
+     "term": "packed red blood cells (PRBCs)",
+     "definition": "a blood product that contains concentrated red blood cells"
+    },
+    {
+     "term": "platelets",
+     "definition": "cells that are responsible for clotting blood"
+    },
+    {
+     "term": "total parenteral nutrition (TPN)",
+     "definition": "intravenous nutrition"
+    },
+    {
+     "term": "von Willebrand factor",
+     "definition": "a blood disorder that prevents the blood from clotting"
+    },
+    {
+     "term": "complementary and alternative therapies",
+     "definition": "medical products and practices outside of conventional medical practice; complementary therapies are used as adjuncts to conventional therapies, and alternative therapies are used in place of conventional therapies"
+    },
+    {
+     "term": "fat-soluble vitamins",
+     "definition": "vitamins that dissolve in fat; includes vitamins A, D, E, and K"
+    },
+    {
+     "term": "heme synthesis",
+     "definition": "a biochemical pathway that requires a number of steps, substrates, and enzymes"
+    },
+    {
+     "term": "minerals",
+     "definition": "inorganic substances that are essential for certain physiological functions"
+    },
+    {
+     "term": "myelin",
+     "definition": "a mixture of proteins and phospholipids that form an insulating sheath around nerve fibers"
+    },
+    {
+     "term": "vitamins",
+     "definition": "essential organic compounds required for normal physiological function"
+    },
+    {
+     "term": "water-soluble vitamins",
+     "definition": "vitamins that dissolve in water; includes vitamins B and C"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Introduction to the Immune System and the Inflammatory Response",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "immune system",
+     "definition": "a complex network of cells, tissues, and organs that work together to defend the body against infections, diseases, and foreign substances"
+    },
+    {
+     "term": "adaptive immune system",
+     "definition": "specific defense mechanism of the immune system that develops over time and provides a targeted response to pathogens or antigens"
+    },
+    {
+     "term": "antibodies",
+     "definition": "Y-shaped proteins produced by B cells of the immune system, also known as immunoglobulins"
+    },
+    {
+     "term": "antibody-mediated/humoral immunity",
+     "definition": "a type of immune response that primarily involves B cells and their production of antibodies"
+    },
+    {
+     "term": "antigen-antibody interaction",
+     "definition": "the binding of antigens (foreign substances) by specific antibodies produced by the immune system"
+    },
+    {
+     "term": "cell-mediated immunity",
+     "definition": "type of immune response that primarily involves T cells in recognizing and responding to specific antigens"
+    },
+    {
+     "term": "innate immune system",
+     "definition": "the body’s first line of defense against pathogens and foreign substances"
+    },
+    {
+     "term": "active immunity",
+     "definition": "the immune response generated by the body's own immune system after exposure to an antigen"
+    },
+    {
+     "term": "herd immunity",
+     "definition": "the process by which a portion of a population becomes immune to a disease through either vaccination or previous infections"
+    },
+    {
+     "term": "immunizations",
+     "definition": "the administration of vaccines to stimulate the body's immune system to produce a protective response against specific diseases"
+    },
+    {
+     "term": "passive immunity",
+     "definition": "the temporary protection against a specific pathogen that is conferred to an individual by receiving pre-formed antibodies rather than producing them internally"
+    },
+    {
+     "term": "titer",
+     "definition": "the concentration or potency of a substance, often an antibody, in a solution, indicating its effectiveness or level of activity"
+    },
+    {
+     "term": "vaccine hesitancy",
+     "definition": "the reluctance or refusal to receive vaccines despite their availability and effectiveness"
+    },
+    {
+     "term": "vaccine-preventable diseases",
+     "definition": "infectious diseases that can be effectively prevented by vaccination"
+    },
+    {
+     "term": "vaccines",
+     "definition": "biological preparations containing weakened or killed pathogens or antigens that stimulate the immune system to produce protective immunity against specific diseases"
+    },
+    {
+     "term": "virulent",
+     "definition": "the degree of severity or harmfulness exhibited by a pathogen, indicating its ability to cause severe disease or illness"
+    },
+    {
+     "term": "biologic drugs",
+     "definition": "medications derived from living organisms or produced using biotechnology"
+    },
+    {
+     "term": "biosimilar drugs",
+     "definition": "medications that are highly similar to an already approved biologic drug, known as the reference product"
+    },
+    {
+     "term": "immunosuppressants",
+     "definition": "medications that suppress or weaken the immune system's activity"
+    },
+    {
+     "term": "monoclonal antibodies",
+     "definition": "laboratory-produced molecules designed to mimic the immune system's natural ability to fight off specific pathogens or target specific cells"
+    },
+    {
+     "term": "infection",
+     "definition": "when harmful microorganisms, such as bacteria, viruses, fungi, or parasites, invade the body and multiply, leading to disease"
+    },
+    {
+     "term": "inflammation",
+     "definition": "a natural response of the immune system to tissue injury, infection, or irritation"
+    },
+    {
+     "term": "inflammatory response",
+     "definition": "the coordinated reaction of the immune system to injury, infection, or harmful stimuli, involving a series of cellular and biochemical processes aimed at eliminating the threat and promoting tissue healing"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Anti-infective Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adaptive immunity",
+     "definition": "the body’s organism-specific defenses against infection"
+    },
+    {
+     "term": "anti-infective stewardship",
+     "definition": "the process of using anti-infectives judiciously to prevent drug resistance"
+    },
+    {
+     "term": "immunocompromised",
+     "definition": "the state in which the immune system is unable to effectively prevent infection"
+    },
+    {
+     "term": "innate immunity",
+     "definition": "the body’s nonspecific defenses against infection"
+    },
+    {
+     "term": "antibiogram",
+     "definition": "a document detailing local bacterial resistance patterns that is used to guide antibiotic choices"
+    },
+    {
+     "term": "apoptosis",
+     "definition": "programmed cell death, usually due to cellular damage"
+    },
+    {
+     "term": "bactericidal",
+     "definition": "the ability to directly kill bacteria"
+    },
+    {
+     "term": "bacteriostatic",
+     "definition": "having the property of preventing bacteria from actively replicating, although not killing them directly"
+    },
+    {
+     "term": "superinfection",
+     "definition": "infection caused by resistant bacteria after the use of broad-spectrum anti-infectives"
+    },
+    {
+     "term": "virologic cure",
+     "definition": "sustained undetectable viral levels in the blood"
+    },
+    {
+     "term": "acquired immunodeficiency syndrome (AIDS)",
+     "definition": "a group of conditions associated with immune system dysfunction caused by the human immunodeficiency virus"
+    },
+    {
+     "term": "antiretroviral therapy (ART)",
+     "definition": "medications designed to treat infections caused by the human immunodeficiency virus"
+    },
+    {
+     "term": "human immunodeficiency virus (HIV)",
+     "definition": "retrovirus that causes progressive immune system dysfunction"
+    },
+    {
+     "term": "viral load",
+     "definition": "the number of viral particles measured in a sample of body fluid or tissue (usually blood)"
+    },
+    {
+     "term": "sexually transmitted infection (STI)",
+     "definition": "infections passed on via sexual forms of contact"
+    },
+    {
+     "term": "tuberculosis (TB)",
+     "definition": "a pulmonary infection caused by Mycobacterium tuberculosis"
+    },
+    {
+     "term": "helminths",
+     "definition": "worms capable of causing parasitic infections"
+    },
+    {
+     "term": "parasitic infection",
+     "definition": "infection caused by parasites—organisms that derive nutrition from their host while causing it harm"
+    },
+    {
+     "term": "protozoa",
+     "definition": "unicellular organisms capable of causing parasitic infections"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Introduction to Cancer Therapy and Cancer Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "benign",
+     "definition": "not causing harmful effects"
+    },
+    {
+     "term": "metastasize",
+     "definition": "spread to other sites in the body"
+    },
+    {
+     "term": "adenocarcinoma",
+     "definition": "cancer development arising from the glandular tissues that line body organs"
+    },
+    {
+     "term": "embolization",
+     "definition": "the introduction of a foreign object (bone fragments, cells, air, blood clot) into the bloodstream"
+    },
+    {
+     "term": "hematological cancers",
+     "definition": "cancer development arising from bone marrow cells"
+    },
+    {
+     "term": "leukemia",
+     "definition": "cancer development arising from leukocytes"
+    },
+    {
+     "term": "multiple myeloma",
+     "definition": "cancer development arising from plasma cells"
+    },
+    {
+     "term": "mutation",
+     "definition": "a change in the nucleic acid sequence in a cell"
+    },
+    {
+     "term": "neoangiogenesis",
+     "definition": "the ability of a tumor mass to grow new vascularity"
+    },
+    {
+     "term": "non-Hodgkin lymphoma",
+     "definition": "cancer development arising from lymph cells"
+    },
+    {
+     "term": "oncogene",
+     "definition": "a mutated gene that has the potential to cause cancer development"
+    },
+    {
+     "term": "squamous cell carcinoma",
+     "definition": "cancer development arising from skin cells"
+    },
+    {
+     "term": "alopecia",
+     "definition": "abnormal loss of body hair"
+    },
+    {
+     "term": "chemotherapy",
+     "definition": "drug therapy focused on killing cancer cells"
+    },
+    {
+     "term": "erythrocytes",
+     "definition": "a red blood cell"
+    },
+    {
+     "term": "erythrocytopenia",
+     "definition": "a decrease below normal levels of circulating erythrocytes"
+    },
+    {
+     "term": "extravasate",
+     "definition": "the leakage of a vesicant drug into the tissues surrounding the intravenous infusion site"
+    },
+    {
+     "term": "febrile neutropenia",
+     "definition": "occurrence of a fever during a period of neutropenia, when the risk of infection is higher than normal"
+    },
+    {
+     "term": "fibrosis",
+     "definition": "the thickening or scarring of connective tissue"
+    },
+    {
+     "term": "granulocytes",
+     "definition": "a white blood cell type; assists in fighting invading organisms"
+    },
+    {
+     "term": "granulocytopenia",
+     "definition": "a decrease below normal levels of circulating granulocytes"
+    },
+    {
+     "term": "hemorrhagic cystitis",
+     "definition": "inflammation of the bladder lining, resulting in bleeding and hematuria"
+    },
+    {
+     "term": "leukocytes",
+     "definition": "a white blood cell type; assists in fighting invading organisms"
+    },
+    {
+     "term": "leukopenia",
+     "definition": "a decrease below normal levels of circulating leukocytes"
+    },
+    {
+     "term": "mesna",
+     "definition": "a medicine used to prevent hemorrhagic cystitis in clients receiving chemotherapy"
+    },
+    {
+     "term": "mucositis",
+     "definition": "inflammation and ulceration of oral and/or gastrointestinal mucous membranes; often a side effect of chemotherapy or radiation therapy"
+    },
+    {
+     "term": "myelosuppression",
+     "definition": "decreased production of blood cells by the stem cells in the bone marrow"
+    },
+    {
+     "term": "nadir",
+     "definition": "the point after a chemotherapy treatment at which a client’s blood cell counts are at the lowest level before recovery"
+    },
+    {
+     "term": "neutropenia",
+     "definition": "a decrease below normal levels of circulating neutrophils"
+    },
+    {
+     "term": "neutrophils",
+     "definition": "a white blood cell type; assists in fighting invading organisms"
+    },
+    {
+     "term": "pancytopenia",
+     "definition": "a decrease below normal levels of all circulation blood cell lines including white blood cells, red blood cells, and platelets"
+    },
+    {
+     "term": "plant alkaloid",
+     "definition": "naturally occurring organic nitrogen-containing bases derived from plants"
+    },
+    {
+     "term": "pulmonary toxicity",
+     "definition": "lung damage"
+    },
+    {
+     "term": "secondary cancer",
+     "definition": "a cancer that develops after exposure to treatment for a previous cancer"
+    },
+    {
+     "term": "thrombocytes",
+     "definition": "a platelet: a cell that helps to form blood clots"
+    },
+    {
+     "term": "thrombocytopenia",
+     "definition": "a decrease below normal levels of circulating thrombocytes"
+    },
+    {
+     "term": "tumor lysis syndrome",
+     "definition": "a condition occurring after administration of chemotherapy resulting in cell death that releases cellular contents into the blood"
+    },
+    {
+     "term": "vesicant",
+     "definition": "any intravenous drug capable of causing blistering and tissue damage should extravasation occur"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Introduction to the Nervous System",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "homeostasis",
+     "definition": "maintenance of equilibrium and stability necessary for human life"
+    },
+    {
+     "term": "nervous system",
+     "definition": "system that includes the brain and spinal cord (the central nervous system) and an intricate network of nerves (the peripheral nervous system)"
+    },
+    {
+     "term": "neurons",
+     "definition": "the basic units of the nervous system"
+    },
+    {
+     "term": "neurotransmission",
+     "definition": "the transmission of electrochemical information between neurons"
+    },
+    {
+     "term": "neurotransmitter",
+     "definition": "a chemical messenger that results in action, inaction, or inhibition of a neuron"
+    },
+    {
+     "term": "synapse",
+     "definition": "the space between two neurons"
+    },
+    {
+     "term": "parasympathomimetic",
+     "definition": "drugs that stimulate or mimic the parasympathetic nervous system (rest and digest)"
+    },
+    {
+     "term": "sympathomimetics",
+     "definition": "drugs that stimulate or mimic the sympathetic nervous system (fight or flight)"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Drugs to Treat Myasthenia Gravis and Alzheimer’s Disease",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cholinergic receptors",
+     "definition": "mediate responses to acetylcholine; include muscarinic and nicotinic receptors"
+    },
+    {
+     "term": "norepinephrine",
+     "definition": "neurotransmitter released by almost all of the postganglionic neurons of the SNS"
+    },
+    {
+     "term": "parasympathetic nervous system (PSNS)",
+     "definition": "a division of the autonomic nervous system that carries the predominant tone in most organs with the exception of the blood vessels; responsible for the rest and digest functions"
+    },
+    {
+     "term": "acetylcholine (ACh)",
+     "definition": "major neurotransmitter of the cholinergic system"
+    },
+    {
+     "term": "adrenergic receptors",
+     "definition": "mediate responses to epinephrine and norepinephrine; include alpha and beta receptors"
+    },
+    {
+     "term": "autoantibodies",
+     "definition": "produced by the immune system and are directed against one or more of the individual’s own cells, tissues, and proteins instead of foreign invaders"
+    },
+    {
+     "term": "diplopia",
+     "definition": "double vision—seeing two images of a single object"
+    },
+    {
+     "term": "dysarthria",
+     "definition": "difficulty speaking because of muscle weakness"
+    },
+    {
+     "term": "dysphagia",
+     "definition": "difficulty swallowing"
+    },
+    {
+     "term": "myasthenia gravis (MG)",
+     "definition": "a progressive autoimmune neuromuscular disorder characterized by fluctuating muscle weakness and the onset of rapid fatigue"
+    },
+    {
+     "term": "ptosis",
+     "definition": "drooping of the upper eyelid"
+    },
+    {
+     "term": "remission",
+     "definition": "disappearance of the signs and symptoms of a disease"
+    },
+    {
+     "term": "sympathetic nervous system (SNS)",
+     "definition": "a division of the autonomic nervous system that is responsible for the fight-or-flight response"
+    },
+    {
+     "term": "affinity",
+     "definition": "strength of the attraction between a drug and its receptor"
+    },
+    {
+     "term": "intrinsic activity",
+     "definition": "ability of a drug to activate a receptor upon binding"
+    },
+    {
+     "term": "parasympatholytic",
+     "definition": "drugs that oppose the effects of the parasympathetic nervous system (also known as anticholinergic action)"
+    },
+    {
+     "term": "parasympathomimetic",
+     "definition": "medications that activate the parasympathetic nervous system by mimicking the effects of acetylcholine"
+    },
+    {
+     "term": "postganglionic neuron",
+     "definition": "neuron that goes from the ganglia to effector organs"
+    },
+    {
+     "term": "preganglionic neuron",
+     "definition": "neuron that goes from the spinal cord to the ganglia and releases neurotransmitters"
+    },
+    {
+     "term": "Alzheimer’s disease (AD)",
+     "definition": "most common neurodegenerative condition of the brain; characterized by significant changes in brain tissue"
+    },
+    {
+     "term": "apoptosis",
+     "definition": "programmed cell death prompted by a signal and designed to replace old cells with new ones"
+    },
+    {
+     "term": "delusions",
+     "definition": "false, fixed beliefs not shared by others"
+    },
+    {
+     "term": "hallucinations",
+     "definition": "perceiving something to be real in the absence of actual stimuli (visual, auditory, olfactory, gustatory, or tactile)"
+    },
+    {
+     "term": "microtubules",
+     "definition": "components of a cell skeleton that provide structure and shape to cells, facilitate cell movement and cell division, and transport nutrients/substances within cells"
+    },
+    {
+     "term": "neurotoxic",
+     "definition": "drugs that alter the proper functioning of the nervous system"
+    },
+    {
+     "term": "chronotropic",
+     "definition": "the increase or decrease of the heart rate"
+    },
+    {
+     "term": "steady state",
+     "definition": "amount of drug eliminated equals the amount of drug within the circulation"
+    },
+    {
+     "term": "Stevens-Johnson syndrome",
+     "definition": "hypersensitivity response to certain drugs characterized by lesions of the skin and mucous membranes, fever, malaise, and toxemia"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Drugs to Treat Parkinson’s Disease and Multiple Sclerosis",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "akathisia",
+     "definition": "psychomotor restlessness; an intense sensation of uneasiness or inner restlessness that usually involves the lower extremities and results in a compulsion to move"
+    },
+    {
+     "term": "alpha-synuclein",
+     "definition": "neuronal protein that regulates synaptic vesicle coordination and subsequent neurotransmitter release"
+    },
+    {
+     "term": "atrophy",
+     "definition": "decrease in size or waste away, especially as a result of cellular degeneration"
+    },
+    {
+     "term": "bradykinesia",
+     "definition": "slowness of movement or progressive hesitations"
+    },
+    {
+     "term": "dystonia",
+     "definition": "movement disorder where muscles contract involuntarily, causing repetitive or twisting movements"
+    },
+    {
+     "term": "micrographia",
+     "definition": "handwriting that is very small"
+    },
+    {
+     "term": "Parkinson’s disease (PD)",
+     "definition": "a progressive neurologic condition that destroys the pigmented dopaminergic neurons of the substantia nigra"
+    },
+    {
+     "term": "rigidity",
+     "definition": "continuous involuntary sustained muscle contraction that when passively stretched, the degree of resistance remains constant"
+    },
+    {
+     "term": "tardive dyskinesia",
+     "definition": "movement disorder characterized by uncontrollable, abnormal, and repetitive movements of the face, torso, and/or other body parts"
+    },
+    {
+     "term": "anhidrosis",
+     "definition": "lack of sweating due to decreased sweat glands"
+    },
+    {
+     "term": "ballismus",
+     "definition": "rapid, involuntary jerking or flinging of proximal muscle groups"
+    },
+    {
+     "term": "catecholamine",
+     "definition": "monoamine neurotransmitters released in response to physical or emotional stress (e.g., epinephrine, dopamine)"
+    },
+    {
+     "term": "choreoathetosis",
+     "definition": "slow, involuntary, writhing movements"
+    },
+    {
+     "term": "dyskinesia",
+     "definition": "abnormality or impairment of voluntary movement"
+    },
+    {
+     "term": "neuroleptic malignant syndrome (NMS)",
+     "definition": "a potentially life-threatening condition characterized by symptoms of confusion or altered mental states, muscle rigidity, hyperthermia, arrhythmias, and autonomic instability"
+    },
+    {
+     "term": "ataxia",
+     "definition": "impaired balance and coordination that can affect any part of the body and speech"
+    },
+    {
+     "term": "autoimmune",
+     "definition": "when the body's immune system cannot tell the difference between its own cells and foreign cells, the immune components mistakenly attack healthy body cells"
+    },
+    {
+     "term": "demyelination",
+     "definition": "damage to the myelin sheath that results in slowing or stopping of nerve impulses, leading to neurological problems"
+    },
+    {
+     "term": "diplopia",
+     "definition": "double vision—seeing two of the same image"
+    },
+    {
+     "term": "dysarthria",
+     "definition": "difficulty with formulating words to speak"
+    },
+    {
+     "term": "dysphagia",
+     "definition": "difficulty swallowing"
+    },
+    {
+     "term": "exacerbation",
+     "definition": "increase in the severity of a disease or its signs and symptoms"
+    },
+    {
+     "term": "immunoglobulins",
+     "definition": "glycoprotein molecules produced by B lymphocytes (plasma cells) that act as a critical part of the immune response by specifically recognizing and binding to particular antigens and aiding in their destruction"
+    },
+    {
+     "term": "Lhermitte sign",
+     "definition": "transient electric shock sensation down the spine and extremities caused by neck flexion; most notably caused by MS"
+    },
+    {
+     "term": "myelin sheath",
+     "definition": "protective insulated covering surrounding nerve fibers in the brain, spinal cord, and optic nerves"
+    },
+    {
+     "term": "neuropathic pain",
+     "definition": "pain that originates within the CNS or PNS resulting from damage or disease"
+    },
+    {
+     "term": "nystagmus",
+     "definition": "involuntary oscillating eye movements that are usually rapid, repetitive, and uncontrolled"
+    },
+    {
+     "term": "oligodendrocytes",
+     "definition": "type of non-neuronal cells in the CNS that do not produce electrical impulses; main functions are to provide support and insulation to axons in the CNS"
+    },
+    {
+     "term": "macrophages",
+     "definition": "large, specialized connective tissue cells that recognize, engulf, and destroy target cells"
+    },
+    {
+     "term": "plaques",
+     "definition": "deposits of neuron fragments surrounding a core of fibrillary amyloid beta-protein"
+    },
+    {
+     "term": "proliferating",
+     "definition": "multiplying or increasing in number"
+    },
+    {
+     "term": "remissions",
+     "definition": "decrease in or disappearance of signs and symptoms"
+    },
+    {
+     "term": "lipoatrophy",
+     "definition": "localized loss of adipose tissue"
+    },
+    {
+     "term": "lymphocyte",
+     "definition": "type of white blood cell that plays an essential role in the immune response (B and T lymphocytes); made in the bone marrow and found in the blood and lymph tissue"
+    },
+    {
+     "term": "progressive multifocal leukoencephalopathy (PML)",
+     "definition": "opportunistic, life-threatening viral infection of the brain caused by the John Cunningham virus"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Anticonvulsant Drugs and Drugs to Treat Epilepsy, Migraine Headaches, and Intracranial Emergencies",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absence seizures",
+     "definition": "seizures that cause rapid blinking or a few seconds of staring into space, also known as petit mal seizures"
+    },
+    {
+     "term": "anticonvulsant drugs",
+     "definition": "drugs that are primarily used to treat seizures and epilepsy"
+    },
+    {
+     "term": "complex focal seizures",
+     "definition": "a type of focal seizure that makes a person confused or dazed and unresponsive to questions or directions for up to a few minutes."
+    },
+    {
+     "term": "computed tomography (CT) scan",
+     "definition": "a noninvasive imaging procedure that uses x-rays to produce horizontal and axial images of the brain"
+    },
+    {
+     "term": "convulsions",
+     "definition": "an involuntary contraction of muscles that cause sudden irregular movements of the body"
+    },
+    {
+     "term": "electroencephalogram (EEG)",
+     "definition": "a test that measures changes in the brain’s electrical patterns that relate to seizures or other neurological conditions"
+    },
+    {
+     "term": "epilepsy",
+     "definition": "a neurological disorder characterized by recurrent seizures"
+    },
+    {
+     "term": "focal seizures",
+     "definition": "seizures that begin in a specific area of the brain and can cause a wide range of symptoms depending on the area of the brain that is affected; also known as partial seizures"
+    },
+    {
+     "term": "gamma aminobutyric acid (GABA)",
+     "definition": "inhibitory neurotransmitter in the central nervous system"
+    },
+    {
+     "term": "generalized seizures",
+     "definition": "seizures in which abnormal activity occurs in both sides of the brain from the beginning of the seizure"
+    },
+    {
+     "term": "gingival hyperplasia",
+     "definition": "gum overgrowth"
+    },
+    {
+     "term": "grand mal seizures",
+     "definition": "seizures that involve both tonic (muscle stiffness) and clonic (muscle jerking) phases, also known as tonic-clonic seizures"
+    },
+    {
+     "term": "idiopathic seizure",
+     "definition": "a seizure in which the cause cannot be identified"
+    },
+    {
+     "term": "magnetic resonance imaging (MRI)",
+     "definition": "an imaging procedure that uses large magnetic radio waves to produce clear images of the structures inside the skull"
+    },
+    {
+     "term": "partial seizures",
+     "definition": "seizures that begin in a specific area of the brain and can cause a wide range of symptoms depending on the area of the brain that is affected; also known as focal seizures"
+    },
+    {
+     "term": "petit mal seizures",
+     "definition": "seizures that cause rapid blinking or a few seconds of staring into space; also known as absence seizures"
+    },
+    {
+     "term": "positron emission tomography (PET) scan",
+     "definition": "an imaging procedure that uses a radioactive tracer substance to detect disease or injury in the brain"
+    },
+    {
+     "term": "secondary generalized seizures",
+     "definition": "seizures that begin in one part of the brain but then spread to both sides of the brain; the person first has a focal seizure, followed by a generalized seizure"
+    },
+    {
+     "term": "seizure",
+     "definition": "a sudden and temporary disturbance in the electrical activity of the brain that can cause changes in behavior, movement, or consciousness"
+    },
+    {
+     "term": "simple focal seizures",
+     "definition": "seizures that affect a small part of the brain and cause twitching movements or a change in sensation, such as an odd taste or smell"
+    },
+    {
+     "term": "tonic-clonic seizures",
+     "definition": "seizures that involve both tonic (muscle stiffness) and clonic (muscle jerking) phases, also known as grand mal seizures"
+    },
+    {
+     "term": "abortive therapy",
+     "definition": "therapy that aims to relieve symptoms through drug administration"
+    },
+    {
+     "term": "alpha-adrenergic blockers",
+     "definition": "a class of drugs that bind and inhibit alpha-adrenergic receptors, thereby inhibiting smooth muscle contraction"
+    },
+    {
+     "term": "aura",
+     "definition": "terminology used to describe the warning signs of an impending seizure"
+    },
+    {
+     "term": "headaches",
+     "definition": "a prevalent medical condition that can cause pain or discomfort in the head or neck area"
+    },
+    {
+     "term": "migraine headaches",
+     "definition": "a type of headache that can be recurring and are often associated with a range of symptoms that can greatly affect quality of life"
+    },
+    {
+     "term": "preventive therapy",
+     "definition": "the use of drugs to prevent the occurrence of a condition"
+    },
+    {
+     "term": "serotonin agonists",
+     "definition": "drugs that bind to and activate serotonin receptors, often used in the treatment of depression, anxiety, and migraine headaches"
+    },
+    {
+     "term": "brain herniation",
+     "definition": "a life-threatening condition in which a portion of the brain is displaced due to increased intracranial pressure"
+    },
+    {
+     "term": "cerebral edema",
+     "definition": "swelling of the brain"
+    },
+    {
+     "term": "cerebrospinal fluid",
+     "definition": "a clear, colorless, watery fluid that flows in and around the brain and spinal cord"
+    },
+    {
+     "term": "foramen of Monro",
+     "definition": "a short communication channel between the paired lateral ventricles and the third ventricle of the brain"
+    },
+    {
+     "term": "fulminant hepatic necrosis",
+     "definition": "terminology for acute liver failure"
+    },
+    {
+     "term": "intracranial emergencies",
+     "definition": "a range of sudden and serious medical conditions that affect the brain, its surrounding structures, or blood vessels within the skull"
+    },
+    {
+     "term": "intracranial hypertension",
+     "definition": "an elevated pressure within the skull that may or may not cause symptoms"
+    },
+    {
+     "term": "increased intracranial pressure",
+     "definition": "a rise in the pressure within the skull that can cause various symptoms, such as headache, nausea, vomiting, visual changes, and altered mental status"
+    },
+    {
+     "term": "intracranial pressure monitoring",
+     "definition": "direct measurement of intracranial pressure by inserting a catheter into the skull and connecting it to a pressure transducer"
+    },
+    {
+     "term": "nephrolithiasis",
+     "definition": "hard deposits of mineral and salts that form inside the kidney or urinary tract, also known as renal calculi or kidney stones"
+    },
+    {
+     "term": "sodium and hydrogen antiporter",
+     "definition": "a membrane protein that transports sodium into the cell and hydrogen out of the cell"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Psychopharmacologic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "psychopharmacology",
+     "definition": "studies the effects that medications can have on the mind"
+    },
+    {
+     "term": "psychotropic medication",
+     "definition": "drug that changes the functions of the nervous system and alters a person’s mental status"
+    },
+    {
+     "term": "affective",
+     "definition": "relates to mood, feelings, emotion, and attitudes"
+    },
+    {
+     "term": "bipolar disorder",
+     "definition": "a disorder that causes intense changes in a person’s mood (ranging from manic to depressive), energy, and ability to function"
+    },
+    {
+     "term": "cardiotoxicity",
+     "definition": "adverse drug reactions that can negatively affect the structure and function of the heart"
+    },
+    {
+     "term": "cytochrome P450 enzyme system",
+     "definition": "enzymes responsible for breaking down drugs to their active or inactive metabolites; these can be inhibited or induced by drugs altering drug metabolism"
+    },
+    {
+     "term": "depression",
+     "definition": "a disorder in which the person experiences feelings of sadness, anger, frustration, hopelessness, and helplessness"
+    },
+    {
+     "term": "hyperpyrexia",
+     "definition": "drug-induced elevation of body temperature and muscle rigidity"
+    },
+    {
+     "term": "hypersomnia",
+     "definition": "excessive sleeping at night or excessive fatigue during the day"
+    },
+    {
+     "term": "monoamine",
+     "definition": "a drug molecule that contains a single amine group, such as a neurotransmitter or hormone"
+    },
+    {
+     "term": "akathisia",
+     "definition": "continuous restlessness, inability to sit still; clients may say they feel hyperactive deep inside their body"
+    },
+    {
+     "term": "asociality",
+     "definition": "lack of interest in social interactions"
+    },
+    {
+     "term": "avolition",
+     "definition": "total lack of motivation"
+    },
+    {
+     "term": "catatonia",
+     "definition": "state in which someone is awake but does not appropriately respond to other people and their environment; can affect someone’s movement, speech, and behavior"
+    },
+    {
+     "term": "depot injection",
+     "definition": "an injection that releases medication very slowly so it increases the duration of action"
+    },
+    {
+     "term": "dystonia",
+     "definition": "spasms of the tongue, neck, back, and legs; the spasms may cause unnatural positioning of the neck and eyes and excessive salivation"
+    },
+    {
+     "term": "extrapyramidal symptoms (EPS)",
+     "definition": "variety of movement disorders, such as tardive dyskinesia, akathisia, or bradykinesia, experienced as a result of taking dopamine antagonists"
+    },
+    {
+     "term": "pseudoparkinsonism",
+     "definition": "an adverse effect of antipsychotics that mimics the manifestations of Parkinson’s disease, such as shuffling gait, stooped posture, and muscle tremors"
+    },
+    {
+     "term": "psychosis",
+     "definition": "loss of external reality"
+    },
+    {
+     "term": "tardive dyskinesia",
+     "definition": "abnormal muscle movements such as lip smacking, tongue darting in and out of mouth, chewing movements without food in mouth, and slow, aimless extremity movements"
+    },
+    {
+     "term": "xerostomia",
+     "definition": "dry mouth; usually due to inadequate fluid intake or can be drug-induced"
+    },
+    {
+     "term": "angioedema",
+     "definition": "fluid buildup in the deeper layers of the skin causing edema; considered a type of allergic reaction"
+    },
+    {
+     "term": "anterograde amnesia",
+     "definition": "short-term memory loss"
+    },
+    {
+     "term": "anxiety",
+     "definition": "a feeling of nervousness, apprehension, and/or worry about a future threat"
+    },
+    {
+     "term": "anxiolytics",
+     "definition": "drugs that treat anxiety"
+    },
+    {
+     "term": "paradoxical medication effects",
+     "definition": "when a medication causes an effect opposite to its intended outcome"
+    },
+    {
+     "term": "sedative-hypnotic",
+     "definition": "class of drugs used to induce or maintain sleep"
+    },
+    {
+     "term": "sleep latency",
+     "definition": "the amount of time it takes a person to fall asleep once they go to bed"
+    },
+    {
+     "term": "cataplexy",
+     "definition": "associated with narcolepsy; brief loss of voluntary muscle tone triggered by strong emotion"
+    },
+    {
+     "term": "cognitive-behavioral therapy",
+     "definition": "type of psychotherapeutic method that helps people identify maladaptive and negative patterns of thinking that cause a negative influence on behavior and mood; this thinking is challenged and replaced with more desirable, realistic thoughts."
+    },
+    {
+     "term": "hypnagogic hallucinations",
+     "definition": "sleep-related hallucinations that occur as a person is falling asleep; commonly visual and consist of vivid images of patterns, shapes, or people; occasionally may involve sounds or physical sensations"
+    },
+    {
+     "term": "parasomnia",
+     "definition": "any kind of sleep-related disorder that occurs while going to sleep, during the sleep cycle, or when waking up from sleep; symptoms vary but the most common include nightmares, night terrors, sleep paralysis, grinding teeth, sleepwalking, sleep eating, and sleep talking"
+    },
+    {
+     "term": "prodrug",
+     "definition": "a drug that is pharmacologically inactive until it is ingested and metabolized into an active form"
+    },
+    {
+     "term": "sleep paralysis",
+     "definition": "a temporary inability to move or speak while falling asleep or upon waking"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Pain Response Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acute pain",
+     "definition": "pain that is sudden in onset and is expected to last less than 1 month"
+    },
+    {
+     "term": "chronic pain",
+     "definition": "pain persisting longer than 3 months"
+    },
+    {
+     "term": "conduction",
+     "definition": "the process of converting chemical signals into electrical signals to be carried by nerves"
+    },
+    {
+     "term": "cyclooxygenase",
+     "definition": "an enzyme responsible for the production of several inflammatory cytokines, including prostaglandins"
+    },
+    {
+     "term": "cytokines",
+     "definition": "proteins that regulate inflammation in immune responses"
+    },
+    {
+     "term": "modulation",
+     "definition": "the process of enhancing or inhibiting a painful signal before it reaches the brain"
+    },
+    {
+     "term": "neuropathic pain",
+     "definition": "pain that originates in the peripheral or central nervous system"
+    },
+    {
+     "term": "nociception",
+     "definition": "the processing of noxious stimuli by both the peripheral and central nervous system"
+    },
+    {
+     "term": "nociceptive pain",
+     "definition": "pain that occurs because of tissue injury"
+    },
+    {
+     "term": "nociceptors",
+     "definition": "specialized nerves that respond to painful stimuli"
+    },
+    {
+     "term": "pain",
+     "definition": "an unpleasant sensory and emotional experience associated with actual or potential tissue damage"
+    },
+    {
+     "term": "pain threshold",
+     "definition": "the point at which a stimulus is perceived as painful"
+    },
+    {
+     "term": "perception",
+     "definition": "the point at which the brain receives a painful signal"
+    },
+    {
+     "term": "referred pain",
+     "definition": "deep visceral pain that causes pain elsewhere in the body (e.g., pancreatic injury that causes back pain, myocardial infarction that causes jaw and shoulder pain)"
+    },
+    {
+     "term": "substance P",
+     "definition": "a neurotransmitter that enhances pain perception"
+    },
+    {
+     "term": "transduction",
+     "definition": "the initial activation of nociceptors"
+    },
+    {
+     "term": "transmission",
+     "definition": "the process of carrying a painful signal from the peripheral nervous system to the brain"
+    },
+    {
+     "term": "antipyretics",
+     "definition": "medications used to treat fever"
+    },
+    {
+     "term": "hepatotoxicity",
+     "definition": "injury to the liver caused by many factors, such as a drug, environmental toxins, or radioactive exposure"
+    },
+    {
+     "term": "nonopioid analgesic",
+     "definition": "any analgesic that does not activate the opioid receptors to relieve pain"
+    },
+    {
+     "term": "nonsteroidal anti-inflammatory drugs (NSAIDs)",
+     "definition": "a classification of drugs that reduce inflammation by inhibiting the enzyme cyclooxygenase"
+    },
+    {
+     "term": "Reye’s syndrome",
+     "definition": "a disorder characterized by liver and brain toxicity culminating in life-threatening neurologic symptoms, seen most often in the setting of aspirin therapy in children with a viral illness"
+    },
+    {
+     "term": "addiction",
+     "definition": "a persistent, compulsive dependence on a substance or behavior despite known harm"
+    },
+    {
+     "term": "cytochrome P450 2D6",
+     "definition": "a family of oxidative enzymes responsible for metabolizing many different drugs"
+    },
+    {
+     "term": "opioid agonists",
+     "definition": "drugs that activate opioid receptors"
+    },
+    {
+     "term": "opioid use disorder",
+     "definition": "a persistent, compulsive dependence on opioids"
+    },
+    {
+     "term": "tolerance",
+     "definition": "physiologic adaptation to the effect of a drug after repeated exposure"
+    },
+    {
+     "term": "withdrawal",
+     "definition": "physiologic effects that occur after discontinuation of a drug that has been used for a prolonged period"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Substance Use Disorder Treatment Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "addiction",
+     "definition": "uncontrolled use of a substance or behavior despite known harms"
+    },
+    {
+     "term": "cognitive behavioral therapy (CBT)",
+     "definition": "talk therapy designed to evaluate and change thoughts, feelings, and behaviors"
+    },
+    {
+     "term": "intoxication",
+     "definition": "the substance-specific physiologic effects that occur after exposure to a psychoactive substance"
+    },
+    {
+     "term": "physical dependence",
+     "definition": "the homeostatic adaptation that occurs when the body is exposed to substances over a prolonged period"
+    },
+    {
+     "term": "psychological dependence",
+     "definition": "the cognitive and behavioral adaptations that occur when the body is exposed to substances chronically"
+    },
+    {
+     "term": "substance use disorder (SUD)",
+     "definition": "patterns of symptoms caused by using a substance that an individual continues taking despite negative effects"
+    },
+    {
+     "term": "tolerance",
+     "definition": "the decrease in response to a drug after continuous use"
+    },
+    {
+     "term": "withdrawal",
+     "definition": "physiologic and psychological consequences of discontinuation or reversal of a substance"
+    },
+    {
+     "term": "abuse deterrence",
+     "definition": "a drug designed to reduce the ability to abuse a substance"
+    },
+    {
+     "term": "direct observed therapy",
+     "definition": "treatment in which clients receive medication directly from health care providers who observe them taking it"
+    },
+    {
+     "term": "delirium tremens",
+     "definition": "a psychotic state that occurs during alcohol withdrawal, causing tremors, hallucinations, anxiety, and confusion"
+    },
+    {
+     "term": "downregulated",
+     "definition": "when a response to a stimulus is reduced or suppressed"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Introduction to the Cardiovascular System",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "arteries",
+     "definition": "blood vessels that carry oxygenated blood away from the heart and to the tissues for perfusion; singular, artery"
+    },
+    {
+     "term": "atria",
+     "definition": "the two upper chambers of the heart; singular, atrium"
+    },
+    {
+     "term": "capillaries",
+     "definition": "small blood vessels that run between arteries and veins and allow oxygen perfusion and nutrient exchange; singular, capillary"
+    },
+    {
+     "term": "cardiac output",
+     "definition": "the amount of blood pumped from the left ventricle per unit of time"
+    },
+    {
+     "term": "pulmonary arteries",
+     "definition": "the blood vessels that carry deoxygenated blood from the right ventricle to the lungs for gas exchange; singular, artery"
+    },
+    {
+     "term": "pulmonary veins",
+     "definition": "blood vessels that carry oxygenated blood from the lungs back to the left atrium of the heart; singular, vein"
+    },
+    {
+     "term": "systemic vascular resistance",
+     "definition": "the resistance to blood flow within the artery, determined by the arterial diameter"
+    },
+    {
+     "term": "systole",
+     "definition": "the phase of the cardiac cycle in which a chamber is contracting or pumping"
+    },
+    {
+     "term": "veins",
+     "definition": "blood vessels that carry deoxygenated blood back to the heart"
+    },
+    {
+     "term": "ventricle",
+     "definition": "one of the two lower chambers of the heart"
+    },
+    {
+     "term": "afterload",
+     "definition": "the amount of systemic pressure that the heart must overcome to eject blood during systole"
+    },
+    {
+     "term": "contractility",
+     "definition": "the strength of the force of left ventricular contraction"
+    },
+    {
+     "term": "diastole",
+     "definition": "the phase of the cardiac cycle in which a chamber is relaxing or filling"
+    },
+    {
+     "term": "preload",
+     "definition": "the volume of blood that fills the left ventricle at the end of diastole"
+    },
+    {
+     "term": "automaticity",
+     "definition": "a process by which a spontaneous action potential forms, allowing a tissue to act as the pacemaker of the heart"
+    },
+    {
+     "term": "bundle of His",
+     "definition": "part of the electrical system of the heart"
+    },
+    {
+     "term": "depolarization",
+     "definition": "a process by which a cell’s negative baseline resting membrane potential increases and becomes positive"
+    },
+    {
+     "term": "dysrhythmias",
+     "definition": "irregularities in the heart rate or rhythm; singular, dysrhythmia"
+    },
+    {
+     "term": "electrocardiography (EKG, ECG)",
+     "definition": "a common diagnostic tool that allows health care professionals to monitor various aspects of a client’s heart including rate, rhythm, or the presence of ischemia."
+    },
+    {
+     "term": "membrane potential",
+     "definition": "the voltage (i.e., ionic charge) of a cell as compared to its surroundings"
+    },
+    {
+     "term": "Purkinje fibers",
+     "definition": "special muscle cells that allow coordinated contraction of the heart"
+    },
+    {
+     "term": "waveforms",
+     "definition": "the upward and downward deflection on an electrocardiogram"
+    },
+    {
+     "term": "action potential",
+     "definition": "rapid depolarization of the cell (i.e., the cell membrane potential increasing or becoming more positive as compared to its surroundings) followed by repolarization (i.e., the cell membrane potential decreasing back to the resting voltage)"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Antidysrhythmic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atrial fibrillation with rapid ventricular response",
+     "definition": "atrial fibrillation with a heart rate greater than 100 beats per minute"
+    },
+    {
+     "term": "bradycardia",
+     "definition": "heart rate less than 60 beats per minute"
+    },
+    {
+     "term": "cardioversion",
+     "definition": "restoration of a normal heart rhythm in a client with a dysrhythmia"
+    },
+    {
+     "term": "dysrhythmia",
+     "definition": "an abnormal heart rate or rhythm; also called arrhythmia"
+    },
+    {
+     "term": "supraventricular tachycardia",
+     "definition": "a dysrhythmia that originates from a location above the ventricle"
+    },
+    {
+     "term": "tachycardia",
+     "definition": "heart rate greater than 100 beats per minute"
+    },
+    {
+     "term": "torsade de pointes",
+     "definition": "a dangerous ventricular tachycardia associated with medications that prolong the QT interval"
+    },
+    {
+     "term": "vagal maneuver",
+     "definition": "physical manipulation that can increase parasympathetic activation to treat various arrhythmias"
+    },
+    {
+     "term": "Vaughan Williams classification system",
+     "definition": "a method of classifying antidysrhythmic drugs based on their primary mechanism of action"
+    },
+    {
+     "term": "ventricular tachycardia",
+     "definition": "a dysrhythmia that originates from a location in the ventricle"
+    },
+    {
+     "term": "proarrhythmia",
+     "definition": "the propensity for a drug to create another, new dysrhythmia"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Antihypertensive and Antianginal Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "aldosterone",
+     "definition": "a hormone made in the adrenal cortex that helps to control the balance of water and salts in the kidneys, retaining sodium and releasing potassium from the body"
+    },
+    {
+     "term": "angina",
+     "definition": "chest discomfort in the front of the chest, neck, shoulders, jaw, or arms that is precipitated by physical exertions and relieved by rest or sublingual nitrates"
+    },
+    {
+     "term": "angiotensin I",
+     "definition": "a protein in blood that promotes aldosterone secretion and raises blood pressure"
+    },
+    {
+     "term": "angiotensin II",
+     "definition": "a protein in the blood that causes the muscular walls of the arterioles to constrict and narrow, thereby increasing blood pressure"
+    },
+    {
+     "term": "antianginal drugs",
+     "definition": "drugs used in the treatment of angina"
+    },
+    {
+     "term": "antihypertensive drugs",
+     "definition": "drugs used in the treatment of hypertension"
+    },
+    {
+     "term": "cardiac output",
+     "definition": "the product of the heart rate and stroke volume; the volume of blood pumped by the heart per unit of time, usually measured in liters per minute"
+    },
+    {
+     "term": "diastolic blood pressure",
+     "definition": "indicates how much pressure the blood is exerting against artery walls while the heart is resting between beats; the second number of a blood pressure reading"
+    },
+    {
+     "term": "heart rate",
+     "definition": "the number of times each minute the heart beats"
+    },
+    {
+     "term": "hypertension",
+     "definition": "when an individual’s blood pressure is above the normal limits for a sustained period of time"
+    },
+    {
+     "term": "hypotension",
+     "definition": "when an individual’s blood pressure is below the normal limits for a sustained period of time"
+    },
+    {
+     "term": "peripheral vascular resistance",
+     "definition": "determined by blood flow in the body and the level of constriction or dilatation within the vessels"
+    },
+    {
+     "term": "renin-angiotensin-aldosterone system (RAAS)",
+     "definition": "a compensatory mechanism the body activates during hypotension (when the blood pressure is low)"
+    },
+    {
+     "term": "stroke volume",
+     "definition": "the volume of blood pumped out of the left ventricle of the heart during each systolic cardiac contraction"
+    },
+    {
+     "term": "systolic blood pressure",
+     "definition": "indicates how much pressure the blood is exerting against the artery walls when the heart beats; the first number of a blood pressure reading"
+    },
+    {
+     "term": "vasopressin",
+     "definition": "an antidiuretic hormone that regulates blood pressure, blood osmolality, and blood volume"
+    },
+    {
+     "term": "angiotensin-converting enzyme (ACE) inhibitor",
+     "definition": "a classification of drug that blocks the body’s production of angiotensin II; the protein that causes vasoconstriction and inhibits the reuptake of norepinephrine, which stimulates catecholamine release"
+    },
+    {
+     "term": "angiotensin II receptor blocker (ARB)",
+     "definition": "a classification of drug that binds to and inhibits angiotensin II type I receptors"
+    },
+    {
+     "term": "beta-adrenergic blocker",
+     "definition": "a classification of drug that inhibits chronotropic, inotropic, and vasoconstrictor response to catecholamine, epinephrine, and norepinephrine by exerting effects on adrenergic receptors beta 1, beta 2, and alpha."
+    },
+    {
+     "term": "calcium channel blocker",
+     "definition": "a classification of drug that blocks calcium from entering cells by binding to long-acting voltage-gated calcium channels in the heart, smooth muscle, and pancreas"
+    },
+    {
+     "term": "diuretic",
+     "definition": "a classification of drug that induces sodium loss and increases urine flow; typically used to treat hypertension, heart failure, and volume overload states"
+    },
+    {
+     "term": "nitrate",
+     "definition": "a classification of drug that causes vasodilation of blood vessels by imparting nitric oxide, which relaxes smooth muscles"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Heart Failure Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "afterload",
+     "definition": "the amount of force the left ventricle must push against"
+    },
+    {
+     "term": "cardiac output",
+     "definition": "the product of the heart rate and stroke volume, or the amount of blood ejected with each heartbeat in a given period of time"
+    },
+    {
+     "term": "contractility",
+     "definition": "the ability of the ventricle to squeeze or pump blood"
+    },
+    {
+     "term": "ejection fraction",
+     "definition": "the fraction of blood that is pumped out of the heart with each beat"
+    },
+    {
+     "term": "heart failure",
+     "definition": "a clinical syndrome that occurs when the heart does not generate adequate cardiac output"
+    },
+    {
+     "term": "heart failure with preserved ejection fraction (HFpEF)",
+     "definition": "occurs when the fraction of blood ejected by the left ventricle has not changed but cardiac output is inadequate; often due to stiffness of the ventricular muscle"
+    },
+    {
+     "term": "heart failure with reduced ejection fraction (HFrEF)",
+     "definition": "occurs when the fraction of blood ejected by the left ventricle is actually reduced; often due to damage to the left ventricular muscle through long-standing hypertension or coronary artery disease"
+    },
+    {
+     "term": "heart rate",
+     "definition": "the number of times each minute the heart beats"
+    },
+    {
+     "term": "preload",
+     "definition": "the volume of blood returning to the heart"
+    },
+    {
+     "term": "stroke volume",
+     "definition": "the volume of blood pumped out of the left ventricle of the heart during each systolic cardiac contraction"
+    },
+    {
+     "term": "angiotensin I",
+     "definition": "a protein in blood that promotes aldosterone secretion and raises blood pressure"
+    },
+    {
+     "term": "angiotensin II",
+     "definition": "a protein in the blood that causes the muscular walls of the arterioles to constrict and narrow, thereby increasing blood pressure"
+    },
+    {
+     "term": "angiotensin II receptor blocker (ARB)",
+     "definition": "a classification of drugs that bind to and inhibit angiotensin II type I receptors"
+    },
+    {
+     "term": "angiotensin-converting enzyme (ACE) inhibitor",
+     "definition": "a classification of drugs that block the body’s production of angiotensin II; causes vasoconstriction and inhibits the reuptake of norepinephrine, which stimulates catecholamine release"
+    },
+    {
+     "term": "angiotensin receptor/neprilysin inhibitor (ARNI)",
+     "definition": "a classification of drugs that bind to and inhibit angiotensin II type I receptors and inhibit the breakdown of BNP"
+    },
+    {
+     "term": "mineralocorticoid receptor antagonist (MRA)",
+     "definition": "a classification of drugs that cause diuresis and other effects by binding to receptors in the nephron so that aldosterone is not able to affect it and cause sodium and water reabsorption"
+    },
+    {
+     "term": "renin-angiotensin-aldosterone system (RAAS)",
+     "definition": "a compensatory mechanism the body activates during hypotension (when the blood pressure is low)"
+    },
+    {
+     "term": "beta-adrenergic blocker",
+     "definition": "a classification of drugs that inhibit chronotropic, inotropic, and vasoconstrictor response to catecholamine, epinephrine, and norepinephrine by exerting effects on adrenergic receptors beta 1, beta 2, and alpha"
+    },
+    {
+     "term": "sodium-glucose cotransport inhibitor (SGLT2I)",
+     "definition": "a classification of drugs that cause diuresis and other benefits that block the reabsorption of sodium and glucose in the proximal tubule of the nephron"
+    },
+    {
+     "term": "diuretic",
+     "definition": "a classification of drugs that induce sodium loss and increase urine flow; typically used to treat hypertension, heart failure, and volume overload states"
+    },
+    {
+     "term": "cardiac glycoside",
+     "definition": "a classification of drugs that decrease heart rate and increase cardiac contraction by blocking the sodium-potassium ATPase pump"
+    },
+    {
+     "term": "I\\({}_{\\text{f}}\\) current inhibitor",
+     "definition": "a classification of drugs that inhibit cardiac pacemaker current (I\\({}_{\\text{f}}\\)), which causes lowered heart rate"
+    },
+    {
+     "term": "ivabradine",
+     "definition": "medication used in heart failure that regulates heart rate and causes increased diastolic filling time, which results in increased cardiac output"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Anticoagulant, Antiplatelet, and Thrombolytic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "complete blood count",
+     "definition": "laboratory blood test that measures the amount of red blood cells, white blood cells, hemoglobin, hematocrit, and platelets"
+    },
+    {
+     "term": "erythrocytes",
+     "definition": "red blood cells"
+    },
+    {
+     "term": "hemoglobin",
+     "definition": "substance that binds oxygen and facilitates oxygen transport in the blood"
+    },
+    {
+     "term": "hematocrit",
+     "definition": "percentage or proportion of red blood cells in the blood"
+    },
+    {
+     "term": "platelets",
+     "definition": "component of the blood that bind together and to endothelial tissue to form a clot"
+    },
+    {
+     "term": "thrombolytics",
+     "definition": "drugs that dissolve existing clots"
+    },
+    {
+     "term": "clotting factors",
+     "definition": "proteins that work to activate different parts of the coagulation cascade"
+    },
+    {
+     "term": "coagulation cascade",
+     "definition": "series of events that leads to blood clotting"
+    },
+    {
+     "term": "deep vein thrombosis (DVT)",
+     "definition": "blood clot that forms in a vein"
+    },
+    {
+     "term": "fibrinolysis",
+     "definition": "breakdown of fibrin"
+    },
+    {
+     "term": "hemostasis",
+     "definition": "the ability to cease bleeding"
+    },
+    {
+     "term": "hypercoagulable",
+     "definition": "excessive propensity to form a clot"
+    },
+    {
+     "term": "ischemic stroke",
+     "definition": "when a clot obstructs blood flow to the brain"
+    },
+    {
+     "term": "pulmonary embolism (PE)",
+     "definition": "a clot that has typically formed in a vein but has broken off and lodged in the vasculature of the lungs"
+    },
+    {
+     "term": "thrombosis",
+     "definition": "the formation of a clot that obstructs blood flow"
+    },
+    {
+     "term": "activated clotting time (ACT)",
+     "definition": "a way to measure the time it takes to form a clot; available as a point-of-care test"
+    },
+    {
+     "term": "anticoagulants",
+     "definition": "drugs that work in different parts of the coagulation cascade to decrease the propensity of the blood to form a clot"
+    },
+    {
+     "term": "anti-factor Xa level (anti-Xa)",
+     "definition": "measurement of the concentration of drugs that inhibit factor Xa in the clotting cascade"
+    },
+    {
+     "term": "heparin-induced thrombocytopenia (HIT)",
+     "definition": "major complication of heparin therapy characterized by a decrease in platelets and concomitant hypercoagulable state"
+    },
+    {
+     "term": "international normalized ratio",
+     "definition": "provides another measurement of the length of time the blood takes to clot, calculated using the prothrombin time (PT)"
+    },
+    {
+     "term": "partial thromboplastin time (PTT)",
+     "definition": "laboratory test obtained via venous blood sample that provides a measurement of the length of time the blood takes to clot"
+    },
+    {
+     "term": "prothrombin time (PT)",
+     "definition": "a measurement of the time it takes to form a clot; used to calculate the international normalized ratio (INR)"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Lipid-Lowering Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "atherosclerosis",
+     "definition": "formation of fatty material called plaques on inner arterial walls"
+    },
+    {
+     "term": "cholesterol",
+     "definition": "major sterol in the body; important for the structure of cell membranes and the production of hormones, bile acids, and vitamin D"
+    },
+    {
+     "term": "chylomicrons",
+     "definition": "lipoproteins produced by enterocytes in the gut; carry triglycerides to the tissues after dietary consumption"
+    },
+    {
+     "term": "dyslipidemia",
+     "definition": "abnormal lipid levels or an imbalance of lipids in the blood"
+    },
+    {
+     "term": "familial hypercholesterolemia",
+     "definition": "genetic disorder that manifests as very high cholesterol levels that can cause early cardiovascular disease"
+    },
+    {
+     "term": "high-density lipoproteins (HDL or HDL-cholesterol)",
+     "definition": "cholesterol-rich lipoproteins made by the liver that function to remove cholesterol from the circulation; “good cholesterol”"
+    },
+    {
+     "term": "HMG CoA reductase",
+     "definition": "enzyme involved in cholesterol biosynthesis"
+    },
+    {
+     "term": "hypercholesterolemia",
+     "definition": "excessive blood levels of cholesterol"
+    },
+    {
+     "term": "hyperlipidemia",
+     "definition": "excessive blood levels of lipids"
+    },
+    {
+     "term": "hypertriglyceridemia",
+     "definition": "excessive blood levels of triglycerides"
+    },
+    {
+     "term": "lipoprotein lipase",
+     "definition": "enzyme that breaks down triglycerides into free fatty acids"
+    },
+    {
+     "term": "lipoproteins",
+     "definition": "combinations of lipids and proteins that carry cholesterol and triglycerides in the blood"
+    },
+    {
+     "term": "low-density lipoproteins (LDL or LDL-cholesterol)",
+     "definition": "cholesterol-rich lipoprotein made by the liver and implicated in the development of atherosclerosis; “bad cholesterol”"
+    },
+    {
+     "term": "triglycerides",
+     "definition": "main dietary source of fat; composed of three long fatty acid chains attached to a glycerol backbone"
+    },
+    {
+     "term": "very low-density lipoproteins (VLDL)",
+     "definition": "triglyceride-rich lipoprotein made by the liver"
+    },
+    {
+     "term": "pleiotropic effects",
+     "definition": "additional beneficial effects of statin medications unrelated to their lipid-lowering effects"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Cardiac Emergency and Shock Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acute myocardial infarction (AMI)",
+     "definition": "death of cardiac tissue due to lack of oxygen"
+    },
+    {
+     "term": "anaphylaxis",
+     "definition": "systemic and overwhelming immune response to an antigen"
+    },
+    {
+     "term": "angina",
+     "definition": "discomfort in the front of the chest, neck, shoulders, jaw, or arms that is precipitated by physical exertion and is relieved by rest or sublingual nitrates"
+    },
+    {
+     "term": "cardiac output",
+     "definition": "the product of the heart rate and stroke volume, or the amount of blood ejected with each heartbeat"
+    },
+    {
+     "term": "cardiogenic shock",
+     "definition": "shock caused by cardiac damage (pump failure)"
+    },
+    {
+     "term": "defibrillation",
+     "definition": "administration of electrical shock to a person experiencing a life-threatening cardiac dysrhythmia in an effort to restore normal sinus rhythm"
+    },
+    {
+     "term": "dysrhythmia",
+     "definition": "an irregular heart rhythm"
+    },
+    {
+     "term": "hypovolemic shock",
+     "definition": "decreased tissue perfusion caused by decreased circulating blood volume"
+    },
+    {
+     "term": "infarction",
+     "definition": "cell death due to lack of oxygen"
+    },
+    {
+     "term": "ischemia",
+     "definition": "deficient supply of blood to tissues, which can cause injury"
+    },
+    {
+     "term": "pulmonary edema",
+     "definition": "excessive fluid in the lungs"
+    },
+    {
+     "term": "shock",
+     "definition": "decreased tissue perfusion to the point of hypoxia, which causes cells to undergo anaerobic metabolism; if not reversed, will lead to cell and tissue death"
+    },
+    {
+     "term": "systemic vascular resistance",
+     "definition": "resistance to blood flow by the blood vessels"
+    },
+    {
+     "term": "adrenergic agonist",
+     "definition": "a drug that stimulates adrenergic receptors, resulting in sympathetic nervous system stimulation"
+    },
+    {
+     "term": "anticholinergic",
+     "definition": "having the effect of inhibiting the cholinergic receptors, which then inhibits the parasympathetic nervous system"
+    },
+    {
+     "term": "asystole",
+     "definition": "a state of cardiac standstill; complete cessation of electrical activity of the heart"
+    },
+    {
+     "term": "atrial fibrillation with rapid ventricular response",
+     "definition": "a dysrhythmia that involves rapid electrical stimulation, causing the atria and ventricles to contract rapidly"
+    },
+    {
+     "term": "calcium channel blocker",
+     "definition": "a classification of drugs that prevent calcium from entering cells by binding to long-acting voltage-gated calcium channels in the heart, smooth muscle, and pancreas"
+    },
+    {
+     "term": "inotropic agent",
+     "definition": "a drug that causes the heart to contract with more force"
+    },
+    {
+     "term": "nitrate",
+     "definition": "a classification of drugs that cause vasodilation of blood vessels by imparting nitric oxide, which relaxes smooth muscles"
+    },
+    {
+     "term": "opioid agonist",
+     "definition": "a drug that stimulates the opioid receptors and decreases pain sensations"
+    },
+    {
+     "term": "oxygen saturation",
+     "definition": "measure of how much hemoglobin is bound to oxygen in the bloodstream"
+    },
+    {
+     "term": "pulseless electrical activity",
+     "definition": "a life-threatening dysrhythmia in which the electrical system conducts impulses but the cardiac myocytes do not respond"
+    },
+    {
+     "term": "pulseless ventricular tachycardia",
+     "definition": "a life-threatening dysrhythmia in which the ventricles contract so rapidly that a pulse cannot be detected"
+    },
+    {
+     "term": "supraventricular tachycardia",
+     "definition": "rapid heart rate that originates above the ventricles"
+    },
+    {
+     "term": "symptomatic bradycardia",
+     "definition": "heart rate less than 60 beats/min that causes the individual to have symptoms such as dizziness, lightheadedness, or fainting"
+    },
+    {
+     "term": "ventricular fibrillation",
+     "definition": "a life-threatening dysrhythmia originating in the ventricles in which the ventricles are not coordinated in their contraction, leading to minimal cardiac output"
+    },
+    {
+     "term": "ventricular tachycardia",
+     "definition": "a dysrhythmia that originates from the ventricles and causes them to contract rapidly"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Introduction to the Respiratory System",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "histamine",
+     "definition": "compound released by cells in response to allergy or inflammatory reactions"
+    },
+    {
+     "term": "laryngitis",
+     "definition": "inflammation of the larynx"
+    },
+    {
+     "term": "olfactory",
+     "definition": "relating to the sense of smell"
+    },
+    {
+     "term": "pharyngitis",
+     "definition": "inflammation of the pharynx; also known as a sore throat"
+    },
+    {
+     "term": "rhinitis",
+     "definition": "inflammation and swelling of mucous membranes in the nose"
+    },
+    {
+     "term": "sinus cavities",
+     "definition": "four air-filled, interconnected cavities located between the eyes and nose; produce and circulate mucus"
+    },
+    {
+     "term": "sinusitis",
+     "definition": "infection of the lining of the sinuses"
+    },
+    {
+     "term": "asthma",
+     "definition": "condition in which airways narrow and swell, causing wheezing and difficulty breathing"
+    },
+    {
+     "term": "chronic bronchitis",
+     "definition": "long-term inflammation of the bronchi, causing severe coughing spells"
+    },
+    {
+     "term": "chronic obstructive pulmonary disease (COPD)",
+     "definition": "a group of diseases that cause airflow blockage and breathing problems; includes emphysema and chronic bronchitis; also known as chronic obstructive pulmonary disorder"
+    },
+    {
+     "term": "emphysema",
+     "definition": "gradual damage of alveoli that causes shortness of breath"
+    },
+    {
+     "term": "pulmonary function tests (PFTs)",
+     "definition": "noninvasive tests that show how well the lungs are working"
+    },
+    {
+     "term": "diffusion",
+     "definition": "spontaneous exchange of gases between the alveoli, capillaries, and lungs"
+    },
+    {
+     "term": "gas exchange",
+     "definition": "when oxygen moves from the lungs into the bloodstream"
+    },
+    {
+     "term": "hypoxemia",
+     "definition": "lack of oxygen in the tissues and organs"
+    },
+    {
+     "term": "oxygenation",
+     "definition": "process that involves the absorption of oxygen throughout the body"
+    },
+    {
+     "term": "perfusion",
+     "definition": "blood flow to tissues and organs"
+    },
+    {
+     "term": "ventilation",
+     "definition": "process of moving air into and out of the lungs"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Upper Respiratory Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antihistamines",
+     "definition": "drugs used to treat symptoms of allergies"
+    },
+    {
+     "term": "decongestants",
+     "definition": "drugs used to relieve nasal congestion caused by respiratory disorders"
+    },
+    {
+     "term": "histamines",
+     "definition": "chemicals in body cells that are responsible for many of the symptoms of allergies"
+    },
+    {
+     "term": "monoamine oxidase inhibitors (MAOIs)",
+     "definition": "a class of drugs often used to treat depression and panic disorder"
+    },
+    {
+     "term": "methamphetamine",
+     "definition": "a potent central nervous system stimulant mainly used as a recreational drug"
+    },
+    {
+     "term": "muscarinic",
+     "definition": "a type of receptor in the body that mediates parasympathetic effects such as slow heart rate and increased activity of smooth muscle tissue"
+    },
+    {
+     "term": "rebound congestion",
+     "definition": "constant nasal congestion resulting from overuse of nasal decongestants"
+    },
+    {
+     "term": "urticaria",
+     "definition": "raised itchy rash that appears on the skin"
+    },
+    {
+     "term": "antitussives",
+     "definition": "drugs used to relieve nonproductive coughs"
+    },
+    {
+     "term": "cystic fibrosis",
+     "definition": "a genetic condition that causes mucus to be sticky and thick, leading to blockages, damage, and infections"
+    },
+    {
+     "term": "expectorants",
+     "definition": "drugs that help to clear mucus from the airway"
+    },
+    {
+     "term": "Mallory-Weis tears",
+     "definition": "lacerations in the esophagus or stomach that occur from prolonged vomiting or coughing; often seen in clients with alcohol misuse"
+    },
+    {
+     "term": "mucolytics",
+     "definition": "drugs that help to clear mucus from the upper and lower airways of the respiratory system"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Lower Respiratory Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "chronic obstructive pulmonary disease (COPD)",
+     "definition": "group of diseases that cause airflow blockage and breathing problems; includes emphysema and chronic bronchitis"
+    },
+    {
+     "term": "asthma",
+     "definition": "a respiratory disease that affects the lungs and causes repeated episodes of wheezing, breathlessness, and coughing"
+    },
+    {
+     "term": "pulmonary fibrosis",
+     "definition": "a lung disease that occurs when lung tissue becomes damaged and scarred, making it difficult for lungs to work properly"
+    },
+    {
+     "term": "acetylcholine",
+     "definition": "a neurotransmitter that contracts smooth muscles, dilates blood vessels, increases bodily secretions, and reduces heart rate"
+    },
+    {
+     "term": "adrenergic",
+     "definition": "refers to the activation or stimulation of the adrenergic receptors in the sympathetic nervous system"
+    },
+    {
+     "term": "alpha- and beta-adrenergic agonists",
+     "definition": "a class of drugs that stimulate all adrenergic receptors"
+    },
+    {
+     "term": "anticholinergic drugs",
+     "definition": "drugs that inhibit the action of acetylcholine"
+    },
+    {
+     "term": "beta adrenergic",
+     "definition": "activation or stimulation of beta-adrenergic receptors, which are found in various tissues throughout the body"
+    },
+    {
+     "term": "epinephrine",
+     "definition": "a neurotransmitter and hormone, also known as adrenaline; also used as a medication"
+    },
+    {
+     "term": "norepinephrine",
+     "definition": "neurotransmitter and hormone as well as a medication that is used to increase and maintain blood pressure"
+    },
+    {
+     "term": "sympathomimetic",
+     "definition": "producing physiological effects characteristic of the sympathetic nervous system by promoting the stimulation of sympathetic nerves"
+    },
+    {
+     "term": "adrenal insufficiency",
+     "definition": "caused when the adrenal glands do not manufacture sufficient quantities of cortisol"
+    },
+    {
+     "term": "candidiasis",
+     "definition": "fungal infection caused by a yeast called Candida"
+    },
+    {
+     "term": "corticosteroids",
+     "definition": "anti-inflammatory medications used for a wide range of conditions"
+    },
+    {
+     "term": "histamine",
+     "definition": "a chemical in the body that causes many symptoms of allergies such as runny nose or sneezing"
+    },
+    {
+     "term": "leukotrienes",
+     "definition": "a group of inflammatory mediators that are primarily responsible for bronchoconstriction"
+    },
+    {
+     "term": "leukotriene modifiers",
+     "definition": "medications that inhibit leukotriene-related enzymes and oppose inflammatory mediators"
+    },
+    {
+     "term": "mast cells",
+     "definition": "cells that play a role in the immune system and help control immune responses; contain chemicals such as histamine"
+    },
+    {
+     "term": "mast cell stabilizers",
+     "definition": "prevent mast cell degranulation and mediator release"
+    },
+    {
+     "term": "xanthines",
+     "definition": "class of compounds derived from purine that have stimulant properties and can relax airway smooth muscle"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Hypothalamus, Pituitary, and Adrenal Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adenohypophysis",
+     "definition": "anterior pituitary gland"
+    },
+    {
+     "term": "adrenal cortex",
+     "definition": "the outer portion of the adrenal glands that produce hormones, which support vital body functions"
+    },
+    {
+     "term": "adrenal glands",
+     "definition": "a small gland at the top of each kidney that produces steroid hormones, adrenaline, and noradrenaline"
+    },
+    {
+     "term": "antidiuretic hormone (ADH)",
+     "definition": "a chemical produced in the brain that causes kidneys to release less water"
+    },
+    {
+     "term": "endocrine system",
+     "definition": "a messenger system of glands and organs that produce and release hormones to maintain homeostasis within the body"
+    },
+    {
+     "term": "homeostasis",
+     "definition": "a state of balance"
+    },
+    {
+     "term": "hypophysis",
+     "definition": "the pituitary gland"
+    },
+    {
+     "term": "hypothalamus",
+     "definition": "a region in the forebrain that coordinates the autonomic nervous system and pituitary gland activity"
+    },
+    {
+     "term": "neuroendocrine system",
+     "definition": "the communication system between the nervous and endocrine systems"
+    },
+    {
+     "term": "neurohypophysis",
+     "definition": "the posterior pituitary gland"
+    },
+    {
+     "term": "pituitary gland",
+     "definition": "a pea-sized gland located at the base of the brain that is part of the endocrine system, also known as the master gland"
+    },
+    {
+     "term": "vasopressin",
+     "definition": "a nonapeptide synthesized by the hypothalamus and stored in the posterior pituitary, also known as ADH or human vasopressin, which helps to regulate fluid volume"
+    },
+    {
+     "term": "zona fasciculate",
+     "definition": "the middle layer of the adrenal cortex"
+    },
+    {
+     "term": "zona glomerulosa",
+     "definition": "the outermost layer of the adrenal cortex"
+    },
+    {
+     "term": "zona reticularis",
+     "definition": "the innermost layer of the adrenal cortex"
+    },
+    {
+     "term": "acromegaly",
+     "definition": "an abnormal growth caused by overproduction of the growth hormone by the pituitary gland"
+    },
+    {
+     "term": "Prader-Willi syndrome",
+     "definition": "a genetic disorder resulting in physical, mental, and behavioral problems"
+    },
+    {
+     "term": "diabetes insipidus",
+     "definition": "a disease in which the secretion of or response to vasopressin is impaired, resulting in the production of large quantities of hypotonic urine"
+    },
+    {
+     "term": "syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+     "definition": "occurs when excessive levels of antidiuretic hormones are produced"
+    },
+    {
+     "term": "Addison’s disease",
+     "definition": "a long-term condition in which the adrenal glands do not produce enough cortisol and aldosterone"
+    },
+    {
+     "term": "cortisol",
+     "definition": "the hormone produced by the two adrenal glands that plays an important role in stress response"
+    },
+    {
+     "term": "Cushing’s syndrome",
+     "definition": "a condition in which the body overproduces the hormone cortisol"
+    },
+    {
+     "term": "glucocorticoids",
+     "definition": "a group of steroids involved in carbohydrate, protein, and fat metabolism that has anti-inflammatory properties"
+    },
+    {
+     "term": "mineralocorticoids",
+     "definition": "steroids that are involved in maintaining fluid, sodium, and potassium balance within the body"
+    },
+    {
+     "term": "renin-angiotensin-aldosterone system (RAAS)",
+     "definition": "a hormone system that regulates fluid and electrolyte balance, blood pressure, and systemic vascular resistance"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Thyroid and Parathyroid Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "calcimimetics",
+     "definition": "drugs that mimic the action of calcium in the parathyroid glands or other tissues"
+    },
+    {
+     "term": "calcitonin",
+     "definition": "a hormone secreted by the thyroid gland that lowers blood calcium"
+    },
+    {
+     "term": "Chvostek sign",
+     "definition": "a twitch of the facial muscles that occurs with gentle tapping of the cheek and in front of the ear"
+    },
+    {
+     "term": "dihydroxyvitamin D₃",
+     "definition": "an active form of vitamin D₃ that increases uptake of calcium absorption in the intestine"
+    },
+    {
+     "term": "endocrine glands",
+     "definition": "glands within the endocrine system that release hormones to control processes that occur within the body"
+    },
+    {
+     "term": "Graves’ disease",
+     "definition": "an immune disorder that results in the overproduction of thyroid hormones"
+    },
+    {
+     "term": "Hashimoto thyroiditis",
+     "definition": "an autoimmune disorder that involves chronic inflammation of the thyroid gland, resulting in hypothyroidism"
+    },
+    {
+     "term": "myxedema coma",
+     "definition": "a rare life-threatening condition caused by advanced hypothyroidism that affects the body’s temperature, growth, heart rate, and metabolism"
+    },
+    {
+     "term": "osteoporosis",
+     "definition": "a condition that leads to the loss of bone mass, which thereby weakens bone"
+    },
+    {
+     "term": "parathyroid hormone (PTH)",
+     "definition": "a peptide hormone secreted by the parathyroid glands that regulates serum calcium within the body"
+    },
+    {
+     "term": "thyroid gland",
+     "definition": "a butterfly-shaped gland located in front of the neck below the voice box that is responsible for metabolism and iodine homeostasis within the body"
+    },
+    {
+     "term": "thyroid-stimulating hormone (TSH)",
+     "definition": "a hormone that stimulates the production of thyroxine and triiodothyronine; also known as thyrotropin"
+    },
+    {
+     "term": "thyroid storm (thyrotoxic crisis)",
+     "definition": "a rare life-threatening condition that occurs when the thyroid gland releases too much thyroid hormone"
+    },
+    {
+     "term": "thyroxine (T4)",
+     "definition": "a hormone released by the thyroid gland that contains iodine and that increases the rate of chemical reactions within cells"
+    },
+    {
+     "term": "triiodothyronine (T3)",
+     "definition": "a hormone released by the thyroid gland that plays a role in controlling the body’s metabolic rate, heart and digestive functions, muscle control, brain development and function, and bone maintenance"
+    },
+    {
+     "term": "Trousseau sign",
+     "definition": "an involuntary contraction of the muscles in the hand and wrist"
+    },
+    {
+     "term": "antithyroid drugs",
+     "definition": "inhibit the thyroid hormone so that the body can maintain normal thyroid homeostasis"
+    },
+    {
+     "term": "goiter",
+     "definition": "an abnormal enlargement of the thyroid gland"
+    },
+    {
+     "term": "iodine",
+     "definition": "a mineral that the body needs to produce thyroid hormones"
+    },
+    {
+     "term": "iodotyrosine",
+     "definition": "an iodo-derivative of tyrosine that acts as an intermediary in the biosynthesis of thyroid hormone"
+    },
+    {
+     "term": "organification",
+     "definition": "the biochemical process that takes place in the thyroid gland, involving the incorporation of iodine into thyroglobulin for the production of thyroid hormone"
+    },
+    {
+     "term": "thyroglobulin",
+     "definition": "a protein present in the thyroid gland from which thyroid hormones are synthesized"
+    },
+    {
+     "term": "thyroid drugs",
+     "definition": "drugs that replace the thyroid hormone so that the body can maintain its normal function"
+    },
+    {
+     "term": "bisphosphonates",
+     "definition": "pyrophosphate analogues that inhibit bone resorption and increase bone density"
+    },
+    {
+     "term": "osteoclast",
+     "definition": "a large multinucleated cell responsible for the dissolution and absorption of bone"
+    },
+    {
+     "term": "osteonecrosis",
+     "definition": "the death of bone tissue due to a lack of blood supply"
+    },
+    {
+     "term": "Paget’s disease",
+     "definition": "a disease that disrupts the body’s normal bone recycling process of replacing old bone tissue with new bone tissue"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Diabetic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "diabetes",
+     "definition": "a disease that results from a deficiency in insulin that leads to alterations in the metabolism of glucose, fats, and proteins"
+    },
+    {
+     "term": "insulin",
+     "definition": "a hormone released by β cells from the islets of Langerhans in the pancreas after eating a meal that helps the body’s cells absorb glucose for energy"
+    },
+    {
+     "term": "non-insulin injectable diabetes drugs",
+     "definition": "drugs that provide an alternative to insulin therapy for those with type 2 diabetes; they act on hormones that are secreted along with insulin by the pancreas to control glucose homeostasis"
+    },
+    {
+     "term": "oral diabetes drugs",
+     "definition": "drugs used to treat type 2 diabetes by lowering blood glucose levels"
+    },
+    {
+     "term": "fasting blood glucose",
+     "definition": "a test that measures the blood sugar level after an overnight fasting period"
+    },
+    {
+     "term": "glycosylated hemoglobin (A1c)",
+     "definition": "a test that measures the blood sugar level over the past 60 to 90 days"
+    },
+    {
+     "term": "hyperglycemia",
+     "definition": "a condition that occurs when the blood glucose level in the body is above the normal range of 70–110 mg/dL and the body has too little insulin or is insulin resistant, making it unable to lower the blood glucose level on its own"
+    },
+    {
+     "term": "hypoglycemia",
+     "definition": "a condition that occurs when the blood glucose level in the body falls below the normal range of 70–110 mg/dL"
+    },
+    {
+     "term": "ketoacidosis",
+     "definition": "a life-threatening condition that occurs when the body breaks down fat too quickly, causing the liver to produce ketones, which in turn causes the blood to become acidic"
+    },
+    {
+     "term": "polydipsia",
+     "definition": "increased thirst"
+    },
+    {
+     "term": "polyphagia",
+     "definition": "increased hunger"
+    },
+    {
+     "term": "polyuria",
+     "definition": "frequent urination"
+    },
+    {
+     "term": "random blood glucose",
+     "definition": "a test that measures the blood sugar level at the time tested"
+    },
+    {
+     "term": "type 1 diabetes",
+     "definition": "an autoimmune disorder in which the body’s immune system attacks and destroys the β cells in the pancreas that make insulin, resulting in elevated blood glucose levels"
+    },
+    {
+     "term": "type 2 diabetes",
+     "definition": "a disorder that occurs as a result of the body not making enough insulin or not using insulin well"
+    },
+    {
+     "term": "basal insulin dosing",
+     "definition": "an important component in diabetes management because it acts as a background insulin that is designed to stabilize blood glucose levels during times of fasting"
+    },
+    {
+     "term": "bolus",
+     "definition": "a single dose of a drug being administered"
+    },
+    {
+     "term": "continuous glucose monitor",
+     "definition": "a device that monitors blood glucose levels on a continual basis"
+    },
+    {
+     "term": "insulin pen",
+     "definition": "a pen-shaped injector device that combines insulin and a syringe in one unit; insulin pens are prefilled with an insulin cartridge or have a prefilled insulin reservoir"
+    },
+    {
+     "term": "insulin pump",
+     "definition": "a small, computerized infusion set device that delivers insulin"
+    },
+    {
+     "term": "sliding scale coverage",
+     "definition": "varying the dose of insulin based on the blood glucose level"
+    },
+    {
+     "term": "subcutaneous",
+     "definition": "situated or applied under the skin"
+    },
+    {
+     "term": "titrated",
+     "definition": "continuously measuring and adjusting the balance of a drug dosage"
+    },
+    {
+     "term": "peak time",
+     "definition": "the time during which insulin is at its maximum strength in terms of lowering blood glucose levels; individuals are at a higher risk of developing hypoglycemic symptoms when insulin is peaking"
+    },
+    {
+     "term": "pheochromocytoma",
+     "definition": "a rare non-cancerous tumor that develops in the adrenal gland that causes an excessive release of adrenal hormones"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "title": "Introduction to the Digestive System",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "absorption",
+     "definition": "the passage of digested products from the intestinal lumen through mucosal cells and into the bloodstream or lacteals"
+    },
+    {
+     "term": "alimentary canal",
+     "definition": "the digestive tract from the mouth to the anus"
+    },
+    {
+     "term": "bile",
+     "definition": "alkaline solution produced by the liver and important for the emulsification of lipids"
+    },
+    {
+     "term": "chyme",
+     "definition": "the mixture of partly digested food and digestive secretions found in the stomach and small intestine during the digestion of a meal; it is a varicolored, thick, nearly liquid mass"
+    },
+    {
+     "term": "digestion",
+     "definition": "the process by which food is broken down mechanically and chemically in the gastrointestinal tract and converted to absorbable forms"
+    },
+    {
+     "term": "hydrochloric (HCl) acid",
+     "definition": "an inorganic acid normally present in gastric juice; destroys fermenting bacteria that might cause intestinal tract disturbances"
+    },
+    {
+     "term": "ingestion",
+     "definition": "the process of taking substances (particularly food) into the gastrointestinal tract"
+    },
+    {
+     "term": "mastication",
+     "definition": "chewing; involves coordination of the large temporal, masseter, and pterygoid muscles as well as other smaller muscles of the mandible and tongue to grind food under the influence of the mandibular division of cranial nerve V"
+    },
+    {
+     "term": "metabolism",
+     "definition": "sum of all of the body’s chemical reactions"
+    },
+    {
+     "term": "pepsin",
+     "definition": "the chief enzyme of gastric juice, which converts proteins into proteoses and peptones; formed by the chief cells of gastric glands and producing its maximum activity at a pH of 1.5–2"
+    },
+    {
+     "term": "peristalsis",
+     "definition": "muscular contractions and relaxations that propel food through the GI tract"
+    },
+    {
+     "term": "saliva",
+     "definition": "the fluid secretion of the salivary glands and oral mucous gland that begins the process of food digestion; moistens food for tasting, chewing, and swallowing; initiates digestion of starches; moistens and lubricates the mouth; acts as a solvent for excretion of waste products; also known as spit or spittle"
+    },
+    {
+     "term": "aspiration",
+     "definition": "the inhalation of fluid or solid objects into the lower airways or lungs"
+    },
+    {
+     "term": "epiglottis",
+     "definition": "the uppermost cartilage of the larynx located immediately posterior to the root of the tongue; covers the entrance of the larynx when a person swallows and prevents food or liquids from entering the airway"
+    },
+    {
+     "term": "gastritis",
+     "definition": "acute or chronic inflammation of the stomach lining"
+    },
+    {
+     "term": "gastroesophageal reflux disease (GERD)",
+     "definition": "a common condition in which acid from the stomach (gastric and/or duodenal) flows back into the esophagus, causing discomfort and, in some instances, damage to the esophageal lining"
+    },
+    {
+     "term": "lower esophageal sphincter",
+     "definition": "the sphincter around the opening of the esophagus into the stomach; separates these linked organs from each other and prevents the reflux of stomach acids into the esophagus; also called the cardiac sphincter"
+    },
+    {
+     "term": "pepsinogen",
+     "definition": "the antecedent of pepsin existing in the form of granules in the chief cells of gastric glands"
+    },
+    {
+     "term": "upper esophageal sphincter",
+     "definition": "a sphincter that keeps the opening between the posterior pharynx and the proximal esophagus closed, except during swallowing; maintained principally by the cricopharyngeal muscle"
+    },
+    {
+     "term": "amylase",
+     "definition": "an enzyme in the saliva and pancreatic juice that catalyzes the breaking down of starch, glycogen, and related polysaccharides into more simple and readily usable forms of sugar"
+    },
+    {
+     "term": "lipase",
+     "definition": "pancreatic enzyme that breaks down triglycerides into free fatty acids and glycerol to be used in the body"
+    },
+    {
+     "term": "protease",
+     "definition": "pancreatic enzyme that breaks down proteins in the diet; also provides protection from organisms that may live in the intestines, such as certain bacteria and yeast"
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Gastrointestinal Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "antiemetics",
+     "definition": "medications that prevent or treat nausea and vomiting"
+    },
+    {
+     "term": "chemoreceptor trigger zone (CTZ)",
+     "definition": "an area of neural receptors on the floor of the fourth ventricle of the brain within the dorsal surface of the medulla oblongata that communicates with the vomiting center for emesis"
+    },
+    {
+     "term": "extrapyramidal symptoms",
+     "definition": "dysfunctional involuntary movements such as akathisia (restlessness and/or tapping or jiggling of fingers or legs), dystonia (painful involuntary muscle contractions), Parkinsonism (symptoms similar to Parkinson’s disease such as tremors, difficulty thinking and/or speaking, or stiff facial muscles), and tardive dyskinesia (involuntary facial movements such as eye blinking, sticking out tongue, and/or chewing or sucking motion)"
+    },
+    {
+     "term": "phenothiazines",
+     "definition": "a group of medications with antagonistic dopamine used as an antipsychotic or antiemetic"
+    },
+    {
+     "term": "vomiting center",
+     "definition": "an area in the central medulla of the brain innervating the vagus nerve and spinal motor neurons in conjunction with the CTZ to cause vomiting"
+    },
+    {
+     "term": "anticholinergic effects",
+     "definition": "common effects such as dry mouth, dry eyes, blurred vision, urinary retention, constipation, and cognitive dysfunction resulting from the blockade of cholinergic receptors"
+    },
+    {
+     "term": "antidiarrheals",
+     "definition": "medications used to treat and manage diarrhea"
+    },
+    {
+     "term": "laxatives",
+     "definition": "medications used to treat constipation"
+    },
+    {
+     "term": "stool softeners",
+     "definition": "medications used to soften stools and ease defecation"
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "title": "Hyperacidity and Antiulcer Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "gastroesophageal reflux disease (GERD)",
+     "definition": "a condition in which acidic gastric fluid flows backward into the esophagus, resulting in frequent dyspepsia/heartburn"
+    },
+    {
+     "term": "hydrochloric acid (HCl)",
+     "definition": "a strong acid that is a component of gastric juices"
+    },
+    {
+     "term": "hyperacidity",
+     "definition": "a condition in which the level of gastric acid/hydrochloric acid is excessive, causing GI discomfort"
+    },
+    {
+     "term": "peptic ulcer disease (PUD)",
+     "definition": "open sores that develop on the inside lining of the stomach and the upper portion of the small intestine from excessive acid or corrosive chemicals/medications"
+    },
+    {
+     "term": "antacids",
+     "definition": "medications that neutralizes excess stomach acid"
+    },
+    {
+     "term": "rebound hyperacidity",
+     "definition": "the production of additional acid after the effects of an antacid wear off"
+    },
+    {
+     "term": "tetany",
+     "definition": "a condition in which the body experiences intermittent muscle spasms"
+    },
+    {
+     "term": "agranulocytosis",
+     "definition": "a life-threatening condition with severely low levels of neutrophils"
+    },
+    {
+     "term": "alopecia",
+     "definition": "loss of hair usually of the scalp in round patches, but may occur anywhere on the body where hair normally grows"
+    },
+    {
+     "term": "arthralgia",
+     "definition": "a painful joint"
+    },
+    {
+     "term": "gynecomastia",
+     "definition": "an overdevelopment or enlargement of breast tissue in males"
+    },
+    {
+     "term": "neutropenia",
+     "definition": "abnormally few neutrophils in the blood, leading to possible infection; an undesirable side effect of some cancer treatments"
+    },
+    {
+     "term": "pepsin",
+     "definition": "a digestive enzyme produced by cells in the stomach lining"
+    },
+    {
+     "term": "transaminase",
+     "definition": "an enzyme that helps with breakdown and metabolism of amino acids"
+    },
+    {
+     "term": "Zollinger-Ellison syndrome",
+     "definition": "a rare medical condition characterized by excessive production of stomach acid"
+    },
+    {
+     "term": "dysmenorrhea",
+     "definition": "painful menstrual periods and cramps"
+    },
+    {
+     "term": "prostaglandins",
+     "definition": "a naturally occurring compound in the body that protects the stomach lining from acid"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "title": "Weight Management Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "adipose",
+     "definition": "pertaining to fat; fatty"
+    },
+    {
+     "term": "body mass index (BMI)",
+     "definition": "an index for estimating obesity obtained by dividing the weight in pounds/kilograms by height in inches/meters squared, following a formula"
+    },
+    {
+     "term": "cholelithiasis",
+     "definition": "the presence or formation of gallstones"
+    },
+    {
+     "term": "circadian rhythm",
+     "definition": "diverse yet predictable changes in physiological variables, including sleep, appetite, temperature, and hormone secretion, over a 24-hour period"
+    },
+    {
+     "term": "clean eating",
+     "definition": "eating foods that are in their natural state with no chemical additives or preservatives"
+    },
+    {
+     "term": "food desert",
+     "definition": "an area where the population/community has extremely limited access to healthy, affordable food"
+    },
+    {
+     "term": "ghrelin",
+     "definition": "a polypeptide secreted by the stomach that increases appetite, participates in energy homeostasis, and regulates body weight"
+    },
+    {
+     "term": "glucagon",
+     "definition": "a polypeptide hormone secreted by the alpha cells of the pancreas that increases the blood glucose level by stimulating the liver to change stored glycogen to glucose (gluconeogenesis); glucagon opposes the action of insulin and can be administered as an injection to reverse hypoglycemia"
+    },
+    {
+     "term": "hyperplasia",
+     "definition": "an abnormal increase in the number of normal cells in an organ or tissue with no evidence of cancer"
+    },
+    {
+     "term": "hypertrophy",
+     "definition": "an increase in the size of an organ, structure, or cellular component of the body"
+    },
+    {
+     "term": "insulin",
+     "definition": "a hormone secreted by the beta cells of the pancreas; a drug principally used to control diabetes mellitus"
+    },
+    {
+     "term": "insulin resistance",
+     "definition": "a missing or lack of response of the muscle, fat, or liver cells to insulin that results in impaired glucose metabolism; also known as insulin sensitivity"
+    },
+    {
+     "term": "leptin",
+     "definition": "a helical peptide hormone produced by adipose tissue that acts on cells in the hypothalamus to suppress appetite and increase metabolism in response to increases in body fat storage; also involved in the onset of puberty and pancreatic insulin secretion"
+    },
+    {
+     "term": "leptin resistance",
+     "definition": "a decrease in the ability of leptin to suppress appetite or increase the body’s energy use"
+    },
+    {
+     "term": "glycemic index (GI)",
+     "definition": "a value between 0 and 100 that measures how a specific food increases the blood level of glucose. A score at the low end of the scale (less than 55) indicates a low glycemic index food that has a slow or minimal effect on the blood glucose level; this provides consistency in blood glucose levels."
+    },
+    {
+     "term": "Mediterranean diet",
+     "definition": "a well-tolerated, palatable diet modeled on the traditional cuisines of Italy, Greece, and the islands of the Mediterranean Sea that includes fish/seafood, wine, whole vegetables, nuts, seeds, and olive oil, deriving 25%–35% of calories from fat"
+    },
+    {
+     "term": "metabolic syndrome",
+     "definition": "the presence of three or more interrelated atherosclerotic risk factors: insulin resistance, elevated fasting blood glucose, hypertension, elevated triglycerides, reduced high-density lipoproteins, abdominal obesity, or increased waist circumference"
+    },
+    {
+     "term": "nutrient-dense foods",
+     "definition": "foods rich in vitamins and minerals vital for health without saturated fats, sugars, and sodium"
+    },
+    {
+     "term": "obesity",
+     "definition": "a body mass index of 30 kg/m² or higher; an unhealthy accumulation of body fat"
+    },
+    {
+     "term": "obesity hypoventilation syndrome",
+     "definition": "a respiratory consequence of obesity that is characterized by alveolar hypoventilation during sleep and wakefulness."
+    },
+    {
+     "term": "overweight",
+     "definition": "a body mass index between 26 and 29 kg/m²; having a weight higher than what is expected for a person’s age, sex, height, and build"
+    },
+    {
+     "term": "serotonin deficiency",
+     "definition": "a lack of serotonin, a neurotransmitter and vasoconstrictor with a vital role in cellular processes of sleep–wake cycles, intestinal motility, nausea, vomiting, obsessive-compulsive disorder (OCD), depression, and eating; deficiency may play a role in increasing depression, anxiety, mania, and other health conditions, including weight gain"
+    },
+    {
+     "term": "sleep apnea",
+     "definition": "the temporary cessation of breathing during sleep"
+    },
+    {
+     "term": "steatosis",
+     "definition": "fatty degeneration"
+    },
+    {
+     "term": "thermogenesis",
+     "definition": "the production of heat by the mitochondria within the cells that burn calories and adipose tissue"
+    },
+    {
+     "term": "thermogenic foods",
+     "definition": "foods that if eaten cause a rise in the production of body heat (burns calories and adipose tissue)"
+    },
+    {
+     "term": "weight bias",
+     "definition": "negative attitudes, beliefs, judgements, stereotypes, and discriminatory acts aimed at individuals because of their weight"
+    },
+    {
+     "term": "weight stigma",
+     "definition": "the negative stereotyping of people with overweight or obesity as lacking self-discipline, being lazy or sloppy, and lacking intelligence"
+    },
+    {
+     "term": "lipase",
+     "definition": "an enzyme that breaks down ingested fat into fatty acids in the GI tract"
+    },
+    {
+     "term": "lipase inhibitor",
+     "definition": "substances used to reduce the activity of lipases found in the GI tract"
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "title": "Introduction to the Renal and Urinary Systems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Bowman’s capsule",
+     "definition": "part of the nephron that contains the glomerulus"
+    },
+    {
+     "term": "cortical nephrons",
+     "definition": "comprise a majority of the functional units of the kidney located in the outer renal cortex"
+    },
+    {
+     "term": "fenestrated capillaries",
+     "definition": "small blood vessels in the glomerulus that filter waste"
+    },
+    {
+     "term": "glomerular filtration",
+     "definition": "initial step in making urine involving the filtering of excess fluid and waste products from blood"
+    },
+    {
+     "term": "glomerular filtration rate (GFR)",
+     "definition": "the rate at which the kidneys filter the blood, calculated using the results of blood tests that measure renal function"
+    },
+    {
+     "term": "glomerulus",
+     "definition": "located in nephrons, a tuft of capillaries surrounded by the Bowman’s capsule that filters blood"
+    },
+    {
+     "term": "hilum",
+     "definition": "indentation on the medial side of the kidney that allows blood vessels, lymphatic vessels, and nerves to enter and exit"
+    },
+    {
+     "term": "juxtamedullary nephrons",
+     "definition": "nephrons with longer loops of Henle that extend into the medulla"
+    },
+    {
+     "term": "loop of Henle",
+     "definition": "part of the nephron that contributes to absorption of sodium"
+    },
+    {
+     "term": "mesangial cells",
+     "definition": "cells that increase the body surface area for glomerular filtration by limiting the size of molecules that can be filtered"
+    },
+    {
+     "term": "nephrons",
+     "definition": "the functional units of the kidney that produce urine"
+    },
+    {
+     "term": "renal colic",
+     "definition": "acute pain associated with kidney stones"
+    },
+    {
+     "term": "renal cortex",
+     "definition": "outermost layer of the internal areas of the kidney containing nephrons"
+    },
+    {
+     "term": "renal medulla",
+     "definition": "inner part of the kidney containing structures essential for regulating urine concentration"
+    },
+    {
+     "term": "renal pelvis",
+     "definition": "funnel-shaped area of the kidney that collects urine and is connected to the ureter"
+    },
+    {
+     "term": "vasa recta",
+     "definition": "long, hairpin-shaped blood vessels that run parallel to the loops of Henle and facilitate water reabsorption"
+    },
+    {
+     "term": "blood urea nitrogen (BUN)",
+     "definition": "a blood test that measures the amount of urea nitrogen in the blood; elevated levels can indicate decreased renal function"
+    },
+    {
+     "term": "tubular necrosis",
+     "definition": "damage to the tubule cells of the kidney typically resulting from reduced blood flow or chemical exposure"
+    },
+    {
+     "term": "micturition",
+     "definition": "the process through which urine is released from the bladder"
+    },
+    {
+     "term": "vesicoureteral reflux",
+     "definition": "abnormal backflow of urine from the bladder up through the ureters"
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Diuretic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "acute kidney injury (AKI)",
+     "definition": "a decrease in kidney function that has an abrupt onset and is possibly reversible, manifested by decreased urine output and/or increased serum creatinine; previously known as acute renal failure"
+    },
+    {
+     "term": "chronic renal disease (CRD)",
+     "definition": "a state of progressive decline of kidney function from a glomerular filtration rate of 59 mL/minute/1.73 m² to a glomerular filtration rate of less than 15 mL/minute/1.73 m²"
+    },
+    {
+     "term": "diuretic braking",
+     "definition": "a progressive decrease in urinary output after repeated doses of loop diuretics"
+    },
+    {
+     "term": "diuretic resistance",
+     "definition": "the state in which the maximum dose of a loop diuretic fails to produce the anticipated effect on fluid volume status because successive doses of the drug trigger hypertrophy of the distal tubule, increasing sodium reabsorption"
+    },
+    {
+     "term": "end-stage renal disease (ESRD)",
+     "definition": "the condition that exists when the glomerular filtration rate falls below 15 mL/minute/1.73 m²"
+    },
+    {
+     "term": "glomerular filtration rate",
+     "definition": "the rate at which the kidneys filter blood; indicates kidney function"
+    },
+    {
+     "term": "hyperkalemia",
+     "definition": "serum potassium level greater than 5.2 mEq/L"
+    },
+    {
+     "term": "hypernatremia",
+     "definition": "serum sodium level greater than 145 mEq/L"
+    },
+    {
+     "term": "hypervolemia",
+     "definition": "body fluid overload, which includes excess fluid volume and edema"
+    },
+    {
+     "term": "hypokalemia",
+     "definition": "serum potassium level less than 3.5 mEq/L"
+    },
+    {
+     "term": "hyponatremia",
+     "definition": "serum sodium level less than 135 mEq/L"
+    },
+    {
+     "term": "nephrotic syndrome",
+     "definition": "a group of renal alterations that result in abnormal renal excretion of large amounts of protein"
+    },
+    {
+     "term": "nocturia",
+     "definition": "the need to frequently void during the night, interrupting sleep"
+    },
+    {
+     "term": "ascites",
+     "definition": "abnormal fluid present between the peritoneum and the abdominal organs"
+    },
+    {
+     "term": "hypovolemia",
+     "definition": "decreased extracellular fluid volume associated with sodium and water loss"
+    },
+    {
+     "term": "loop diuretics",
+     "definition": "drugs that interrupt the reabsorption of sodium and water in the loop of Henle, resulting in increased urinary output"
+    },
+    {
+     "term": "ototoxicity",
+     "definition": "temporary or permanent damage to the inner ear due to drug therapy"
+    },
+    {
+     "term": "sodium–potassium–chloride cotransporter (Na-K-2Cl or NKCC2)",
+     "definition": "a protein that facilitates transport of sodium, potassium, and chloride into cells"
+    },
+    {
+     "term": "osmotic diuretics",
+     "definition": "drugs that draw fluid from the cells by increasing osmotic pressure"
+    },
+    {
+     "term": "potassium-sparing diuretics",
+     "definition": "drugs that interrupt sodium and water reabsorption while retaining potassium and increasing urinary output"
+    },
+    {
+     "term": "thiazide and thiazide-like diuretics",
+     "definition": "drugs that increase urinary output by reabsorbing sodium and retaining potassium in the nephron"
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "title": "Urinary and Bladder Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "anti-infectives",
+     "definition": "a class of drugs that work to prevent or treat infections"
+    },
+    {
+     "term": "asthenia",
+     "definition": "weakness; lack of energy or strength"
+    },
+    {
+     "term": "blood dyscrasias",
+     "definition": "a nonspecific term used to describe any blood-related diseases or conditions"
+    },
+    {
+     "term": "exfoliative dermatitis",
+     "definition": "a skin condition that causes shedding of the top layer of skin"
+    },
+    {
+     "term": "erythema multiforme",
+     "definition": "a skin disorder characterized by bulls-eye–shaped lesions (a pink center surrounded by a pale border and outer pink ring) that are painful and itchy"
+    },
+    {
+     "term": "fulminant hepatic necrosis",
+     "definition": "severe, acute liver failure"
+    },
+    {
+     "term": "photosensitivity",
+     "definition": "an increased sensitivity to sunlight or artificial light"
+    },
+    {
+     "term": "Stevens–Johnson syndrome",
+     "definition": "a rare and serious condition of the skin and mucous membranes that causes a painful rash and blisters; can be life-threatening"
+    },
+    {
+     "term": "angioedema",
+     "definition": "a reaction similar to hives that results in swelling of the face, lips, tongue, and/or larynx"
+    },
+    {
+     "term": "anticholinergics",
+     "definition": "a class of drugs that block the action of acetylcholine, thereby inhibiting nerve impulses responsible for involuntary muscle movements"
+    },
+    {
+     "term": "antimuscarinics",
+     "definition": "a class of drugs that decrease smooth muscle motility in the urinary tract, increasing the tone of the urinary sphincter and controlling urination"
+    },
+    {
+     "term": "antispasmodics",
+     "definition": "a class of drugs that are used to control spasms of the stomach, intestines, and bladder"
+    },
+    {
+     "term": "urinary retention",
+     "definition": "a condition in which the bladder does not completely empty; the sudden inability to urinate"
+    },
+    {
+     "term": "interstitial cystitis",
+     "definition": "a disorder that causes the bladder to store urine before it is passed out of the body, resulting in bladder pain and pressure"
+    },
+    {
+     "term": "urinary analgesics",
+     "definition": "a class of drugs used to relieve pain and discomfort associated with the urinary tract"
+    },
+    {
+     "term": "urinary stimulants",
+     "definition": "a class of drugs that stimulate the smooth muscles of the urinary bladder"
+    },
+    {
+     "term": "vasomotor response",
+     "definition": "systemic vasodilation resulting in vertigo and syncope with changes in body position"
+    },
+    {
+     "term": "benign prostatic hyperplasia (BPH)",
+     "definition": "enlargement of the prostate gland"
+    },
+    {
+     "term": "phosphodiesterase 5 (PDE5) inhibitors",
+     "definition": "a class of drugs primarily used to treat erectile dysfunction and, in some cases, pulmonary hypertension and benign prostatic hyperplasia"
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "title": "Reproductive Health Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "estrogen",
+     "definition": "primary hormone released by the ovaries; initiates the development of female genitalia and breast tissue"
+    },
+    {
+     "term": "follicle-stimulating hormone (FSH)",
+     "definition": "gonadal hormone secreted by the anterior pituitary in response to GnRH; stimulates development of ovarian follicles and release of mature ovum from mature follicles; prepares the body for and supports pregnancy until delivery"
+    },
+    {
+     "term": "gonadotropin-releasing hormone (GnRH)",
+     "definition": "a hormone produced in and released by the hypothalamus that acts as the central regulator; responsible for regulating the start of puberty, the onset of the menstrual cycle, the development of sex characteristics, and ovulation"
+    },
+    {
+     "term": "luteinizing hormone (LH)",
+     "definition": "gonadal hormone secreted by the anterior pituitary in response to GnRH; stimulates development of ovarian follicles and release of mature ovum from mature follicles; prepares the body for and supports pregnancy until delivery"
+    },
+    {
+     "term": "menarche",
+     "definition": "initial menstrual cycle of a female"
+    },
+    {
+     "term": "menopause",
+     "definition": "the cessation of monthly cycles for one year"
+    },
+    {
+     "term": "menstrual cycle",
+     "definition": "cycle of hormone secretion, follicular and ova development, and preparation and shedding of endometrial lining that occurs monthly in females"
+    },
+    {
+     "term": "perimenopause",
+     "definition": "the time when a menstrual cycle undergoes changes preparing for the end of the ability to ovulate and to become pregnant"
+    },
+    {
+     "term": "pregnancy",
+     "definition": "the period of time a fetus grows inside the uterus"
+    },
+    {
+     "term": "progesterone",
+     "definition": "primary hormone released by the ovaries; performs many of the same functions as estrogen does to promote maturation of sex organs, prepare the body for pregnancy, and maintain a healthy uterine environment for development of the fetus"
+    },
+    {
+     "term": "combined oral contraceptives (COCs)",
+     "definition": "contraceptive drugs that contain both estrogen and progestin in varying dosages; the three categories are monophasic (contain a fixed ratio of estrogen and progestin), biphasic (contain a fixed dose of estrogen with a varying dose of progestin), and triphasic (contain low doses of both estrogen and progestin with a varying dose of estrogen)"
+    },
+    {
+     "term": "contraceptives",
+     "definition": "medications and devices that prevent a female from becoming pregnant"
+    },
+    {
+     "term": "estradiol",
+     "definition": "hormone used primarily for relief of menopause symptoms; used for hormone replacement therapy"
+    },
+    {
+     "term": "first-day start method",
+     "definition": "a method of initiating a contraceptive when the client starts the contraceptive on day 1 of the menstrual cycle and continues as directed"
+    },
+    {
+     "term": "hormone replacement therapy (HRT)",
+     "definition": "the use of hormones postmenopause to decrease symptoms and complications of menopause"
+    },
+    {
+     "term": "implanted contraceptive devices",
+     "definition": "devices containing a hormone that are place under the skin of the inner upper arm for the purpose of contraception"
+    },
+    {
+     "term": "intrauterine devices (IUD)",
+     "definition": "devices containing either a hormone or copper, designed to be placed within the uterus for the purpose of contraception"
+    },
+    {
+     "term": "progestin-only contraceptives",
+     "definition": "contraceptive drugs that do not have estrogen; they only contain progestin"
+    },
+    {
+     "term": "quick start method",
+     "definition": "a method of initiating oral contraception drugs where the client takes the first dose of the medication on the day of the visit rather than waiting until after a monthly period begins"
+    },
+    {
+     "term": "sexually transmitted infections (STIs)",
+     "definition": "infections involving internal and external sex organs that are transmitted by sexual intercourse or intimate contact with sex organs; may be viral, bacterial, or fungal"
+    },
+    {
+     "term": "Sunday start method",
+     "definition": "a method of initiating oral contraceptive drugs where the client takes the first dose of medication on the first Sunday after a menstrual period starts"
+    },
+    {
+     "term": "abortifacients",
+     "definition": "medications that cause complete evacuation of the contents of the uterus"
+    },
+    {
+     "term": "lactation",
+     "definition": "the secretion of breast milk by the mammary glands"
+    },
+    {
+     "term": "oxytocics",
+     "definition": "medications that stimulate the uterus to contract"
+    },
+    {
+     "term": "teratogenic",
+     "definition": "any substance taken by the birthing parent that can cause serious birth defects in a fetus"
+    },
+    {
+     "term": "tocolytics",
+     "definition": "medications that delay uterine contractions by relaxing the uterine muscle"
+    },
+    {
+     "term": "trophoblasts",
+     "definition": "the outer layer of cells of an embryo, which become the placenta"
+    },
+    {
+     "term": "estrogen receptor modulators (ERMs)",
+     "definition": "nonhormone drugs that stimulate or block estrogen receptor sites; used to treat osteoporosis in postmenopause"
+    },
+    {
+     "term": "osteopenia",
+     "definition": "the condition in which bone is losing density"
+    },
+    {
+     "term": "osteoporosis",
+     "definition": "the condition when bone loss is significant and bone has become porous and brittle"
+    },
+    {
+     "term": "andropause",
+     "definition": "time of decreased production of testosterone, atrophy of interstitial cells, and lessened sexual activity; comparable to female menopause"
+    },
+    {
+     "term": "anabolic steroids",
+     "definition": "a category of medications, analogues to testosterone, used to enhance tissue building and stimulate production of red blood cells"
+    },
+    {
+     "term": "antiandrogens",
+     "definition": "medications that compete with testosterone for androgen-receptor binding sites and work against androgens and testosterone"
+    },
+    {
+     "term": "delayed puberty",
+     "definition": "condition when the male sex characteristics do not develop at the expected time in puberty"
+    },
+    {
+     "term": "hypogonadism",
+     "definition": "condition in which testes are undeveloped and the development of sex organs and secondary sex characteristics is delayed or absent"
+    },
+    {
+     "term": "phosphodiesterase 5 (PDE5) inhibitors",
+     "definition": "a group of medications developed to aid in penile erection for the purpose of sexual intercourse"
+    },
+    {
+     "term": "5-alpha-reductase inhibitors",
+     "definition": "medication used to treat BPH; works by shrinking the prostate gland"
+    },
+    {
+     "term": "alpha blockers",
+     "definition": "medication used to treat BPH; works by relaxing the smooth muscle of the prostate and bladder neck"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "title": "Transgender and Nonbinary Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "cisgender",
+     "definition": "individuals whose sex assigned at birth and gender identity are congruent"
+    },
+    {
+     "term": "gender dysphoria",
+     "definition": "a deep sense of unease, anxiety, or discomfort that may occur in people whose gender does not align with their sex assigned at birth"
+    },
+    {
+     "term": "gender expression",
+     "definition": "ways in which a person outwardly expresses their gender identity"
+    },
+    {
+     "term": "gender fluid",
+     "definition": "a person who does not identify with a single fixed gender or has a changing or unfixed gender identity"
+    },
+    {
+     "term": "gender identity",
+     "definition": "a person’s deeply held beliefs about who they are from a sexual perspective and with which, if any, gender they identify"
+    },
+    {
+     "term": "gender nonconforming",
+     "definition": "a gender presentation that is outside the typical binary presentation; it can also define an individual who identifies outside the man–woman binary."
+    },
+    {
+     "term": "nonbinary",
+     "definition": "an individual whose gender identity does not fit into the man–woman dichotomy"
+    },
+    {
+     "term": "transgender",
+     "definition": "a broad term used by individuals whose sex assigned at birth does not match the gender they feel they are"
+    },
+    {
+     "term": "transsexual",
+     "definition": "a term that sometimes may be used interchangeably with transgender to indicate an individual whose sex assigned at birth and gender identity do not match"
+    },
+    {
+     "term": "gynecomastia",
+     "definition": "a condition in which male breast tissue becomes enlarged and overdeveloped"
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "title": "Ophthalmic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "accommodation",
+     "definition": "ability of the lens to change shape when looking alternatively at a near object and far object"
+    },
+    {
+     "term": "aqueous humor",
+     "definition": "fluid typically produced in the posterior chamber of the eye, which nourishes the internal structures and maintains a homeostatic eye pressure"
+    },
+    {
+     "term": "astigmatism",
+     "definition": "when the cornea or lens is curved more steeply in one direction, causing light to focus on multiple points of the retina"
+    },
+    {
+     "term": "canaloplasty",
+     "definition": "eye surgery that uses a microcatheter to cannulate Schlemm’s canal in order to restore aqueous humor outflow to lower intraocular pressure"
+    },
+    {
+     "term": "cataracts",
+     "definition": "cloudy areas on the lens of the eye from the breakdown of proteins that affect vision"
+    },
+    {
+     "term": "cones",
+     "definition": "receptors on the retina for daytime and color vision"
+    },
+    {
+     "term": "conjunctivitis",
+     "definition": "infection and inflammation of the conjunctiva, causing redness and irritation; also referred to as “pink eye”"
+    },
+    {
+     "term": "external ocular structures",
+     "definition": "structures outside the eye responsible for protecting the eye and allowing the eye to rotate and move up and down"
+    },
+    {
+     "term": "glaucoma",
+     "definition": "group of diseases caused by obstruction or excess production of aqueous humor, resulting in loss of peripheral vision"
+    },
+    {
+     "term": "hyperopia",
+     "definition": "a condition in which light refracts behind the retina, resulting in close objects appearing blurry and far objects being clearly seen; also known as farsightedness"
+    },
+    {
+     "term": "internal ocular structures",
+     "definition": "structures inside the eye responsible for light accommodation, eye color, fluid to support eye pressure homeostasis, and the optic nerve"
+    },
+    {
+     "term": "macular degeneration",
+     "definition": "degeneration of the central portion of the retina, causing gradual loss of central vision"
+    },
+    {
+     "term": "myopia",
+     "definition": "a condition in which light refracts in front of the retina, resulting in far objects appearing blurry and near objects being clearly seen; also known as nearsightedness"
+    },
+    {
+     "term": "photophobia",
+     "definition": "abnormal sensitivity to light"
+    },
+    {
+     "term": "presbyopia",
+     "definition": "a condition that occurs as one ages; the lens thickens and becomes less elastic, which makes it difficult for the eyes to accommodate"
+    },
+    {
+     "term": "refractive errors",
+     "definition": "when light does not shine directly on the retina, causing distorted vision"
+    },
+    {
+     "term": "rods",
+     "definition": "receptors on the retina for nighttime vison"
+    },
+    {
+     "term": "trabeculectomy",
+     "definition": "eye surgery that creates a bypass of obstructed aqueous fluid in the trabecular network to prevent further loss of vision in glaucoma"
+    },
+    {
+     "term": "conjunctival hyperemia",
+     "definition": "excess of blood in the eye’s vessels, causing redness"
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "title": "Otic Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "barotrauma",
+     "definition": "trauma that occurs when the air pressure in the middle ear does not equalize with ambient pressure"
+    },
+    {
+     "term": "benign paroxysmal positional vertigo (BPPV)",
+     "definition": "a condition of the inner ear where otoliths migrate into the inner ear fluid, causing a false sense of spinning"
+    },
+    {
+     "term": "cochlear nerve",
+     "definition": "one of two bifurcated nerves branching from the vestibulocochlear nerve; it transmits signals from the cochlea to the temporal lobe in the brain so sound can be heard"
+    },
+    {
+     "term": "eardrum",
+     "definition": "a thin flap that separates the external or outer ear and middle ear; it vibrates to sound, which initiates an intricate relay throughout the ear structures traversing from the bones of the middle ear to the inner ear’s cochlea where hearing occurs; also known as the tympanic membrane"
+    },
+    {
+     "term": "Eustachian tube",
+     "definition": "connects the middle ear to the nasal-sinus cavity"
+    },
+    {
+     "term": "external auditory canal",
+     "definition": "path from the external ear to the middle ear"
+    },
+    {
+     "term": "incus",
+     "definition": "one of three small bones in the middle ear; it transmits vibrations from the malleus to the stapes"
+    },
+    {
+     "term": "malleus",
+     "definition": "one of three small bones in the middle ear; it is located closest to the tympanic membrane and transmits auditory oscillations to the incus"
+    },
+    {
+     "term": "Ménière’s disease",
+     "definition": "occurs when fluid accumulates in the inner ear, which can be triggered by allergies, head injury, migraine headache; or viral infection; characterized by vertigo and hearing loss"
+    },
+    {
+     "term": "ossicles",
+     "definition": "three small bones in the middle ear, consisting of the malleus, incus, and stapes, that transmit oscillatory vibrations from one small bone to another; the stapes sends sound to the inner ear in a highly coordinated relay system"
+    },
+    {
+     "term": "otitis externa",
+     "definition": "inflammation and/or infection of the external ear canal characterized by itchiness, pain, and a red ear canal"
+    },
+    {
+     "term": "otitis media",
+     "definition": "an inflammation or infection of the middle ear; also known as swimmer’s ear"
+    },
+    {
+     "term": "otolith",
+     "definition": "a calcium carbonate crystal that normally resides in the base of the semicircular canal that can dislodge into the semicircular canal fluid and lead to bouts of vertigo"
+    },
+    {
+     "term": "stapes",
+     "definition": "one of three small bones in the middle ear; it moves fluid into the cochlea in the inner ear"
+    },
+    {
+     "term": "tinnitus",
+     "definition": "an ear disorder characterized by ringing or other annoying sounds in the ear"
+    },
+    {
+     "term": "tympanic cavity",
+     "definition": "an air-filled compartment separated from the external ear by the tympanic membrane; it communicates with the pharynx via the Eustachian tube"
+    },
+    {
+     "term": "vestibular nerve",
+     "definition": "one of two bifurcated nerves branching from the vestibulocochlear nerve; it controls motion and position"
+    },
+    {
+     "term": "vestibulocochlear nerve",
+     "definition": "the eighth cranial nerve, which transmits sound from the inner ear to the auditory cortex in the temporal lobe of the brain."
+    },
+    {
+     "term": "antihistamine",
+     "definition": "medication that relieves allergy symptoms, including stuffy nose and watery eyes"
+    },
+    {
+     "term": "cerumenolytic",
+     "definition": "a medication that softens and loosens ear wax to ease removal"
+    },
+    {
+     "term": "decongestant",
+     "definition": "a medication that shrinks swollen blood vessels and tissues in the nose to reduce nasal congestion and aid in relieving ear congestion"
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "title": "Dermatologic Disorder Drugs",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "dermis",
+     "definition": "the innermost layer of the skin, composed of two sublayers, found between the epidermis and hypodermis"
+    },
+    {
+     "term": "epidermis",
+     "definition": "the outermost layer of the skin, composed of five sublayers; rests above the dermis"
+    },
+    {
+     "term": "hypodermis",
+     "definition": "the foundation of the skin that anchors the dermis to muscles"
+    },
+    {
+     "term": "Langerhans cells",
+     "definition": "cells located within the epidermis that act against invading organisms"
+    },
+    {
+     "term": "papillae",
+     "definition": "fingerlike projections that extend from the dermis into the epidermis and hold the two layers together"
+    },
+    {
+     "term": "superficial fascia",
+     "definition": "the foundation of the skin that anchors the dermis to the muscles"
+    },
+    {
+     "term": "acne vulgaris",
+     "definition": "a skin condition in which skin pores and hair follicles become blocked, resulting in inflamed skin lesions"
+    },
+    {
+     "term": "sebum",
+     "definition": "an oily, lipid-based substance that lubricates the skin and hair"
+    },
+    {
+     "term": "plaque",
+     "definition": "a raised, well-demarcated skin lesion arising from damage or deposits on the skin"
+    },
+    {
+     "term": "psoriasis",
+     "definition": "a systemic condition of the skin resulting from increased skin cell mitosis"
+    },
+    {
+     "term": "atopic dermatitis (eczema)",
+     "definition": "a long-term, systemic inflammatory response mediated by both genetic and environmental factors expressed as patchy, red, inflamed lesions"
+    },
+    {
+     "term": "contact dermatitis",
+     "definition": "an acute inflammatory skin reaction to an aggravating factor resulting in local redness, itching, and fluid-filled vesicles"
+    },
+    {
+     "term": "cutaneous warts",
+     "definition": "bumps on the skin surface that result from a viral infection"
+    },
+    {
+     "term": "impetigo",
+     "definition": "a cutaneous bacterial infection that develops as a honey-colored crust on the skin surface"
+    },
+    {
+     "term": "rosacea",
+     "definition": "a reddened facial rash characterized by broken blood vessels and small red bumps"
+    },
+    {
+     "term": "vesicant",
+     "definition": "any IV drug capable of causing blistering and tissue damage if leakage around the IV site occurs"
+    }
+   ]
+  }
+ ]
+}
