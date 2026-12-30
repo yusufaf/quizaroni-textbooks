@@ -535,7 +535,7 @@
     },
     {
      "term": "angular velocity",
-     "definition": "( \\(\\mathbf{ω}\\) ) the rate of change in the angular position of an object following a circular path"
+     "definition": "( \\(\\boldsymbol{ω}\\) ) the rate of change in the angular position of an object following a circular path"
     },
     {
      "term": "arc length",

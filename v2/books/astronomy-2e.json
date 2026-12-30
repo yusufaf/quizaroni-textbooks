@@ -1326,7 +1326,7 @@
   {
    "number": 26,
    "title": "Galaxies",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "elliptical galaxy",
@@ -1343,6 +1343,10 @@
     {
      "term": "mass-to-light ratio",
      "definition": "the ratio of the total mass of a galaxy to its total luminosity, usually expressed in units of solar mass and solar luminosity; the mass-to-light ratio gives a rough indication of the types of stars contained within a galaxy and whether or not substantial quantities of dark matter are present"
+    },
+    {
+     "term": "type Ia supernova",
+     "definition": "a supernova formed by the explosion of a white dwarf in a binary system and reach a luminosity of about 4.5 × 10⁹ L\\({}_{\\text{Sun}}\\); can be used to determine distances to galaxies on a large scale"
     },
     {
      "term": "Hubble constant",

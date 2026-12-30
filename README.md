@@ -9,7 +9,7 @@ This project isn't affiliated with or endorsed by OpenStax.
 There are two feeds with the same layout. `v1/` is plain text only. `v2/` also has the entries whose equations need LaTeX, written between `\(` and `\)`, or `\[` and `\]` for an equation on its own line. It's checked against [KaTeX](https://katex.org).
 
 - `v1/index.json` lists the books, with their license and card counts. `unavailable` holds the OpenStax books that have no glossary this build can use.
-- `v1/books/<slug>.json` holds one book: its chapters, each with `cards` of `term` and `definition`. `skipped` counts the entries left out because the feed can't show them, such as images and, in `v1/`, equations with fractions. Simple equations are written on one line in both.
+- `v1/books/<slug>.json` holds one book: its chapters, each with `cards` of `term` and `definition`. `skipped` counts the entries left out because the feed can't show them, such as images and, in `v1/`, equations with fractions and some subscripts. Simple equations are written on one line in both.
 
 ## Licenses
 

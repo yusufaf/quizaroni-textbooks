@@ -86,6 +86,28 @@ describe('formulas that need LaTeX', () => {
         expect(show(content)).toBe(expected);
     });
 
+    test.each([
+        ['\\(\\boldsymbol{ω}\\)', tag('mi', bold)('ω')],
+        ['\\(\\mathbf{AB}\\)', tag('mi', bold)('AB')],
+        ['\\(\\mathbb{R}\\)', tag('mi', ' mathvariant="double-struck"')('R')],
+        [
+            '\\(\\genfrac{}{}{0pt}{}{n}{k}\\)',
+            tag('mfrac', ' linethickness="0pt"')(i('n'), i('k')),
+        ],
+        ['\\(\\sqrt[{[n]}]{x}\\)', tag('mroot')(i('x'), row(o('['), i('n'), o(']')))],
+        ['\\(kΔ\\frac{1}{2}\\)', i('k') + n('Δ') + half],
+        ['\\(1s^{2}2s^{1}\\)', n('1') + sup(i('s'), n('2')) + n('2') + sup(i('s'), n('1'))],
+    ])('keeps the meaning of %s', (expected, content) => {
+        expect(show(content)).toBe(expected);
+    });
+
+    test('shows a script Unicode lacks', () => {
+        const read = (xml: string) =>
+            mathText(parseDocument(`<p>${xml}</p>`, { xmlMode: true }));
+        expect(read('z<sub>Q</sub> is')).toBe('z\\({}_{\\text{Q}}\\) is');
+        expect(read('z<sub>2</sub>')).toBe('z₂');
+    });
+
     test('puts a block formula on its own line', () => {
         expect(show(half, ' display="block"')).toBe('\\[\\frac{1}{2}\\]');
     });
@@ -109,6 +131,18 @@ describe('formulas that need LaTeX', () => {
     });
 
     test.each([
+        ['a line break', half + tag('mspace', ' linebreak="newline"')() + n('3')],
+        ['a lost exponent', half + o('+') + i('x') + n('2')],
+        ['a split number', half + o('+') + n('10') + n('6')],
+        ['two equals signs', half + o('=') + o('=') + i('y')],
+        ['a double-struck x', tag('mi', ' mathvariant="double-struck"')('x')],
+        ['a bold function', tag('mstyle', bold)(i('det'), half)],
+        [
+            'a line inside a matrix',
+            tag('mtable', ' columnlines="none solid"')(
+                tag('mtr')(tag('mtd')(n('1')), tag('mtd')(n('2')))
+            ),
+        ],
         ['an unknown element', tag('menclose')(i('x'))],
         ['an unknown sign', frac(o('☃'), n('2'))],
         ['a missing part', frac(n('1'))],

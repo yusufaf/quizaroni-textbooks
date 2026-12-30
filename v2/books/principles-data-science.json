@@ -1350,7 +1350,7 @@
     },
     {
      "term": "vector",
-     "definition": "ordered list of numbers, \\(\\mathbf{x}=(x_{1},x_{2},\\dots ,x_{n})\\)"
+     "definition": "ordered list of numbers, \\(\\boldsymbol{x}=(x_{1},x_{2},\\dots ,x_{n})\\)"
     },
     {
      "term": "weight",

@@ -50,6 +50,22 @@ const refuse = (why: string): never => {
     throw new NotPlainText(why);
 };
 
+/** Renders with the app's options, so a formula it would refuse never gets there. */
+const toHtml = (tex: string, output: 'html' | 'mathml'): string => {
+    try {
+        return katex.renderToString(tex, {
+            trust: false,
+            throwOnError: true,
+            strict: 'ignore',
+            maxExpand: 100,
+            maxSize: 10,
+            output,
+        });
+    } catch (error) {
+        return refuse(`KaTeX: ${error instanceof Error ? error.message : error}`);
+    }
+};
+
 const textOf = (element: Element): string =>
     element.children
         .map((child) =>
@@ -85,14 +101,42 @@ const words = (text: string): string => {
 
 const children = (element: Element): Element[] => element.children.filter(isTag);
 
-const all = (element: Element): string =>
-    element.children
+// These say something that the signs alone don't.
+const LAYOUT = /^(columnspan|rowspan|columnlines|rowlines|frame|linebreak)$/;
+const PLAIN_LAYOUT = /^(1|none|auto|nobreak|goodbreak|badbreak|(none\s*)+)$/;
+const refuseLayout = ({ attribs }: Element) => {
+    for (const [name, value] of Object.entries(attribs)) {
+        if (LAYOUT.test(name) && !PLAIN_LAYOUT.test(value.trim())) refuse(name);
+    }
+};
+
+/** "x 2" and "10 6" have probably lost an exponent. */
+const refuseLooseNumber = (element: Element) => {
+    const parts = children(element);
+    parts.forEach((part, i) => {
+        const before = parts[i - 1];
+        // The books also write a Δ as a number.
+        if (!before || localName(part) !== 'mn' || !/\d/.test(textOf(part))) {
+            return;
+        }
+        const isLetter =
+            localName(before) === 'mi' && /^\s*\p{Ll}\s*$/u.test(textOf(before));
+        if (isLetter || (localName(before) === 'mn' && /\d/.test(textOf(before)))) {
+            refuse('loose number');
+        };
+    });
+};
+
+const all = (element: Element): string => {
+    refuseLooseNumber(element);
+    return element.children
         .map((child) => {
             if (isTag(child)) return write(child);
             if (isText(child) && child.data.trim()) refuse('loose text in math');
             return '';
         })
         .join('');
+};
 
 const parts = (element: Element, count: number): string[] => {
     const found = children(element);
@@ -101,6 +145,24 @@ const parts = (element: Element, count: number): string[] => {
 };
 const filled = (text: string | undefined) => text || refuse('empty part');
 
+/** Bold marks vectors, and KaTeX leaves it out for some letters. */
+const bold = (text: string, isItalic: boolean): string => {
+    if (!text.trim()) return text;
+    const inner = text
+        .replaceAll('\\text{', '\\textbf{')
+        .replace(/\\mathrm\{([^{}]*)\}/g, '$1');
+    const command =
+        isItalic || /[α-ωϵϕϑ]/.test(inner) ? '\\boldsymbol' : '\\mathbf';
+    const tex = /^\\textbf\{[^{}]*\}$/.test(inner)
+        ? inner
+        : `${command}{${inner}}`;
+    const html = toHtml(tex, 'html');
+    if (/\b(mathnormal|mathrm|mathit)\b|class="mop">[a-z]/.test(html)) {
+        refuse('bold');
+    }
+    return tex;
+};
+
 const styled = (element: Element, text: string): string => {
     const {
         mathvariant = 'normal',
@@ -108,13 +170,12 @@ const styled = (element: Element, text: string): string => {
         fontstyle = 'normal',
     } = element.attribs;
     const isItalic = fontstyle === 'italic' || mathvariant === 'italic';
-    if (fontweight === 'bold' || mathvariant === 'bold') {
-        // \mathbf leaves \text as it is.
-        const bold = text.replaceAll('\\text{', '\\textbf{');
-        return /^\\textbf\{[^{}]*\}$/.test(bold) ? bold : `\\mathbf{${bold}}`;
+    if (fontweight === 'bold' || /^bold(-italic)?$/.test(mathvariant)) {
+        return bold(text, isItalic || mathvariant === 'bold-italic');
     }
-    if (mathvariant === 'bold-italic') return `\\boldsymbol{${text}}`;
-    if (mathvariant === 'double-struck') return `\\mathbb{${text}}`;
+    if (mathvariant === 'double-struck') {
+        return /^[A-Z]$/.test(text) ? `\\mathbb{${text}}` : refuse('math font');
+    }
     if (isItalic || mathvariant === 'normal') return text;
     return refuse(`math font ${mathvariant}`);
 };
@@ -132,10 +193,14 @@ const over = (element: Element): string => {
 
 const table = (element: Element): string => {
     const rows = children(element).map((row) => {
+        refuseLayout(row);
         if (localName(row) !== 'mtr') refuse('table row');
-        return children(row).map((cell) =>
-            localName(cell) === 'mtd' ? styled(cell, all(cell)) : refuse('cell')
-        );
+        return children(row).map((cell) => {
+            refuseLayout(cell);
+            return localName(cell) === 'mtd'
+                ? styled(cell, all(cell))
+                : refuse('cell');
+        });
     });
     const width = Math.max(0, ...rows.map((row) => row.length));
     if (!width) refuse('empty table');
@@ -144,6 +209,7 @@ const table = (element: Element): string => {
 };
 
 const write = (element: Element): string => {
+    refuseLayout(element);
     switch (localName(element)) {
         case 'math':
         case 'mrow':
@@ -182,17 +248,20 @@ const write = (element: Element): string => {
             return parseFloat(element.attribs.width ?? '0') > 0 ? '\\;' : '';
         case 'mfrac': {
             const [top, bottom] = parts(element, 2);
-            const command =
-                element.attribs.linethickness === '0' ? '\\binom' : '\\frac';
-            return command === '\\binom'
+            const { linethickness = 'medium' } = element.attribs;
+            if (!/^(thin|medium|thick|[\d.]+\w*)$/.test(linethickness)) {
+                refuse('fraction line');
+            }
+            return parseFloat(linethickness) === 0
                 ? `\\genfrac{}{}{0pt}{}{${filled(top)}}{${filled(bottom)}}`
-                : `${command}{${filled(top)}}{${filled(bottom)}}`;
+                : `\\frac{${filled(top)}}{${filled(bottom)}}`;
         }
         case 'msqrt':
             return `\\sqrt{${filled(all(element).trim())}}`;
         case 'mroot': {
             const [inside, degree] = parts(element, 2);
-            return `\\sqrt[${filled(degree)}]{${filled(inside)}}`;
+            const index = /[[\]]/.test(degree!) ? `{${degree}}` : degree;
+            return `\\sqrt[${filled(index)}]{${filled(inside)}}`;
         }
         case 'msup': {
             const [base, up] = parts(element, 2);
@@ -249,10 +318,10 @@ const growBrackets = (source: string): string => {
     const bars = /^([^|]*)\|(\\begin\{array\}[^|]*\\end\{array\})\|([^|]*)$/.exec(tex);
     if (bars) return `${bars[1]}\\left|${bars[2]}\\right|${bars[3]}`;
     const cases = /^(.*?)\\\{\s*(\\begin\{array\}.*\\end\{array\})\s*(.*)$/s.exec(tex);
-    if (cases && !cases[3]!.includes('\\}')) {
+    if (cases && !/\\[{}]/.test(cases[3]!) && !/\\\{/.test(cases[1]!)) {
         return `${cases[1]}\\left\\{ ${cases[2]} \\right. ${cases[3]}`.trim();
     }
-    if (!TALL.test(tex) || tex.includes('\\left')) return tex;
+    if (!TALL.test(tex) || /\\left|\\sqrt\[|\\text\w*\{[^}]*[()[\]]/.test(tex)) return tex;
     // Only a lone outer pair: others might open and close in different parts.
     const outer = /^([^()[\]|]*)([([])([^()[\]]*)([)\]])([^()[\]]*)$/.exec(tex);
     return outer && TALL.test(outer[3]!)
@@ -298,33 +367,18 @@ const visibleText = (element: Element): string =>
         })
         .join('');
 
-// What the app uses, so that a formula it would refuse never gets there.
-const OPTIONS = {
-    trust: false,
-    throwOnError: true,
-    strict: 'ignore',
-    maxExpand: 100,
-    maxSize: 10,
-    output: 'mathml',
-} as const;
-
 /** A formula as LaTeX. Throws NotPlainText unless it shows every sign. */
 export const latexMath = (math: Element): string => {
-    const tex = growBrackets(
-        write(math)
-            .replace(/\s+/g, ' ')
-            // People see this when they edit the card.
-            .replace(/(?<!\\[a-zA-Z]+)\{([\p{L}\d])\}(?=[_^'])/gu, '$1')
-            .trim()
-    );
-    if (!tex) refuse('empty formula');
-    if (/\\[()[\]]/.test(tex)) refuse('delimiter in a formula');
-    let html = '';
-    try {
-        html = katex.renderToString(tex, OPTIONS);
-    } catch (error) {
-        refuse(`KaTeX: ${error instanceof Error ? error.message : error}`);
-    }
+    const plain = write(math)
+        .replace(/\s+/g, ' ')
+        // People see this when they edit the card.
+        .replace(/(?<!\\[a-zA-Z]+)\{([\p{L}\d])\}(?=[_^'])/gu, '$1')
+        .trim();
+    if (!plain) refuse('empty formula');
+    if (/\\[()[\]]/.test(plain)) refuse('delimiter in a formula');
+    if (/= ?=/.test(plain)) refuse('two relations');
+    const tex = growBrackets(plain);
+    const html = toHtml(tex, 'mathml');
     const shown = getElementsByTagName('math', parseDocument(html))[0]!;
     if (signs(visibleText(shown)) !== signs(visibleText(math))) {
         refuse('lost a sign');
@@ -332,4 +386,11 @@ export const latexMath = (math: Element): string => {
     const isDisplay =
         math.attribs.display === 'block' || tex.includes('\\begin{array}');
     return isDisplay ? `\\[${tex}\\]` : `\\(${tex}\\)`;
+};
+
+/** A sub or superscript in running text that Unicode has no letters for. */
+export const latexScript = (text: string, isUp: boolean): string => {
+    const tex = `{}${isUp ? '^' : '_'}{${words(text.trim()).trim() || refuse('empty script')}}`;
+    toHtml(tex, 'mathml');
+    return `\\(${tex}\\)`;
 };

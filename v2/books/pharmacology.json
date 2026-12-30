@@ -2066,7 +2066,7 @@
   {
    "number": 19,
    "title": "Heart Failure Drugs",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "afterload",
@@ -2151,6 +2151,10 @@
     {
      "term": "cardiac glycoside",
      "definition": "a classification of drugs that decrease heart rate and increase cardiac contraction by blocking the sodium-potassium ATPase pump"
+    },
+    {
+     "term": "I\\({}_{\\text{f}}\\) current inhibitor",
+     "definition": "a classification of drugs that inhibit cardiac pacemaker current (I\\({}_{\\text{f}}\\)), which causes lowered heart rate"
     },
     {
      "term": "ivabradine",

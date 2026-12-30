@@ -1006,8 +1006,12 @@
   {
    "number": 6,
    "title": "Composition of Substances and Solutions",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "Avogadro’s number (N\\({}_{\\text{A}}\\))",
+     "definition": "experimentally determined value of the number of entities comprising 1 mole of substance, equal to 6.022 × 10²³ mol⁻¹"
+    },
     {
      "term": "formula mass",
      "definition": "sum of the average masses for all atoms represented in a chemical formula; for covalent compounds, this is also the molecular mass"
@@ -1427,7 +1431,7 @@
   {
    "number": 9,
    "title": "Thermochemistry",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "calorie (cal)",
@@ -1564,6 +1568,10 @@
     {
      "term": "Born-Haber cycle",
      "definition": "thermochemical cycle relating the various energetic steps involved in the formation of an ionic solid from the relevant elements"
+    },
+    {
+     "term": "lattice energy (ΔH\\({}_{\\text{lattice}}\\))",
+     "definition": "energy required to separate one mole of an ionic solid into its component gaseous ions"
     }
    ]
   },
@@ -2039,7 +2047,7 @@
   {
    "number": 13,
    "title": "Fundamental Equilibrium Concepts",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "equilibrium",
@@ -2048,6 +2056,10 @@
     {
      "term": "reversible reaction",
      "definition": "chemical reaction that can proceed in both the forward and reverse directions under given conditions"
+    },
+    {
+     "term": "equilibrium constant (K)",
+     "definition": "value of the reaction quotient for a system at equilibrium; may be expressed using concentrations (K\\({}_{\\text{c}}\\)) or partial pressures (Kₚ)"
     },
     {
      "term": "heterogeneous equilibria",
@@ -2062,6 +2074,10 @@
      "definition": "when a reversible reaction has attained equilibrium at a given temperature, the reaction quotient remains constant"
     },
     {
+     "term": "reaction quotient (Q)",
+     "definition": "mathematical function describing the relative amounts of reactants and products in a reaction mixture; may be expressed in terms of concentrations (Q\\({}_{\\text{c}}\\)) or pressures (Qₚ)"
+    },
+    {
      "term": "Le Châtelier’s principle",
      "definition": "an equilibrium subjected to stress will shift in a way to counter the stress and re-establish equilibrium"
     }
@@ -2070,7 +2086,7 @@
   {
    "number": 14,
    "title": "Acid-Base Equilibria",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "acid ionization",
@@ -2109,6 +2125,10 @@
      "definition": "substance formed when an acid loses a proton"
     },
     {
+     "term": "ion-product constant for water (K\\({}_{\\text{w}}\\))",
+     "definition": "equilibrium constant for the autoionization of water"
+    },
+    {
      "term": "acidic",
      "definition": "a solution in which [H₃O⁺] > [OH⁻]"
     },
@@ -2131,6 +2151,10 @@
     {
      "term": "acid ionization constant (Kₐ)",
      "definition": "equilibrium constant for an acid ionization reaction"
+    },
+    {
+     "term": "base ionization constant (K\\({}_{\\text{b}}\\))",
+     "definition": "equilibrium constant for a base ionization reaction"
     },
     {
      "term": "leveling effect",
@@ -2193,7 +2217,7 @@
   {
    "number": 15,
    "title": "Equilibria of Other Reaction Classes",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "common ion effect",
@@ -2218,6 +2242,14 @@
     {
      "term": "coordinate covalent bond",
      "definition": "(also, dative bond) covalent bond in which both electrons originated from the same atom"
+    },
+    {
+     "term": "dissociation constant",
+     "definition": "(K\\({}_{\\text{d}}\\)) equilibrium constant for the decomposition of a complex ion into its components"
+    },
+    {
+     "term": "formation constant",
+     "definition": "(K\\({}_{\\text{f}}\\)) (also, stability constant) equilibrium constant for the formation of a complex ion from its components"
     },
     {
      "term": "Lewis acid",
@@ -2248,8 +2280,12 @@
   {
    "number": 16,
    "title": "Electrochemistry",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "electrode potential (E\\({}_{\\text{X}}\\))",
+     "definition": "the potential of a cell in which the half-cell of interest acts as a cathode when connected to the standard hydrogen electrode"
+    },
     {
      "term": "half cell",
      "definition": "component of a cell that contains the redox conjugate pair (“couple”) of a single reactant"
@@ -2269,6 +2305,10 @@
     {
      "term": "cell notation (schematic)",
      "definition": "symbolic representation of the components and reactions in an electrochemical cell"
+    },
+    {
+     "term": "cell potential (E\\({}_{\\text{cell}}\\))",
+     "definition": "difference in potential of the cathode and anode half-cells"
     },
     {
      "term": "galvanic (voltaic) cell",
@@ -2371,7 +2411,7 @@
   {
    "number": 17,
    "title": "Kinetics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "average rate",
@@ -2416,6 +2456,10 @@
     {
      "term": "reaction order",
      "definition": "value of an exponent in a rate law (for example, zero order for 0, first order for 1, second order for 2, and so on)"
+    },
+    {
+     "term": "half-life of a reaction (t\\({}_{\\text{l/2}}\\))",
+     "definition": "time required for half of a given amount of reactant to be consumed"
     },
     {
      "term": "integrated rate law",
@@ -2665,7 +2709,7 @@
   {
    "number": 19,
    "title": "Transition Metals and Coordination Chemistry",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "actinide series",
@@ -2792,8 +2836,16 @@
      "definition": "configuration of a geometrical isomer in which two similar groups are on opposite sides of an imaginary reference line on the molecule"
     },
     {
+     "term": "crystal field splitting (Δ\\({}_{\\text{oct}}\\))",
+     "definition": "difference in energy between the t\\({}_{\\text{2g}}\\) and e\\({}_{\\text{g}}\\) sets or t and e sets of orbitals"
+    },
+    {
      "term": "crystal field theory",
      "definition": "model that explains the energies of the orbitals in transition metals in terms of electrostatic interactions with the ligands but does not include metal ligand bonding"
+    },
+    {
+     "term": "e\\({}_{\\text{g}}\\) orbitals",
+     "definition": "set of two d orbitals that are oriented on the Cartesian axes for coordination complexes; in octahedral complexes, they are higher in energy than the t\\({}_{\\text{2g}}\\) orbitals"
     },
     {
      "term": "geometric isomers",
@@ -2820,6 +2872,10 @@
      "definition": "ligand that causes larger crystal field splittings"
     },
     {
+     "term": "t\\({}_{\\text{2g}}\\) orbitals",
+     "definition": "set of three d orbitals aligned between the Cartesian axes for coordination complexes; in octahedral complexes, they are lowered in energy compared to the e\\({}_{\\text{g}}\\) orbitals according to CFT"
+    },
+    {
      "term": "weak-field ligand",
      "definition": "ligand that causes small crystal field splittings"
     }
@@ -2828,7 +2884,7 @@
   {
    "number": 20,
    "title": "Nuclear Chemistry",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "band of stability",
@@ -2884,7 +2940,7 @@
     },
     {
      "term": "alpha particle",
-     "definition": "(α or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\textbf{He}\\) or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\mathbf{α})\\) high-energy helium nucleus; a helium atom that has lost two electrons and contains two protons and two neutrons"
+     "definition": "(α or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\textbf{He}\\) or \\({}_{\\mathbf{2}}^{\\mathbf{4}}\\boldsymbol{α})\\) high-energy helium nucleus; a helium atom that has lost two electrons and contains two protons and two neutrons"
     },
     {
      "term": "antimatter",
@@ -2892,11 +2948,11 @@
     },
     {
      "term": "beta particle",
-     "definition": "\\(\\mathbf{(β}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\textbf{e}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\mathbf{β}\\textbf{)}\\) high-energy electron"
+     "definition": "\\(\\boldsymbol{(β}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\textbf{e}\\) or \\({}_{\\mathbf{-1}}^{\\;\\mathbf{0}}\\boldsymbol{β}\\textbf{)}\\) high-energy electron"
     },
     {
      "term": "gamma ray",
-     "definition": "(γ or \\({}_{\\mathbf{0}}^{\\mathbf{0}}\\mathbf{γ}\\textbf{)}\\) short wavelength, high-energy electromagnetic radiation that exhibits wave-particle duality"
+     "definition": "(γ or \\({}_{\\mathbf{0}}^{\\mathbf{0}}\\boldsymbol{γ}\\textbf{)}\\) short wavelength, high-energy electromagnetic radiation that exhibits wave-particle duality"
     },
     {
      "term": "nuclear reaction",
@@ -2925,6 +2981,10 @@
     {
      "term": "gamma (γ) emission",
      "definition": "decay of an excited-state nuclide accompanied by emission of a gamma ray"
+    },
+    {
+     "term": "half-life (t\\({}_{\\text{1/2}}\\))",
+     "definition": "time required for half of the atoms in a radioactive sample to decay"
     },
     {
      "term": "parent nuclide",

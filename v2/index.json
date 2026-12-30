@@ -197,8 +197,8 @@
    },
    "url": "https://openstax.org/books/astronomy-2e/pages/1-introduction",
    "chapters": 29,
-   "cards": 345,
-   "skipped": 1
+   "cards": 346,
+   "skipped": 0
   },
   {
    "slug": "biology-2e",
@@ -215,8 +215,8 @@
    },
    "url": "https://openstax.org/books/biology-2e/pages/1-introduction",
    "chapters": 47,
-   "cards": 2351,
-   "skipped": 3
+   "cards": 2354,
+   "skipped": 0
   },
   {
    "slug": "biology-ap-courses-2e",
@@ -239,8 +239,8 @@
    },
    "url": "https://openstax.org/books/biology-ap-courses-2e/pages/1-introduction",
    "chapters": 38,
-   "cards": 1928,
-   "skipped": 3
+   "cards": 1931,
+   "skipped": 0
   },
   {
    "slug": "business-ethics",
@@ -396,8 +396,8 @@
    },
    "url": "https://openstax.org/books/chemistry-2e/pages/1-introduction",
    "chapters": 21,
-   "cards": 751,
-   "skipped": 15
+   "cards": 766,
+   "skipped": 0
   },
   {
    "slug": "chemistry-atoms-first-2e",
@@ -431,8 +431,8 @@
    },
    "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/1-introduction",
    "chapters": 21,
-   "cards": 752,
-   "skipped": 15
+   "cards": 767,
+   "skipped": 0
   },
   {
    "slug": "clinical-nursing-skills",
@@ -600,8 +600,8 @@
    },
    "url": "https://openstax.org/books/concepts-biology/pages/1-introduction",
    "chapters": 21,
-   "cards": 973,
-   "skipped": 2
+   "cards": 975,
+   "skipped": 0
   },
   {
    "slug": "elementary-algebra-2e",
@@ -1076,8 +1076,8 @@
    },
    "url": "https://openstax.org/books/pharmacology/pages/1-introduction",
    "chapters": 40,
-   "cards": 936,
-   "skipped": 1
+   "cards": 937,
+   "skipped": 0
   },
   {
    "slug": "physics",

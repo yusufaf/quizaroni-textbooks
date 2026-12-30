@@ -3208,7 +3208,7 @@
   {
    "number": 17,
    "title": "The Immune System and Disease",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "acellular",
@@ -3327,12 +3327,20 @@
      "definition": "an adaptive immune response that is controlled by T cells"
     },
     {
+     "term": "cytotoxic T lymphocyte (T\\({}_{\\text{C}}\\))",
+     "definition": "an adaptive immune cell that directly kills infected cells via enzymes, and that releases cytokines to enhance the immune response"
+    },
+    {
      "term": "dendritic cell",
      "definition": "an immune cell that processes antigen material and presents it on the surface of its cell in MHC class II molecules and induces an immune response in other cells"
     },
     {
      "term": "effector cell",
      "definition": "a lymphocyte that has differentiated, such as a B cell, plasma cell, or cytotoxic T cell"
+    },
+    {
+     "term": "helper T lymphocyte (T\\({}_{\\text{H}}\\))",
+     "definition": "a cell of the adaptive immune system that binds APCs via MHC class II molecules and stimulates B cells or secretes cytokines to initiate the immune response"
     },
     {
      "term": "humoral immune response",
