@@ -157,7 +157,7 @@ const bold = (text: string, isItalic: boolean): string => {
         ? inner
         : `${command}{${inner}}`;
     const html = toHtml(tex, 'html');
-    if (/\b(mathnormal|mathrm|mathit)\b|class="mop">[a-z]/.test(html)) {
+    if (/\b(mathnormal|mathrm|mathit)\b|class="mop[^"]*">[a-z]/.test(html)) {
         refuse('bold');
     }
     return tex;
@@ -226,7 +226,7 @@ const write = (element: Element): string => {
         case 'mi': {
             const text = textOf(element).trim();
             const name = functionName(text);
-            if (name) return name;
+            if (name) return styled(element, name);
             if (/^\p{L}{2,}$/u.test(text)) {
                 return styled(element, `\\mathrm{${symbols(text)}}`);
             }
@@ -318,7 +318,7 @@ const growBrackets = (source: string): string => {
     const bars = /^([^|]*)\|(\\begin\{array\}[^|]*\\end\{array\})\|([^|]*)$/.exec(tex);
     if (bars) return `${bars[1]}\\left|${bars[2]}\\right|${bars[3]}`;
     const cases = /^(.*?)\\\{\s*(\\begin\{array\}.*\\end\{array\})\s*(.*)$/s.exec(tex);
-    if (cases && !/\\[{}]/.test(cases[3]!) && !/\\\{/.test(cases[1]!)) {
+    if (cases && !cases.slice(1).some((part) => /\\[{}]/.test(part))) {
         return `${cases[1]}\\left\\{ ${cases[2]} \\right. ${cases[3]}`.trim();
     }
     if (!TALL.test(tex) || /\\left|\\sqrt\[|\\text\w*\{[^}]*[()[\]]/.test(tex)) return tex;

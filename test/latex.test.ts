@@ -136,6 +136,7 @@ describe('formulas that need LaTeX', () => {
         ['a split number', half + o('+') + n('10') + n('6')],
         ['two equals signs', half + o('=') + o('=') + i('y')],
         ['a double-struck x', tag('mi', ' mathvariant="double-struck"')('x')],
+        ['a bold function name', tag('mi', bold)('det') + half],
         ['a bold function', tag('mstyle', bold)(i('det'), half)],
         [
             'a line inside a matrix',
