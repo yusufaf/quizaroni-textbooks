@@ -15,7 +15,7 @@
  },
  "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction",
  "attribution": "Introductory Business Statistics 2e by Alexander Holmes, Barbara Illowsky, Susan Dean, Nancy Foreman, Kevin Hadley, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -246,7 +246,7 @@
   {
    "number": 3,
    "title": "Probability Topics",
-   "skipped": 4,
+   "skipped": 0,
    "cards": [
     {
      "term": "Conditional Probability",
@@ -269,8 +269,24 @@
      "definition": "a particular result of an experiment"
     },
     {
+     "term": "Probability",
+     "definition": "a number between zero and one, inclusive, that gives the likelihood that a specific event will occur; the foundation of statistics is given by the following 3 axioms (by A.N. Kolmogorov, 1930’s): Let S denote the sample space and A and B are two events in S. Then: 0 ≤ P(A) ≤ 1; If A and B are any two mutually exclusive events, then P(A ∪ B) = P(A) + P(B).; P(S) = 1"
+    },
+    {
      "term": "Sample Space",
      "definition": "the set of all possible outcomes of an experiment"
+    },
+    {
+     "term": "Intersection: the ∩ Event",
+     "definition": "An outcome is in the event A ∩ B if the outcome is in both A ∩ B at the same time."
+    },
+    {
+     "term": "Conditional Probability of A | B",
+     "definition": "P(A|B) is the probability that event A will occur given that the event B has already occurred."
+    },
+    {
+     "term": "Union: the ∪ Event",
+     "definition": "An outcome is in the event A ∪ B if the outcome is in A or is in B or is in both A and B."
     },
     {
      "term": "Independent Events",
@@ -532,7 +548,7 @@
   {
    "number": 13,
    "title": "Linear Regression and Correlation",
-   "skipped": 6,
+   "skipped": 3,
    "cards": [
     {
      "term": "Bivariate",
@@ -543,12 +559,24 @@
      "definition": "a system or model where more than one independent variable is being used to predict an outcome. There can only ever be one dependent variable, but there is no limit to the number of independent variables."
     },
     {
+     "term": "R – Correlation Coefficient",
+     "definition": "A number between −1 and 1 that represents the strength and direction of the relationship between “X” and “Y.” The value for “r” will equal 1 or −1 only if all the plotted points form a perfectly straight line."
+    },
+    {
      "term": "Linear",
      "definition": "a model that takes data and regresses it into a straight line equation."
     },
     {
      "term": "X – the independent variable",
      "definition": "This will sometimes be referred to as the “predictor” variable, because these values were measured in order to determine what possible outcomes could be predicted."
+    },
+    {
+     "term": "a is the symbol for the Y-Intercept",
+     "definition": "Sometimes written as b₀, because when writing the theoretical linear model β₀ is used to represent a coefficient for a population."
+    },
+    {
+     "term": "b is the symbol for Slope",
+     "definition": "The word coefficient will be used regularly for the slope, because it is a number that will always be next to the letter “x.” It will be written as b₁ when a sample is used, and β₁ will be used with a population or when writing the theoretical linear model."
     },
     {
      "term": "Sum of Squared Errors (SSE)",

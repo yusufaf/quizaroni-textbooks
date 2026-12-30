@@ -23,7 +23,7 @@
  },
  "url": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
  "attribution": "Introduction to Philosophy by Nathan Smith, Gregory Browne, Parish Conkling, Naomi Friedman, Allison Fritz, Daniel Garro, Jeremy Gallegos, Jon Gill, Gayle Horton, Maryellen Lo Bosco, Rebecca A. Longtin, Corey McCall, Kurt Stuke, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/introduction-philosophy/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

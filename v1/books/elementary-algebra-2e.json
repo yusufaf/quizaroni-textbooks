@@ -13,12 +13,12 @@
  },
  "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-introduction",
  "attribution": "Elementary Algebra 2e by Lynn Marecek, MaryAnne Anthony-Smith, Andrea Honeycutt Mathis, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/elementary-algebra-2e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Foundations",
-   "skipped": 10,
+   "skipped": 4,
    "cards": [
     {
      "term": "composite number",
@@ -27,6 +27,14 @@
     {
      "term": "counting numbers",
      "definition": "The counting numbers are the numbers 1, 2, 3, …"
+    },
+    {
+     "term": "divisible by a number",
+     "definition": "If a number m is a multiple of n, then m is divisible by n. (If 6 is a multiple of 3, then 6 is divisible by 3.)"
+    },
+    {
+     "term": "factors",
+     "definition": "If a·b = m, then a and b are factors of m. Since 3 · 4 = 12, then 3 and 4 are factors of 12."
     },
     {
      "term": "least common multiple",
@@ -65,6 +73,10 @@
      "definition": "A constant is a number whose value always stays the same."
     },
     {
+     "term": "equality symbol",
+     "definition": "The symbol “=” is called the equal sign. We read a = b as “a is equal to b.”"
+    },
+    {
      "term": "equation",
      "definition": "An equation is two expressions connected by an equal sign."
     },
@@ -93,8 +105,16 @@
      "definition": "A variable is a letter that represents a number whose value may change."
     },
     {
+     "term": "absolute value",
+     "definition": "The absolute value of a number is its distance from 0 on the number line. The absolute value of a number n is written as |n|."
+    },
+    {
      "term": "integers",
      "definition": "The whole numbers and their opposites are called the integers: ...−3, −2, −1, 0, 1, 2, 3..."
+    },
+    {
+     "term": "opposite",
+     "definition": "The opposite of a number is the number that is the same distance from zero on the number line but on the opposite side of zero: −a means the opposite of the number. The notation −a is read “the opposite of a.”"
     },
     {
      "term": "complex fraction",
@@ -145,6 +165,10 @@
      "definition": "A real number is a number that is either rational or irrational."
     },
     {
+     "term": "square and square root",
+     "definition": "If n² = m, then m is the square of n and n is a square root of m."
+    },
+    {
      "term": "additive identity",
      "definition": "The additive identity is the number 0; adding 0 to any number does not change its value."
     },
@@ -188,7 +212,7 @@
   {
    "number": 3,
    "title": "Math Models",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "amount of discount",
@@ -223,6 +247,10 @@
      "definition": "The rate of interest is a percent of the principal, usually expressed as a percent per year."
     },
     {
+     "term": "simple interest",
+     "definition": "Simple interest is the interest earned according to the formula I = Prt."
+    },
+    {
      "term": "mixture problems",
      "definition": "Mixture problems combine two or more items with different values together."
     }
@@ -231,8 +259,20 @@
   {
    "number": 4,
    "title": "Graphs",
-   "skipped": 17,
+   "skipped": 3,
    "cards": [
+    {
+     "term": "linear equation",
+     "definition": "A linear equation is of the form Ax + By = C, where A and B are not both zero, is called a linear equation in two variables."
+    },
+    {
+     "term": "ordered pair",
+     "definition": "An ordered pair (x, y) gives the coordinates of a point in a rectangular coordinate system."
+    },
+    {
+     "term": "origin",
+     "definition": "The point (0, 0) is called the origin. It is the point where the x-axis and y-axis intersect."
+    },
     {
      "term": "quadrant",
      "definition": "The x-axis and the y-axis divide a plane into four regions, called quadrants."
@@ -242,8 +282,36 @@
      "definition": "A grid system is used in algebra to show a relationship between two variables; also called the xy-plane or the ‘coordinate plane’."
     },
     {
+     "term": "x-coordinate",
+     "definition": "The first number in an ordered pair (x, y)."
+    },
+    {
+     "term": "y-coordinate",
+     "definition": "The second number in an ordered pair (x, y)."
+    },
+    {
+     "term": "graph of a linear equation",
+     "definition": "The graph of a linear equation Ax + By = C is a straight line. Every point on the line is a solution of the equation. Every solution of this equation is a point on this line."
+    },
+    {
+     "term": "horizontal line",
+     "definition": "A horizontal line is the graph of an equation of the form y = b. The line passes through the y-axis at (0, b)."
+    },
+    {
+     "term": "vertical line",
+     "definition": "A vertical line is the graph of an equation of the form x = a. The line passes through the x-axis at (a, 0)."
+    },
+    {
      "term": "intercepts of a line",
      "definition": "The points where a line crosses the x- axis and the y- axis are called the intercepts of the line."
+    },
+    {
+     "term": "x- intercept",
+     "definition": "The point (a, 0) where the line crosses the x- axis; the x- intercept occurs when y is zero."
+    },
+    {
+     "term": "y-intercept",
+     "definition": "The point (0, b) where the line crosses the y- axis; the y- intercept occurs when x is zero."
     },
     {
      "term": "geoboard",
@@ -272,6 +340,22 @@
     {
      "term": "perpendicular lines",
      "definition": "Lines in the same plane that form a right angle."
+    },
+    {
+     "term": "slope-intercept form of an equation of a line",
+     "definition": "The slope–intercept form of an equation of a line with slope m and y-intercept, (0, b) is, y = mx + b."
+    },
+    {
+     "term": "point–slope form",
+     "definition": "The point–slope form of an equation of a line with slope m and containing the point (x₁, y₁) is y − y₁ = m(x − x₁)."
+    },
+    {
+     "term": "boundary line",
+     "definition": "The line with equation Ax + By = C that separates the region where Ax + By > C from the region where Ax + By < C."
+    },
+    {
+     "term": "solution of a linear inequality",
+     "definition": "An ordered pair (x, y) is a solution to a linear inequality the inequality is true when we substitute the values of x and y."
     }
    ]
   },
@@ -325,7 +409,7 @@
   {
    "number": 6,
    "title": "Polynomials",
-   "skipped": 4,
+   "skipped": 1,
    "cards": [
     {
      "term": "binomial",
@@ -344,6 +428,10 @@
      "definition": "The degree of a term is the exponent of its variable."
     },
     {
+     "term": "monomial",
+     "definition": "A monomial is a term of the form axᵐ, where a is a constant and m is a whole number; a monomial has exactly one term."
+    },
+    {
      "term": "polynomial",
      "definition": "A polynomial is a monomial, or two or more monomials combined by addition or subtraction."
     },
@@ -354,6 +442,14 @@
     {
      "term": "trinomial",
      "definition": "A trinomial is a polynomial with exactly three terms."
+    },
+    {
+     "term": "conjugate pair",
+     "definition": "A conjugate pair is two binomials of the form (a − b), (a + b); the pair of binomials each have the same first term and the same last term, but one binomial is a sum and the other is a difference."
+    },
+    {
+     "term": "scientific notation",
+     "definition": "A number is expressed in scientific notation when it is of the form a × 10ⁿ where a ≥ 1 and a < 10 and n is an integer."
     }
    ]
   },
@@ -410,8 +506,16 @@
   {
    "number": 9,
    "title": "Roots and Radicals",
-   "skipped": 7,
+   "skipped": 4,
    "cards": [
+    {
+     "term": "square of a number",
+     "definition": "If n² = m, then m is the square of n"
+    },
+    {
+     "term": "square root of a number",
+     "definition": "If n² = m, then n is a square root of m"
+    },
     {
      "term": "like square roots",
      "definition": "Square roots with the same radicand are called like square roots."
@@ -425,6 +529,10 @@
      "definition": "An equation in which the variable is in the radicand of a square root is called a radical equation"
     },
     {
+     "term": "nth root of a number",
+     "definition": "If bⁿ = a, then b is an nth root of a."
+    },
+    {
      "term": "like radicals",
      "definition": "Radicals with the same index and same radicand are called like radicals."
     }
@@ -433,19 +541,47 @@
   {
    "number": 10,
    "title": "Quadratic Equations",
-   "skipped": 9,
+   "skipped": 2,
    "cards": [
+    {
+     "term": "quadratic equation",
+     "definition": "A quadratic equation is an equation of the form ax² + bx + c = 0, where a ≠ 0."
+    },
     {
      "term": "completing the square",
      "definition": "Completing the square is a method used to solve quadratic equations."
+    },
+    {
+     "term": "consecutive even integers",
+     "definition": "Consecutive even integers are even integers that follow right after one another. If an even integer is represented by n, the next consecutive even integer is n + 2, and the next after that is n + 4."
+    },
+    {
+     "term": "consecutive odd integers",
+     "definition": "Consecutive odd integers are odd integers that follow right after one another. If an odd integer is represented by n, the next consecutive odd integer is n + 2, and the next after that is n + 4."
+    },
+    {
+     "term": "axis of symmetry",
+     "definition": "The axis of symmetry is the vertical line passing through the middle of the parabola y = ax² + bx + c."
     },
     {
      "term": "parabola",
      "definition": "The graph of a quadratic equation in two variables is a parabola."
     },
     {
+     "term": "quadratic equation in two variables",
+     "definition": "A quadratic equation in two variables, where a, b, and c are real numbers and a ≠ 0 is an equation of the form y = ax² + bx + c."
+    },
+    {
      "term": "vertex",
      "definition": "The point on the parabola that is on the axis of symmetry is called the vertex of the parabola; it is the lowest or highest point on the parabola, depending on whether the parabola opens upwards or downwards."
+    },
+    {
+     "term": "x-intercepts of a parabola",
+     "definition": "The x-intercepts are the points on the parabola where y = 0."
+    },
+    {
+     "term": "y-intercept of a parabola",
+     "definition": "The y-intercept is the point on the parabola where x = 0."
     }
    ]
   }

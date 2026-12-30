@@ -26,7 +26,7 @@
  },
  "url": "https://openstax.org/books/principles-management/pages/1-introduction",
  "attribution": "Principles of Management by David S. Bright, Anastasia H. Cortes, Eva Hartmann, K. Praveen Parboteeah, Jon L. Pierce, Monique Reece, Amit Shah, Siri Terjesen, Joseph Weiss, Margaret A. White, Donald G. Gardner, Jason Lambert, Laura M. Leduc, Joy Leopold, Jeffrey Muldoon, James S. O’Rourke, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/principles-management/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

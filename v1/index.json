@@ -22,9 +22,9 @@
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
    },
    "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-introduction-to-prerequisites",
-   "chapters": 12,
-   "cards": 260,
-   "skipped": 125
+   "chapters": 13,
+   "cards": 360,
+   "skipped": 25
   },
   {
    "slug": "american-government-4e",
@@ -296,8 +296,8 @@
    },
    "url": "https://openstax.org/books/calculus-volume-1/pages/1-introduction",
    "chapters": 6,
-   "cards": 75,
-   "skipped": 121
+   "cards": 152,
+   "skipped": 44
   },
   {
    "slug": "calculus-volume-2",
@@ -329,8 +329,8 @@
    },
    "url": "https://openstax.org/books/calculus-volume-2/pages/1-introduction",
    "chapters": 7,
-   "cards": 83,
-   "skipped": 80
+   "cards": 135,
+   "skipped": 28
   },
   {
    "slug": "calculus-volume-3",
@@ -362,8 +362,8 @@
    },
    "url": "https://openstax.org/books/calculus-volume-3/pages/1-introduction",
    "chapters": 7,
-   "cards": 110,
-   "skipped": 115
+   "cards": 165,
+   "skipped": 60
   },
   {
    "slug": "chemistry-2e",
@@ -396,8 +396,8 @@
    },
    "url": "https://openstax.org/books/chemistry-2e/pages/1-introduction",
    "chapters": 21,
-   "cards": 724,
-   "skipped": 42
+   "cards": 727,
+   "skipped": 39
   },
   {
    "slug": "chemistry-atoms-first-2e",
@@ -431,8 +431,8 @@
    },
    "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/1-introduction",
    "chapters": 21,
-   "cards": 725,
-   "skipped": 42
+   "cards": 728,
+   "skipped": 39
   },
   {
    "slug": "clinical-nursing-skills",
@@ -487,8 +487,8 @@
    },
    "url": "https://openstax.org/books/college-algebra-2e/pages/1-introduction-to-prerequisites",
    "chapters": 9,
-   "cards": 206,
-   "skipped": 91
+   "cards": 285,
+   "skipped": 12
   },
   {
    "slug": "college-algebra-corequisite-support-2e",
@@ -504,8 +504,8 @@
    },
    "url": "https://openstax.org/books/college-algebra-corequisite-support-2e/pages/1-introduction-to-prerequisites",
    "chapters": 9,
-   "cards": 206,
-   "skipped": 91
+   "cards": 285,
+   "skipped": 12
   },
   {
    "slug": "college-physics-2e",
@@ -525,8 +525,8 @@
    },
    "url": "https://openstax.org/books/college-physics-2e/pages/1-introduction-to-science-and-the-realm-of-physics-physical-quantities-and-units",
    "chapters": 34,
-   "cards": 818,
-   "skipped": 118
+   "cards": 882,
+   "skipped": 54
   },
   {
    "slug": "college-physics-ap-courses-2e",
@@ -552,8 +552,8 @@
    },
    "url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/1-connection-for-ap-r-courses",
    "chapters": 34,
-   "cards": 818,
-   "skipped": 118
+   "cards": 882,
+   "skipped": 54
   },
   {
    "slug": "concepts-biology",
@@ -618,8 +618,8 @@
    },
    "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-introduction",
    "chapters": 10,
-   "cards": 91,
-   "skipped": 53
+   "cards": 125,
+   "skipped": 19
   },
   {
    "slug": "entrepreneurship",
@@ -714,8 +714,8 @@
    },
    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/1-introduction",
    "chapters": 12,
-   "cards": 108,
-   "skipped": 45
+   "cards": 143,
+   "skipped": 10
   },
   {
    "slug": "introduction-anthropology",
@@ -890,8 +890,8 @@
    },
    "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction",
    "chapters": 13,
-   "cards": 112,
-   "skipped": 31
+   "cards": 119,
+   "skipped": 24
   },
   {
    "slug": "introductory-statistics-2e",
@@ -1096,8 +1096,8 @@
    },
    "url": "https://openstax.org/books/physics/pages/1-introduction",
    "chapters": 23,
-   "cards": 447,
-   "skipped": 24
+   "cards": 465,
+   "skipped": 6
   },
   {
    "slug": "population-health",
@@ -1145,8 +1145,8 @@
    },
    "url": "https://openstax.org/books/prealgebra-2e/pages/1-introduction",
    "chapters": 11,
-   "cards": 78,
-   "skipped": 30
+   "cards": 96,
+   "skipped": 12
   },
   {
    "slug": "precalculus-2e",
@@ -1169,9 +1169,9 @@
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
    },
    "url": "https://openstax.org/books/precalculus-2e/pages/1-introduction-to-functions",
-   "chapters": 11,
-   "cards": 205,
-   "skipped": 113
+   "chapters": 12,
+   "cards": 288,
+   "skipped": 30
   },
   {
    "slug": "principles-financial-accounting",
@@ -1284,8 +1284,8 @@
    },
    "url": "https://openstax.org/books/principles-data-science/pages/1-introduction",
    "chapters": 10,
-   "cards": 408,
-   "skipped": 36
+   "cards": 421,
+   "skipped": 23
   },
   {
    "slug": "principles-economics-3e",
@@ -1309,8 +1309,8 @@
    },
    "url": "https://openstax.org/books/principles-economics-3e/pages/1-introduction",
    "chapters": 34,
-   "cards": 517,
-   "skipped": 2
+   "cards": 519,
+   "skipped": 0
   },
   {
    "slug": "principles-finance-2e",
@@ -1332,8 +1332,8 @@
    },
    "url": "https://openstax.org/books/principles-finance-2e/pages/1-why-it-matters",
    "chapters": 20,
-   "cards": 459,
-   "skipped": 4
+   "cards": 460,
+   "skipped": 3
   },
   {
    "slug": "principles-macroeconomics-3e",
@@ -1438,8 +1438,8 @@
    },
    "url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-introduction",
    "chapters": 20,
-   "cards": 304,
-   "skipped": 2
+   "cards": 306,
+   "skipped": 0
   },
   {
    "slug": "psychiatric-mental-health",
@@ -1518,8 +1518,8 @@
    },
    "url": "https://openstax.org/books/statistics/pages/1-introduction",
    "chapters": 13,
-   "cards": 128,
-   "skipped": 24
+   "cards": 130,
+   "skipped": 22
   },
   {
    "slug": "us-history",
@@ -1575,8 +1575,8 @@
    },
    "url": "https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
    "chapters": 17,
-   "cards": 302,
-   "skipped": 18
+   "cards": 313,
+   "skipped": 7
   },
   {
    "slug": "university-physics-volume-2",
@@ -1611,8 +1611,8 @@
    },
    "url": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
    "chapters": 16,
-   "cards": 263,
-   "skipped": 35
+   "cards": 288,
+   "skipped": 10
   },
   {
    "slug": "university-physics-volume-3",
@@ -1647,8 +1647,8 @@
    },
    "url": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
    "chapters": 11,
-   "cards": 360,
-   "skipped": 45
+   "cards": 393,
+   "skipped": 12
   },
   {
    "slug": "workplace-software-skills",
@@ -1671,8 +1671,8 @@
    },
    "url": "https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
    "chapters": 15,
-   "cards": 393,
-   "skipped": 1
+   "cards": 394,
+   "skipped": 0
   },
   {
    "slug": "world-history-volume-1",

@@ -43,7 +43,7 @@
  },
  "url": "https://openstax.org/books/concepts-biology/pages/1-introduction",
  "attribution": "Concepts of Biology by Nick Reeves, Jean DeSaix, Barbara Kuehner, Brenda Leady, Lisa Boggs, Sherryl Broverman, David Byres, Bernie Marcus, Flora Mhlanga, Madeline Mignone, Elizabeth Nash, Mark Newton, Diana Oliveras, Joel Piperberg, Ann Reisenauer, Lynn Rumfelt, Samantha Fowler, Rebecca Roush, James Wise, Mark Belk, Aaron Cassill, Karen Champ, Sue Chaplin, Diane Day, Michael Rutledge, Ann Paterson, Donald Slish, David Hunnicutt, Edward Saiff, Brian Shmaefsky, Gary Shultz, Anh-Hue Tu, Elena Zoubina, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/concepts-biology/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

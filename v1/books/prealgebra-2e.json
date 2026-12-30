@@ -13,7 +13,7 @@
  },
  "url": "https://openstax.org/books/prealgebra-2e/pages/1-introduction",
  "attribution": "Prealgebra 2e by Lynn Marecek, MaryAnne Anthony-Smith, Andrea Honeycutt Mathis, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/prealgebra-2e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -77,7 +77,7 @@
   {
    "number": 2,
    "title": "The Language of Algebra",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "expressions",
@@ -106,6 +106,14 @@
     {
      "term": "solution of an equation",
      "definition": "A solution to an equation is a value of a variable that makes a true statement when substituted into the equation. The process of finding the solution to an equation is called solving the equation."
+    },
+    {
+     "term": "multiple of a number",
+     "definition": "A number is a multiple of n if it is the product of a counting number and n."
+    },
+    {
+     "term": "divisibility",
+     "definition": "If a number m is a multiple of n, then we say that m is divisible by n."
     },
     {
      "term": "prime number",
@@ -221,8 +229,12 @@
   {
    "number": 6,
    "title": "Percents",
-   "skipped": 3,
+   "skipped": 1,
    "cards": [
+    {
+     "term": "percent",
+     "definition": "A percent is a ratio whose denominator is 100."
+    },
     {
      "term": "percent increase",
      "definition": "The percent increase is the percent the amount of increase is of the original amount."
@@ -246,13 +258,17 @@
     {
      "term": "sales tax",
      "definition": "The sales tax is a percent of the purchase price."
+    },
+    {
+     "term": "simple interest",
+     "definition": "If an amount of money, P, the principal, is invested for a period of t years at an annual interest rate r, the amount of interest, I, earned is I = Prt. Interest earned according to this formula is called simple interest."
     }
    ]
   },
   {
    "number": 7,
    "title": "The Properties of Real Numbers",
-   "skipped": 3,
+   "skipped": 2,
    "cards": [
     {
      "term": "Irrational number",
@@ -265,6 +281,10 @@
     {
      "term": "Additive Identity",
      "definition": "The additive identity is 0. When zero is added to any number, it does not change the value."
+    },
+    {
+     "term": "Additive Inverse",
+     "definition": "The opposite of a number is its additive inverse. The additive inverse of a is −a."
     },
     {
      "term": "Multiplicative Identity",
@@ -286,11 +306,15 @@
   {
    "number": 9,
    "title": "Math Models and Geometry",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "angle",
      "definition": "An angle is formed by two rays that share a common endpoint. Each ray is called a side of the angle."
+    },
+    {
+     "term": "complementary angles",
+     "definition": "If the sum of the measures of two angles is 90°, then they are called complementary angles."
     },
     {
      "term": "hypotenuse",
@@ -301,8 +325,16 @@
      "definition": "The sides of a right triangle adjacent to the right angle are called the legs."
     },
     {
+     "term": "right triangle",
+     "definition": "A right triangle is a triangle that has one 90° angle."
+    },
+    {
      "term": "similar figures",
      "definition": "In geometry, if two figures have exactly the same shape but different sizes, we say they are similar figures."
+    },
+    {
+     "term": "supplementary angles",
+     "definition": "If the sum of the measures of two angles is 180°, then they are called supplementary angles."
     },
     {
      "term": "triangle",
@@ -357,11 +389,15 @@
   {
    "number": 10,
    "title": "Polynomials",
-   "skipped": 5,
+   "skipped": 1,
    "cards": [
     {
      "term": "binomial",
      "definition": "A binomial is a polynomial with exactly two terms."
+    },
+    {
+     "term": "degree of a constant",
+     "definition": "The degree of a constant is 0."
     },
     {
      "term": "degree of a polynomial",
@@ -372,12 +408,24 @@
      "definition": "The degree of a term of a polynomial is the exponent of its variable."
     },
     {
+     "term": "monomial",
+     "definition": "A term of the form axᵐ, where a is a constant and m is a whole number, is called a monomial."
+    },
+    {
      "term": "polynomial",
      "definition": "A polynomial is a monomial, or two or more monomials, combined by addition or subtraction."
     },
     {
      "term": "trinomial",
      "definition": "A trinomial is a polynomial with exactly three terms."
+    },
+    {
+     "term": "zero exponent",
+     "definition": "If a is a non-zero number, then a⁰ = 1. Any nonzero number raised to the zero power is 1."
+    },
+    {
+     "term": "scientific notation",
+     "definition": "A number expressed in scientific notation when it is of the form a × 10ⁿ, where a ≥ 1 and a < 10, and n is an integer."
     },
     {
      "term": "greatest common factor",
@@ -388,8 +436,24 @@
   {
    "number": 11,
    "title": "Graphs",
-   "skipped": 8,
+   "skipped": 2,
    "cards": [
+    {
+     "term": "linear equation",
+     "definition": "An equation of the form Ax + By = C, where A and B are not both zero, is called a linear equation in two variables."
+    },
+    {
+     "term": "origin",
+     "definition": "The point (0, 0) is called the origin. It is the point where the x-axis and y-axis intersect."
+    },
+    {
+     "term": "quadrants",
+     "definition": "The x-axis and y-axis divide a rectangular coordinate system into four areas, called quadrants."
+    },
+    {
+     "term": "solution to a linear equation in two variables",
+     "definition": "An ordered pair (x, y) is a solution to the linear equation Ax + By = C, if the equation is a true statement when the x- and y-values of the ordered pair are substituted into the equation."
+    },
     {
      "term": "x-axis",
      "definition": "The x-axis is the horizontal axis in a rectangular coordinate system."
@@ -397,6 +461,14 @@
     {
      "term": "y-axis",
      "definition": "The y-axis is the vertical axis on a rectangular coordinate system."
+    },
+    {
+     "term": "horizontal line",
+     "definition": "A horizontal line is the graph of an equation that can be written in the form y = b. The line passes through the y-axis at (0, b)."
+    },
+    {
+     "term": "vertical line",
+     "definition": "A vertical line is the graph of an equation that can be written in the form x = a. The line passes through the x-axis at (a, 0)."
     },
     {
      "term": "intercepts of a line",

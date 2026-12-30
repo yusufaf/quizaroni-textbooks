@@ -23,7 +23,7 @@
  },
  "url": "https://openstax.org/books/pharmacology/pages/1-introduction",
  "attribution": "Pharmacology for Nurses by Tina Barbour-Taylor, Leah Mueller (Sabato), Donna Paris, Dorie Weaver, Stacey Amick, Patty Bartzak, Amy B. Britt, Brenda Brown, Jake Bush, Denise E. King, Jennifer Richter, Marjorie G. Webb, Adam Wood, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/pharmacology/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

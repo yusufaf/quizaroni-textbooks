@@ -27,7 +27,7 @@
  },
  "url": "https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
  "attribution": "Lifespan Development by Diana Riser, Rose Spielman, David Biek, Alisa Beyer, Bakhtawar Bhadha, Ellen Cotter, Kathleen Hughes, Deepti Karkhanis, Kris Kimbler, Julie Lazzara, Rebecca McDonald, Ronald Mossler, Paula Mullineaux, Amy Osmon, Jason Spiegelman, Erik Uliasz, John Woodman, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

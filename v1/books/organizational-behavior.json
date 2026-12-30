@@ -22,7 +22,7 @@
  },
  "url": "https://openstax.org/books/organizational-behavior/pages/1-introduction",
  "attribution": "Organizational Behavior by J. Stewart Black, David S. Bright, Donald G. Gardner, Eva Hartmann, Jason Lambert, Laura M. Leduc, Joy Leopold, James S. O’Rourke, Jon L. Pierce, Richard M. Steers, Siri Terjesen, Joseph Weiss, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/organizational-behavior/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

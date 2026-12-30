@@ -19,7 +19,7 @@
  },
  "url": "https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
  "attribution": "Workplace Software and Skills by Tammie Bolling, Angela Mitchell, Tanya Scott, Nyrobi Wheeler, Bridget Lepore, Janine Walton, Timothy Burgoyne, Rick Arguello, Valeree Falduto, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -1139,7 +1139,7 @@
   {
    "number": 10,
    "title": "Advanced Excel Formulas, Functions, and Techniques",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "array",
@@ -1160,6 +1160,10 @@
     {
      "term": "absolute cell reference",
      "definition": "one in which the cell reference is fixed, regardless of where you copy the formula"
+    },
+    {
+     "term": "comparison operators",
+     "definition": "inequality symbols used in math; includes <, >, ≥, ≤, =, and <>"
     },
     {
      "term": "complex formula",

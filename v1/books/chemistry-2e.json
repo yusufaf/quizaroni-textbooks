@@ -29,7 +29,7 @@
  },
  "url": "https://openstax.org/books/chemistry-2e/pages/1-introduction",
  "attribution": "Chemistry 2e by Paul Flowers, Don Frantz, Paul Hooker, George Kaminski, Jennifer Look, Carol Martinez, Andrew Eklund, Mark Blaser, Klaus Theopold, Richard Langley, Tom Sorensen, Allison Soult, Troy Milliken, Vicki Moravec, Jason Powell, Emad El-Giar, Simon Bott, Don Carpenetti, William R. Robinson, PhD, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -269,7 +269,7 @@
   {
    "number": 2,
    "title": "Atoms, Molecules, and Ions",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "Dalton’s atomic theory",
@@ -334,6 +334,10 @@
     {
      "term": "Dalton (Da)",
      "definition": "alternative unit equivalent to the atomic mass unit"
+    },
+    {
+     "term": "fundamental unit of charge",
+     "definition": "(also called the elementary charge) equals the magnitude of the charge of an electron (e) with e = 1.602 × 10⁻¹⁹ C"
     },
     {
      "term": "ion",
@@ -2834,7 +2838,7 @@
   {
    "number": 21,
    "title": "Nuclear Chemistry",
-   "skipped": 8,
+   "skipped": 6,
    "cards": [
     {
      "term": "band of stability",
@@ -3033,6 +3037,10 @@
      "definition": "SI unit for rate of radioactive decay; 1 Bq = 1 disintegration/s"
     },
     {
+     "term": "curie (Ci)",
+     "definition": "larger unit for rate of radioactive decay frequently used in medicine; 1 Ci = 3.7 × 10¹⁰ disintegrations/s"
+    },
+    {
      "term": "Geiger counter",
      "definition": "instrument that detects and measures radiation via the ionization produced in a Geiger-Müller tube"
     },
@@ -3043,6 +3051,10 @@
     {
      "term": "ionizing radiation",
      "definition": "radiation that can cause a molecule to lose an electron and form an ion"
+    },
+    {
+     "term": "millicurie (mCi)",
+     "definition": "larger unit for rate of radioactive decay frequently used in medicine; 1 Ci = 3.7 × 10¹⁰ disintegrations/s"
     },
     {
      "term": "nonionizing radiation",

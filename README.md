@@ -7,7 +7,7 @@ This project isn't affiliated with or endorsed by OpenStax.
 ## Data
 
 - `v1/index.json` lists the books, with their license and card counts. `unavailable` holds the OpenStax books that have no glossary this build can use.
-- `v1/books/<slug>.json` holds one book: its chapters, each with `cards` of `term` and `definition`. `skipped` counts the entries left out because plain text can't show them, such as equations.
+- `v1/books/<slug>.json` holds one book: its chapters, each with `cards` of `term` and `definition`. `skipped` counts the entries left out because plain text can't show them, such as equations with fractions. Simple equations are written on one line.
 
 ## Licenses
 

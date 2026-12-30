@@ -22,7 +22,7 @@
  },
  "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
  "attribution": "Maternal-Newborn Nursing by Amy Giles, Regina Prusinski, Laura Wallace, Leah Elliott, Rachel Hill, Debra Hrelic, Kelly LaMonica, Emily Langley, Rachael Mooney, JoAnn Peterson, Courtney Watson, Nicole Wheeler, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,

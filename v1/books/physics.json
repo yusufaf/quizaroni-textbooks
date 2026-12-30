@@ -15,12 +15,12 @@
  },
  "url": "https://openstax.org/books/physics/pages/1-introduction",
  "attribution": "Physics by Paul Peter Urone, Roger Hinrichs, Fatih Gozuacik, Denise Pattison, Catherine Tabor, OpenStax, CC BY 4.0. Access for free at https://openstax.org/books/physics/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "What is Physics?",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "atom",
@@ -135,6 +135,10 @@
      "definition": "the horizontal, or x-axis, variable, which is not influence by the second variable on the graph, the dependent variable"
     },
     {
+     "term": "inverse proportionality",
+     "definition": "a relation between two variables expressible by an equation of the form y = k/x where k stays constant when x and y change; the special form of inverse relationship that satisfies this equation"
+    },
+    {
      "term": "inverse relationship",
      "definition": "any relation between variables where one variable decreases as the other variable increases"
     },
@@ -171,6 +175,10 @@
      "definition": "how well repeated measurements generate the same or closely similar results"
     },
     {
+     "term": "quadratic relationship",
+     "definition": "relation between variables that can be expressed in the form y = ax² + bx + c, which produces a curved line when graphed"
+    },
+    {
      "term": "scientific notation",
      "definition": "way of writing numbers that are too large or small to be conveniently written in simple decimal form; the measurement is multiplied by a power of 10, which indicates the number of placeholder zeros in the measurement"
     },
@@ -185,6 +193,10 @@
     {
      "term": "significant figures",
      "definition": "when writing a number, the digits, or number of digits, that express the precision of a measuring tool used to measure the number"
+    },
+    {
+     "term": "slope",
+     "definition": "the ratio of the change of a graph on the y axis to the change along the x-axis, the value of m in the equation of a line, y = mx + b"
     },
     {
      "term": "uncertainty",
@@ -507,11 +519,15 @@
   {
    "number": 6,
    "title": "Circular and Rotational Motion",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "angle of rotation",
      "definition": "the ratio of the arc length to the radius of curvature of a circular path"
+    },
+    {
+     "term": "arc length",
+     "definition": "( Δs ) the distance traveled by an object along a circular path"
     },
     {
      "term": "circular motion",
@@ -775,7 +791,7 @@
   {
    "number": 10,
    "title": "Special Relativity",
-   "skipped": 4,
+   "skipped": 1,
    "cards": [
     {
      "term": "ether",
@@ -826,6 +842,18 @@
      "definition": "the length of an object within its own frame of reference, as opposed to the length observed by an observer moving relative to that frame of reference"
     },
     {
+     "term": "relativistic",
+     "definition": "having to do with modern relativity, such as the effects that become significant only when an object is moving close enough to the speed of light for γ to be significantly greater than 1"
+    },
+    {
+     "term": "relativistic energy",
+     "definition": "the total energy of a moving object or particle E = γmc², which includes both its rest energy mc² and its kinetic energy"
+    },
+    {
+     "term": "relativistic momentum",
+     "definition": "p = γmu, where γ is the relativistic factor, m is rest mass of an object, and u is the velocity relative to an observer"
+    },
+    {
      "term": "rest mass",
      "definition": "the mass of an object that is motionless with respect to its frame of reference"
     },
@@ -838,11 +866,15 @@
   {
    "number": 11,
    "title": "Thermal Energy, Heat, and Work",
-   "skipped": 4,
+   "skipped": 0,
    "cards": [
     {
      "term": "absolute zero",
      "definition": "lowest possible temperature; the temperature at which all molecular motion ceases"
+    },
+    {
+     "term": "Celsius scale",
+     "definition": "temperature scale in which the freezing point of water is 0 °C and the boiling point of water is 100 °C at 1 atm of pressure"
     },
     {
      "term": "degree Celsius",
@@ -851,6 +883,10 @@
     {
      "term": "degree Fahrenheit",
      "definition": "unit on the Fahrenheit temperature scale"
+    },
+    {
+     "term": "Fahrenheit scale",
+     "definition": "temperature scale in which the freezing point of water is 32 °F and the boiling point of water is 212 °F"
     },
     {
      "term": "heat",
@@ -881,8 +917,16 @@
      "definition": "heat transfer by the movement of fluid"
     },
     {
+     "term": "heat capacity",
+     "definition": "amount of heat necessary to change the temperature of a substance by 1.00 °C"
+    },
+    {
      "term": "radiation",
      "definition": "energy transferred by electromagnetic waves"
+    },
+    {
+     "term": "specific heat",
+     "definition": "amount of heat necessary to change the temperature of 1.00 kg of a substance by 1.00 °C"
     },
     {
      "term": "condensation",
@@ -1201,7 +1245,7 @@
   {
    "number": 16,
    "title": "Mirrors and Lenses",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "angle of incidence",
@@ -1234,6 +1278,10 @@
     {
      "term": "law of reflection",
      "definition": "the law that indicates the angle of reflection equals the angle of incidence"
+    },
+    {
+     "term": "law of refraction",
+     "definition": "the law that describes the relationship between refractive indices of materials on both sides of a boundary and the change in the path of light crossing the boundary, as given by the equation n₁ sin θ₁ = n₂ sin θ₂"
     },
     {
      "term": "ray",
@@ -1270,6 +1318,10 @@
     {
      "term": "refracted ray",
      "definition": "the light ray after it has been refracted"
+    },
+    {
+     "term": "Snell’s law",
+     "definition": "the law of refraction expressed mathematically as n₁ sin θ₁ = n₂ sin θ₂"
     },
     {
      "term": "total internal reflection",
@@ -1422,11 +1474,15 @@
   {
    "number": 19,
    "title": "Electrical Circuits",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "alternating current",
      "definition": "electric current whose direction alternates back and forth at regular intervals"
+    },
+    {
+     "term": "ampere",
+     "definition": "unit for electric current; one ampere is one coulomb per second ( 1 A = 1 C/s )"
     },
     {
      "term": "conventional current",
@@ -1627,7 +1683,7 @@
   {
    "number": 22,
    "title": "The Atom",
-   "skipped": 2,
+   "skipped": 1,
    "cards": [
     {
      "term": "energy-level diagram",
@@ -1660,6 +1716,10 @@
     {
      "term": "Rutherford scattering",
      "definition": "scattering of alpha particles by gold nuclei in the gold foil experiment"
+    },
+    {
+     "term": "Rydberg constant",
+     "definition": "a physical constant related to atomic spectra, with an established value of 1.097 × 10⁷m⁻¹"
     },
     {
      "term": "alpha decay",
@@ -1794,7 +1854,7 @@
   {
    "number": 23,
    "title": "Particle Physics",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "carrier particle",
@@ -1833,8 +1893,20 @@
      "definition": "a version of a cyclotron in which the frequency of the alternating voltage and the magnetic field strength are increased as the beam particles are accelerated"
     },
     {
+     "term": "W⁻ boson",
+     "definition": "negative carrier particle of the weak nuclear force"
+    },
+    {
+     "term": "W⁺ boson",
+     "definition": "positive carrier particle of the weak nuclear force"
+    },
+    {
      "term": "weak nuclear force",
      "definition": "fundamental force responsible for particle decay"
+    },
+    {
+     "term": "Z⁰ boson",
+     "definition": "neutral carrier particle of the weak nuclear force"
     },
     {
      "term": "annihilation",

@@ -28,16 +28,20 @@
  },
  "url": "https://openstax.org/books/calculus-volume-2/pages/1-introduction",
  "attribution": "Calculus Volume 2 by William Radulovich, Erica M. Rutter, David Smith, Gilbert Strang, Kirsten R. Messer, Alfred K. Mulzet, Nicoleta Virginia Bila, Sheri J. Boyd, Joyati Debnath, Edwin “Jed” Herman, Valeree Falduto, Elaine A. Terry, David Torain, Michelle Merriweather, Catherine Abbott, Joseph Lakey, Julie Levandosky, David McCune, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/calculus-volume-2/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
    "title": "Integration",
-   "skipped": 4,
+   "skipped": 1,
    "cards": [
     {
      "term": "left-endpoint approximation",
      "definition": "an approximation of the area under a curve computed by using the left endpoint of each subinterval to calculate the height of the vertical sides of each rectangle"
+    },
+    {
+     "term": "lower sum",
+     "definition": "a sum obtained by using the minimum value of f(x) on each subinterval"
     },
     {
      "term": "partition",
@@ -54,6 +58,10 @@
     {
      "term": "sigma notation",
      "definition": "(also, summation notation) the Greek letter sigma (Σ) indicates addition of the values; the values of the index above and below the sigma indicate where to begin the summation and where to end it"
+    },
+    {
+     "term": "upper sum",
+     "definition": "a sum obtained by using the maximum value of f(x) on each subinterval"
     },
     {
      "term": "average value of a function",
@@ -100,6 +108,10 @@
      "definition": "(also, evaluation theorem) we can evaluate a definite integral by evaluating the antiderivative of the integrand at the endpoints of the interval and subtracting"
     },
     {
+     "term": "mean value theorem for integrals",
+     "definition": "guarantees that a point c exists such that f(c) is equal to the average value of the function"
+    },
+    {
      "term": "net change theorem",
      "definition": "if we know the rate of change of a quantity, the net change theorem says the future quantity is equal to the initial quantity plus the integral of the rate of change of the quantity"
     },
@@ -116,7 +128,7 @@
   {
    "number": 2,
    "title": "Applications of Integration",
-   "skipped": 7,
+   "skipped": 1,
    "cards": [
     {
      "term": "cross-section",
@@ -159,6 +171,10 @@
      "definition": "a density function describes how mass is distributed throughout an object; it can be a linear density, expressed in terms of mass per unit length; an area density, expressed in terms of mass per unit area; or a volume density, expressed in terms of mass per unit volume; weight-density is also used to describe weight (rather than mass) per unit volume"
     },
     {
+     "term": "Hooke’s law",
+     "definition": "this law states that the force required to compress (or elongate) a spring is proportional to the distance the spring has been compressed (or stretched) from equilibrium; in other words, F = kx, where k is a constant"
+    },
+    {
      "term": "hydrostatic pressure",
      "definition": "the pressure exerted by water on a submerged object"
     },
@@ -185,13 +201,33 @@
     {
      "term": "theorem of Pappus for volume",
      "definition": "this theorem states that the volume of a solid of revolution formed by revolving a region around an external axis is equal to the area of the region multiplied by the distance traveled by the centroid of the region"
+    },
+    {
+     "term": "doubling time",
+     "definition": "if a quantity grows exponentially, the doubling time is the amount of time it takes the quantity to double, and is given by (ln 2)/k"
+    },
+    {
+     "term": "exponential decay",
+     "definition": "systems that exhibit exponential decay follow a model of the form y = y₀e⁻ᵏᵗ"
+    },
+    {
+     "term": "exponential growth",
+     "definition": "systems that exhibit exponential growth follow a model of the form y = y₀eᵏᵗ"
+    },
+    {
+     "term": "half-life",
+     "definition": "if a quantity decays exponentially, the half-life is the amount of time it takes the quantity to be reduced by half. It is given by (ln 2)/k"
+    },
+    {
+     "term": "catenary",
+     "definition": "a curve in the shape of the function y = a cosh(x/a) is a catenary; a cable of uniform density suspended between two supports assumes the shape of a catenary"
     }
    ]
   },
   {
    "number": 3,
    "title": "Techniques of Integration",
-   "skipped": 6,
+   "skipped": 5,
    "cards": [
     {
      "term": "power reduction formula",
@@ -214,6 +250,10 @@
      "definition": "a table that lists integration formulas"
     },
     {
+     "term": "absolute error",
+     "definition": "if B is an estimate of some quantity having an actual value of A, then the absolute error is given by |A − B|"
+    },
+    {
      "term": "numerical integration",
      "definition": "the variety of numerical methods used to estimate the value of a definite integral, including the midpoint rule, trapezoidal rule, and Simpson’s rule"
     },
@@ -226,8 +266,12 @@
   {
    "number": 4,
    "title": "Introduction to Differential Equations",
-   "skipped": 16,
+   "skipped": 0,
    "cards": [
+    {
+     "term": "differential equation",
+     "definition": "an equation involving a function y = y(x) and one or more of its derivatives"
+    },
     {
      "term": "general solution (or family of solutions)",
      "definition": "the entire set of solutions to a given differential equation"
@@ -235,6 +279,10 @@
     {
      "term": "initial value(s)",
      "definition": "a value or set of values that a solution of a differential equation satisfies for a fixed value of the independent variable"
+    },
+    {
+     "term": "initial velocity",
+     "definition": "the velocity at time t = 0"
     },
     {
      "term": "initial-value problem",
@@ -249,8 +297,28 @@
      "definition": "member of a family of solutions to a differential equation that satisfies a particular initial condition"
     },
     {
+     "term": "solution to a differential equation",
+     "definition": "a function y = f(x) that satisfies a given differential equation"
+    },
+    {
+     "term": "asymptotically semi-stable solution",
+     "definition": "y = k if it is neither asymptotically stable nor asymptotically unstable"
+    },
+    {
+     "term": "asymptotically stable solution",
+     "definition": "y = k if there exists ε > 0 such that for any value c ∈ (k − ε, k + ε) the solution to the initial-value problem y′ = f(x, y), y(x₀) = c approaches k as x approaches infinity"
+    },
+    {
+     "term": "asymptotically unstable solution",
+     "definition": "y = k if there exists ε > 0 such that for any value c ∈ (k − ε, k + ε) the solution to the initial-value problem y′ = f(x, y), y(x₀) = c never approaches k as x approaches infinity"
+    },
+    {
      "term": "direction field (slope field)",
      "definition": "a mathematical object used to graphically represent solutions to a first-order differential equation; at each point in a direction field, a line segment appears whose slope is equal to the slope of a solution to the differential equation passing through that point"
+    },
+    {
+     "term": "equilibrium solution",
+     "definition": "any solution to the differential equation of the form y = c, where c is a constant"
     },
     {
      "term": "Euler’s Method",
@@ -261,6 +329,18 @@
      "definition": "a curve graphed in a direction field that corresponds to the solution to the initial-value problem passing through a given point in the direction field"
     },
     {
+     "term": "step size",
+     "definition": "the increment h that is added to the x value at each step in Euler’s Method"
+    },
+    {
+     "term": "autonomous differential equation",
+     "definition": "an equation in which the right-hand side is a function of y alone"
+    },
+    {
+     "term": "separable differential equation",
+     "definition": "any equation that can be written in the form y′ = f(x)g(y)"
+    },
+    {
      "term": "separation of variables",
      "definition": "a method used to solve a separable differential equation"
     },
@@ -269,35 +349,99 @@
      "definition": "the maximum population of an organism that the environment can sustain indefinitely"
     },
     {
+     "term": "growth rate",
+     "definition": "the constant r > 0 in the exponential growth function P(t) = P₀eʳᵗ"
+    },
+    {
+     "term": "initial population",
+     "definition": "the population at time t = 0"
+    },
+    {
+     "term": "logistic differential equation",
+     "definition": "a differential equation that incorporates the carrying capacity K and growth rate r into a population model"
+    },
+    {
      "term": "phase line",
      "definition": "a visual representation of the behavior of solutions to an autonomous differential equation subject to various initial conditions"
     },
     {
      "term": "threshold population",
      "definition": "the minimum population that is necessary for a species to survive"
+    },
+    {
+     "term": "integrating factor",
+     "definition": "any function f(x) that is multiplied on both sides of a differential equation to make the side involving the unknown function equal to the derivative of a product of two functions"
+    },
+    {
+     "term": "linear",
+     "definition": "description of a first-order differential equation that can be written in the form a(x)y′ + b(x)y = c(x)"
+    },
+    {
+     "term": "standard form",
+     "definition": "the form of a first-order linear differential equation obtained by writing the differential equation in the form y′ + p(x)y = q(x)"
     }
    ]
   },
   {
    "number": 5,
    "title": "Sequences and Series",
-   "skipped": 26,
+   "skipped": 15,
    "cards": [
     {
      "term": "arithmetic sequence",
      "definition": "a sequence in which the difference between every pair of consecutive terms is the same is called an arithmetic sequence"
     },
     {
+     "term": "bounded above",
+     "definition": "a sequence {aₙ} is bounded above if there exists a constant M such that aₙ ≤ M for all positive integers n"
+    },
+    {
+     "term": "bounded below",
+     "definition": "a sequence {aₙ} is bounded below if there exists a constant M such that M ≤ aₙ for all positive integers n"
+    },
+    {
+     "term": "bounded sequence",
+     "definition": "a sequence {aₙ} is bounded if there exists a constant M such that |aₙ| ≤ M for all positive integers n"
+    },
+    {
+     "term": "convergent sequence",
+     "definition": "a convergent sequence is a sequence {aₙ} for which there exists a real number L such that aₙ is arbitrarily close to L as long as n is sufficiently large"
+    },
+    {
      "term": "divergent sequence",
      "definition": "a sequence that is not convergent is divergent"
+    },
+    {
+     "term": "explicit formula",
+     "definition": "a sequence may be defined by an explicit formula such that aₙ = f(n)"
+    },
+    {
+     "term": "geometric sequence",
+     "definition": "a sequence {aₙ} in which the ratio aₙ₊₁/aₙ is the same for all positive integers n is called a geometric sequence"
     },
     {
      "term": "index variable",
      "definition": "the subscript used to define the terms in a sequence is called the index"
     },
     {
+     "term": "limit of a sequence",
+     "definition": "the real number L to which a sequence converges is called the limit of the sequence"
+    },
+    {
      "term": "monotone sequence",
      "definition": "an increasing or decreasing sequence"
+    },
+    {
+     "term": "recurrence relation",
+     "definition": "a recurrence relation is a relationship in which a term aₙ in a sequence is defined in terms of earlier terms in the sequence"
+    },
+    {
+     "term": "sequence",
+     "definition": "an ordered list of numbers of the form a₁, a₂, a₃, … is a sequence"
+    },
+    {
+     "term": "term",
+     "definition": "the number aₙ in the sequence {aₙ} is called the n th term of the sequence"
     },
     {
      "term": "unbounded sequence",
@@ -314,17 +458,37 @@
     {
      "term": "telescoping series",
      "definition": "a telescoping series is one in which most of the terms cancel in each of the partial sums"
+    },
+    {
+     "term": "alternating series test",
+     "definition": "for an alternating series of either form, if bₙ₊₁ ≤ bₙ for all integers n ≥ 1 and bₙ → 0, then an alternating series converges"
     }
    ]
   },
   {
    "number": 6,
    "title": "Power Series",
-   "skipped": 10,
+   "skipped": 6,
    "cards": [
     {
      "term": "interval of convergence",
      "definition": "the set of real numbers x for which a power series converges"
+    },
+    {
+     "term": "radius of convergence",
+     "definition": "if there exists a real number R > 0 such that a power series centered at x = a converges for |x − a| < R and diverges for |x − a| > R, then R is the radius of convergence; if the power series only converges at x = a, the radius of convergence is R = 0; if the power series converges for all real numbers x, the radius of convergence is R = ∞"
+    },
+    {
+     "term": "Maclaurin polynomial",
+     "definition": "a Taylor polynomial centered at 0; the nth Taylor polynomial for f at 0 is the nth Maclaurin polynomial for f"
+    },
+    {
+     "term": "Maclaurin series",
+     "definition": "a Taylor series for a function f at x = 0 is known as a Maclaurin series for f"
+    },
+    {
+     "term": "Taylor series",
+     "definition": "a power series at a that converges to a function f on some open interval containing a"
     },
     {
      "term": "nonelementary integral",
@@ -335,7 +499,7 @@
   {
    "number": 7,
    "title": "Parametric Equations and Polar Coordinates",
-   "skipped": 11,
+   "skipped": 0,
    "cards": [
     {
      "term": "cycloid",
@@ -354,12 +518,52 @@
      "definition": "an independent variable that both x and y depend on in a parametric curve; usually represented by the variable t"
     },
     {
+     "term": "parametric curve",
+     "definition": "the graph of the parametric equations x(t) and y(t) over an interval a ≤ t ≤ b combined with the equations"
+    },
+    {
+     "term": "parametric equations",
+     "definition": "the equations x = x(t) and y = y(t) that define a parametric curve"
+    },
+    {
+     "term": "parameterization of a curve",
+     "definition": "rewriting the equation of a curve defined by a function y = f(x) as parametric equations"
+    },
+    {
+     "term": "angular coordinate",
+     "definition": "θ the angle formed by a line segment connecting the origin to a point in the polar coordinate system with the positive radial (x) axis, measured counterclockwise"
+    },
+    {
+     "term": "cardioid",
+     "definition": "a plane curve traced by a point on the perimeter of a circle that is rolling around a fixed circle of the same radius; the equation of a cardioid is r = a(1 + sin θ) or r = a(1 + cos θ)"
+    },
+    {
+     "term": "limaçon",
+     "definition": "the graph of the equation r = a + b sin θ or r = a + b cos θ. If a = b then the graph is a cardioid"
+    },
+    {
+     "term": "polar axis",
+     "definition": "the horizontal axis in the polar coordinate system corresponding to r ≥ 0"
+    },
+    {
+     "term": "polar coordinate system",
+     "definition": "a system for locating points in the plane. The coordinates are r, the radial coordinate, and θ, the angular coordinate"
+    },
+    {
      "term": "polar equation",
      "definition": "an equation or function relating the radial coordinate to the angular coordinate in the polar coordinate system"
     },
     {
      "term": "pole",
      "definition": "the central point of the polar coordinate system, equivalent to the origin of a Cartesian system"
+    },
+    {
+     "term": "radial coordinate",
+     "definition": "r the coordinate in the polar coordinate system that measures the distance from a point in the plane to the pole"
+    },
+    {
+     "term": "rose",
+     "definition": "graph of the polar equation r = a cos 2θ or r = a sin 2θ for a positive constant a"
     },
     {
      "term": "space-filling curve",
@@ -372,6 +576,10 @@
     {
      "term": "directrix",
      "definition": "a directrix (plural: directrices) is a line used to construct and define a conic section; a parabola has one directrix; ellipses and hyperbolas have two"
+    },
+    {
+     "term": "discriminant",
+     "definition": "the value 4AC − B², which is used to identify a conic when the equation contains a term involving xy, is called a discriminant"
     },
     {
      "term": "focus",

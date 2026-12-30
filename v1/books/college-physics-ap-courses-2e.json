@@ -22,7 +22,7 @@
  },
  "url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/1-connection-for-ap-r-courses",
  "attribution": "College Physics For AP® Courses 2e by Gregg Wolfe, Erika Gasper, John Stoke, Julie Kretchman, David Anderson, Nathan Czuba, Sudhi Oberoi, Liza Pujji, Irina Lyublinskaya, Douglas Ingram, Kenneth Podolak, Henry Smith, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/college-physics-ap-courses-2e/pages/1-connection-for-ap-r-courses",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
@@ -146,7 +146,7 @@
   {
    "number": 2,
    "title": "Kinematics",
-   "skipped": 4,
+   "skipped": 0,
    "cards": [
     {
      "term": "kinematics",
@@ -227,6 +227,22 @@
     {
      "term": "acceleration due to gravity",
      "definition": "acceleration of an object as a result of gravity"
+    },
+    {
+     "term": "independent variable",
+     "definition": "the variable that the dependent variable is measured with respect to; usually plotted along the x-axis"
+    },
+    {
+     "term": "dependent variable",
+     "definition": "the variable that is being measured; usually plotted along the y-axis"
+    },
+    {
+     "term": "slope",
+     "definition": "the difference in y-value (the rise) divided by the difference in x-value (the run) of two points on a straight line"
+    },
+    {
+     "term": "y-intercept",
+     "definition": "the y − value when x= 0, or when the graph crosses the y-axis"
     }
    ]
   },
@@ -458,11 +474,15 @@
   {
    "number": 6,
    "title": "Uniform Circular Motion and Gravitation",
-   "skipped": 3,
+   "skipped": 1,
    "cards": [
     {
      "term": "uniform circular motion",
      "definition": "the motion of an object in a circular path at constant speed"
+    },
+    {
+     "term": "arc length",
+     "definition": "Δs, the distance traveled by an object along a circular path"
     },
     {
      "term": "pit",
@@ -475,6 +495,10 @@
     {
      "term": "radians",
      "definition": "a unit of angle measurement"
+    },
+    {
+     "term": "angular velocity",
+     "definition": "ω, the rate of change of the angle with which an object moves on a circular path"
     },
     {
      "term": "centripetal acceleration",
@@ -541,7 +565,7 @@
   {
    "number": 7,
    "title": "Work, Energy, and Energy Resources",
-   "skipped": 5,
+   "skipped": 3,
    "cards": [
     {
      "term": "energy",
@@ -622,6 +646,14 @@
     {
      "term": "power",
      "definition": "the rate at which work is done"
+    },
+    {
+     "term": "watt",
+     "definition": "(W) SI unit of power, with 1 W = 1 J/s"
+    },
+    {
+     "term": "horsepower",
+     "definition": "an older non-SI unit of power, with 1 hp = 746 W"
     },
     {
      "term": "metabolic rate",
@@ -750,7 +782,7 @@
   {
    "number": 10,
    "title": "Rotational Motion and Angular Momentum",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "angular acceleration",
@@ -777,6 +809,14 @@
      "definition": "resistance to change of rotation. The more rotational inertia an object has, the harder it is to rotate"
     },
     {
+     "term": "moment of inertia",
+     "definition": "mass times the square of perpendicular distance from the rotation axis; for a point mass, it is I = mr² and, because any object can be built up from a collection of point masses, this relationship is the basis for all other moments of inertia"
+    },
+    {
+     "term": "work-energy theorem",
+     "definition": "if one or more external forces act upon a rigid object, causing its kinetic energy to change from KE₁ to KE₂, then the work W done by the net force is equal to the change in kinetic energy"
+    },
+    {
      "term": "rotational kinetic energy",
      "definition": "the kinetic energy due to the rotation of an object. This is part of its total kinetic energy"
     },
@@ -797,7 +837,7 @@
   {
    "number": 11,
    "title": "Fluid Statics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "fluids",
@@ -858,6 +898,10 @@
     {
      "term": "cohesive forces",
      "definition": "the attractive forces between molecules of the same type"
+    },
+    {
+     "term": "contact angle",
+     "definition": "the angle θ between the tangent to the liquid surface and the surface"
     },
     {
      "term": "surface tension",
@@ -983,15 +1027,23 @@
   {
    "number": 13,
    "title": "Temperature, Kinetic Theory, and the Gas Laws",
-   "skipped": 7,
+   "skipped": 2,
    "cards": [
     {
      "term": "temperature",
      "definition": "the quantity measured by a thermometer"
     },
     {
+     "term": "Celsius scale",
+     "definition": "temperature scale in which the freezing point of water is 0ºC and the boiling point of water is 100ºC"
+    },
+    {
      "term": "degree Celsius",
      "definition": "unit on the Celsius temperature scale"
+    },
+    {
+     "term": "Fahrenheit scale",
+     "definition": "temperature scale in which the freezing point of water is 32ºF and the boiling point of water is 212ºF"
     },
     {
      "term": "degree Fahrenheit",
@@ -1018,12 +1070,24 @@
      "definition": "the change in size or volume of an object with change in temperature"
     },
     {
+     "term": "coefficient of linear expansion",
+     "definition": "α, the change in length, per unit length, per 1ºC change in temperature; a constant used in the calculation of linear expansion; the coefficient of linear expansion depends on the material and to some degree on the temperature of the material"
+    },
+    {
+     "term": "coefficient of volume expansion",
+     "definition": "β, the change in volume, per unit volume, per 1ºC change in temperature"
+    },
+    {
      "term": "thermal stress",
      "definition": "stress caused by thermal expansion or contraction"
     },
     {
      "term": "ideal gas law",
      "definition": "the physical law that relates the pressure and volume of a gas to the number of gas molecules or number of moles of gas and the temperature of the gas"
+    },
+    {
+     "term": "Boltzmann constant",
+     "definition": "k , a physical constant that relates energy to temperature; k = 1.38 × 10⁻²³ J/K"
     },
     {
      "term": "mole",
@@ -1094,11 +1158,15 @@
   {
    "number": 14,
    "title": "Heat and Heat Transfer Methods",
-   "skipped": 3,
+   "skipped": 2,
    "cards": [
     {
      "term": "heat",
      "definition": "the spontaneous transfer of energy due to a temperature difference"
+    },
+    {
+     "term": "kilocalorie",
+     "definition": "1 kilocalorie = 1000 calories"
     },
     {
      "term": "mechanical equivalent of heat",
@@ -1161,7 +1229,7 @@
   {
    "number": 15,
    "title": "Thermodynamics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "first law of thermodynamics",
@@ -1238,6 +1306,10 @@
     {
      "term": "entropy",
      "definition": "a measurement of a system's disorder and its inability to do work in a system"
+    },
+    {
+     "term": "change in entropy",
+     "definition": "the ratio of heat transfer to temperature Q/T"
     },
     {
      "term": "second law of thermodynamics stated in terms of entropy",
@@ -1502,7 +1574,7 @@
   {
    "number": 18,
    "title": "Electric Charge and Electric Field",
-   "skipped": 2,
+   "skipped": 0,
    "cards": [
     {
      "term": "static electricity",
@@ -1595,6 +1667,14 @@
     {
      "term": "field",
      "definition": "a map of the amount and direction of a force acting on other objects, extending out into space"
+    },
+    {
+     "term": "point charge",
+     "definition": "A charged particle, designated Q, generating an electric field"
+    },
+    {
+     "term": "test charge",
+     "definition": "A particle (designated q) with either a positive or negative charge set down within an electric field generated by a point charge"
     },
     {
      "term": "electric field",
@@ -1831,7 +1911,7 @@
   {
    "number": 21,
    "title": "Circuits and DC Instruments",
-   "skipped": 6,
+   "skipped": 0,
    "cards": [
     {
      "term": "series",
@@ -1846,6 +1926,10 @@
      "definition": "causing a loss of electrical power in a circuit"
     },
     {
+     "term": "Ohm’s law",
+     "definition": "the relationship between current, voltage, and resistance within an electrical circuit: V = IR"
+    },
+    {
      "term": "voltage",
      "definition": "the electrical potential energy per unit charge; electric pressure created by a power source, such as a battery"
     },
@@ -1856,6 +1940,10 @@
     {
      "term": "current",
      "definition": "the flow of charge through an electric circuit past a given point of measurement"
+    },
+    {
+     "term": "Joule’s law",
+     "definition": "the relationship between potential electrical power, voltage, and resistance in an electrical circuit, given by: Pₑ = IV"
     },
     {
      "term": "parallel",
@@ -1880,6 +1968,14 @@
     {
      "term": "Kirchhoff’s rules",
      "definition": "a set of two rules, based on conservation of charge and energy, governing current and changes in potential in an electric circuit"
+    },
+    {
+     "term": "junction rule",
+     "definition": "Kirchhoff’s first rule, which applies the conservation of charge to a junction; current is the flow of charge; thus, whatever charge flows into the junction must flow out; the rule can be stated I₁ = I₂ + I₃"
+    },
+    {
+     "term": "loop rule",
+     "definition": "Kirchhoff’s second rule, which states that in a closed loop, whatever energy is supplied by emf must be transferred into other forms by devices in the loop, since there are no other ways in which energy can be transferred into or out of the circuit. Thus, the emf equals the sum of the IR (voltage) drops in the loop and can be stated: emf = Ir + IR₁ + IR₂"
     },
     {
      "term": "conservation laws",
@@ -1908,6 +2004,14 @@
     {
      "term": "current sensitivity",
      "definition": "the maximum current that a galvanometer can read"
+    },
+    {
+     "term": "full-scale deflection",
+     "definition": "the maximum deflection of a galvanometer needle, also known as current sensitivity; a galvanometer with a full-scale deflection of 50 μA has a maximum deflection of its needle when 50 μA flows through it"
+    },
+    {
+     "term": "shunt resistance",
+     "definition": "a small resistance R placed in parallel with a galvanometer G to produce an ammeter; the larger the current to be measured, the smaller R must be; most of the current flowing through the meter is shunted through R to protect the galvanometer"
     },
     {
      "term": "null measurements",
@@ -1946,7 +2050,7 @@
   {
    "number": 22,
    "title": "Magnetism",
-   "skipped": 9,
+   "skipped": 6,
    "cards": [
     {
      "term": "north magnetic pole",
@@ -2013,8 +2117,16 @@
      "definition": "the creation of voltage across a current-carrying conductor by a magnetic field"
     },
     {
+     "term": "Hall emf",
+     "definition": "the electromotive force created by a current-carrying conductor by a magnetic field, ε = Blv"
+    },
+    {
      "term": "motor",
      "definition": "loop of wire in a magnetic field; when current is passed through the loops, the magnetic field exerts torque on the loops, which rotates a shaft; electrical energy is converted to mechanical work in the process"
+    },
+    {
+     "term": "meter",
+     "definition": "common application of magnetic torque on a current-carrying loop that is very similar in construction to a motor; by design, the torque is proportional to I and not θ, so the needle deflection is proportional to the current"
     },
     {
      "term": "right hand rule 2 (RHR-2)",
@@ -2023,6 +2135,10 @@
     {
      "term": "solenoid",
      "definition": "a thin wire wound into a coil that produces a magnetic field when an electric current is passed through it"
+    },
+    {
+     "term": "magnetic field strength inside a solenoid",
+     "definition": "defined as B = μ₀ nI where n is the number of loops per unit length of the solenoid (n = N/l, with N being the number of loops and l the length)"
     },
     {
      "term": "Biot-Savart law",
@@ -2057,11 +2173,15 @@
   {
    "number": 23,
    "title": "Electromagnetic Induction, AC Circuits, and Electrical Technologies",
-   "skipped": 14,
+   "skipped": 8,
    "cards": [
     {
      "term": "induction",
      "definition": "(magnetic induction) the creation of emfs and hence currents by magnetic fields"
+    },
+    {
+     "term": "magnetic flux",
+     "definition": "the amount of magnetic field going through a particular area, calculated with Φ = BA cos θ where B is the magnetic field strength over an area A at an angle θ with the perpendicular to the area"
     },
     {
      "term": "electromagnetic induction",
@@ -2082,6 +2202,14 @@
     {
      "term": "electric generator",
      "definition": "a device for converting mechanical work into electric energy; it induces an emf by rotating a coil in a magnetic field"
+    },
+    {
+     "term": "emf induced in a generator coil",
+     "definition": "emf = NAB ω sin ωt, where A is the area of an N-turn coil rotated at a constant angular velocity ω in a uniform magnetic field B, over a period of time t"
+    },
+    {
+     "term": "peak emf",
+     "definition": "emf₀ = NAB ω"
     },
     {
      "term": "back emf",
@@ -2120,19 +2248,31 @@
      "definition": "how effective a pair of devices are at inducing emfs in each other"
     },
     {
+     "term": "henry",
+     "definition": "the unit of inductance; 1 H = 1 Ω⋅s"
+    },
+    {
      "term": "self-inductance",
      "definition": "how effective a device is at inducing emf in itself"
     },
     {
      "term": "inductor",
      "definition": "a device that exhibits significant self-inductance"
+    },
+    {
+     "term": "phase angle",
+     "definition": "denoted by ϕ, the amount by which the voltage and current are out of phase with each other in a circuit"
+    },
+    {
+     "term": "power factor",
+     "definition": "the amount by which the power delivered in the circuit is less than the theoretical maximum of the circuit due to voltage and current being out of phase; calculated by cos ϕ"
     }
    ]
   },
   {
    "number": 24,
    "title": "Electromagnetic Waves",
-   "skipped": 3,
+   "skipped": 0,
    "cards": [
     {
      "term": "electromagnetic waves",
@@ -2231,6 +2371,10 @@
      "definition": "a common application of microwaves. Radar can determine the distance to objects as diverse as clouds and aircraft, as well as determine the speed of a car or the intensity of a rainstorm"
     },
     {
+     "term": "infrared radiation (IR)",
+     "definition": "a region of the electromagnetic spectrum with a frequency range that extends from just below the red region of the visible light spectrum up to the microwave region, or from 0.74 μm to 300 μm"
+    },
+    {
      "term": "ultraviolet radiation (UV)",
      "definition": "electromagnetic radiation in the range extending upward in frequency from violet light and overlapping with the lowest X-ray frequencies, with wavelengths from 400 nm down to about 10 nm"
     },
@@ -2267,6 +2411,14 @@
      "definition": "TV channels in an even higher frequency range than VHF, of 470 to 1000 MHz"
     },
     {
+     "term": "X-ray",
+     "definition": "invisible, penetrating form of very high frequency electromagnetic radiation, overlapping both the ultraviolet range and the γ-ray range"
+    },
+    {
+     "term": "gamma ray",
+     "definition": "(γ ray); extremely high frequency electromagnetic radiation emitted by the nucleus of an atom, either from natural nuclear decay or induced nuclear processes in nuclear reactors and weapons. The lower end of the γ-ray frequency range overlaps the upper end of the X-ray range, but γ rays can have the highest frequency of any electromagnetic radiation"
+    },
+    {
      "term": "maximum field strength",
      "definition": "the maximum amplitude an electromagnetic wave can reach, representing the maximum amount of electric force and/or magnetic flux that the wave can exert"
     },
@@ -2279,7 +2431,7 @@
   {
    "number": 25,
    "title": "Geometric Optics",
-   "skipped": 1,
+   "skipped": 0,
    "cards": [
     {
      "term": "ray",
@@ -2304,6 +2456,10 @@
     {
      "term": "index of refraction",
      "definition": "for a material, the ratio of the speed of light in vacuum to that in the material"
+    },
+    {
+     "term": "critical angle",
+     "definition": "incident angle that produces an angle of refraction of 90º"
     },
     {
      "term": "fiber optics",
@@ -2461,8 +2617,12 @@
   {
    "number": 27,
    "title": "Wave Optics",
-   "skipped": 7,
+   "skipped": 5,
    "cards": [
+    {
+     "term": "wavelength in a medium",
+     "definition": "λₙ = λ/n, where λ is the wavelength in vacuum, and n is the index of refraction of the medium"
+    },
     {
      "term": "diffraction",
      "definition": "the bending of a wave around the edges of an opening or an obstacle"
@@ -2486,6 +2646,10 @@
     {
      "term": "incoherent",
      "definition": "waves have random phase relationships"
+    },
+    {
+     "term": "order",
+     "definition": "the integer m used in the equations for constructive and destructive interference for a double slit"
     },
     {
      "term": "diffraction grating",
@@ -2564,7 +2728,7 @@
   {
    "number": 28,
    "title": "Special Relativity",
-   "skipped": 11,
+   "skipped": 7,
    "cards": [
     {
      "term": "relativity",
@@ -2583,6 +2747,10 @@
      "definition": "the idea that the laws of physics are the same and can be stated in their simplest form in all inertial frames of reference"
     },
     {
+     "term": "second postulate of special relativity",
+     "definition": "the idea that the speed of light c is a constant, independent of the source"
+    },
+    {
      "term": "Michelson-Morley experiment",
      "definition": "an investigation performed in 1887 that proved that the speed of light in a vacuum is the same in all frames of reference from which it is viewed"
     },
@@ -2595,15 +2763,27 @@
      "definition": "this asks why a twin traveling at a relativistic speed away and then back towards the Earth ages less than the Earth-bound twin. The premise to the paradox is faulty because the traveling twin is accelerating, and special relativity does not apply to accelerating frames of reference"
     },
     {
+     "term": "proper length",
+     "definition": "L₀; the distance between two points measured by an observer who is at rest relative to both of the points; Earth-bound observers measure proper length when measuring the distance between two points that are stationary relative to the Earth"
+    },
+    {
+     "term": "classical velocity addition",
+     "definition": "the method of adding velocities when v < < c; velocities add like regular numbers in one-dimensional motion: u = v + u′, where v is the velocity between two observers, u is the velocity of an object relative to one observer, and u′ is the velocity relative to the other observer"
+    },
+    {
      "term": "rest mass",
      "definition": "the mass of an object as measured by a person at rest relative to the object"
+    },
+    {
+     "term": "rest energy",
+     "definition": "the energy stored in an object at rest: E₀ = mc²"
     }
    ]
   },
   {
    "number": 29,
    "title": "Quantum Physics",
-   "skipped": 7,
+   "skipped": 2,
    "cards": [
     {
      "term": "quantized",
@@ -2638,12 +2818,24 @@
      "definition": "a quantum, or particle, of electromagnetic radiation"
     },
     {
+     "term": "photon energy",
+     "definition": "the amount of energy a photon has; E = hf"
+    },
+    {
      "term": "binding energy",
      "definition": "also called the work function; the amount of energy necessary to eject an electron from a material"
     },
     {
+     "term": "gamma ray",
+     "definition": "also γ-ray; highest-energy photon in the EM spectrum"
+    },
+    {
      "term": "ionizing radiation",
      "definition": "radiation that ionizes materials that absorb it"
+    },
+    {
+     "term": "x ray",
+     "definition": "EM photon between γ-ray and UV in energy"
     },
     {
      "term": "bremsstrahlung",
@@ -2666,12 +2858,20 @@
      "definition": "photons with energies slightly less than red light"
     },
     {
+     "term": "microwaves",
+     "definition": "photons with wavelengths on the order of a micron (μm)"
+    },
+    {
      "term": "Compton effect",
      "definition": "the phenomenon whereby x rays scattered from materials have decreased energy"
     },
     {
      "term": "particle-wave duality",
      "definition": "the property of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave characteristics"
+    },
+    {
+     "term": "de Broglie wavelength",
+     "definition": "the wavelength possessed by a particle of matter, calculated by λ = h/p"
     },
     {
      "term": "Heisenberg’s uncertainty principle",
@@ -2702,7 +2902,7 @@
   {
    "number": 30,
    "title": "Atomic Physics",
-   "skipped": 8,
+   "skipped": 3,
    "cards": [
     {
      "term": "atom",
@@ -2719,6 +2919,10 @@
     {
      "term": "planetary model of the atom",
      "definition": "the most familiar model or illustration of the structure of the atom"
+    },
+    {
+     "term": "Rydberg constant",
+     "definition": "a physical constant related to the atomic spectra with an established value of 1.097 × 10⁷ m⁻¹"
     },
     {
      "term": "double-slit interference",
@@ -2825,6 +3029,18 @@
      "definition": "the quantum number that parameterizes the intrinsic angular momentum (or spin angular momentum, or simply spin) of a given particle"
     },
     {
+     "term": "spin projection quantum number",
+     "definition": "quantum number that can be used to calculate the intrinsic electron angular momentum along the z-axis"
+    },
+    {
+     "term": "z-component of spin angular momentum",
+     "definition": "component of intrinsic electron spin along the z-axis"
+    },
+    {
+     "term": "z-component of the angular momentum",
+     "definition": "component of orbital angular momentum of electron along the z-axis"
+    },
+    {
      "term": "atomic number",
      "definition": "the number of protons in the nucleus of an atom"
     },
@@ -2835,13 +3051,17 @@
     {
      "term": "shell",
      "definition": "a probability cloud for electrons that has a single principal quantum number"
+    },
+    {
+     "term": "subshell",
+     "definition": "the probability cloud for electrons that has a single angular momentum quantum number l"
     }
    ]
   },
   {
    "number": 31,
    "title": "Radioactivity and Nuclear Physics",
-   "skipped": 4,
+   "skipped": 2,
    "cards": [
     {
      "term": "alpha rays",
@@ -2906,6 +3126,10 @@
     {
      "term": "chart of the nuclides",
      "definition": "a table comprising stable and unstable nuclei"
+    },
+    {
+     "term": "isotopes",
+     "definition": "nuclei having the same Z and different N s"
     },
     {
      "term": "magic numbers",
@@ -3040,6 +3264,10 @@
      "definition": "the energy needed to separate nucleus into individual protons and neutrons"
     },
     {
+     "term": "binding energy per nucleon",
+     "definition": "the binding energy calculated per nucleon; it reveals the details of the nuclear force—larger the BE/A, the more stable the nucleus"
+    },
+    {
      "term": "barrier penetration",
      "definition": "quantum mechanical effect whereby a particle has a nonzero probability to cross through a potential energy barrier despite not having sufficient energy to pass over the barrier; also called quantum mechanical tunneling"
     },
@@ -3056,7 +3284,7 @@
   {
    "number": 32,
    "title": "Medical Applications of Nuclear Physics",
-   "skipped": 3,
+   "skipped": 1,
    "cards": [
     {
      "term": "Anger camera",
@@ -3067,8 +3295,16 @@
      "definition": "another name for an Anger camera"
     },
     {
+     "term": "positron emission tomography (PET)",
+     "definition": "tomography technique that uses β⁺ emitters and detects the two annihilation γ rays, aiding in source localization"
+    },
+    {
      "term": "radiopharmaceutical",
      "definition": "compound used for medical imaging"
+    },
+    {
+     "term": "single-photon-emission computed tomography (SPECT)",
+     "definition": "tomography performed with γ-emitting radiopharmaceuticals"
     },
     {
      "term": "tagged",
@@ -3203,7 +3439,7 @@
   {
    "number": 33,
    "title": "Particle Physics",
-   "skipped": 5,
+   "skipped": 0,
    "cards": [
     {
      "term": "particle physics",
@@ -3266,6 +3502,10 @@
      "definition": "hadrons that always decay to another baryon"
     },
     {
+     "term": "baryon number",
+     "definition": "a conserved physical quantity that is zero for mesons and leptons and ±1 for baryons and antibaryons, respectively"
+    },
+    {
      "term": "conservation of total baryon number",
      "definition": "a general rule based on the observation that the total number of nucleons was always conserved in nuclear reactions and decays"
     },
@@ -3276,6 +3516,10 @@
     {
      "term": "conservation of total muon family number",
      "definition": "a general rule stating that the total muon family number stays the same through an interaction"
+    },
+    {
+     "term": "electron family number",
+     "definition": "the number ±1 that is assigned to all members of the electron family, or the number 0 that is assigned to all particles not in the electron family"
     },
     {
      "term": "fermion",
@@ -3298,8 +3542,16 @@
      "definition": "hadrons that can decay to leptons and leave no hadrons"
     },
     {
+     "term": "muon family number",
+     "definition": "the number ±1 that is assigned to all members of the muon family, or the number 0 that is assigned to all particles not in the muon family"
+    },
+    {
      "term": "strangeness",
      "definition": "a physical quantity assigned to various particles based on decay systematics"
+    },
+    {
+     "term": "tau family number",
+     "definition": "the number ±1 that is assigned to all members of the tau family, or the number 0 that is assigned to all particles not in the tau family"
     },
     {
      "term": "bottom",
@@ -3372,6 +3624,10 @@
     {
      "term": "standard model",
      "definition": "combination of quantum chromodynamics and electroweak theory"
+    },
+    {
+     "term": "superstring theory",
+     "definition": "a theory of everything based on vibrating strings some 10⁻³⁵ m in length"
     }
    ]
   },

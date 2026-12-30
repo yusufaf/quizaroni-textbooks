@@ -21,7 +21,7 @@
  },
  "url": "https://openstax.org/books/foundations-information-systems/pages/1-introduction",
  "attribution": "Foundations of Information Systems by Dr. Mahesh S. Raisinghani, Amal Alhosban, Dax Bradley, Wade Chumney, Nicole Dhanraj, Sherita Freeman, James Gibbs, Sean Petty, Ayushi Tandon, Karen Srba, Michael MacLeod, OpenStax, CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/foundations-information-systems/pages/1-introduction",
- "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Entries with equations, images or formatting that plain text can't show are left out.",
+ "changes": "Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can't show, are left out.",
  "chapters": [
   {
    "number": 1,
