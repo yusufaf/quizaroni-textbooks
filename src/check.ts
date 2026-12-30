@@ -38,8 +38,13 @@ export const findErrors = (books: BookFile[]): string[] => {
 
 /** Changes a person should confirm before they replace the previous build. */
 export const findRegressions = (previous: Index, next: Index): string[] => {
-    const current = new Map(next.books.map((book) => [book.slug, book]));
-    return previous.books.flatMap((before) => {
+    // An index published before there were language books has no list of them.
+    const booksIn = ({ books, languageBooks = [] }: Partial<Index>) => [
+        ...(books ?? []),
+        ...languageBooks,
+    ];
+    const current = new Map(booksIn(next).map((book) => [book.slug, book]));
+    return booksIn(previous).flatMap((before) => {
         const after = current.get(before.slug);
         if (!after) return [`${before.slug}: missing`];
         return [

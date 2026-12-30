@@ -22,13 +22,11 @@ const SHARED = {
         "Word lists only, taken out of the book and turned into plain text. The words and translations are the book's own. Entries that don't work as cards, such as unfinished sentences, are left out. The English lesson names are ours.",
 };
 
-/** The books call themselves "Semillas: Elementary Spanish I" and "II". */
 export const SEMILLAS: Source[] = [
     {
         ...SHARED,
         slug: 'elementary-spanish-i',
-        title: 'Elementary Spanish I',
-        fullTitle: 'Semillas: Elementary Spanish I',
+        title: 'Semillas: Elementary Spanish I',
         authors: [
             'Gabriela Olivares',
             // Written in lower case in the book.
@@ -51,8 +49,7 @@ export const SEMILLAS: Source[] = [
     {
         ...SHARED,
         slug: 'elementary-spanish-ii',
-        title: 'Elementary Spanish II',
-        fullTitle: 'Semillas: Elementary Spanish II',
+        title: 'Semillas: Elementary Spanish II',
         authors: ['Rachel Klevar', 'Gabriela Olivares', 'Giovanni Zimotti'],
         url: 'https://pressbooks.uiowa.edu/elementary-spanish-ii/',
         // Several of the book's addresses are one lesson behind its headings.
@@ -97,8 +94,17 @@ const readLines = (root: Element): string[] => {
 const clean = (text: string) => text.replace(/\s+/g, ' ').trim();
 
 const UNFINISHED = /…|\.\.|_{2,}|[+=]/;
-// A heading written like an entry, and two misprints.
-const NOT_CARDS = new Set(['Verbos como gustar', 'evolver (o-ue)', 'creer (y-3rd)']);
+const NOT_CARDS = new Set([
+    // A heading written like an entry.
+    'Verbos como gustar = Verbs like gustar',
+    // Misprints.
+    'evolver (o-ue) = to return (an item)',
+    'creer (y-3rd) = to believed',
+    // Wrong: 1,000 is "mil", pintxos are Basque, and a "sitio" is a site.
+    'un mil = one thousand',
+    'el pintxo = appetizer (in Galicia)',
+    'el sitio = sights',
+]);
 
 export const readWordList = (html: string): Glossary => {
     const section = findOne(
@@ -111,7 +117,10 @@ export const readWordList = (html: string): Glossary => {
     let skipped = 0;
     const add = (term: string, definition: string) => {
         if (!term || !definition) return;
-        if (UNFINISHED.test(`${term} ${definition}`) || NOT_CARDS.has(term)) {
+        if (
+            UNFINISHED.test(`${term} ${definition}`) ||
+            NOT_CARDS.has(`${term} = ${definition}`)
+        ) {
             skipped++;
             return;
         }
@@ -136,7 +145,7 @@ export const readWordList = (html: string): Glossary => {
 /** Stops when the page's own notice no longer says what we credit. */
 export const checkNotice = (
     html: string,
-    { fullTitle, authors, license }: Pick<Source, 'fullTitle' | 'authors' | 'license'>
+    book: Pick<Source, 'title' | 'authors' | 'license'>
 ): void => {
     const page = parseDocument(html).children;
     const property = (name: string) =>
@@ -148,9 +157,9 @@ export const checkNotice = (
     const licenses = getElementsByTagName('a', page)
         .filter(({ attribs }) => attribs.rel === 'license')
         .map(({ attribs }) => attribs.href);
-    if (title !== fullTitle) throw new Error(`Title is now ${title}`);
-    if (names !== authors.join(', ')) throw new Error(`Authors are now ${names}`);
-    if (licenses.length === 0 || licenses.some((url) => url !== license.url)) {
+    if (title !== book.title) throw new Error(`Title is now ${title}`);
+    if (names !== book.authors.join(', ')) throw new Error(`Authors are now ${names}`);
+    if (licenses.length === 0 || licenses.some((url) => url !== book.license.url)) {
         throw new Error(`License is now ${licenses.join(', ')}`);
     }
 };

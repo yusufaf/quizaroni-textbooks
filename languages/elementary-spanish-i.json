@@ -9,8 +9,7 @@
  "definitionLanguage": "en",
  "changes": "Word lists only, taken out of the book and turned into plain text. The words and translations are the book's own. Entries that don't work as cards, such as unfinished sentences, are left out. The English lesson names are ours.",
  "slug": "elementary-spanish-i",
- "title": "Elementary Spanish I",
- "fullTitle": "Semillas: Elementary Spanish I",
+ "title": "Semillas: Elementary Spanish I",
  "authors": [
   "Gabriela Olivares",
   "eden jones",
@@ -23,7 +22,7 @@
    "number": 1,
    "label": "01AB",
    "title": "Greetings, professions, numbers",
-   "skipped": 7,
+   "skipped": 8,
    "cards": [
     {
      "term": "Buenos días",
@@ -372,10 +371,6 @@
     {
      "term": "cien",
      "definition": "one hundred"
-    },
-    {
-     "term": "un mil",
-     "definition": "one thousand"
     },
     {
      "term": "dos mil",
@@ -2359,7 +2354,7 @@
    "number": 7,
    "label": "04AB",
    "title": "Food and drinks",
-   "skipped": 1,
+   "skipped": 2,
    "cards": [
     {
      "term": "la aceituna",
@@ -2842,10 +2837,6 @@
      "definition": "snack"
     },
     {
-     "term": "el pintxo",
-     "definition": "appetizer (in Galicia)"
-    },
-    {
      "term": "el postre",
      "definition": "dessert"
     },
@@ -2859,7 +2850,7 @@
    "number": 8,
    "label": "04CD",
    "title": "Trips and travel",
-   "skipped": 0,
+   "skipped": 1,
    "cards": [
     {
      "term": "la aduana",
@@ -2988,10 +2979,6 @@
     {
      "term": "el paisaje",
      "definition": "landscape"
-    },
-    {
-     "term": "el pintxo",
-     "definition": "appetizer (in Galicia)"
     },
     {
      "term": "el postre",

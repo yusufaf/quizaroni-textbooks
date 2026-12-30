@@ -13,8 +13,6 @@ import {
 export type LanguageBook = {
     slug: string;
     title: string;
-    /** The title to credit, when it's longer than the one we show. */
-    fullTitle: string;
     publisher: string;
     authors: string[];
     subject: string;
@@ -45,13 +43,12 @@ export const readLanguageBooks = async (): Promise<LanguageBook[]> =>
 export const languageBookPath = (slug: string) => join(FOLDER, `${slug}.json`);
 
 export const toLanguageBookFile = ({
-    fullTitle,
     chapters,
     changes,
     ...header
 }: LanguageBook): LanguageBookFile => ({
     ...header,
-    attribution: `${fullTitle} by ${header.authors.join(', ')}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
+    attribution: `${header.title} by ${header.authors.join(', ')}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
     changes,
     chapters,
 });

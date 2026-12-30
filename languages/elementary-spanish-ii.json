@@ -9,8 +9,7 @@
  "definitionLanguage": "en",
  "changes": "Word lists only, taken out of the book and turned into plain text. The words and translations are the book's own. Entries that don't work as cards, such as unfinished sentences, are left out. The English lesson names are ours.",
  "slug": "elementary-spanish-ii",
- "title": "Elementary Spanish II",
- "fullTitle": "Semillas: Elementary Spanish II",
+ "title": "Semillas: Elementary Spanish II",
  "authors": [
   "Rachel Klevar",
   "Gabriela Olivares",
@@ -22,7 +21,7 @@
    "number": 1,
    "label": "05AB",
    "title": "Trips and activities",
-   "skipped": 1,
+   "skipped": 2,
    "cards": [
     {
      "term": "el aeropuerto",
@@ -167,10 +166,6 @@
     {
      "term": "la selva",
      "definition": "jungle"
-    },
-    {
-     "term": "el sitio",
-     "definition": "sights"
     },
     {
      "term": "el tren",

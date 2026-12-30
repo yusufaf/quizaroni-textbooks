@@ -20,7 +20,7 @@ There are two feeds with the same layout. `v1/` is plain text only. `v2/` also h
 | [Semillas: Elementary Spanish I](https://pressbooks.uiowa.edu/elementary-spanish-i/) | Gabriela Olivares, eden jones, Rachel Klevar and Giovanni Zimotti, University of Iowa | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Semillas: Elementary Spanish II](https://pressbooks.uiowa.edu/elementary-spanish-ii/) | Rachel Klevar, Gabriela Olivares and Giovanni Zimotti, University of Iowa | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-The words and translations are the books' own. Entries that don't work as cards are left out: unfinished sentences, grammar patterns such as "ir + a", a heading and two misprints. The English lesson names are ours.
+The words and translations are the books' own. Entries that don't work as cards are left out: unfinished sentences, grammar patterns such as "ir + a", verbs given with a third form, a heading, and a few misprints and mistakes. The English lesson names are ours.
 
 ## Licenses
 

@@ -43,10 +43,16 @@ test("counts the entries that don't work as cards", () => {
     expect(
         readWordList(
             page(
-                '<p>¿Cómo se dice&#8230;? = How do you say?<br>la clase de.. = class<br>ir + a = to go<br>leer = to read = leyendo<br>evolver (o-ue) = to return<br>Hola = Hello</p>'
+                '<p>¿Cómo se dice&#8230;? = How do you say?<br>la clase de.. = class<br>ir + a = to go<br>leer = to read = leyendo<br>evolver (o-ue) = to return (an item)<br>Hola = Hello</p>'
             )
         )
     ).toEqual({ cards: [{ term: 'Hola', definition: 'Hello' }], skipped: 5 });
+});
+
+test('leaves out a wrong entry, not the right one for the same word', () => {
+    expect(terms('<p>el sitio = sights<br>el sitio = site / place</p>')).toEqual(
+        [['el sitio', 'site / place']]
+    );
 });
 
 test('stops when the title, the authors or the license change', () => {
@@ -79,10 +85,20 @@ test('the stored books are usable and carry their credit', async () => {
     const files = (await readLanguageBooks()).map(toLanguageBookFile);
     expect(findErrors(files)).toEqual([]);
     expect(files.map(toIndexLanguageBook)).toMatchObject([
-        { slug: 'elementary-spanish-i', chapters: 8, cards: 798, skipped: 22 },
-        { slug: 'elementary-spanish-ii', chapters: 7, cards: 547, skipped: 15 },
+        { slug: 'elementary-spanish-i', chapters: 8, cards: 795, skipped: 25 },
+        { slug: 'elementary-spanish-ii', chapters: 7, cards: 546, skipped: 16 },
     ]);
+    for (const { license } of files) {
+        expect(license).toEqual({
+            name: 'CC BY 4.0',
+            url: 'https://creativecommons.org/licenses/by/4.0/',
+        });
+    }
+    expect(files[1]?.attribution).toStartWith(
+        'Semillas: Elementary Spanish II by Rachel Klevar, Gabriela Olivares, Giovanni Zimotti, University of Iowa, CC BY 4.0.'
+    );
     expect(files[0]).toMatchObject({
+        title: 'Semillas: Elementary Spanish I',
         publisher: 'University of Iowa',
         subject: 'languages',
         termLanguage: 'es',
