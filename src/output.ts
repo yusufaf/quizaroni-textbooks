@@ -18,9 +18,14 @@ export type IndexBook = BookHeader & {
     cards: number;
     skipped: number;
 };
+/** What a set made from the book needs to know: BCP 47 tags. */
+type Languages = { termLanguage: string; definitionLanguage: string };
+export type IndexLanguageBook = IndexBook & Languages & { publisher: string };
 export type Index = {
     publisher: string;
     books: IndexBook[];
+    /** Apart from `books`, whose readers expect OpenStax. */
+    languageBooks: IndexLanguageBook[];
     /** Live books without a glossary this build can use. */
     unavailable: string[];
 };
@@ -34,6 +39,13 @@ export type BookFile = BookHeader & {
         cards: Card[];
     }[];
 };
+
+export type LanguageBookFile = Omit<BookFile, 'chapters'> &
+    Languages & {
+        publisher: string;
+        /** `label` is the book's own name for the lesson, such as 01AB. */
+        chapters: (BookFile['chapters'][number] & { label: string })[];
+    };
 
 const CHANGES: Record<Feed, string> = {
     v1: 'Key terms and definitions only, taken out of the book and turned into plain text. Simple equations are written on one line. Entries with images, or with equations or formatting that plain text can\'t show, are left out.',

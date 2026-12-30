@@ -8,7 +8,13 @@ import {
     readSourceChapters,
     type Collection,
 } from './cnxml.ts';
+import { fetchPage } from './fetch-page.ts';
 import type { Chapter } from './glossary.ts';
+import {
+    readLanguageBooks,
+    toIndexLanguageBook,
+    toLanguageBookFile,
+} from './languages.ts';
 import {
     FEEDS,
     toBookFile,
@@ -20,22 +26,6 @@ import {
 import { readSiteChapters } from './site.ts';
 
 const SOURCES = process.env.SOURCES_DIR ?? '.sources';
-
-const fetchPage = async (url: string): Promise<string> => {
-    for (let attempt = 1; ; attempt++) {
-        try {
-            const response = await fetch(url, {
-                headers: { 'User-Agent': 'open-textbook-glossaries/1.0' },
-                signal: AbortSignal.timeout(30_000),
-            });
-            if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            return await response.text();
-        } catch (error) {
-            if (attempt === 3) throw new Error(`${url}: ${error}`);
-            await Bun.sleep(attempt * 2000);
-        }
-    }
-};
 
 /** Text only: without the filter and sparse checkout these are many gigabytes. */
 const cloneSources = async () => {
@@ -107,6 +97,8 @@ for (const book of catalog) {
     );
 }
 
+const languageFiles = (await readLanguageBooks()).map(toLanguageBookFile);
+
 const byTitle = (a: { title: string }, b: { title: string }) =>
     a.title.localeCompare(b.title, 'en');
 
@@ -123,22 +115,24 @@ const buildFeed = async (feed: Feed) => {
     const index: Index = {
         publisher: 'OpenStax',
         books: usable.map(({ entry }) => entry).sort(byTitle),
+        languageBooks: languageFiles.map(toIndexLanguageBook).sort(byTitle),
         unavailable: results
             .filter(({ entry }) => entry.cards === 0)
             .map(({ file }) => file.title)
             .sort((a, b) => a.localeCompare(b, 'en')),
     };
     console.log(
-        `${feed}: ${index.books.length} books, ${index.books.reduce((sum, { cards }) => sum + cards, 0)} cards`
+        `${feed}: ${index.books.length} books, ${index.books.reduce((sum, { cards }) => sum + cards, 0)} cards, ${index.languageBooks.length} language books`
     );
-    const errors = findErrors(usable.map(({ file }) => file));
+    const files = [...usable.map(({ file }) => file), ...languageFiles];
+    const errors = findErrors(files);
     const previous = Bun.file(join(feed, 'index.json'));
     if ((await previous.exists()) && !process.env.ACCEPT_CHANGES) {
         errors.push(...findRegressions(await previous.json(), index));
     }
     return {
         feed,
-        files: usable.map(({ file }) => file),
+        files,
         index,
         errors: errors.map((error) => `${feed}: ${error}`),
     };

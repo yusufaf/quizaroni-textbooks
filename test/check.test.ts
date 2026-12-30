@@ -88,6 +88,7 @@ test('finds lost books, lost cards and changed licenses', () => {
     const index = (changes: object): Index => ({
         publisher: 'OpenStax',
         books: [{ ...toIndexBook(book, 0), cards: 100, ...changes }],
+        languageBooks: [],
         unavailable: [],
     });
     const before = index({});
