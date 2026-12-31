@@ -1,0 +1,1260 @@
+{
+ "slug": "italian-phrasebook",
+ "title": "Italian phrasebook",
+ "publisher": "Wikivoyage",
+ "authors": [],
+ "subject": "languages",
+ "license": {
+  "name": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "termLanguage": "it",
+ "definitionLanguage": "en",
+ "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
+ "changes": "Phrases only, taken out of the page as it was on 4 November 2026 (version 5418579) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Basics",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "Salve.",
+     "definition": "Hello. (formal)"
+    },
+    {
+     "term": "Ciao.",
+     "definition": "Hello. (informal)"
+    },
+    {
+     "term": "Come stai?",
+     "definition": "How are you?"
+    },
+    {
+     "term": "Bene, grazie.",
+     "definition": "Fine, thank you."
+    },
+    {
+     "term": "Come ti chiami?",
+     "definition": "What is your name?"
+    },
+    {
+     "term": "Piacere di conoscerla.",
+     "definition": "Nice to meet you."
+    },
+    {
+     "term": "Per favore / Per piacere",
+     "definition": "Please."
+    },
+    {
+     "term": "Grazie.",
+     "definition": "Thank you."
+    },
+    {
+     "term": "Prego.",
+     "definition": "You're welcome."
+    },
+    {
+     "term": "Non c'è problema / Nessun problema",
+     "definition": "No problem."
+    },
+    {
+     "term": "Sì.",
+     "definition": "Yes"
+    },
+    {
+     "term": "No.",
+     "definition": "No"
+    },
+    {
+     "term": "Mi scusi.",
+     "definition": "Excuse me"
+    },
+    {
+     "term": "Che cos'è?",
+     "definition": "What's that?"
+    },
+    {
+     "term": "Mi dispiace.",
+     "definition": "I'm sorry."
+    },
+    {
+     "term": "Ciao.",
+     "definition": "Goodbye. (informal)"
+    },
+    {
+     "term": "Arrivederci.",
+     "definition": "Goodbye. (formal)"
+    },
+    {
+     "term": "Ci vediamo.",
+     "definition": "See you."
+    },
+    {
+     "term": "Certamente / Certo",
+     "definition": "Sure."
+    },
+    {
+     "term": "Davvero?",
+     "definition": "Really?"
+    },
+    {
+     "term": "Non parlo italiano.",
+     "definition": "I don't speak Italian."
+    },
+    {
+     "term": "Parla inglese?",
+     "definition": "Do you speak English?"
+    },
+    {
+     "term": "Parli più lentamente, per favore.",
+     "definition": "Speak more slowly, please."
+    },
+    {
+     "term": "Capisco l’italiano solo un po'.",
+     "definition": "I understand Italian a little."
+    },
+    {
+     "term": "Conosco solo poche parole in italiano.",
+     "definition": "I speak just a few words of Italian."
+    },
+    {
+     "term": "Qualcuno qui parla inglese?",
+     "definition": "Is there someone here who speaks English?"
+    },
+    {
+     "term": "Cosa significa? / Cosa vuol dire?",
+     "definition": "What does it mean?"
+    },
+    {
+     "term": "Ho dimenticato.",
+     "definition": "I forgot."
+    },
+    {
+     "term": "Ora ricordo.",
+     "definition": "Now I remember."
+    },
+    {
+     "term": "Non lo so.",
+     "definition": "I don’t know."
+    },
+    {
+     "term": "Dopo",
+     "definition": "After"
+    },
+    {
+     "term": "Prima",
+     "definition": "Before"
+    },
+    {
+     "term": "Aspetti!",
+     "definition": "Wait!"
+    },
+    {
+     "term": "Ho una domanda.",
+     "definition": "I have a question."
+    },
+    {
+     "term": "Che tempo fa?",
+     "definition": "How is the weather?"
+    },
+    {
+     "term": "Mentre",
+     "definition": "While"
+    },
+    {
+     "term": "Così",
+     "definition": "So"
+    },
+    {
+     "term": "Perché",
+     "definition": "Why/Because"
+    },
+    {
+     "term": "Come?",
+     "definition": "Pardon?"
+    },
+    {
+     "term": "Aiuto!",
+     "definition": "Help!"
+    },
+    {
+     "term": "Buon giorno.",
+     "definition": "Good morning."
+    },
+    {
+     "term": "Buon pomeriggio.",
+     "definition": "Good afternoon."
+    },
+    {
+     "term": "Buona sera.",
+     "definition": "Good evening."
+    },
+    {
+     "term": "Buona notte.",
+     "definition": "Good night."
+    },
+    {
+     "term": "Non capisco.",
+     "definition": "I don't understand."
+    },
+    {
+     "term": "Dov'è un bagno?",
+     "definition": "Where are the restrooms? (public place)"
+    },
+    {
+     "term": "Dov'è il bagno?",
+     "definition": "Where is the bathroom? (someone's home)"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Problems",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Mi lasci in pace. (formal) / Lasciami in pace. (informal)",
+     "definition": "Leave me alone."
+    },
+    {
+     "term": "Non mi toccare! (informal)",
+     "definition": "Don't touch me!"
+    },
+    {
+     "term": "Chiamo la polizia.",
+     "definition": "I'll call the police."
+    },
+    {
+     "term": "Aiutami! (informal)",
+     "definition": "Help me!"
+    },
+    {
+     "term": "Polizia!",
+     "definition": "Police!"
+    },
+    {
+     "term": "Al ladro!",
+     "definition": "Stop! Thief!"
+    },
+    {
+     "term": "Al fuoco!",
+     "definition": "Fire!"
+    },
+    {
+     "term": "Ho bisogno del tuo aiuto (informal).",
+     "definition": "I need your help."
+    },
+    {
+     "term": "È un'emergenza.",
+     "definition": "It's an emergency."
+    },
+    {
+     "term": "Mi sono perso",
+     "definition": "I'm lost."
+    },
+    {
+     "term": "Ho perso la mia borsa.",
+     "definition": "I lost my bag."
+    },
+    {
+     "term": "Ho perso il mio portafoglio.",
+     "definition": "I lost my wallet."
+    },
+    {
+     "term": "Sono malato.",
+     "definition": "I'm sick."
+    },
+    {
+     "term": "Sono ferito",
+     "definition": "I've been injured."
+    },
+    {
+     "term": "Ho bisogno di un dottore.",
+     "definition": "I need a doctor."
+    },
+    {
+     "term": "Posso usare il suo telefono?",
+     "definition": "Can I use your phone?"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Numbers",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "zero",
+     "definition": "0"
+    },
+    {
+     "term": "uno",
+     "definition": "1"
+    },
+    {
+     "term": "due",
+     "definition": "2"
+    },
+    {
+     "term": "tre",
+     "definition": "3"
+    },
+    {
+     "term": "quattro",
+     "definition": "4"
+    },
+    {
+     "term": "cinque",
+     "definition": "5"
+    },
+    {
+     "term": "sei",
+     "definition": "6"
+    },
+    {
+     "term": "sette",
+     "definition": "7"
+    },
+    {
+     "term": "otto",
+     "definition": "8"
+    },
+    {
+     "term": "nove",
+     "definition": "9"
+    },
+    {
+     "term": "dieci",
+     "definition": "10"
+    },
+    {
+     "term": "undici",
+     "definition": "11"
+    },
+    {
+     "term": "dodici",
+     "definition": "12"
+    },
+    {
+     "term": "tredici",
+     "definition": "13"
+    },
+    {
+     "term": "quattordici",
+     "definition": "14"
+    },
+    {
+     "term": "quindici",
+     "definition": "15"
+    },
+    {
+     "term": "sedici",
+     "definition": "16"
+    },
+    {
+     "term": "diciassette",
+     "definition": "17"
+    },
+    {
+     "term": "diciotto",
+     "definition": "18"
+    },
+    {
+     "term": "diciannove",
+     "definition": "19"
+    },
+    {
+     "term": "venti",
+     "definition": "20"
+    },
+    {
+     "term": "ventuno",
+     "definition": "21"
+    },
+    {
+     "term": "ventidue",
+     "definition": "22"
+    },
+    {
+     "term": "ventitré",
+     "definition": "23"
+    },
+    {
+     "term": "trenta",
+     "definition": "30"
+    },
+    {
+     "term": "quaranta",
+     "definition": "40"
+    },
+    {
+     "term": "cinquanta",
+     "definition": "50"
+    },
+    {
+     "term": "sessanta",
+     "definition": "60"
+    },
+    {
+     "term": "settanta",
+     "definition": "70"
+    },
+    {
+     "term": "ottanta",
+     "definition": "80"
+    },
+    {
+     "term": "novanta",
+     "definition": "90"
+    },
+    {
+     "term": "cento",
+     "definition": "100"
+    },
+    {
+     "term": "duecento",
+     "definition": "200"
+    },
+    {
+     "term": "trecento",
+     "definition": "300"
+    },
+    {
+     "term": "mille",
+     "definition": "1,000"
+    },
+    {
+     "term": "duemila",
+     "definition": "2,000"
+    },
+    {
+     "term": "un milione",
+     "definition": "1,000,000"
+    },
+    {
+     "term": "un miliardo",
+     "definition": "1,000,000,000"
+    },
+    {
+     "term": "un bilione",
+     "definition": "1,000,000,000,000"
+    },
+    {
+     "term": "mezzo",
+     "definition": "half"
+    },
+    {
+     "term": "meno",
+     "definition": "less"
+    },
+    {
+     "term": "più",
+     "definition": "more"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Time",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "adesso / ora",
+     "definition": "now"
+    },
+    {
+     "term": "più tardi",
+     "definition": "later"
+    },
+    {
+     "term": "prima",
+     "definition": "before"
+    },
+    {
+     "term": "mattino / mattina",
+     "definition": "morning"
+    },
+    {
+     "term": "pomeriggio",
+     "definition": "afternoon"
+    },
+    {
+     "term": "sera",
+     "definition": "evening"
+    },
+    {
+     "term": "notte",
+     "definition": "night"
+    },
+    {
+     "term": "mezzogiorno",
+     "definition": "noon"
+    },
+    {
+     "term": "le tredici / l'una del pomeriggio",
+     "definition": "one o'clock PM"
+    },
+    {
+     "term": "mezzanotte",
+     "definition": "midnight"
+    },
+    {
+     "term": "oggi",
+     "definition": "today"
+    },
+    {
+     "term": "ieri",
+     "definition": "yesterday"
+    },
+    {
+     "term": "domani",
+     "definition": "tomorrow"
+    },
+    {
+     "term": "dopo domani",
+     "definition": "day after tomorrow"
+    },
+    {
+     "term": "questa settimana",
+     "definition": "this week"
+    },
+    {
+     "term": "la settimana scorsa",
+     "definition": "last week"
+    },
+    {
+     "term": "la prossima settimana",
+     "definition": "next week"
+    },
+    {
+     "term": "domenica",
+     "definition": "Sunday"
+    },
+    {
+     "term": "lunedì",
+     "definition": "Monday"
+    },
+    {
+     "term": "martedì",
+     "definition": "Tuesday"
+    },
+    {
+     "term": "mercoledì",
+     "definition": "Wednesday"
+    },
+    {
+     "term": "giovedì",
+     "definition": "Thursday"
+    },
+    {
+     "term": "venerdì",
+     "definition": "Friday"
+    },
+    {
+     "term": "sabato",
+     "definition": "Saturday"
+    },
+    {
+     "term": "gennaio",
+     "definition": "January"
+    },
+    {
+     "term": "febbraio",
+     "definition": "February"
+    },
+    {
+     "term": "marzo",
+     "definition": "March"
+    },
+    {
+     "term": "aprile",
+     "definition": "April"
+    },
+    {
+     "term": "maggio",
+     "definition": "May"
+    },
+    {
+     "term": "giugno",
+     "definition": "June"
+    },
+    {
+     "term": "luglio",
+     "definition": "July"
+    },
+    {
+     "term": "agosto",
+     "definition": "August"
+    },
+    {
+     "term": "settembre",
+     "definition": "September"
+    },
+    {
+     "term": "ottobre",
+     "definition": "October"
+    },
+    {
+     "term": "novembre",
+     "definition": "November"
+    },
+    {
+     "term": "dicembre",
+     "definition": "December"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Colors",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "nero",
+     "definition": "black"
+    },
+    {
+     "term": "bianco",
+     "definition": "white"
+    },
+    {
+     "term": "grigio",
+     "definition": "gray"
+    },
+    {
+     "term": "rosso",
+     "definition": "red"
+    },
+    {
+     "term": "blu / azzurro",
+     "definition": "blue"
+    },
+    {
+     "term": "giallo",
+     "definition": "yellow"
+    },
+    {
+     "term": "verde",
+     "definition": "green"
+    },
+    {
+     "term": "arancione",
+     "definition": "orange"
+    },
+    {
+     "term": "viola",
+     "definition": "purple"
+    },
+    {
+     "term": "marrone",
+     "definition": "brown"
+    },
+    {
+     "term": "rosa",
+     "definition": "pink"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Transportation",
+   "skipped": 31,
+   "cards": [
+    {
+     "term": "treno",
+     "definition": "Train"
+    },
+    {
+     "term": "autobus / pullman",
+     "definition": "Bus"
+    },
+    {
+     "term": "Potreste mostrarmelo sulla mappa/carta stradale?",
+     "definition": "Can you show (it to) me on the map?"
+    },
+    {
+     "term": "strada",
+     "definition": "street"
+    },
+    {
+     "term": "Giri a sinistra.",
+     "definition": "Turn left."
+    },
+    {
+     "term": "Giri a destra.",
+     "definition": "Turn right."
+    },
+    {
+     "term": "sinistra",
+     "definition": "left"
+    },
+    {
+     "term": "destra",
+     "definition": "right"
+    },
+    {
+     "term": "diritto / dritto",
+     "definition": "straight ahead"
+    },
+    {
+     "term": "nord",
+     "definition": "north"
+    },
+    {
+     "term": "sud",
+     "definition": "south"
+    },
+    {
+     "term": "est",
+     "definition": "east"
+    },
+    {
+     "term": "ovest",
+     "definition": "west"
+    },
+    {
+     "term": "strada",
+     "definition": "road"
+    },
+    {
+     "term": "incrocio",
+     "definition": "intersection"
+    },
+    {
+     "term": "svolta",
+     "definition": "bend"
+    },
+    {
+     "term": "pendio",
+     "definition": "slope"
+    },
+    {
+     "term": "semaforo",
+     "definition": "traffic light"
+    },
+    {
+     "term": "rotatoria",
+     "definition": "roundabout"
+    },
+    {
+     "term": "autostrada",
+     "definition": "motorway"
+    },
+    {
+     "term": "ferrovia",
+     "definition": "railway"
+    },
+    {
+     "term": "passaggio a livello",
+     "definition": "level crossing"
+    },
+    {
+     "term": "ponte",
+     "definition": "bridge"
+    },
+    {
+     "term": "Taxi!",
+     "definition": "Taxi!"
+    },
+    {
+     "term": "Vado di fretta! / Ho fretta!",
+     "definition": "I'm in a hurry!"
+    },
+    {
+     "term": "Fermi qui, per favore!",
+     "definition": "Stop here, please!"
+    },
+    {
+     "term": "Quanto le devo? (formal)",
+     "definition": "How much do I owe you?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Lodging",
+   "skipped": 14,
+   "cards": [
+    {
+     "term": "Ci sono camere libere?",
+     "definition": "Are there any rooms available?"
+    },
+    {
+     "term": "Posso prima vedere la stanza?",
+     "definition": "May I see the room first?"
+    },
+    {
+     "term": "Ha una stanza più silenziosa?",
+     "definition": "Do you have anything quieter?"
+    },
+    {
+     "term": "Va bene, la prendo.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "Può suggerirmi un altro hotel?",
+     "definition": "Can you suggest another hotel?"
+    },
+    {
+     "term": "Potrebbe pulire la mia camera, per favore.",
+     "definition": "Please clean my room."
+    },
+    {
+     "term": "Vorrei fare il check out.",
+     "definition": "I want to check out."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Money",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "Si accettano sterline inglesi?",
+     "definition": "Are British pounds accepted?"
+    },
+    {
+     "term": "Si accettano carte di credito?",
+     "definition": "Are credit cards accepted?"
+    },
+    {
+     "term": "Potrebbe cambiarmi del denaro?",
+     "definition": "Can you change money for me?"
+    },
+    {
+     "term": "Potrebbe cambiarmi delle sterline inglesi?",
+     "definition": "Can you change British pounds for me?"
+    },
+    {
+     "term": "Dove posso cambiare del denaro?",
+     "definition": "Where can I get money changed?"
+    },
+    {
+     "term": "Dove posso cambiare una valuta straniera?",
+     "definition": "Where can I get foreign money changed?"
+    },
+    {
+     "term": "Potrebbe cambiarmi questi traveller's cheque?",
+     "definition": "Can you change a traveler's check for me?"
+    },
+    {
+     "term": "Dove posso cambiare un traveller's cheque?",
+     "definition": "Where can I get a traveler's check changed?"
+    },
+    {
+     "term": "Quant'è il tasso di cambio?",
+     "definition": "What is the exchange rate?"
+    },
+    {
+     "term": "Dove posso trovare uno sportello Bancomat?",
+     "definition": "Where is an automatic teller machine (ATM)?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Eating",
+   "skipped": 10,
+   "cards": [
+    {
+     "term": "Posso vedere il menu, per favore?",
+     "definition": "Can I look at the menu, please?"
+    },
+    {
+     "term": "Posso dare un'occhiata in cucina?",
+     "definition": "Can I look in the kitchen?"
+    },
+    {
+     "term": "C'è una specialità della casa?",
+     "definition": "Is there a house specialty?"
+    },
+    {
+     "term": "C'è una specialità locale?",
+     "definition": "Is there a local specialty?"
+    },
+    {
+     "term": "Sono vegetariano/a",
+     "definition": "I'm a vegetarian."
+    },
+    {
+     "term": "Non mangio il maiale.",
+     "definition": "I don't eat pork."
+    },
+    {
+     "term": "Non mangio il manzo.",
+     "definition": "I don't eat beef."
+    },
+    {
+     "term": "Mangio solamente cibo kosher.",
+     "definition": "I only eat kosher food."
+    },
+    {
+     "term": "Potrebbe farlo leggero, per favore?",
+     "definition": "Can you make it \"lite\", please? (less oil/butter/lard)"
+    },
+    {
+     "term": "pranzo a prezzo fisso",
+     "definition": "fixed-price meal"
+    },
+    {
+     "term": "à la carte / alla carta",
+     "definition": "à la carte"
+    },
+    {
+     "term": "colazione",
+     "definition": "breakfast"
+    },
+    {
+     "term": "pranzo",
+     "definition": "lunch"
+    },
+    {
+     "term": "tè",
+     "definition": "tea (meal)"
+    },
+    {
+     "term": "cena",
+     "definition": "supper"
+    },
+    {
+     "term": "il pollo",
+     "definition": "chicken"
+    },
+    {
+     "term": "il manzo",
+     "definition": "beef"
+    },
+    {
+     "term": "il pesce",
+     "definition": "fish"
+    },
+    {
+     "term": "il prosciutto",
+     "definition": "ham"
+    },
+    {
+     "term": "il prosciutto crudo",
+     "definition": "cured, uncooked ham"
+    },
+    {
+     "term": "il prosciutto cotto",
+     "definition": "cooked ham"
+    },
+    {
+     "term": "salsiccia",
+     "definition": "sausage"
+    },
+    {
+     "term": "formaggio",
+     "definition": "cheese"
+    },
+    {
+     "term": "uova",
+     "definition": "eggs"
+    },
+    {
+     "term": "insalata",
+     "definition": "salad"
+    },
+    {
+     "term": "pane",
+     "definition": "bread"
+    },
+    {
+     "term": "toast",
+     "definition": "toast"
+    },
+    {
+     "term": "pasta",
+     "definition": "noodles"
+    },
+    {
+     "term": "riso",
+     "definition": "rice"
+    },
+    {
+     "term": "fagioli",
+     "definition": "beans"
+    },
+    {
+     "term": "caffè",
+     "definition": "coffee"
+    },
+    {
+     "term": "tè",
+     "definition": "tea (drink)"
+    },
+    {
+     "term": "succo",
+     "definition": "juice"
+    },
+    {
+     "term": "acqua",
+     "definition": "water"
+    },
+    {
+     "term": "acqua frizzante",
+     "definition": "bubbly water"
+    },
+    {
+     "term": "latte",
+     "definition": "milk"
+    },
+    {
+     "term": "birra",
+     "definition": "beer"
+    },
+    {
+     "term": "sale",
+     "definition": "salt"
+    },
+    {
+     "term": "pepe",
+     "definition": "black pepper"
+    },
+    {
+     "term": "burro",
+     "definition": "butter"
+    },
+    {
+     "term": "Scusi, cameriere?(m)/cameriera?(f)",
+     "definition": "Excuse me, waiter? (getting attention of server)"
+    },
+    {
+     "term": "Ho finito.",
+     "definition": "I'm finished."
+    },
+    {
+     "term": "Era squisito.",
+     "definition": "It was delicious."
+    },
+    {
+     "term": "Potrebbe pulire il tavolo, per favore?",
+     "definition": "Please clear the table."
+    },
+    {
+     "term": "Il conto, per favore.",
+     "definition": "The check, please."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bars",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "Servite alcolici?",
+     "definition": "Do you serve alcohol?"
+    },
+    {
+     "term": "C'è il servizio al tavolo?",
+     "definition": "Is there table service?"
+    },
+    {
+     "term": "Un boccale, per favore.",
+     "definition": "A pint, please."
+    },
+    {
+     "term": "Una bottiglia, per favore.",
+     "definition": "A bottle, please."
+    },
+    {
+     "term": "birra",
+     "definition": "beer"
+    },
+    {
+     "term": "vino",
+     "definition": "wine"
+    },
+    {
+     "term": "gin",
+     "definition": "gin"
+    },
+    {
+     "term": "whisky",
+     "definition": "whiskey"
+    },
+    {
+     "term": "vodka",
+     "definition": "vodka"
+    },
+    {
+     "term": "rum",
+     "definition": "rum"
+    },
+    {
+     "term": "acqua",
+     "definition": "water"
+    },
+    {
+     "term": "club soda",
+     "definition": "club soda"
+    },
+    {
+     "term": "acqua tonica",
+     "definition": "tonic water"
+    },
+    {
+     "term": "succo di arancia",
+     "definition": "orange juice"
+    },
+    {
+     "term": "Coca Cola",
+     "definition": "Coke (soda)"
+    },
+    {
+     "term": "Una soda.",
+     "definition": "A soda."
+    },
+    {
+     "term": "Ci sono degli stuzzichini?",
+     "definition": "Are there some bar snacks?"
+    },
+    {
+     "term": "Un altro, per favore.",
+     "definition": "One more, please."
+    },
+    {
+     "term": "Un altro giro, per favore.",
+     "definition": "Another round, please."
+    },
+    {
+     "term": "Qual è l'ora di chiusura?",
+     "definition": "When is closing time?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Shopping",
+   "skipped": 24,
+   "cards": [
+    {
+     "term": "Ha questo della mia taglia?",
+     "definition": "Do you have this in my size?"
+    },
+    {
+     "term": "Quanto costa questo?",
+     "definition": "How much is this?"
+    },
+    {
+     "term": "È troppo caro/a.",
+     "definition": "That's too expensive."
+    },
+    {
+     "term": "caro",
+     "definition": "expensive"
+    },
+    {
+     "term": "economico",
+     "definition": "cheap"
+    },
+    {
+     "term": "Non posso permettermelo.",
+     "definition": "I can't afford it."
+    },
+    {
+     "term": "Cerco qualcosa di più economico.",
+     "definition": "I am looking for something cheaper."
+    },
+    {
+     "term": "Non lo voglio.",
+     "definition": "I don't want it."
+    },
+    {
+     "term": "Mi state imbrogliando.",
+     "definition": "You're cheating me."
+    },
+    {
+     "term": "Non son interessato.",
+     "definition": "I'm not interested."
+    },
+    {
+     "term": "Va bene, lo prendo.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "Posso avere una borsa/un sacchetto?",
+     "definition": "Can I have a bag?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Driving",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "Desidero noleggiare una macchina. / Vorrei noleggiare una macchina",
+     "definition": "I want to rent a car."
+    },
+    {
+     "term": "Posso avere un'assicurazione?",
+     "definition": "Can I get insurance?"
+    },
+    {
+     "term": "stop",
+     "definition": "stop (on a street sign)"
+    },
+    {
+     "term": "senso unico",
+     "definition": "one way"
+    },
+    {
+     "term": "dare la precedenza",
+     "definition": "yield"
+    },
+    {
+     "term": "divieto di accesso",
+     "definition": "no entry"
+    },
+    {
+     "term": "sosta vietata / divieto di sosta / vietato parcheggiare",
+     "definition": "no parking"
+    },
+    {
+     "term": "benzinaio",
+     "definition": "gas (petrol) station"
+    },
+    {
+     "term": "diesel / gasolio",
+     "definition": "diesel"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Authority",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "Non ho fatto nulla di male.",
+     "definition": "I haven't done anything wrong."
+    },
+    {
+     "term": "È stato un malinteso.",
+     "definition": "It was a misunderstanding."
+    },
+    {
+     "term": "Dove mi sta portando?",
+     "definition": "Where are you taking me?"
+    },
+    {
+     "term": "Sono in arresto?",
+     "definition": "Am I under arrest?"
+    },
+    {
+     "term": "Voglio parlare con un avvocato.",
+     "definition": "I want to talk to a lawyer."
+    },
+    {
+     "term": "Posso semplicemente pagare una multa adesso?",
+     "definition": "Can I just pay a fine now?"
+    }
+   ]
+  }
+ ]
+}

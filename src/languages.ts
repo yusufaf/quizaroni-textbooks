@@ -23,7 +23,8 @@ export type LanguageBook = {
     changes: string;
     chapters: {
         number: number;
-        label: string;
+        /** The book's own name for the lesson, such as 01AB. */
+        label?: string;
         title: string;
         skipped: number;
         cards: Card[];
@@ -48,7 +49,7 @@ export const toLanguageBookFile = ({
     ...header
 }: LanguageBook): LanguageBookFile => ({
     ...header,
-    attribution: `${header.title} by ${header.authors.join(', ')}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
+    attribution: `${header.title}${header.authors.length > 0 ? ` by ${header.authors.join(', ')}` : ''}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
     changes,
     chapters,
 });
