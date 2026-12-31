@@ -5,7 +5,7 @@ import {
     toIndexLanguageBook,
     toLanguageBookFile,
 } from '../src/languages.ts';
-import { readPhrasebook } from '../src/wikivoyage.ts';
+import { readPhrasebook, readWikivoyage } from '../src/wikivoyage.ts';
 
 const read = (lines: string) =>
     readPhrasebook(`==Grammar==\n; no : non\n==Phrase list==\n===Basics===\n${lines}`);
@@ -22,6 +22,11 @@ test.each([
     ['; Hey! (informal) : Ciao! (informal)', 'Ciao! (informal) = Hey! (informal)'],
     ["; I'm lost. : Je suis perdu(e). (''zhuh'')", "Je suis perdu(e). = I'm lost."],
     ["; noon (12<nowiki>:</nowiki>00): Mittag (''MIT-tahk'')", 'Mittag = noon (12:00)'],
+    [
+        "; How are you? : Come stai? (''informal'')(''koh STAHEE''), Come sta? (''formal'')(''koh STAH'')",
+        'Come stai? (informal) / Come sta? (formal) = How are you?',
+    ],
+    ["; I can't. : Je (ne) peux pas. (''zhuh'')", "Je (ne) peux pas. = I can't."],
     ["; beef : [[Food|manzo]] (''MAHN'')", 'manzo = beef'],
 ])('reads %s', (line, card) => {
     expect(cards(line)).toEqual([card]);
@@ -56,13 +61,12 @@ test('leaves out what would not work as a card, and counts it', () => {
             "; hot/cold : heiß/kalt (''HAISS/KALT'')",
             "; Leave me alone. : Lass / Lassen Sie mich in Ruhe. (''LAHS'')",
             "; lunch : '''France''': déjeuner (''day''); '''Elsewhere''': dîner (''dee'')",
-            "; tea (''meal'') : Kaffee (''kah-FAY'')",
-            "; Yes. : Oui. (''WEE'')",
+                "; Yes. : Oui. (''WEE'')",
             ': Note: not an entry',
         ].join('\n')
     );
     expect(section?.cards).toHaveLength(1);
-    expect(section?.skipped).toBe(6);
+    expect(section?.skipped).toBe(5);
 });
 
 test('skips signs and tables, and stops at the end of the phrase list', () => {
@@ -74,6 +78,26 @@ test('skips signs and tables, and stops at the end of the phrase list', () => {
     expect(() => readPhrasebook('==Basics==')).toThrow('No phrase list');
 });
 
+test('leaves out listed entries, and stops when one is gone from the page', () => {
+    const page = "==Phrase list==\n===Basics===\n; tea : tè (''teh'')\n; Yes : Sì (''see'')";
+    expect(readPhrasebook(page, { leftOut: ['tè = tea'] })).toEqual([
+        { title: 'Basics', skipped: 1, cards: [{ term: 'Sì', definition: 'Yes' }] },
+    ]);
+    expect(() => readPhrasebook(page, { leftOut: ['te = tea'] })).toThrow(
+        'No longer on the page: te = tea'
+    );
+});
+
+test('stops when a version belongs to another page', async () => {
+    const answer = JSON.stringify({
+        query: { pages: [{ title: 'Paris', revisions: [] }] },
+    });
+    const source = { language: 'French', tag: 'fr', revision: 1 };
+    await expect(readWikivoyage(source, async () => answer)).rejects.toThrow(
+        'Version 1 is of Paris'
+    );
+});
+
 test('the stored phrasebooks can be published', async () => {
     const books = (await readLanguageBooks()).filter(
         ({ publisher }) => publisher === 'Wikivoyage'
@@ -83,13 +107,13 @@ test('the stored phrasebooks can be published', async () => {
     expect(
         files.map(toIndexLanguageBook).map(({ slug, cards }) => [slug, cards])
     ).toEqual([
-        ['french-phrasebook', 362],
-        ['german-phrasebook', 352],
-        ['italian-phrasebook', 288],
-        ['spanish-phrasebook', 340],
+        ['french-phrasebook', 349],
+        ['german-phrasebook', 335],
+        ['italian-phrasebook', 276],
+        ['spanish-phrasebook', 318],
     ]);
     expect(files[0]?.attribution).toBe(
-        'French phrasebook, Wikivoyage, CC BY-SA 4.0. Read it for free at https://en.wikivoyage.org/wiki/French_phrasebook'
+        'French phrasebook by its contributors, Wikivoyage, CC BY-SA 4.0. Read it for free at https://en.wikivoyage.org/wiki/French_phrasebook'
     );
     for (const { term, definition } of files.flatMap(({ chapters }) =>
         chapters.flatMap(({ cards }) => cards)

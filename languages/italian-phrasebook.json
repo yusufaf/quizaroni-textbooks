@@ -11,12 +11,12 @@
  "termLanguage": "it",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 4 November 2026 (version 5418579) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 4 November 2026 (https://en.wikivoyage.org/w/index.php?oldid=5418579) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
  "chapters": [
   {
    "number": 1,
    "title": "Basics",
-   "skipped": 4,
+   "skipped": 5,
    "cards": [
     {
      "term": "Salve.",
@@ -27,7 +27,7 @@
      "definition": "Hello. (informal)"
     },
     {
-     "term": "Come stai?",
+     "term": "Come stai? (informal) / Come sta? (formal)",
      "definition": "How are you?"
     },
     {
@@ -35,11 +35,11 @@
      "definition": "Fine, thank you."
     },
     {
-     "term": "Come ti chiami?",
+     "term": "Come ti chiami? (informal) / Come si chiama? (formal)",
      "definition": "What is your name?"
     },
     {
-     "term": "Piacere di conoscerla.",
+     "term": "Piacere di conoscerla. (formal)",
      "definition": "Nice to meet you."
     },
     {
@@ -67,7 +67,7 @@
      "definition": "No"
     },
     {
-     "term": "Mi scusi.",
+     "term": "Mi scusi. (formal) / Scusa (informal)",
      "definition": "Excuse me"
     },
     {
@@ -103,11 +103,11 @@
      "definition": "I don't speak Italian."
     },
     {
-     "term": "Parla inglese?",
+     "term": "Parla inglese? (Formal)",
      "definition": "Do you speak English?"
     },
     {
-     "term": "Parli più lentamente, per favore.",
+     "term": "Parli più lentamente, per favore. (formal)",
      "definition": "Speak more slowly, please."
     },
     {
@@ -147,7 +147,7 @@
      "definition": "Before"
     },
     {
-     "term": "Aspetti!",
+     "term": "Aspetti! (formal) / Aspetta! (informal)",
      "definition": "Wait!"
     },
     {
@@ -161,10 +161,6 @@
     {
      "term": "Mentre",
      "definition": "While"
-    },
-    {
-     "term": "Così",
-     "definition": "So"
     },
     {
      "term": "Perché",
@@ -250,7 +246,7 @@
      "definition": "It's an emergency."
     },
     {
-     "term": "Mi sono perso",
+     "term": "Mi sono perso (male) / Mi sono persa (female)",
      "definition": "I'm lost."
     },
     {
@@ -262,11 +258,11 @@
      "definition": "I lost my wallet."
     },
     {
-     "term": "Sono malato.",
+     "term": "Sono malato. (male) / Sono malata (female)",
      "definition": "I'm sick."
     },
     {
-     "term": "Sono ferito",
+     "term": "Sono ferito (male) / Sono ferita (female)",
      "definition": "I've been injured."
     },
     {
@@ -274,7 +270,7 @@
      "definition": "I need a doctor."
     },
     {
-     "term": "Posso usare il suo telefono?",
+     "term": "Posso usare il suo telefono? (formal) / Posso usare il tuo telefono? (informal)",
      "definition": "Can I use your phone?"
     }
    ]
@@ -457,7 +453,7 @@
   {
    "number": 4,
    "title": "Time",
-   "skipped": 9,
+   "skipped": 10,
    "cards": [
     {
      "term": "adesso / ora",
@@ -510,10 +506,6 @@
     {
      "term": "domani",
      "definition": "tomorrow"
-    },
-    {
-     "term": "dopo domani",
-     "definition": "day after tomorrow"
     },
     {
      "term": "questa settimana",
@@ -659,7 +651,7 @@
   {
    "number": 6,
    "title": "Transportation",
-   "skipped": 31,
+   "skipped": 32,
    "cards": [
     {
      "term": "treno",
@@ -678,11 +670,11 @@
      "definition": "street"
     },
     {
-     "term": "Giri a sinistra.",
+     "term": "Giri a sinistra. (formal) / Gira a sinistra. (informal)",
      "definition": "Turn left."
     },
     {
-     "term": "Giri a destra.",
+     "term": "Giri a destra. (formal) / Gira a destra. (informal)",
      "definition": "Turn right."
     },
     {
@@ -720,10 +712,6 @@
     {
      "term": "incrocio",
      "definition": "intersection"
-    },
-    {
-     "term": "svolta",
-     "definition": "bend"
     },
     {
      "term": "pendio",
@@ -774,7 +762,7 @@
   {
    "number": 7,
    "title": "Lodging",
-   "skipped": 14,
+   "skipped": 15,
    "cards": [
     {
      "term": "Ci sono camere libere?",
@@ -787,10 +775,6 @@
     {
      "term": "Ha una stanza più silenziosa?",
      "definition": "Do you have anything quieter?"
-    },
-    {
-     "term": "Va bene, la prendo.",
-     "definition": "OK, I'll take it."
     },
     {
      "term": "Può suggerirmi un altro hotel?",
@@ -856,7 +840,7 @@
   {
    "number": 9,
    "title": "Eating",
-   "skipped": 10,
+   "skipped": 13,
    "cards": [
     {
      "term": "Posso vedere il menu, per favore?",
@@ -909,10 +893,6 @@
     {
      "term": "pranzo",
      "definition": "lunch"
-    },
-    {
-     "term": "tè",
-     "definition": "tea (meal)"
     },
     {
      "term": "cena",
@@ -1019,20 +999,12 @@
      "definition": "butter"
     },
     {
-     "term": "Scusi, cameriere?(m)/cameriera?(f)",
-     "definition": "Excuse me, waiter? (getting attention of server)"
-    },
-    {
      "term": "Ho finito.",
      "definition": "I'm finished."
     },
     {
      "term": "Era squisito.",
      "definition": "It was delicious."
-    },
-    {
-     "term": "Potrebbe pulire il tavolo, per favore?",
-     "definition": "Please clear the table."
     },
     {
      "term": "Il conto, per favore.",
@@ -1043,7 +1015,7 @@
   {
    "number": 10,
    "title": "Bars",
-   "skipped": 3,
+   "skipped": 6,
    "cards": [
     {
      "term": "Servite alcolici?",
@@ -1052,10 +1024,6 @@
     {
      "term": "C'è il servizio al tavolo?",
      "definition": "Is there table service?"
-    },
-    {
-     "term": "Un boccale, per favore.",
-     "definition": "A pint, please."
     },
     {
      "term": "Una bottiglia, per favore.",
@@ -1106,16 +1074,8 @@
      "definition": "Coke (soda)"
     },
     {
-     "term": "Una soda.",
-     "definition": "A soda."
-    },
-    {
      "term": "Ci sono degli stuzzichini?",
      "definition": "Are there some bar snacks?"
-    },
-    {
-     "term": "Un altro, per favore.",
-     "definition": "One more, please."
     },
     {
      "term": "Un altro giro, per favore.",
@@ -1130,7 +1090,7 @@
   {
    "number": 11,
    "title": "Shopping",
-   "skipped": 24,
+   "skipped": 26,
    "cards": [
     {
      "term": "Ha questo della mia taglia?",
@@ -1163,14 +1123,6 @@
     {
      "term": "Non lo voglio.",
      "definition": "I don't want it."
-    },
-    {
-     "term": "Mi state imbrogliando.",
-     "definition": "You're cheating me."
-    },
-    {
-     "term": "Non son interessato.",
-     "definition": "I'm not interested."
     },
     {
      "term": "Va bene, lo prendo.",

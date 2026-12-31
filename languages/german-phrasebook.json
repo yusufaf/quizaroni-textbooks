@@ -11,12 +11,12 @@
  "termLanguage": "de",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 10 December 2026 (version 5454144) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 10 December 2026 (https://en.wikivoyage.org/w/index.php?oldid=5454144) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
  "chapters": [
   {
    "number": 1,
    "title": "Basics",
-   "skipped": 3,
+   "skipped": 4,
    "cards": [
     {
      "term": "Guten Tag.",
@@ -127,10 +127,6 @@
      "definition": "Good evening."
     },
     {
-     "term": "Schönen Abend noch.",
-     "definition": "Good night."
-    },
-    {
      "term": "Gute Nacht.",
      "definition": "Good night (to sleep)"
     },
@@ -151,7 +147,7 @@
   {
    "number": 2,
    "title": "Problems",
-   "skipped": 6,
+   "skipped": 11,
    "cards": [
     {
      "term": "Ich rufe die Polizei.",
@@ -160,10 +156,6 @@
     {
      "term": "Polizei!",
      "definition": "Police!"
-    },
-    {
-     "term": "Halt! Ein Dieb!",
-     "definition": "Stop! Thief!"
     },
     {
      "term": "Ich brauche deine/Ihre Hilfe.",
@@ -210,10 +202,6 @@
      "definition": "Doctor"
     },
     {
-     "term": "Krankenschwester",
-     "definition": "Nurse"
-    },
-    {
      "term": "Krankenhaus",
      "definition": "Hospital"
     },
@@ -240,14 +228,6 @@
     {
      "term": "schmerzhaft",
      "definition": "Painful"
-    },
-    {
-     "term": "krank",
-     "definition": "Sick/uncomfortable"
-    },
-    {
-     "term": "juckend",
-     "definition": "Itchy/ticklish"
     },
     {
      "term": "geschwollen",
@@ -280,10 +260,6 @@
     {
      "term": "Durchfall",
      "definition": "Diarrhea"
-    },
-    {
-     "term": "Grippe",
-     "definition": "Cold/flu"
     },
     {
      "term": "Wunde",
@@ -708,7 +684,7 @@
   {
    "number": 5,
    "title": "Colors",
-   "skipped": 2,
+   "skipped": 3,
    "cards": [
     {
      "term": "schwarz",
@@ -743,10 +719,6 @@
      "definition": "orange"
     },
     {
-     "term": "purpurrot / violett / lila",
-     "definition": "purple"
-    },
-    {
      "term": "rosa / rosarot",
      "definition": "pink"
     },
@@ -767,12 +739,8 @@
   {
    "number": 6,
    "title": "Transportation",
-   "skipped": 35,
+   "skipped": 36,
    "cards": [
-    {
-     "term": "Bahnhof",
-     "definition": "train station/bus terminal"
-    },
     {
      "term": "Hauptbahnhof",
      "definition": "main train station"
@@ -890,7 +858,7 @@
   {
    "number": 7,
    "title": "Lodging",
-   "skipped": 14,
+   "skipped": 15,
    "cards": [
     {
      "term": "Sind noch Zimmer frei?",
@@ -899,10 +867,6 @@
     {
      "term": "Kann ich das Zimmer erstmal sehen?",
      "definition": "May I see the room first?"
-    },
-    {
-     "term": "Haben Sie etwas ruhigeres?",
-     "definition": "Do you have anything quieter?"
     },
     {
      "term": "OK, ich nehme es.",
@@ -968,7 +932,7 @@
   {
    "number": 9,
    "title": "Eating",
-   "skipped": 16,
+   "skipped": 18,
    "cards": [
     {
      "term": "Könnte ich das Essen mitnehmen?",
@@ -1001,10 +965,6 @@
     {
      "term": "Tagesessen / Menü",
      "definition": "fixed-price meal"
-    },
-    {
-     "term": "a la carte",
-     "definition": "à la carte"
     },
     {
      "term": "Frühstück",
@@ -1107,10 +1067,6 @@
      "definition": "juice"
     },
     {
-     "term": "Mineralwasser / Sprudel(-wasser)",
-     "definition": "(bubbly) water"
-    },
-    {
      "term": "Leitungswasser",
      "definition": "water (tap)"
     },
@@ -1155,7 +1111,7 @@
   {
    "number": 10,
    "title": "Bars",
-   "skipped": 7,
+   "skipped": 10,
    "cards": [
     {
      "term": "Haben Sie alkoholische Getränke?",
@@ -1164,10 +1120,6 @@
     {
      "term": "Kommt eine Bedienung zum Tisch?",
      "definition": "Is there table service?"
-    },
-    {
-     "term": "Eine Halbe, bitte.",
-     "definition": "Half a liter, please. (of beer)"
     },
     {
      "term": "Eine Flasche, bitte.",
@@ -1194,16 +1146,8 @@
      "definition": "water"
     },
     {
-     "term": "Mineralwasser",
-     "definition": "club soda"
-    },
-    {
      "term": "Cola",
      "definition": "Coke (soda)"
-    },
-    {
-     "term": "Noch einen(m)/eine(f)/eins(n), bitte.",
-     "definition": "One more, please."
     },
     {
      "term": "Noch eine Runde, bitte.",
@@ -1222,7 +1166,7 @@
   {
    "number": 11,
    "title": "Shopping",
-   "skipped": 25,
+   "skipped": 26,
    "cards": [
     {
      "term": "Haben Sie das in meiner Größe?",
@@ -1259,10 +1203,6 @@
     {
      "term": "Ich weiß, dass das nicht der normale Preis ist.",
      "definition": "I know that this is not the regular price."
-    },
-    {
-     "term": "Sie wollen mich abzocken.",
-     "definition": "You're cheating me."
     },
     {
      "term": "Ich habe kein Interesse.",
@@ -1344,7 +1284,7 @@
   {
    "number": 13,
    "title": "Authority",
-   "skipped": 2,
+   "skipped": 3,
    "cards": [
     {
      "term": "Regierung",
@@ -1353,10 +1293,6 @@
     {
      "term": "Büro",
      "definition": "office"
-    },
-    {
-     "term": "Amt",
-     "definition": "department"
     },
     {
      "term": "Gesetz",
@@ -1399,7 +1335,7 @@
   {
    "number": 14,
    "title": "Country names",
-   "skipped": 7,
+   "skipped": 8,
    "cards": [
     {
      "term": "Deutschland",
@@ -1476,10 +1412,6 @@
     {
      "term": "Litauen",
      "definition": "Lithuania"
-    },
-    {
-     "term": "Weißrussland",
-     "definition": "Belarus"
     },
     {
      "term": "Russland",

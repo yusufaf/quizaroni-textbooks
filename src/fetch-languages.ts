@@ -15,11 +15,16 @@ const save = async (book: LanguageBook) => {
 
 // `bun run fetch:languages phrasebooks` leaves the other source alone.
 const only = process.argv[2];
+if (only && !['semillas', 'phrasebooks'].includes(only)) {
+    throw new Error(`Unknown source ${only}`);
+}
 if (!only || only === 'semillas') {
     for (const source of SEMILLAS) await save(await readSemillas(source, fetchPage));
 }
 if (!only || only === 'phrasebooks') {
     for (const source of PHRASEBOOKS) {
         await save(await readWikivoyage(source, fetchPage));
+        // To go easy on the site.
+        await Bun.sleep(1000);
     }
 }

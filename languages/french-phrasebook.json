@@ -11,12 +11,12 @@
  "termLanguage": "fr",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 10 October 2026 (version 5384205) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 10 October 2026 (https://en.wikivoyage.org/w/index.php?oldid=5384205) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
  "chapters": [
   {
    "number": 1,
    "title": "Basics",
-   "skipped": 8,
+   "skipped": 4,
    "cards": [
     {
      "term": "Bonjour.",
@@ -75,6 +75,10 @@
      "definition": "Excuse me."
     },
     {
+     "term": "(Je suis) Désolé(e).",
+     "definition": "(I am) Sorry."
+    },
+    {
      "term": "Au revoir.",
      "definition": "Goodbye"
     },
@@ -123,6 +127,18 @@
      "definition": "Sweet dreams"
     },
     {
+     "term": "Je (ne) comprends pas.",
+     "definition": "I don't understand."
+    },
+    {
+     "term": "Je (ne) sais pas.",
+     "definition": "I don't know."
+    },
+    {
+     "term": "Je (ne) peux pas.",
+     "definition": "I can't."
+    },
+    {
      "term": "Où sont les toilettes ?",
      "definition": "Where is the toilet?"
     },
@@ -143,7 +159,7 @@
   {
    "number": 2,
    "title": "Problems",
-   "skipped": 1,
+   "skipped": 3,
    "cards": [
     {
      "term": "Laissez-moi tranquille !",
@@ -168,10 +184,6 @@
     {
      "term": "Arrêtez ! Au voleur !",
      "definition": "Stop! Thief!"
-    },
-    {
-     "term": "Arrêtez ! Au viol !",
-     "definition": "Stop! Rapist!"
     },
     {
      "term": "Au secours !",
@@ -208,10 +220,6 @@
     {
      "term": "Je suis malade.",
      "definition": "I'm sick."
-    },
-    {
-     "term": "Je me suis blessé.",
-     "definition": "I've been injured."
     },
     {
      "term": "Je me suis fait mordre par un chien.",
@@ -421,7 +429,7 @@
   {
    "number": 4,
    "title": "Time",
-   "skipped": 19,
+   "skipped": 20,
    "cards": [
     {
      "term": "maintenant",
@@ -486,10 +494,6 @@
     {
      "term": "minute",
      "definition": "minute"
-    },
-    {
-     "term": "et demie / et demi",
-     "definition": "half-past"
     },
     {
      "term": "quotidien / quotidienne",
@@ -669,7 +673,7 @@
   {
    "number": 8,
    "title": "Holidays",
-   "skipped": 0,
+   "skipped": 1,
    "cards": [
     {
      "term": "Bonnes vacances !",
@@ -694,10 +698,6 @@
     {
      "term": "le mardi gras",
      "definition": "Shrove Tuesday"
-    },
-    {
-     "term": "les Pâques",
-     "definition": "Easter"
     },
     {
      "term": "la Pâque juive / le Pessa'h",
@@ -973,7 +973,7 @@
   {
    "number": 12,
    "title": "Lodging",
-   "skipped": 20,
+   "skipped": 21,
    "cards": [
     {
      "term": "Chambres d'hôte",
@@ -1000,10 +1000,6 @@
      "definition": "Do you have anything quieter?"
     },
     {
-     "term": "Bon, je la prends.",
-     "definition": "OK, I'll take it."
-    },
-    {
      "term": "Pourriez-vous me suggérer un autre hôtel ?",
      "definition": "Can you suggest another hotel?"
     },
@@ -1020,12 +1016,8 @@
   {
    "number": 13,
    "title": "Money",
-   "skipped": 1,
+   "skipped": 4,
    "cards": [
-    {
-     "term": "Acceptez-vous les livres Sterling ?",
-     "definition": "Do you accept British pounds?"
-    },
     {
      "term": "Acceptez-vous les euros ?",
      "definition": "Do you accept euros?"
@@ -1035,16 +1027,8 @@
      "definition": "Do you accept credit cards?"
     },
     {
-     "term": "Pouvez-vous me le faire changer ?",
-     "definition": "Can you change it (the money) for me?"
-    },
-    {
      "term": "Où puis-je le faire changer ?",
      "definition": "Where can I get it (the money) changed?"
-    },
-    {
-     "term": "Pouvez-vous me faire le change sur un chèque de voyage ?",
-     "definition": "Can you change a traveler's check for me?"
     },
     {
      "term": "Où puis-je changer un chèque de voyage ?",
@@ -1063,7 +1047,7 @@
   {
    "number": 14,
    "title": "Eating",
-   "skipped": 40,
+   "skipped": 43,
    "cards": [
     {
      "term": "menu",
@@ -1302,10 +1286,6 @@
      "definition": "a lemon"
     },
     {
-     "term": "un citron vert / un limon / une lime",
-     "definition": "a lime"
-    },
-    {
      "term": "des fruits rouges",
      "definition": "berries"
     },
@@ -1326,10 +1306,6 @@
      "definition": "blueberries"
     },
     {
-     "term": "des cassis",
-     "definition": "blackcurrant"
-    },
-    {
      "term": "une salade",
      "definition": "a salad"
     },
@@ -1348,10 +1324,6 @@
     {
      "term": "des oignons nouveaux",
      "definition": "spring onions"
-    },
-    {
-     "term": "du radis",
-     "definition": "radish"
     },
     {
      "term": "de la ciboulette",
@@ -1430,7 +1402,7 @@
   {
    "number": 15,
    "title": "Bars",
-   "skipped": 5,
+   "skipped": 8,
    "cards": [
     {
      "term": "Servez-vous des boissons alcoolisées ?",
@@ -1443,10 +1415,6 @@
     {
      "term": "Une pression, s'il vous plaît",
      "definition": "A draught beer, please."
-    },
-    {
-     "term": "Un demi, s'il-vous-plaît.",
-     "definition": "A quarter litre of beer, please"
     },
     {
      "term": "Une pinte, s'il vous plaît.",
@@ -1477,10 +1445,6 @@
      "definition": "water"
     },
     {
-     "term": "soda (m.)",
-     "definition": "club soda"
-    },
-    {
      "term": "jus d'orange (m.)",
      "definition": "orange juice"
     },
@@ -1493,10 +1457,6 @@
      "definition": "One more, please."
     },
     {
-     "term": "Un autre pour la table, s'il vous plaît.",
-     "definition": "Another round, please."
-    },
-    {
      "term": "À quelle heure fermez-vous ?",
      "definition": "When is closing time?"
     }
@@ -1505,7 +1465,7 @@
   {
    "number": 16,
    "title": "Shopping",
-   "skipped": 27,
+   "skipped": 29,
    "cards": [
     {
      "term": "Avez-vous ceci dans ma taille ?",
@@ -1532,14 +1492,6 @@
      "definition": "I don't want it."
     },
     {
-     "term": "Vous me trompez.",
-     "definition": "You're cheating me."
-    },
-    {
-     "term": "Je ne suis pas intéressé.",
-     "definition": "I'm not interested."
-    },
-    {
      "term": "D'accord, je le/la prends.",
      "definition": "OK, I'll take it."
     },
@@ -1552,15 +1504,11 @@
   {
    "number": 17,
    "title": "Authority",
-   "skipped": 4,
+   "skipped": 5,
    "cards": [
     {
      "term": "Je n'ai rien fait de mal.",
      "definition": "I haven't done anything wrong."
-    },
-    {
-     "term": "C'est une erreur.",
-     "definition": "It was a misunderstanding."
     },
     {
      "term": "Où m'emmenez-vous ?",

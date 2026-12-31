@@ -1,20 +1,20 @@
 import type { License } from './catalog.ts';
 import type { Card } from './glossary.ts';
 import type { LanguageBook } from './languages.ts';
+import { LEFT_OUT } from './phrases-left-out.ts';
 
 type Phrasebook = {
     language: string;
     tag: string;
     /** The version of the page that was read through before it was added. */
     revision: number;
-    date: string;
 };
 
 export const PHRASEBOOKS: Phrasebook[] = [
-    { language: 'French', tag: 'fr', revision: 5384205, date: '10 October 2026' },
-    { language: 'German', tag: 'de', revision: 5454144, date: '10 December 2026' },
-    { language: 'Italian', tag: 'it', revision: 5418579, date: '4 November 2026' },
-    { language: 'Spanish', tag: 'es', revision: 5294839, date: '19 June 2026' },
+    { language: 'French', tag: 'fr', revision: 5384205 },
+    { language: 'German', tag: 'de', revision: 5454144 },
+    { language: 'Italian', tag: 'it', revision: 5418579 },
+    { language: 'Spanish', tag: 'es', revision: 5294839 },
 ];
 
 const CC_BY_SA: License = {
@@ -57,6 +57,8 @@ const unlink = (text: string) =>
 
 const NOTE =
     /^(?:very )?(?:formal|informal|familiar|polite|singular|plural|male|female|masculine|feminine|m|f|pl|sg)\.?$/i;
+/** Words that can be left out, as the pages write them. */
+const OPTIONAL = /^(?:ne|je suis|bien)$/i;
 /** Matches brackets with at most one pair inside them. */
 const BRACKETS = /[([]((?:[^()[\]]|[([][^()[\]]*[)\]])*)[)\]]/g;
 
@@ -65,7 +67,13 @@ const BRACKETS = /[([]((?:[^()[\]]|[([][^()[\]]*[)\]])*)[)\]]/g;
  * first, for entries that go on with a remark.
  */
 const readPhrases = (raw: string): string[] => {
-    let text = unlink(raw).replace(/<br\s*\/?>.*$/, '').replace(/''\s*or\s*''/g, ' or ');
+    let text = unlink(raw)
+        .replace(/<br\s*\/?>.*$/, '')
+        // Notes are often in italics too, right before the sound spelling.
+        .replace(/\(''([^'()]*)''\)/g, (whole, inner: string) =>
+            NOTE.test(inner.trim()) ? `(${inner.trim()})` : whole
+        )
+       .replace(/''\s*or\s*''/g, ' or ');
     const hadSound = /\(\s*[^()]*''/.test(text);
     text = text.replace(BRACKETS, (whole, inner: string) =>
         // Some sound spellings lack the italics, but have a stressed syllable.
@@ -93,26 +101,10 @@ const readMeaning = (raw: string): string =>
 
 const DOUBTFUL = /[\u0001\u0003_<>{}[\]=:|"“”„;~]|\.{2,}|…|''|\blit\b|\bnote\b/i;
 
-/** Mistakes on the pages, as "phrase = meaning". */
-const WRONG = new Set([
-    'Kaffee = tea (meal)',
-    'verschlucken = Swallowed',
-    'brechen = Vomiting',
-    'England = England, Wales, Scotland, Northern Ireland, and Ireland',
-    'Ich möchte die Spaghetti, ohne Käse = Without, e.g. I would like spaghetti without cheese',
-    'horaire = hourly',
-    'bouchon = queue',
-    "C'e una cassaforte? = Is there a safe?",
-    '¡Un brindi! = A toast!',
-    '¡Para ladrón! = Stop thief!',
-    'Que pase (formal)/pases (informal) un buen día = Have a good day',
-    "23 de febrero, date of a failed coup d'état in Spain = 23-F",
-]);
 // German names listed the other way round, with misspelled English ones.
 const SKIPPED_SECTIONS = new Set(['Place names']);
 
 const isClear = (phrase: string, meaning: string): boolean => {
-    if (WRONG.has(`${phrase} = ${meaning}`)) return false;
     if (DOUBTFUL.test(phrase) || /[\u0003_<>{}[\]=|]|\.{2,}|…/.test(meaning)) return false;
     // "for one / two" and its answer: either half would count as the whole.
     if (phrase.includes('/') && meaning.includes('/')) return false;
@@ -126,17 +118,26 @@ const isClear = (phrase: string, meaning: string): boolean => {
     // Whatever is left in brackets has to be a note or an optional ending.
     return [...phrase.matchAll(BRACKETS)].every(
         ([whole, inner = '']) =>
-            NOTE.test(inner) || /\S/.test(phrase[phrase.indexOf(whole) - 1] ?? ' ')
+            NOTE.test(inner) ||
+            OPTIONAL.test(inner) || /\S/.test(phrase[phrase.indexOf(whole) - 1] ?? ' ')
     );
 };
 
 /** The phrase list, one section for each of its main headings. */
 export const readPhrasebook = (
     wikitext: string,
-    onSkip: (line: string) => void = () => {}
+    {
+        leftOut = [],
+        onDoubt = () => {},
+    }: {
+        leftOut?: readonly string[];
+        /** Hears of each line that is left out, or shortened to one answer. */
+        onDoubt?: (line: string, card?: Card) => void;
+    } = {}
 ): PhraseSection[] => {
     const [, list] = wikitext.split(/^==\s*Phrase list\s*==\s*$/m);
     if (list === undefined) throw new Error('No phrase list in the page');
+    const unused = new Set(leftOut);
     const sections: (PhraseSection & { seen: Set<string> })[] = [];
     for (const line of withoutBlocks(list.split(/^==[^=]/m)[0] ?? '').split('\n')) {
         const heading = /^===\s*([^=]+?)\s*===\s*$/.exec(line)?.[1];
@@ -153,15 +154,21 @@ export const readPhrasebook = (
         const term = phrases.find(
             (phrase) => phrase && isClear(phrase, definition)
         );
-        if (!term || !definition) {
+        const name = `${term} = ${definition}`;
+        if (!term || !definition || leftOut.includes(name)) {
+            unused.delete(name);
             section.skipped++;
-            onSkip(line);
+            onDoubt(line);
             continue;
         }
+        if (term !== phrases[0]) onDoubt(line, { term, definition });
         const key = JSON.stringify([term, definition]);
         if (section.seen.has(key)) continue;
         section.seen.add(key);
         section.cards.push({ term, definition });
+    }
+    if (unused.size > 0) {
+        throw new Error(`No longer on the page: ${[...unused].join('; ')}`);
     }
     return sections
         .filter(
@@ -171,12 +178,23 @@ export const readPhrasebook = (
 };
 
 export const readWikivoyage = async (
-    { language, tag, revision, date }: Phrasebook,
+    { language, tag, revision }: Phrasebook,
     fetchPage: (url: string) => Promise<string>
 ): Promise<LanguageBook> => {
-    const wikitext = await fetchPage(
-        `https://en.wikivoyage.org/w/index.php?oldid=${revision}&action=raw`
+    const { query } = JSON.parse(
+        await fetchPage(
+            `https://en.wikivoyage.org/w/api.php?action=query&prop=revisions&rvprop=timestamp|content&rvslots=main&format=json&formatversion=2&revids=${revision}`
+        )
     );
+    const page = query.pages?.[0];
+    if (page?.title !== `${language} phrasebook`) {
+        throw new Error(`Version ${revision} is of ${page?.title}`);
+    }
+    const [{ timestamp, slots }] = page.revisions;
+    const date = new Date(timestamp).toLocaleDateString('en-GB', {
+        dateStyle: 'long',
+        timeZone: 'UTC',
+    });
     return {
         slug: `${language.toLowerCase()}-phrasebook`,
         title: `${language} phrasebook`,
@@ -187,8 +205,10 @@ export const readWikivoyage = async (
         termLanguage: tag,
         definitionLanguage: 'en',
         url: `https://en.wikivoyage.org/wiki/${language}_phrasebook`,
-        changes: `Phrases only, taken out of the page as it was on ${date} (version ${revision}) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by "/", or only the first is kept.`,
-        chapters: readPhrasebook(wikitext).map((section, i) => ({
+        changes: `Phrases only, taken out of the page as it was on ${date} (https://en.wikivoyage.org/w/index.php?oldid=${revision}) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by "/", or only the first is kept.`,
+        chapters: readPhrasebook(slots.main.content, {
+            leftOut: LEFT_OUT[tag],
+        }).map((section, i) => ({
             number: i + 1,
             ...section,
         })),

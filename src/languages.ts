@@ -49,7 +49,7 @@ export const toLanguageBookFile = ({
     ...header
 }: LanguageBook): LanguageBookFile => ({
     ...header,
-    attribution: `${header.title}${header.authors.length > 0 ? ` by ${header.authors.join(', ')}` : ''}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
+    attribution: `${header.title} by ${header.authors.join(', ') || 'its contributors'}, ${header.publisher}, ${header.license.name}. Read it for free at ${header.url}`,
     changes,
     chapters,
 });

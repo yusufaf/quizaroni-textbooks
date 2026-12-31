@@ -11,12 +11,12 @@
  "termLanguage": "es",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 19 June 2026 (version 5294839) and turned into plain text. Sound spellings, signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 19 June 2026 (https://en.wikivoyage.org/w/index.php?oldid=5294839) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
  "chapters": [
   {
    "number": 1,
    "title": "Basics",
-   "skipped": 8,
+   "skipped": 7,
    "cards": [
     {
      "term": "Hola",
@@ -109,6 +109,10 @@
     {
      "term": "Hablo un poco español.",
      "definition": "I speak a little Spanish."
+    },
+    {
+     "term": "No hablo (bien) español",
+     "definition": "I can't speak Spanish (well)"
     },
     {
      "term": "¿Hablas inglés?",
@@ -699,12 +703,8 @@
   {
    "number": 6,
    "title": "Transportation",
-   "skipped": 29,
+   "skipped": 37,
    "cards": [
-    {
-     "term": "carro",
-     "definition": "car"
-    },
     {
      "term": "taxi",
      "definition": "taxi"
@@ -720,10 +720,6 @@
     {
      "term": "camión",
      "definition": "truck/lorry"
-    },
-    {
-     "term": "avión",
-     "definition": "aeroplane/airline"
     },
     {
      "term": "helicóptero",
@@ -770,20 +766,8 @@
      "definition": "motorcycle"
     },
     {
-     "term": "¿Puede enseñarme/mostrarme en el mapa?",
-     "definition": "Can you show me on the map?"
-    },
-    {
      "term": "calle",
      "definition": "street"
-    },
-    {
-     "term": "Gire/doble/da vuelta a la izquierda.",
-     "definition": "Turn left."
-    },
-    {
-     "term": "Gire/doble/da vuelta a la derecha.",
-     "definition": "Turn right."
     },
     {
      "term": "izquierda",
@@ -818,24 +802,12 @@
      "definition": "west"
     },
     {
-     "term": "hacia arriba",
-     "definition": "uphill"
-    },
-    {
-     "term": "hacia abajo",
-     "definition": "downhill"
-    },
-    {
      "term": "¡Taxi!",
      "definition": "Taxi!"
     },
     {
      "term": "Déjeme ahí, por favor.",
      "definition": "Leave me there, please."
-    },
-    {
-     "term": "¿Dónde está aduanas?",
-     "definition": "Where is customs?"
     },
     {
      "term": "¿Dónde está el control de pasaportes?",
@@ -874,7 +846,7 @@
   {
    "number": 7,
    "title": "Lodging",
-   "skipped": 18,
+   "skipped": 19,
    "cards": [
     {
      "term": "¿Hay habitaciones libres?",
@@ -887,10 +859,6 @@
     {
      "term": "¿Tiene algo más tranquilo?",
      "definition": "Do you have anything quieter?"
-    },
-    {
-     "term": "Muy bien, la tomaré.",
-     "definition": "OK, I'll take it."
     },
     {
      "term": "¿Puede recomendarme otros hoteles?",
@@ -913,7 +881,7 @@
   {
    "number": 8,
    "title": "Money",
-   "skipped": 1,
+   "skipped": 2,
    "cards": [
     {
      "term": "¿Cuánto cuesta?",
@@ -956,10 +924,6 @@
      "definition": "Where is an automatic teller machine (ATM)?"
     },
     {
-     "term": "Necesito cambio pequeño.",
-     "definition": "I need small change."
-    },
-    {
      "term": "Necesito billetes grandes.",
      "definition": "I need big bills."
     },
@@ -972,7 +936,7 @@
   {
    "number": 9,
    "title": "Eating",
-   "skipped": 15,
+   "skipped": 24,
    "cards": [
     {
      "term": "plato",
@@ -1011,10 +975,6 @@
      "definition": "napkin/serviette"
     },
     {
-     "term": "¿Puedo entrar a la cocina?",
-     "definition": "Can I look in the kitchen?"
-    },
-    {
      "term": "¿Hay alguna especialidad de la casa?",
      "definition": "Is there a house specialty?"
     },
@@ -1039,10 +999,6 @@
      "definition": "I only eat kosher food."
     },
     {
-     "term": "comida precio fijo",
-     "definition": "fixed-price meal"
-    },
-    {
      "term": "a la carta",
      "definition": "à la carte"
     },
@@ -1051,24 +1007,12 @@
      "definition": "breakfast"
     },
     {
-     "term": "comida",
-     "definition": "lunch"
-    },
-    {
      "term": "cena",
      "definition": "dinner or supper"
     },
     {
-     "term": "bocado",
-     "definition": "snack"
-    },
-    {
      "term": "pollo.",
      "definition": "chicken"
-    },
-    {
-     "term": "ternera",
-     "definition": "beef"
     },
     {
      "term": "pescado",
@@ -1111,10 +1055,6 @@
      "definition": "rice"
     },
     {
-     "term": "frijoles",
-     "definition": "beans"
-    },
-    {
      "term": "café",
      "definition": "coffee"
     },
@@ -1123,16 +1063,8 @@
      "definition": "tea (drink)"
     },
     {
-     "term": "jugo",
-     "definition": "juice"
-    },
-    {
      "term": "agua",
      "definition": "water"
-    },
-    {
-     "term": "agua gaseosa",
-     "definition": "(bubbly) water"
     },
     {
      "term": "leche",
@@ -1155,10 +1087,6 @@
      "definition": "butter"
     },
     {
-     "term": "He acabado, terminé",
-     "definition": "I'm finished."
-    },
-    {
      "term": "Puede llevarse los platos.",
      "definition": "Please clear the plates."
     },
@@ -1171,7 +1099,7 @@
   {
    "number": 10,
    "title": "Bars and clubs",
-   "skipped": 9,
+   "skipped": 11,
    "cards": [
     {
      "term": "bar",
@@ -1192,14 +1120,6 @@
     {
      "term": "¿Podríamos bailar aquí?",
      "definition": "Could we dance here?"
-    },
-    {
-     "term": "¿A qué hora usted cierra?",
-     "definition": "What time do you close?"
-    },
-    {
-     "term": "¿Sirve usted el alcohol?",
-     "definition": "Do you serve alcohol?"
     },
     {
      "term": "¿Hay servicio a la mesa?",
@@ -1305,7 +1225,7 @@
   {
    "number": 12,
    "title": "Driving",
-   "skipped": 3,
+   "skipped": 5,
    "cards": [
     {
      "term": "Quiero alquilar un auto/coche/carro.",
@@ -1320,20 +1240,12 @@
      "definition": "Can I get insurance?"
     },
     {
-     "term": "STOP",
-     "definition": "STOP (on a street sign)"
-    },
-    {
      "term": "Ceda el paso",
      "definition": "yield"
     },
     {
      "term": "dirección única",
      "definition": "one way"
-    },
-    {
-     "term": "no aparcar / no estacionar / no aparcamiento",
-     "definition": "no parking"
     },
     {
      "term": "límite de velocidad / velocidad máxima",
