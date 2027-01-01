@@ -1751,6 +1751,57 @@
  ],
  "languageBooks": [
   {
+   "slug": "french-phrasebook",
+   "title": "French phrasebook",
+   "authors": [],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+   "chapters": 17,
+   "cards": 348,
+   "skipped": 200,
+   "publisher": "Wikivoyage",
+   "termLanguage": "fr",
+   "definitionLanguage": "en"
+  },
+  {
+   "slug": "german-phrasebook",
+   "title": "German phrasebook",
+   "authors": [],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
+   "chapters": 14,
+   "cards": 332,
+   "skipped": 148,
+   "publisher": "Wikivoyage",
+   "termLanguage": "de",
+   "definitionLanguage": "en"
+  },
+  {
+   "slug": "italian-phrasebook",
+   "title": "Italian phrasebook",
+   "authors": [],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
+   "chapters": 13,
+   "cards": 276,
+   "skipped": 115,
+   "publisher": "Wikivoyage",
+   "termLanguage": "it",
+   "definitionLanguage": "en"
+  },
+  {
    "slug": "elementary-spanish-i",
    "title": "Semillas: Elementary Spanish I",
    "authors": [
@@ -1790,6 +1841,23 @@
    "cards": 546,
    "skipped": 16,
    "publisher": "University of Iowa",
+   "termLanguage": "es",
+   "definitionLanguage": "en"
+  },
+  {
+   "slug": "spanish-phrasebook",
+   "title": "Spanish phrasebook",
+   "authors": [],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+   "chapters": 14,
+   "cards": 317,
+   "skipped": 154,
+   "publisher": "Wikivoyage",
    "termLanguage": "es",
    "definitionLanguage": "en"
   }
