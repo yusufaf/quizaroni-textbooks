@@ -1,0 +1,1383 @@
+{
+ "slug": "spanish-phrasebook",
+ "title": "Spanish phrasebook",
+ "publisher": "Wikivoyage",
+ "authors": [],
+ "subject": "languages",
+ "license": {
+  "name": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "termLanguage": "es",
+ "definitionLanguage": "en",
+ "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+ "changes": "Phrases only, taken out of the page as it was on 19 June 2026 (https://en.wikivoyage.org/w/index.php?oldid=5294839) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Basics",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "Hola",
+     "definition": "Hello/Hi (informal)"
+    },
+    {
+     "term": "¿Cómo estás?",
+     "definition": "How are you? (informal)"
+    },
+    {
+     "term": "¿Qué tal?",
+     "definition": "How are you? (informal)"
+    },
+    {
+     "term": "¿Cómo está usted?",
+     "definition": "How are you? (formal)"
+    },
+    {
+     "term": "Muy bien, gracias.",
+     "definition": "Fine, thank you"
+    },
+    {
+     "term": "¿Cómo te llamas?",
+     "definition": "What is your name? (informal)"
+    },
+    {
+     "term": "¿Cómo se llama usted?",
+     "definition": "What is your name? (formal)"
+    },
+    {
+     "term": "¿Quién eres?",
+     "definition": "Who are you? (informal)"
+    },
+    {
+     "term": "¿Quién es usted?",
+     "definition": "Who are you? (formal)"
+    },
+    {
+     "term": "Encantado/a",
+     "definition": "Nice to meet you"
+    },
+    {
+     "term": "Mucho gusto.",
+     "definition": "It's a pleasure to meet you"
+    },
+    {
+     "term": "¿Cuántos años tiene usted?",
+     "definition": "How old are you? (formal)"
+    },
+    {
+     "term": "Por favor",
+     "definition": "Please"
+    },
+    {
+     "term": "Gracias",
+     "definition": "Thank you"
+    },
+    {
+     "term": "De nada",
+     "definition": "You're welcome"
+    },
+    {
+     "term": "Sí",
+     "definition": "Yes"
+    },
+    {
+     "term": "No",
+     "definition": "No"
+    },
+    {
+     "term": "Disculpe",
+     "definition": "Excuse me (getting attention)"
+    },
+    {
+     "term": "Perdone",
+     "definition": "Excuse me (begging pardon)"
+    },
+    {
+     "term": "Permiso",
+     "definition": "Excuse me (may I get by?)"
+    },
+    {
+     "term": "Lo siento",
+     "definition": "I'm sorry"
+    },
+    {
+     "term": "Adiós / Hasta luego",
+     "definition": "Goodbye"
+    },
+    {
+     "term": "Hablo un poco español.",
+     "definition": "I speak a little Spanish."
+    },
+    {
+     "term": "No hablo (bien) español",
+     "definition": "I can't speak Spanish (well)"
+    },
+    {
+     "term": "¿Hablas inglés?",
+     "definition": "Do you speak English? (informal)"
+    },
+    {
+     "term": "¿Habla usted inglés?",
+     "definition": "Do you speak English? (formal)"
+    },
+    {
+     "term": "¿Hay alguien que hable inglés?",
+     "definition": "Is there someone here who speaks English?"
+    },
+    {
+     "term": "¡Ayuda! / ¡Socorro!",
+     "definition": "Help!"
+    },
+    {
+     "term": "Buenos días",
+     "definition": "Good morning"
+    },
+    {
+     "term": "Buenas tardes",
+     "definition": "Good afternoon / Good evening"
+    },
+    {
+     "term": "Buenas noches",
+     "definition": "Good evening / Good night"
+    },
+    {
+     "term": "Señora.",
+     "definition": "Mrs./Madam/Ma'am"
+    },
+    {
+     "term": "Señor.",
+     "definition": "Mr./Sir"
+    },
+    {
+     "term": "Señorita.",
+     "definition": "Miss"
+    },
+    {
+     "term": "Entiendo.",
+     "definition": "I understand."
+    },
+    {
+     "term": "No entiendo",
+     "definition": "I don't understand"
+    },
+    {
+     "term": "¿Podría usted hablar más despacio por favor?",
+     "definition": "Could you speak more slowly please?"
+    },
+    {
+     "term": "¿Podría usted repetirlo por favor?",
+     "definition": "Could you repeat that please?"
+    },
+    {
+     "term": "¿Dónde está el baño?",
+     "definition": "Where is the toilet?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Problems",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "Déjame en paz.",
+     "definition": "Leave me alone."
+    },
+    {
+     "term": "¡No me toques!",
+     "definition": "Don't touch me!"
+    },
+    {
+     "term": "Llamaré a la policía.",
+     "definition": "I'll call the police."
+    },
+    {
+     "term": "¡Policía!",
+     "definition": "Police!"
+    },
+    {
+     "term": "¡Alto, ladrón!",
+     "definition": "Stop! Thief!"
+    },
+    {
+     "term": "Necesito ayuda.",
+     "definition": "I need help."
+    },
+    {
+     "term": "Es una emergencia.",
+     "definition": "It's an emergency."
+    },
+    {
+     "term": "Estoy perdido/a",
+     "definition": "I'm lost."
+    },
+    {
+     "term": "Perdí la cartera. / Perdí la billetera.",
+     "definition": "I lost my wallet."
+    },
+    {
+     "term": "Estoy enfermo/a.",
+     "definition": "I'm sick."
+    },
+    {
+     "term": "Estoy herido/a.",
+     "definition": "I've been injured."
+    },
+    {
+     "term": "Necesito un médico.",
+     "definition": "I need a doctor."
+    },
+    {
+     "term": "¿Puedo usar su teléfono?",
+     "definition": "Can I use your phone?"
+    },
+    {
+     "term": "Necesito llamar a la embajada",
+     "definition": "I need to call the embassy."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Numbers",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "cero",
+     "definition": "0"
+    },
+    {
+     "term": "uno",
+     "definition": "1"
+    },
+    {
+     "term": "dos",
+     "definition": "2"
+    },
+    {
+     "term": "tres",
+     "definition": "3"
+    },
+    {
+     "term": "cuatro",
+     "definition": "4"
+    },
+    {
+     "term": "cinco",
+     "definition": "5"
+    },
+    {
+     "term": "seis",
+     "definition": "6"
+    },
+    {
+     "term": "siete",
+     "definition": "7"
+    },
+    {
+     "term": "ocho",
+     "definition": "8"
+    },
+    {
+     "term": "nueve",
+     "definition": "9"
+    },
+    {
+     "term": "diez",
+     "definition": "10"
+    },
+    {
+     "term": "once",
+     "definition": "11"
+    },
+    {
+     "term": "doce",
+     "definition": "12"
+    },
+    {
+     "term": "trece",
+     "definition": "13"
+    },
+    {
+     "term": "catorce",
+     "definition": "14"
+    },
+    {
+     "term": "quince",
+     "definition": "15"
+    },
+    {
+     "term": "dieciséis",
+     "definition": "16"
+    },
+    {
+     "term": "diecisiete",
+     "definition": "17"
+    },
+    {
+     "term": "dieciocho",
+     "definition": "18"
+    },
+    {
+     "term": "diecinueve",
+     "definition": "19"
+    },
+    {
+     "term": "veinte",
+     "definition": "20"
+    },
+    {
+     "term": "veintiuno",
+     "definition": "21"
+    },
+    {
+     "term": "veintidós",
+     "definition": "22"
+    },
+    {
+     "term": "veintitrés",
+     "definition": "23"
+    },
+    {
+     "term": "treinta",
+     "definition": "30"
+    },
+    {
+     "term": "treinta y uno",
+     "definition": "31"
+    },
+    {
+     "term": "treinta y dos",
+     "definition": "32"
+    },
+    {
+     "term": "cuarenta",
+     "definition": "40"
+    },
+    {
+     "term": "cincuenta",
+     "definition": "50"
+    },
+    {
+     "term": "sesenta",
+     "definition": "60"
+    },
+    {
+     "term": "setenta",
+     "definition": "70"
+    },
+    {
+     "term": "ochenta",
+     "definition": "80"
+    },
+    {
+     "term": "noventa",
+     "definition": "90"
+    },
+    {
+     "term": "cien",
+     "definition": "100"
+    },
+    {
+     "term": "ciento uno",
+     "definition": "101"
+    },
+    {
+     "term": "ciento dos",
+     "definition": "102"
+    },
+    {
+     "term": "doscientos",
+     "definition": "200"
+    },
+    {
+     "term": "doscientos uno",
+     "definition": "201"
+    },
+    {
+     "term": "doscientos dos",
+     "definition": "202"
+    },
+    {
+     "term": "trescientos",
+     "definition": "300"
+    },
+    {
+     "term": "quinientos",
+     "definition": "500"
+    },
+    {
+     "term": "setecientos",
+     "definition": "700"
+    },
+    {
+     "term": "novecientos",
+     "definition": "900"
+    },
+    {
+     "term": "mil",
+     "definition": "1,000"
+    },
+    {
+     "term": "mil uno",
+     "definition": "1,001"
+    },
+    {
+     "term": "mil dos",
+     "definition": "1,002"
+    },
+    {
+     "term": "dos mil",
+     "definition": "2,000"
+    },
+    {
+     "term": "tres mil",
+     "definition": "3,000"
+    },
+    {
+     "term": "un millón",
+     "definition": "1,000,000"
+    },
+    {
+     "term": "dos millones",
+     "definition": "2,000,000"
+    },
+    {
+     "term": "mil millones",
+     "definition": "1,000,000,000"
+    },
+    {
+     "term": "un billón",
+     "definition": "1,000,000,000,000"
+    },
+    {
+     "term": "medio",
+     "definition": "half"
+    },
+    {
+     "term": "menos",
+     "definition": "less"
+    },
+    {
+     "term": "más",
+     "definition": "more"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Time",
+   "skipped": 15,
+   "cards": [
+    {
+     "term": "ahora",
+     "definition": "now"
+    },
+    {
+     "term": "después",
+     "definition": "later"
+    },
+    {
+     "term": "antes",
+     "definition": "before"
+    },
+    {
+     "term": "mañana",
+     "definition": "morning"
+    },
+    {
+     "term": "tarde",
+     "definition": "afternoon"
+    },
+    {
+     "term": "noche",
+     "definition": "night"
+    },
+    {
+     "term": "la una",
+     "definition": "one o'clock"
+    },
+    {
+     "term": "es la una de la tarde",
+     "definition": "it's one o'clock in the afternoon"
+    },
+    {
+     "term": "y cuarto",
+     "definition": "quarter-past"
+    },
+    {
+     "term": "y media",
+     "definition": "half-past"
+    },
+    {
+     "term": "menos cuarto",
+     "definition": "quarter-to"
+    },
+    {
+     "term": "mediodía",
+     "definition": "noon"
+    },
+    {
+     "term": "medianoche",
+     "definition": "midnight"
+    },
+    {
+     "term": "invierno",
+     "definition": "winter"
+    },
+    {
+     "term": "primavera",
+     "definition": "spring"
+    },
+    {
+     "term": "verano",
+     "definition": "summer"
+    },
+    {
+     "term": "otoño",
+     "definition": "autumn"
+    },
+    {
+     "term": "hoy",
+     "definition": "today"
+    },
+    {
+     "term": "ayer",
+     "definition": "yesterday"
+    },
+    {
+     "term": "mañana",
+     "definition": "tomorrow"
+    },
+    {
+     "term": "esta semana",
+     "definition": "this week"
+    },
+    {
+     "term": "la semana pasada",
+     "definition": "last week"
+    },
+    {
+     "term": "la semana que viene",
+     "definition": "next week"
+    },
+    {
+     "term": "domingo",
+     "definition": "Sunday"
+    },
+    {
+     "term": "lunes",
+     "definition": "Monday"
+    },
+    {
+     "term": "martes",
+     "definition": "Tuesday"
+    },
+    {
+     "term": "miércoles",
+     "definition": "Wednesday"
+    },
+    {
+     "term": "jueves",
+     "definition": "Thursday"
+    },
+    {
+     "term": "viernes",
+     "definition": "Friday"
+    },
+    {
+     "term": "sábado",
+     "definition": "Saturday"
+    },
+    {
+     "term": "enero",
+     "definition": "January"
+    },
+    {
+     "term": "febrero",
+     "definition": "February"
+    },
+    {
+     "term": "marzo",
+     "definition": "March"
+    },
+    {
+     "term": "abril",
+     "definition": "April"
+    },
+    {
+     "term": "mayo",
+     "definition": "May"
+    },
+    {
+     "term": "junio",
+     "definition": "June"
+    },
+    {
+     "term": "julio",
+     "definition": "July"
+    },
+    {
+     "term": "agosto",
+     "definition": "August"
+    },
+    {
+     "term": "septiembre",
+     "definition": "September"
+    },
+    {
+     "term": "octubre",
+     "definition": "October"
+    },
+    {
+     "term": "noviembre",
+     "definition": "November"
+    },
+    {
+     "term": "diciembre",
+     "definition": "December"
+    },
+    {
+     "term": "7 de mayo de 2003",
+     "definition": "7 May 2003"
+    },
+    {
+     "term": "23 de octubre de 1997",
+     "definition": "23 October 1997"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Colors",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "negro",
+     "definition": "black"
+    },
+    {
+     "term": "blanco",
+     "definition": "white"
+    },
+    {
+     "term": "gris",
+     "definition": "gray"
+    },
+    {
+     "term": "rojo",
+     "definition": "red"
+    },
+    {
+     "term": "azul",
+     "definition": "blue"
+    },
+    {
+     "term": "amarillo",
+     "definition": "yellow"
+    },
+    {
+     "term": "verde",
+     "definition": "green"
+    },
+    {
+     "term": "naranja / anaranjado",
+     "definition": "orange"
+    },
+    {
+     "term": "púrpura / morado / violeta",
+     "definition": "purple"
+    },
+    {
+     "term": "rosa",
+     "definition": "pink"
+    },
+    {
+     "term": "marrón",
+     "definition": "brown"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Transportation",
+   "skipped": 37,
+   "cards": [
+    {
+     "term": "taxi",
+     "definition": "taxi"
+    },
+    {
+     "term": "autobús",
+     "definition": "bus"
+    },
+    {
+     "term": "furgoneta / combi",
+     "definition": "van"
+    },
+    {
+     "term": "camión",
+     "definition": "truck/lorry"
+    },
+    {
+     "term": "helicóptero",
+     "definition": "helicopter"
+    },
+    {
+     "term": "tren",
+     "definition": "train"
+    },
+    {
+     "term": "metro",
+     "definition": "subway/underground/metro"
+    },
+    {
+     "term": "tranvía",
+     "definition": "tram/streetcar"
+    },
+    {
+     "term": "tren ligero",
+     "definition": "light rail"
+    },
+    {
+     "term": "trole / trolebús",
+     "definition": "trolley-bus"
+    },
+    {
+     "term": "bote",
+     "definition": "boat"
+    },
+    {
+     "term": "barco",
+     "definition": "ship"
+    },
+    {
+     "term": "transbordador",
+     "definition": "ferry"
+    },
+    {
+     "term": "bicicleta",
+     "definition": "bicycle"
+    },
+    {
+     "term": "motocicleta",
+     "definition": "motorcycle"
+    },
+    {
+     "term": "calle",
+     "definition": "street"
+    },
+    {
+     "term": "izquierda",
+     "definition": "left"
+    },
+    {
+     "term": "derecha",
+     "definition": "right"
+    },
+    {
+     "term": "todo recto / siga derecho",
+     "definition": "straight ahead"
+    },
+    {
+     "term": "intersección / cruce",
+     "definition": "junction/crossroads/intersection"
+    },
+    {
+     "term": "norte",
+     "definition": "north"
+    },
+    {
+     "term": "sur",
+     "definition": "south"
+    },
+    {
+     "term": "este",
+     "definition": "east"
+    },
+    {
+     "term": "oeste",
+     "definition": "west"
+    },
+    {
+     "term": "¡Taxi!",
+     "definition": "Taxi!"
+    },
+    {
+     "term": "Déjeme ahí, por favor.",
+     "definition": "Leave me there, please."
+    },
+    {
+     "term": "¿Dónde está el control de pasaportes?",
+     "definition": "Where is passport control?"
+    },
+    {
+     "term": "¿Tiene algo para declarar?",
+     "definition": "Do you have anything to declare?"
+    },
+    {
+     "term": "No tengo nada para declarar.",
+     "definition": "I have nothing to declare."
+    },
+    {
+     "term": "Tengo algo para declarar.",
+     "definition": "I have something to declare."
+    },
+    {
+     "term": "¿Dónde está el área para el reclamo de equipaje?",
+     "definition": "Where is the baggage claim area?"
+    },
+    {
+     "term": "¿Dónde están las salidas internacionales?",
+     "definition": "Where are the international departures?"
+    },
+    {
+     "term": "¿Dónde están las llegadas?",
+     "definition": "Where are the arrivals?"
+    },
+    {
+     "term": "¿Dónde está el centro de información?",
+     "definition": "Where is the information center?"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Lodging",
+   "skipped": 19,
+   "cards": [
+    {
+     "term": "¿Hay habitaciones libres?",
+     "definition": "Do you have any rooms available?"
+    },
+    {
+     "term": "¿Puedo ver la habitación primero?",
+     "definition": "May I see the room first?"
+    },
+    {
+     "term": "¿Tiene algo más tranquilo?",
+     "definition": "Do you have anything quieter?"
+    },
+    {
+     "term": "¿Puede recomendarme otros hoteles?",
+     "definition": "Can you suggest other hotels?"
+    },
+    {
+     "term": "¿Hay caja fuerte?",
+     "definition": "Do you have a safe?"
+    },
+    {
+     "term": "Por favor, limpie mi habitación.",
+     "definition": "Please clean my room."
+    },
+    {
+     "term": "Quiero dejar el hotel.",
+     "definition": "I want to check out."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Money",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "¿Cuánto cuesta?",
+     "definition": "How much does it cost?"
+    },
+    {
+     "term": "¿Aceptan libras esterlinas británicas?",
+     "definition": "Do you accept British pounds?"
+    },
+    {
+     "term": "¿Aceptan euros?",
+     "definition": "Do you accept euros?"
+    },
+    {
+     "term": "¿Aceptan tarjeta de crédito?",
+     "definition": "Do you accept credit cards?"
+    },
+    {
+     "term": "¿Me puede cambiar dinero?",
+     "definition": "Can you change money for me?"
+    },
+    {
+     "term": "¿Dónde puedo cambiar dinero?",
+     "definition": "Where can I get money changed?"
+    },
+    {
+     "term": "¿Me puede cambiar cheques de viaje?",
+     "definition": "Can you change a traveler's check for me?"
+    },
+    {
+     "term": "¿Dónde me pueden cambiar cheques de viaje?",
+     "definition": "Where can I get a traveler's check changed?"
+    },
+    {
+     "term": "¿A cuánto está el cambio?",
+     "definition": "What is the exchange rate?"
+    },
+    {
+     "term": "¿Dónde hay un cajero automático?",
+     "definition": "Where is an automatic teller machine (ATM)?"
+    },
+    {
+     "term": "Necesito billetes grandes.",
+     "definition": "I need big bills."
+    },
+    {
+     "term": "Necesito monedas.",
+     "definition": "I need coins"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Eating",
+   "skipped": 24,
+   "cards": [
+    {
+     "term": "plato",
+     "definition": "plate"
+    },
+    {
+     "term": "tazón/cuenco",
+     "definition": "bowl"
+    },
+    {
+     "term": "cuchara",
+     "definition": "spoon"
+    },
+    {
+     "term": "tenedor",
+     "definition": "fork"
+    },
+    {
+     "term": "vaso/copa",
+     "definition": "drinking glass"
+    },
+    {
+     "term": "cuchillo",
+     "definition": "knife"
+    },
+    {
+     "term": "taza",
+     "definition": "cup/mug"
+    },
+    {
+     "term": "platillo",
+     "definition": "saucer"
+    },
+    {
+     "term": "servilleta",
+     "definition": "napkin/serviette"
+    },
+    {
+     "term": "¿Hay alguna especialidad de la casa?",
+     "definition": "Is there a house specialty?"
+    },
+    {
+     "term": "¿Hay alguna especialidad regional? / ¿Hay alguna especialidad de la zona?",
+     "definition": "Is there a local specialty?"
+    },
+    {
+     "term": "Soy vegetariano. / Soy vegetariana.",
+     "definition": "I'm a vegetarian."
+    },
+    {
+     "term": "No como cerdo.",
+     "definition": "I don't eat pork."
+    },
+    {
+     "term": "No como carne de vaca.",
+     "definition": "I don't eat beef."
+    },
+    {
+     "term": "Sólo como comida kosher.",
+     "definition": "I only eat kosher food."
+    },
+    {
+     "term": "a la carta",
+     "definition": "à la carte"
+    },
+    {
+     "term": "desayuno",
+     "definition": "breakfast"
+    },
+    {
+     "term": "cena",
+     "definition": "dinner or supper"
+    },
+    {
+     "term": "pollo.",
+     "definition": "chicken"
+    },
+    {
+     "term": "pescado",
+     "definition": "fish"
+    },
+    {
+     "term": "jamón",
+     "definition": "ham"
+    },
+    {
+     "term": "salchicha",
+     "definition": "sausage"
+    },
+    {
+     "term": "queso",
+     "definition": "cheese"
+    },
+    {
+     "term": "huevos",
+     "definition": "eggs"
+    },
+    {
+     "term": "ensalada",
+     "definition": "salad"
+    },
+    {
+     "term": "pan",
+     "definition": "bread"
+    },
+    {
+     "term": "tostada",
+     "definition": "toast"
+    },
+    {
+     "term": "fideos/tallarines",
+     "definition": "noodles"
+    },
+    {
+     "term": "arroz",
+     "definition": "rice"
+    },
+    {
+     "term": "café",
+     "definition": "coffee"
+    },
+    {
+     "term": "té",
+     "definition": "tea (drink)"
+    },
+    {
+     "term": "agua",
+     "definition": "water"
+    },
+    {
+     "term": "leche",
+     "definition": "milk"
+    },
+    {
+     "term": "cerveza",
+     "definition": "beer"
+    },
+    {
+     "term": "sal",
+     "definition": "salt"
+    },
+    {
+     "term": "pimienta",
+     "definition": "black pepper"
+    },
+    {
+     "term": "mantequilla",
+     "definition": "butter"
+    },
+    {
+     "term": "Puede llevarse los platos.",
+     "definition": "Please clear the plates."
+    },
+    {
+     "term": "La cuenta, por favor.",
+     "definition": "The check, please."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bars and clubs",
+   "skipped": 11,
+   "cards": [
+    {
+     "term": "bar",
+     "definition": "bar (building)"
+    },
+    {
+     "term": "barra",
+     "definition": "bar (counter)"
+    },
+    {
+     "term": "taberna",
+     "definition": "tavern/pub"
+    },
+    {
+     "term": "club",
+     "definition": "club"
+    },
+    {
+     "term": "¿Podríamos bailar aquí?",
+     "definition": "Could we dance here?"
+    },
+    {
+     "term": "¿Hay servicio a la mesa?",
+     "definition": "Is there table service?"
+    },
+    {
+     "term": "Una botella.",
+     "definition": "A bottle."
+    },
+    {
+     "term": "whisky",
+     "definition": "whisky"
+    },
+    {
+     "term": "vodka",
+     "definition": "vodka"
+    },
+    {
+     "term": "ron",
+     "definition": "rum"
+    },
+    {
+     "term": "agua",
+     "definition": "water"
+    },
+    {
+     "term": "agua tónica",
+     "definition": "tonic water"
+    },
+    {
+     "term": "¿Tiene algo para picar?",
+     "definition": "Do you have any bar snacks?"
+    },
+    {
+     "term": "Otra ronda, por favor.",
+     "definition": "Another round, please."
+    },
+    {
+     "term": "¡Salud!",
+     "definition": "Cheers!"
+    },
+    {
+     "term": "¿Cuándo cierran?",
+     "definition": "When is closing time?"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Shopping",
+   "skipped": 23,
+   "cards": [
+    {
+     "term": "¿Tiene esto de mi talla?",
+     "definition": "Do you have this in my size?"
+    },
+    {
+     "term": "¿Cuánto cuesta?",
+     "definition": "How much is this?"
+    },
+    {
+     "term": "Es demasiado caro.",
+     "definition": "That's too expensive."
+    },
+    {
+     "term": "caro",
+     "definition": "expensive"
+    },
+    {
+     "term": "barato",
+     "definition": "cheap"
+    },
+    {
+     "term": "Es muy caro para mí.",
+     "definition": "I can't afford it."
+    },
+    {
+     "term": "No lo quiero.",
+     "definition": "I don't want it."
+    },
+    {
+     "term": "Me está engañando.",
+     "definition": "You're cheating me."
+    },
+    {
+     "term": "No me interesa.",
+     "definition": "I'm not interested."
+    },
+    {
+     "term": "De acuerdo, me lo llevaré.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "¿Tiene una bolsa?",
+     "definition": "Can I have a bag?"
+    },
+    {
+     "term": "¿Puede enviarlo a mi país?",
+     "definition": "Can you ship it to my country?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Driving",
+   "skipped": 5,
+   "cards": [
+    {
+     "term": "Quiero alquilar un auto. / Quiero alquilar un coche. / Quiero alquilar un carro.",
+     "definition": "I want to rent a car."
+    },
+    {
+     "term": "¿Ofrece mapas de carreteras?",
+     "definition": "Do you provide road maps?"
+    },
+    {
+     "term": "¿Puedo contratar un seguro?",
+     "definition": "Can I get insurance?"
+    },
+    {
+     "term": "Ceda el paso",
+     "definition": "yield"
+    },
+    {
+     "term": "dirección única",
+     "definition": "one way"
+    },
+    {
+     "term": "límite de velocidad / velocidad máxima",
+     "definition": "speed limit"
+    },
+    {
+     "term": "gasolinera",
+     "definition": "gas/petrol station"
+    },
+    {
+     "term": "gasolina",
+     "definition": "gas/petrol"
+    },
+    {
+     "term": "gasóleo",
+     "definition": "diesel"
+    },
+    {
+     "term": "¿Cuánto tiempo puedo estacionarme aquí?",
+     "definition": "How long can I park here?"
+    },
+    {
+     "term": "Necesito un mecánico.",
+     "definition": "I need a mechanic."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Authority",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "No he hecho nada malo.",
+     "definition": "I haven't done anything wrong."
+    },
+    {
+     "term": "Por favor, hubo un malentendido.",
+     "definition": "Please, there has been a mistake."
+    },
+    {
+     "term": "Fue un malentendido.",
+     "definition": "It was a misunderstanding."
+    },
+    {
+     "term": "¿Adónde me lleva?",
+     "definition": "Where are you taking me?"
+    },
+    {
+     "term": "¿Estoy arrestado/da? / ¿Estoy bajo arresto?",
+     "definition": "Am I under arrest?"
+    },
+    {
+     "term": "Quiero hablar con un abogado.",
+     "definition": "I want to talk to a lawyer."
+    },
+    {
+     "term": "¿Puedo pagar la multa ahora?",
+     "definition": "Can I just pay a fine now?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Emergencies",
+   "skipped": 5,
+   "cards": [
+    {
+     "term": "¡Socorro! / ¡Ayuda!",
+     "definition": "Help!"
+    },
+    {
+     "term": "¡Cuidado! / ¡Ojo!",
+     "definition": "Look out!"
+    },
+    {
+     "term": "¡Fuego!",
+     "definition": "Fire!"
+    },
+    {
+     "term": "¡Márchese! / ¡Váyase!",
+     "definition": "Go away!"
+    },
+    {
+     "term": "¡Ladrón!",
+     "definition": "Thief!"
+    },
+    {
+     "term": "¡Policía!",
+     "definition": "Police!"
+    },
+    {
+     "term": "¡Llame a la policía!",
+     "definition": "Call the police!"
+    },
+    {
+     "term": "¡Cúbranse!",
+     "definition": "Take cover!"
+    },
+    {
+     "term": "¡Hay disparos!",
+     "definition": "There's a shooting!"
+    },
+    {
+     "term": "¿Dónde está la comisaría?",
+     "definition": "Where is the police station?"
+    },
+    {
+     "term": "¿Puede usted ayudarme por favor?",
+     "definition": "Can you help me please?"
+    },
+    {
+     "term": "¡Hubo un accidente!",
+     "definition": "There's been an accident!"
+    },
+    {
+     "term": "¡Necesito atención médica!",
+     "definition": "I need medical attention!"
+    },
+    {
+     "term": "Estoy enfermo. / Estoy enferma. / Me siento mal.",
+     "definition": "I'm ill."
+    },
+    {
+     "term": "Estoy perdido/da.",
+     "definition": "I'm lost."
+    },
+    {
+     "term": "¡He sido violado/da!",
+     "definition": "I've been raped!"
+    }
+   ]
+  }
+ ]
+}

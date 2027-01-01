@@ -1,0 +1,1528 @@
+{
+ "slug": "french-phrasebook",
+ "title": "French phrasebook",
+ "publisher": "Wikivoyage",
+ "authors": [],
+ "subject": "languages",
+ "license": {
+  "name": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "termLanguage": "fr",
+ "definitionLanguage": "en",
+ "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+ "changes": "Phrases only, taken out of the page as it was on 10 October 2026 (https://en.wikivoyage.org/w/index.php?oldid=5384205) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Basics",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "Bonjour.",
+     "definition": "Hello. (formal)"
+    },
+    {
+     "term": "Salut.",
+     "definition": "Hello. (informal)"
+    },
+    {
+     "term": "Comment allez-vous ?",
+     "definition": "How are you? (formal)"
+    },
+    {
+     "term": "Comment vas-tu ? / Comment ça va ? / Ça va ?",
+     "definition": "How are you? (informal)"
+    },
+    {
+     "term": "Comment vous appelez-vous ?",
+     "definition": "What is your name?"
+    },
+    {
+     "term": "Comment t'appelles-tu ?",
+     "definition": "What is your name? (informal)"
+    },
+    {
+     "term": "Enchanté(e).",
+     "definition": "Nice to meet you."
+    },
+    {
+     "term": "S'il vous plaît. / Je vous prie.",
+     "definition": "Please. (formal)"
+    },
+    {
+     "term": "S'il te plaît. / S'te plaît",
+     "definition": "Please. (informal)"
+    },
+    {
+     "term": "Merci.",
+     "definition": "Thank you."
+    },
+    {
+     "term": "De rien.",
+     "definition": "You're welcome."
+    },
+    {
+     "term": "Oui.",
+     "definition": "Yes."
+    },
+    {
+     "term": "Non.",
+     "definition": "No."
+    },
+    {
+     "term": "Pardon.",
+     "definition": "Excuse me."
+    },
+    {
+     "term": "(Je suis) Désolé(e).",
+     "definition": "(I am) Sorry."
+    },
+    {
+     "term": "Au revoir.",
+     "definition": "Goodbye"
+    },
+    {
+     "term": "Salut.",
+     "definition": "Goodbye (informal)"
+    },
+    {
+     "term": "Parlez-vous anglais ?",
+     "definition": "Do you speak English?"
+    },
+    {
+     "term": "Est-ce qu'il y a quelqu'un ici qui parle anglais ?",
+     "definition": "Is there someone here who speaks English?"
+    },
+    {
+     "term": "Au secours !",
+     "definition": "Help!"
+    },
+    {
+     "term": "Attention !",
+     "definition": "Look out!"
+    },
+    {
+     "term": "Bonjour",
+     "definition": "Good day / good morning"
+    },
+    {
+     "term": "Bonne journée",
+     "definition": "Have a nice day"
+    },
+    {
+     "term": "Bonsoir.",
+     "definition": "Good evening."
+    },
+    {
+     "term": "Bonne soirée",
+     "definition": "Good night. (at the end of an evening)"
+    },
+    {
+     "term": "Bonne nuit.",
+     "definition": "Good night. (when going to bed)"
+    },
+    {
+     "term": "Faites de beaux rêves",
+     "definition": "Sweet dreams"
+    },
+    {
+     "term": "Je (ne) comprends pas.",
+     "definition": "I don't understand."
+    },
+    {
+     "term": "Je (ne) sais pas.",
+     "definition": "I don't know."
+    },
+    {
+     "term": "Je (ne) peux pas.",
+     "definition": "I can't."
+    },
+    {
+     "term": "Où sont les toilettes ?",
+     "definition": "Where is the toilet?"
+    },
+    {
+     "term": "Qu'est-ce que c'est ?",
+     "definition": "What is it?"
+    },
+    {
+     "term": "Comment appelle-t-on ça ?",
+     "definition": "What is this/that called?"
+    },
+    {
+     "term": "Comment ça s'écrit ?",
+     "definition": "How is that spelt?"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Problems",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "Laissez-moi tranquille !",
+     "definition": "Leave me alone."
+    },
+    {
+     "term": "Dégage ! / Va-t'en !",
+     "definition": "Buzz off."
+    },
+    {
+     "term": "Ne me touchez pas !",
+     "definition": "Don't touch me!"
+    },
+    {
+     "term": "Je vais appeler la police.",
+     "definition": "I'm calling the police."
+    },
+    {
+     "term": "Police !",
+     "definition": "Police!"
+    },
+    {
+     "term": "Arrêtez ! Au voleur !",
+     "definition": "Stop! Thief!"
+    },
+    {
+     "term": "Au secours !",
+     "definition": "Help!"
+    },
+    {
+     "term": "Au feu !",
+     "definition": "Fire!"
+    },
+    {
+     "term": "Aidez-moi, s'il vous plaît !",
+     "definition": "Help me, please!."
+    },
+    {
+     "term": "C'est urgent !",
+     "definition": "It's an emergency."
+    },
+    {
+     "term": "Je me suis perdu(e).",
+     "definition": "I'm lost."
+    },
+    {
+     "term": "J'ai perdu mon sac.",
+     "definition": "I've lost my bag."
+    },
+    {
+     "term": "J'ai perdu mon portefeuille.",
+     "definition": "I've lost my wallet."
+    },
+    {
+     "term": "On m'a volé mes affaires.",
+     "definition": "My things have been stolen."
+    },
+    {
+     "term": "Je suis malade.",
+     "definition": "I'm sick."
+    },
+    {
+     "term": "Je me suis fait mordre par un chien.",
+     "definition": "I've been bitten by a dog."
+    },
+    {
+     "term": "J'ai besoin d'un médecin.",
+     "definition": "I need a doctor."
+    },
+    {
+     "term": "Puis-je utiliser votre téléphone ?",
+     "definition": "Can I use your phone?"
+    },
+    {
+     "term": "Appelez une ambulance.",
+     "definition": "Call an ambulance."
+    },
+    {
+     "term": "Appelez les pompiers.",
+     "definition": "Call the fire brigade."
+    },
+    {
+     "term": "Appelez la police.",
+     "definition": "Call the police."
+    },
+    {
+     "term": "Appelez les gardes-côtes.",
+     "definition": "Call the coastguard."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Numbers",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "zéro",
+     "definition": "0"
+    },
+    {
+     "term": "un/une",
+     "definition": "1"
+    },
+    {
+     "term": "deux",
+     "definition": "2"
+    },
+    {
+     "term": "trois",
+     "definition": "3"
+    },
+    {
+     "term": "quatre",
+     "definition": "4"
+    },
+    {
+     "term": "cinq",
+     "definition": "5"
+    },
+    {
+     "term": "six",
+     "definition": "6"
+    },
+    {
+     "term": "sept",
+     "definition": "7"
+    },
+    {
+     "term": "huit",
+     "definition": "8"
+    },
+    {
+     "term": "neuf",
+     "definition": "9"
+    },
+    {
+     "term": "dix",
+     "definition": "10"
+    },
+    {
+     "term": "onze",
+     "definition": "11"
+    },
+    {
+     "term": "douze",
+     "definition": "12"
+    },
+    {
+     "term": "treize",
+     "definition": "13"
+    },
+    {
+     "term": "quatorze",
+     "definition": "14"
+    },
+    {
+     "term": "quinze",
+     "definition": "15"
+    },
+    {
+     "term": "seize",
+     "definition": "16"
+    },
+    {
+     "term": "dix-sept",
+     "definition": "17"
+    },
+    {
+     "term": "dix-huit",
+     "definition": "18"
+    },
+    {
+     "term": "dix-neuf",
+     "definition": "19"
+    },
+    {
+     "term": "vingt",
+     "definition": "20"
+    },
+    {
+     "term": "vingt-et-un",
+     "definition": "21"
+    },
+    {
+     "term": "vingt-deux",
+     "definition": "22"
+    },
+    {
+     "term": "vingt-trois",
+     "definition": "23"
+    },
+    {
+     "term": "trente",
+     "definition": "30"
+    },
+    {
+     "term": "quarante",
+     "definition": "40"
+    },
+    {
+     "term": "cinquante",
+     "definition": "50"
+    },
+    {
+     "term": "soixante",
+     "definition": "60"
+    },
+    {
+     "term": "soixante-dix",
+     "definition": "70"
+    },
+    {
+     "term": "quatre-vingts",
+     "definition": "80"
+    },
+    {
+     "term": "quatre-vingt-dix",
+     "definition": "90"
+    },
+    {
+     "term": "cent",
+     "definition": "100"
+    },
+    {
+     "term": "deux cents",
+     "definition": "200"
+    },
+    {
+     "term": "trois cents",
+     "definition": "300"
+    },
+    {
+     "term": "mille",
+     "definition": "1000"
+    },
+    {
+     "term": "deux mille",
+     "definition": "2000"
+    },
+    {
+     "term": "un million",
+     "definition": "1,000,000"
+    },
+    {
+     "term": "un milliard",
+     "definition": "1,000,000,000"
+    },
+    {
+     "term": "un billion",
+     "definition": "1,000,000,000,000"
+    },
+    {
+     "term": "demi / moitié",
+     "definition": "half"
+    },
+    {
+     "term": "moins",
+     "definition": "less"
+    },
+    {
+     "term": "plus",
+     "definition": "more"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Time",
+   "skipped": 20,
+   "cards": [
+    {
+     "term": "maintenant",
+     "definition": "now"
+    },
+    {
+     "term": "plus tôt",
+     "definition": "earlier"
+    },
+    {
+     "term": "plus tard",
+     "definition": "later"
+    },
+    {
+     "term": "avant",
+     "definition": "before"
+    },
+    {
+     "term": "après",
+     "definition": "after"
+    },
+    {
+     "term": "le matin",
+     "definition": "morning"
+    },
+    {
+     "term": "dans la matinée",
+     "definition": "in the morning"
+    },
+    {
+     "term": "l'après-midi",
+     "definition": "afternoon"
+    },
+    {
+     "term": "dans l'après-midi",
+     "definition": "in the afternoon"
+    },
+    {
+     "term": "le soir",
+     "definition": "evening"
+    },
+    {
+     "term": "dans la soirée",
+     "definition": "in the evening"
+    },
+    {
+     "term": "la nuit",
+     "definition": "night"
+    },
+    {
+     "term": "pendant la nuit",
+     "definition": "in the night"
+    },
+    {
+     "term": "Quelle heure est-il ?",
+     "definition": "What's the time?"
+    },
+    {
+     "term": "heure",
+     "definition": "hour"
+    },
+    {
+     "term": "minute",
+     "definition": "minute"
+    },
+    {
+     "term": "quotidien / quotidienne",
+     "definition": "daily"
+    },
+    {
+     "term": "hebdomadaire",
+     "definition": "weekly"
+    },
+    {
+     "term": "mensuel / mensuelle",
+     "definition": "monthly"
+    },
+    {
+     "term": "saisonnier / saisonnière",
+     "definition": "seasonal"
+    },
+    {
+     "term": "annuel / annuelle",
+     "definition": "yearly"
+    },
+    {
+     "term": "Combien de temps restez-vous en vacances ?",
+     "definition": "How long is your vacation?"
+    },
+    {
+     "term": "Je reste en France pendant dix jours.",
+     "definition": "I am in France for ten days"
+    },
+    {
+     "term": "Combien de temps le voyage dure-t-il ?",
+     "definition": "How long is the journey?"
+    },
+    {
+     "term": "Cela dure une heure et demie.",
+     "definition": "It takes an hour and a half"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Days",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "aujourd'hui",
+     "definition": "today"
+    },
+    {
+     "term": "hier",
+     "definition": "yesterday"
+    },
+    {
+     "term": "demain",
+     "definition": "tomorrow"
+    },
+    {
+     "term": "cette semaine",
+     "definition": "this week"
+    },
+    {
+     "term": "la semaine dernière",
+     "definition": "last week"
+    },
+    {
+     "term": "la semaine prochaine",
+     "definition": "next week"
+    },
+    {
+     "term": "lundi",
+     "definition": "Monday"
+    },
+    {
+     "term": "mardi",
+     "definition": "Tuesday"
+    },
+    {
+     "term": "mercredi",
+     "definition": "Wednesday"
+    },
+    {
+     "term": "jeudi",
+     "definition": "Thursday"
+    },
+    {
+     "term": "vendredi",
+     "definition": "Friday"
+    },
+    {
+     "term": "samedi",
+     "definition": "Saturday"
+    },
+    {
+     "term": "dimanche",
+     "definition": "Sunday"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Months",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "janvier",
+     "definition": "January"
+    },
+    {
+     "term": "février",
+     "definition": "February"
+    },
+    {
+     "term": "mars",
+     "definition": "March"
+    },
+    {
+     "term": "avril",
+     "definition": "April"
+    },
+    {
+     "term": "mai",
+     "definition": "May"
+    },
+    {
+     "term": "juin",
+     "definition": "June"
+    },
+    {
+     "term": "juillet",
+     "definition": "July"
+    },
+    {
+     "term": "août",
+     "definition": "August"
+    },
+    {
+     "term": "septembre",
+     "definition": "September"
+    },
+    {
+     "term": "octobre",
+     "definition": "October"
+    },
+    {
+     "term": "novembre",
+     "definition": "November"
+    },
+    {
+     "term": "décembre",
+     "definition": "December"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Seasons",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "le printemps",
+     "definition": "spring"
+    },
+    {
+     "term": "l'été",
+     "definition": "summer"
+    },
+    {
+     "term": "l'automne",
+     "definition": "autumn"
+    },
+    {
+     "term": "l'hiver",
+     "definition": "winter"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Holidays",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "Bonnes vacances !",
+     "definition": "Enjoy your holiday/vacation!"
+    },
+    {
+     "term": "Bonnes fêtes !",
+     "definition": "Happy holidays! (festival)"
+    },
+    {
+     "term": "Joyeux anniversaire !",
+     "definition": "Happy birthday!"
+    },
+    {
+     "term": "Bonne année !",
+     "definition": "Happy New Year!"
+    },
+    {
+     "term": "le jour de l'an",
+     "definition": "New Year's Day"
+    },
+    {
+     "term": "le mardi gras",
+     "definition": "Shrove Tuesday"
+    },
+    {
+     "term": "la Pâque juive / le Pessa'h",
+     "definition": "Passover"
+    },
+    {
+     "term": "le Ramadan",
+     "definition": "Ramadan"
+    },
+    {
+     "term": "la Fête de la Saint-Jean-Baptiste",
+     "definition": "Saint-Jean-Baptiste Day (24 June, Quebec)"
+    },
+    {
+     "term": "la Fête du Canada",
+     "definition": "Canada Day (1 July)"
+    },
+    {
+     "term": "le Quatorze Juillet / la Fête Nationale",
+     "definition": "Bastille Day (14 July, France)"
+    },
+    {
+     "term": "les vacances d'été",
+     "definition": "summer holidays"
+    },
+    {
+     "term": "les vacances scolaires",
+     "definition": "school holidays"
+    },
+    {
+     "term": "la rentrée",
+     "definition": "beginning of the school year"
+    },
+    {
+     "term": "la Toussaint",
+     "definition": "All Saints' Day"
+    },
+    {
+     "term": "Hanoucca",
+     "definition": "Hanukkah"
+    },
+    {
+     "term": "Noël",
+     "definition": "Christmas"
+    },
+    {
+     "term": "Joyeux Noël !",
+     "definition": "Merry Christmas!"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Colours",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "noir/noire",
+     "definition": "black"
+    },
+    {
+     "term": "blanc/blanche",
+     "definition": "white"
+    },
+    {
+     "term": "gris/grise",
+     "definition": "grey"
+    },
+    {
+     "term": "rouge",
+     "definition": "red"
+    },
+    {
+     "term": "bleu/bleue",
+     "definition": "blue"
+    },
+    {
+     "term": "jaune",
+     "definition": "yellow"
+    },
+    {
+     "term": "vert/verte",
+     "definition": "green"
+    },
+    {
+     "term": "orange",
+     "definition": "orange"
+    },
+    {
+     "term": "violet/violette",
+     "definition": "purple"
+    },
+    {
+     "term": "brun/brune / marron",
+     "definition": "brown"
+    },
+    {
+     "term": "rose",
+     "definition": "pink"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Adjectives",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "Bon (m.) / Bonne (f.)",
+     "definition": "Good"
+    },
+    {
+     "term": "Mauvais / Mauvaise (f.)",
+     "definition": "Bad"
+    },
+    {
+     "term": "Grand (m.) / Grande (f.)",
+     "definition": "Big"
+    },
+    {
+     "term": "Petit (m.) / Petite (f.)",
+     "definition": "Small"
+    },
+    {
+     "term": "Chaud (m.) / Chaude (f.)",
+     "definition": "Hot"
+    },
+    {
+     "term": "Froid (m.) / Froide (f.)",
+     "definition": "Cold"
+    },
+    {
+     "term": "Lent (m.) / Lente (f.)",
+     "definition": "Slow"
+    },
+    {
+     "term": "Cher (m.) / Chère (f.)",
+     "definition": "Expensive"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Transportation",
+   "skipped": 55,
+   "cards": [
+    {
+     "term": "moto",
+     "definition": "motorbike"
+    },
+    {
+     "term": "car / autocar",
+     "definition": "coach"
+    },
+    {
+     "term": "train",
+     "definition": "train"
+    },
+    {
+     "term": "métro",
+     "definition": "underground / subway"
+    },
+    {
+     "term": "tramway",
+     "definition": "tram / streetcar / light rail"
+    },
+    {
+     "term": "bateau",
+     "definition": "boat"
+    },
+    {
+     "term": "navire",
+     "definition": "ship"
+    },
+    {
+     "term": "avion",
+     "definition": "plane"
+    },
+    {
+     "term": "vol",
+     "definition": "flight"
+    },
+    {
+     "term": "un aller simple",
+     "definition": "a one-way ticket"
+    },
+    {
+     "term": "un aller-retour",
+     "definition": "a return/round trip ticket"
+    },
+    {
+     "term": "J'aimerais louer une voiture.",
+     "definition": "I would like to rent a car."
+    },
+    {
+     "term": "C'est loin ?",
+     "definition": "Is it far?"
+    },
+    {
+     "term": "Non, c'est tout proche.",
+     "definition": "No, it's quite close."
+    },
+    {
+     "term": "tout droit",
+     "definition": "Straight on"
+    },
+    {
+     "term": "tournez à droite",
+     "definition": "turn right"
+    },
+    {
+     "term": "tournez à gauche",
+     "definition": "turn left"
+    },
+    {
+     "term": "le nord",
+     "definition": "the north"
+    },
+    {
+     "term": "l'est",
+     "definition": "the east"
+    },
+    {
+     "term": "le sud",
+     "definition": "the south"
+    },
+    {
+     "term": "l'ouest",
+     "definition": "the west"
+    },
+    {
+     "term": "ici",
+     "definition": "here"
+    },
+    {
+     "term": "travaux",
+     "definition": "roadworks"
+    },
+    {
+     "term": "route barrée",
+     "definition": "road closed"
+    },
+    {
+     "term": "déviation",
+     "definition": "diversion"
+    },
+    {
+     "term": "cédez le passage",
+     "definition": "give way / yield"
+    },
+    {
+     "term": "Taxi !",
+     "definition": "Taxi!"
+    },
+    {
+     "term": "Amenez-moi là, je vous prie.",
+     "definition": "Take me there, please."
+    },
+    {
+     "term": "Je veux descendre ici.",
+     "definition": "I want to get out here."
+    },
+    {
+     "term": "Merci ! Gardez la monnaie.",
+     "definition": "Thank you! Keep the change."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Lodging",
+   "skipped": 21,
+   "cards": [
+    {
+     "term": "Chambres d'hôte",
+     "definition": "Bed and breakfast"
+    },
+    {
+     "term": "Camping",
+     "definition": "Campsite"
+    },
+    {
+     "term": "Hôtel",
+     "definition": "Hotel"
+    },
+    {
+     "term": "Avez-vous des chambres libres ?",
+     "definition": "Do you have any rooms available?"
+    },
+    {
+     "term": "Pourrais-je voir la chambre ?",
+     "definition": "May I see the room first?"
+    },
+    {
+     "term": "Avez-vous une chambre plus tranquille ?",
+     "definition": "Do you have anything quieter?"
+    },
+    {
+     "term": "Pourriez-vous me suggérer un autre hôtel ?",
+     "definition": "Can you suggest another hotel?"
+    },
+    {
+     "term": "Avez-vous un coffre-fort ?",
+     "definition": "Do you have a safe?"
+    },
+    {
+     "term": "Veuillez faire le ménage.",
+     "definition": "Please clean my room."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Money",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "Acceptez-vous les euros ?",
+     "definition": "Do you accept euros?"
+    },
+    {
+     "term": "Acceptez-vous les cartes de crédit ?",
+     "definition": "Do you accept credit cards?"
+    },
+    {
+     "term": "Où puis-je le faire changer ?",
+     "definition": "Where can I get it (the money) changed?"
+    },
+    {
+     "term": "Où puis-je changer un chèque de voyage ?",
+     "definition": "Where can I get a traveler's check changed?"
+    },
+    {
+     "term": "Quel est le taux de change ?",
+     "definition": "What is the exchange rate?"
+    },
+    {
+     "term": "Où puis-je trouver un distributeur de billets ?",
+     "definition": "Where can I find a cash point / ATM?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Eating",
+   "skipped": 43,
+   "cards": [
+    {
+     "term": "menu",
+     "definition": "set menu"
+    },
+    {
+     "term": "à la carte",
+     "definition": "à la carte"
+    },
+    {
+     "term": "le plat du jour",
+     "definition": "the dish of the day"
+    },
+    {
+     "term": "service continu",
+     "definition": "serves food all day"
+    },
+    {
+     "term": "Sur place ou à emporter ?",
+     "definition": "For here or to go?"
+    },
+    {
+     "term": "de la viande",
+     "definition": "meat"
+    },
+    {
+     "term": "du poulet / de la volaille",
+     "definition": "chicken"
+    },
+    {
+     "term": "de la dinde",
+     "definition": "turkey"
+    },
+    {
+     "term": "du canard",
+     "definition": "duck"
+    },
+    {
+     "term": "de l'agneau",
+     "definition": "lamb"
+    },
+    {
+     "term": "du porc / du cochon",
+     "definition": "pork"
+    },
+    {
+     "term": "du jambon",
+     "definition": "ham"
+    },
+    {
+     "term": "du bœuf",
+     "definition": "beef"
+    },
+    {
+     "term": "du steak / du bifteck",
+     "definition": "steak"
+    },
+    {
+     "term": "du gibier",
+     "definition": "game"
+    },
+    {
+     "term": "du sanglier",
+     "definition": "boar"
+    },
+    {
+     "term": "du cerf / du chevreuil / de la venaison",
+     "definition": "venison"
+    },
+    {
+     "term": "du lapin",
+     "definition": "rabbit"
+    },
+    {
+     "term": "du poisson",
+     "definition": "fish"
+    },
+    {
+     "term": "du saumon",
+     "definition": "salmon"
+    },
+    {
+     "term": "du thon",
+     "definition": "tuna"
+    },
+    {
+     "term": "du merlan",
+     "definition": "whiting"
+    },
+    {
+     "term": "de la morue",
+     "definition": "cod"
+    },
+    {
+     "term": "des fruits de mer",
+     "definition": "seafood"
+    },
+    {
+     "term": "de la dulse",
+     "definition": "dulse"
+    },
+    {
+     "term": "du homard",
+     "definition": "lobster"
+    },
+    {
+     "term": "des palourdes",
+     "definition": "clams"
+    },
+    {
+     "term": "des huîtres",
+     "definition": "oysters"
+    },
+    {
+     "term": "des moules",
+     "definition": "mussels"
+    },
+    {
+     "term": "des coquilles Saint-Jacques",
+     "definition": "scallops"
+    },
+    {
+     "term": "des escargots",
+     "definition": "snails"
+    },
+    {
+     "term": "des cuisses de grenouille",
+     "definition": "frogs' legs"
+    },
+    {
+     "term": "du fromage",
+     "definition": "cheese"
+    },
+    {
+     "term": "du fromage de lait de vache",
+     "definition": "cow's cheese"
+    },
+    {
+     "term": "des œufs",
+     "definition": "eggs"
+    },
+    {
+     "term": "un œuf",
+     "definition": "one egg"
+    },
+    {
+     "term": "des oignons",
+     "definition": "onions"
+    },
+    {
+     "term": "des carottes",
+     "definition": "carrots"
+    },
+    {
+     "term": "du brocoli",
+     "definition": "broccoli"
+    },
+    {
+     "term": "du maïs",
+     "definition": "sweetcorn"
+    },
+    {
+     "term": "des champignons",
+     "definition": "mushrooms"
+    },
+    {
+     "term": "du chou",
+     "definition": "cabbage"
+    },
+    {
+     "term": "des épinards",
+     "definition": "spinach"
+    },
+    {
+     "term": "des haricots verts",
+     "definition": "green / French beans"
+    },
+    {
+     "term": "des haricots blancs",
+     "definition": "white / haricot beans"
+    },
+    {
+     "term": "des choux de Bruxelles",
+     "definition": "Brussels sprouts"
+    },
+    {
+     "term": "des lentilles",
+     "definition": "lentils"
+    },
+    {
+     "term": "des pommes de terre",
+     "definition": "potatoes"
+    },
+    {
+     "term": "des frites",
+     "definition": "French fries"
+    },
+    {
+     "term": "une pomme",
+     "definition": "an apple"
+    },
+    {
+     "term": "une poire",
+     "definition": "a pear"
+    },
+    {
+     "term": "une prune",
+     "definition": "a plum"
+    },
+    {
+     "term": "une pêche",
+     "definition": "a peach"
+    },
+    {
+     "term": "des raisins",
+     "definition": "grapes"
+    },
+    {
+     "term": "des cerises",
+     "definition": "cherries"
+    },
+    {
+     "term": "une orange",
+     "definition": "an orange"
+    },
+    {
+     "term": "une banane",
+     "definition": "a banana"
+    },
+    {
+     "term": "une mangue",
+     "definition": "a mango"
+    },
+    {
+     "term": "un citron",
+     "definition": "a lemon"
+    },
+    {
+     "term": "des fruits rouges",
+     "definition": "berries"
+    },
+    {
+     "term": "des fraises",
+     "definition": "strawberries"
+    },
+    {
+     "term": "des framboises",
+     "definition": "raspberries"
+    },
+    {
+     "term": "des mûres",
+     "definition": "blackberries"
+    },
+    {
+     "term": "des myrtilles",
+     "definition": "blueberries"
+    },
+    {
+     "term": "une salade",
+     "definition": "a salad"
+    },
+    {
+     "term": "du concombre",
+     "definition": "cucumber"
+    },
+    {
+     "term": "des tomates",
+     "definition": "tomatoes"
+    },
+    {
+     "term": "de la laitue",
+     "definition": "lettuce"
+    },
+    {
+     "term": "des oignons nouveaux",
+     "definition": "spring onions"
+    },
+    {
+     "term": "de la ciboulette",
+     "definition": "chives"
+    },
+    {
+     "term": "des herbes de Provence",
+     "definition": "mixed herbs"
+    },
+    {
+     "term": "du pain",
+     "definition": "bread"
+    },
+    {
+     "term": "des toasts",
+     "definition": "toast"
+    },
+    {
+     "term": "du thé",
+     "definition": "tea"
+    },
+    {
+     "term": "du jus",
+     "definition": "juice"
+    },
+    {
+     "term": "du lait",
+     "definition": "milk"
+    },
+    {
+     "term": "du sel",
+     "definition": "salt"
+    },
+    {
+     "term": "du poivre",
+     "definition": "black pepper"
+    },
+    {
+     "term": "de l'ail",
+     "definition": "garlic"
+    },
+    {
+     "term": "du beurre",
+     "definition": "butter"
+    },
+    {
+     "term": "de l'huile d'olive",
+     "definition": "olive oil"
+    },
+    {
+     "term": "J'ai terminé.",
+     "definition": "I'm finished."
+    },
+    {
+     "term": "C'était délicieux.",
+     "definition": "It was delicious."
+    },
+    {
+     "term": "Pouvez-vous débarrasser la table, s'il vous plaît ?",
+     "definition": "Can you please clear the plates?"
+    },
+    {
+     "term": "L'addition, s'il vous plaît.",
+     "definition": "The check (bill), please."
+    },
+    {
+     "term": "Je ne mange pas d'œufs, de lait ni de fromage.",
+     "definition": "I do not eat eggs, milk, or cheese."
+    },
+    {
+     "term": "Je ne mange pas de viande, de poulet, ni de porc.",
+     "definition": "I do not eat meat, chicken, or pork."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Bars",
+   "skipped": 8,
+   "cards": [
+    {
+     "term": "Servez-vous des boissons alcoolisées ?",
+     "definition": "Do you serve alcohol?"
+    },
+    {
+     "term": "Est-ce que vous servez à la table ?",
+     "definition": "Is there table service?"
+    },
+    {
+     "term": "Une pression, s'il vous plaît",
+     "definition": "A draught beer, please."
+    },
+    {
+     "term": "Une pinte, s'il vous plaît.",
+     "definition": "A pint, please."
+    },
+    {
+     "term": "Une bouteille, s'il vous plaît.",
+     "definition": "A bottle, please."
+    },
+    {
+     "term": "whisky (m.)",
+     "definition": "whisky"
+    },
+    {
+     "term": "vodka (f.)",
+     "definition": "vodka"
+    },
+    {
+     "term": "rhum (m.)",
+     "definition": "rum"
+    },
+    {
+     "term": "cidre (m.)",
+     "definition": "cider"
+    },
+    {
+     "term": "eau (f.)",
+     "definition": "water"
+    },
+    {
+     "term": "jus d'orange (m.)",
+     "definition": "orange juice"
+    },
+    {
+     "term": "Coca (m.)",
+     "definition": "Coke (soda)"
+    },
+    {
+     "term": "Un/une autre, s'il vous plaît.",
+     "definition": "One more, please."
+    },
+    {
+     "term": "À quelle heure fermez-vous ?",
+     "definition": "When is closing time?"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Shopping",
+   "skipped": 29,
+   "cards": [
+    {
+     "term": "Avez-vous ceci dans ma taille ?",
+     "definition": "Do you have this in my size?"
+    },
+    {
+     "term": "C'est trop cher.",
+     "definition": "That's too expensive."
+    },
+    {
+     "term": "cher",
+     "definition": "expensive"
+    },
+    {
+     "term": "bon marché",
+     "definition": "cheap"
+    },
+    {
+     "term": "Je n'ai pas les moyens.",
+     "definition": "I can't afford it."
+    },
+    {
+     "term": "Je n'en veux pas.",
+     "definition": "I don't want it."
+    },
+    {
+     "term": "D'accord, je le prends. / D'accord, je la prends.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "Pourrais-je avoir un sac ?",
+     "definition": "Can I have a bag?"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Authority",
+   "skipped": 5,
+   "cards": [
+    {
+     "term": "Je n'ai rien fait de mal.",
+     "definition": "I haven't done anything wrong."
+    },
+    {
+     "term": "Où m'emmenez-vous ?",
+     "definition": "Where are you taking me?"
+    },
+    {
+     "term": "Suis-je en état d'arrestation ?",
+     "definition": "Am I under arrest?"
+    },
+    {
+     "term": "Je voudrais parler à un avocat.",
+     "definition": "I want to speak to a lawyer."
+    },
+    {
+     "term": "Pourrais-je simplement payer une amende ?",
+     "definition": "Can I just pay a fine now?"
+    }
+   ]
+  }
+ ]
+}

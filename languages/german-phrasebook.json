@@ -1,0 +1,1443 @@
+{
+ "slug": "german-phrasebook",
+ "title": "German phrasebook",
+ "publisher": "Wikivoyage",
+ "authors": [],
+ "subject": "languages",
+ "license": {
+  "name": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "termLanguage": "de",
+ "definitionLanguage": "en",
+ "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
+ "changes": "Phrases only, taken out of the page as it was on 10 December 2026 (https://en.wikivoyage.org/w/index.php?oldid=5454144) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Basics",
+   "skipped": 4,
+   "cards": [
+    {
+     "term": "Guten Tag.",
+     "definition": "Good day (formal)"
+    },
+    {
+     "term": "Hallo.",
+     "definition": "Hello (informal)"
+    },
+    {
+     "term": "Wie geht's?",
+     "definition": "How are you? (informal)"
+    },
+    {
+     "term": "Wie geht es Ihnen?",
+     "definition": "How are you? (formal)"
+    },
+    {
+     "term": "Gut, danke.",
+     "definition": "Fine, thank you."
+    },
+    {
+     "term": "Wie heißen Sie?",
+     "definition": "What is your name? (formal)"
+    },
+    {
+     "term": "Wie heißt du?",
+     "definition": "What is your name? (informal)"
+    },
+    {
+     "term": "Nett, Sie kennen zu lernen.",
+     "definition": "Nice to meet you. (formal)"
+    },
+    {
+     "term": "Nett, dich kennen zu lernen.",
+     "definition": "Nice to meet you. (informal)"
+    },
+    {
+     "term": "Bitte.",
+     "definition": "Please."
+    },
+    {
+     "term": "Danke schön.",
+     "definition": "Thank you."
+    },
+    {
+     "term": "Danke.",
+     "definition": "Thanks."
+    },
+    {
+     "term": "Bitte schön!",
+     "definition": "You're welcome."
+    },
+    {
+     "term": "Ja.",
+     "definition": "Yes."
+    },
+    {
+     "term": "Nein.",
+     "definition": "No."
+    },
+    {
+     "term": "Entschuldigen Sie.",
+     "definition": "Excuse me. (getting attention)"
+    },
+    {
+     "term": "Entschuldigung.",
+     "definition": "Excuse me. (begging pardon)"
+    },
+    {
+     "term": "Es tut mir leid.",
+     "definition": "I'm sorry."
+    },
+    {
+     "term": "Auf Wiedersehen.",
+     "definition": "Goodbye"
+    },
+    {
+     "term": "Tschüss",
+     "definition": "Goodbye (informal)"
+    },
+    {
+     "term": "Ich habe dich lieb.",
+     "definition": "I love you (familial/platonic)"
+    },
+    {
+     "term": "Ich liebe dich.",
+     "definition": "I love you (romantic)"
+    },
+    {
+     "term": "Sprechen Sie Englisch?",
+     "definition": "Do you speak English? (formal)"
+    },
+    {
+     "term": "Gibt es hier jemanden, der Englisch spricht?",
+     "definition": "Is there someone here who speaks English?"
+    },
+    {
+     "term": "Hilfe!",
+     "definition": "Help!"
+    },
+    {
+     "term": "Guten Morgen.",
+     "definition": "Good morning."
+    },
+    {
+     "term": "Guten Abend.",
+     "definition": "Good evening."
+    },
+    {
+     "term": "Gute Nacht.",
+     "definition": "Good night (to sleep)"
+    },
+    {
+     "term": "Ich verstehe das nicht.",
+     "definition": "I don't understand."
+    },
+    {
+     "term": "Wo ist die Toilette, bitte?",
+     "definition": "Where is the toilet, please?"
+    },
+    {
+     "term": "Gerne",
+     "definition": "With pleasure."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Problems",
+   "skipped": 13,
+   "cards": [
+    {
+     "term": "Ich rufe die Polizei.",
+     "definition": "I'll call the police."
+    },
+    {
+     "term": "Polizei!",
+     "definition": "Police!"
+    },
+    {
+     "term": "Ich brauche deine Hilfe. / Ich brauche Ihre Hilfe.",
+     "definition": "I need your help."
+    },
+    {
+     "term": "Das ist ein Notfall.",
+     "definition": "It's an emergency."
+    },
+    {
+     "term": "Ich habe mich verirrt.",
+     "definition": "I'm lost."
+    },
+    {
+     "term": "Ich habe meine Tasche verloren.",
+     "definition": "I lost my bag."
+    },
+    {
+     "term": "Ich habe meinen Geldbeutel verloren.",
+     "definition": "I lost my wallet."
+    },
+    {
+     "term": "Ich bin krank.",
+     "definition": "I'm sick."
+    },
+    {
+     "term": "Ich bin verletzt.",
+     "definition": "I've been injured."
+    },
+    {
+     "term": "Ich brauche einen Arzt.",
+     "definition": "I need a doctor."
+    },
+    {
+     "term": "Kann ich dein Telefon benutzen? / Kann ich Ihr Telefon benutzen?",
+     "definition": "Can I use your phone?"
+    },
+    {
+     "term": "Kann ich dein Handy benutzen? / Kann ich Ihr Handy benutzen?",
+     "definition": "Can I use your mobile?"
+    },
+    {
+     "term": "(m) Arzt / (f) Ärztin",
+     "definition": "Doctor"
+    },
+    {
+     "term": "Krankenhaus",
+     "definition": "Hospital"
+    },
+    {
+     "term": "Medizin",
+     "definition": "Medicine"
+    },
+    {
+     "term": "Notaufnahme",
+     "definition": "Emergency room (ER)/Accident and Emergency (A&E)"
+    },
+    {
+     "term": "Apotheke",
+     "definition": "Pharmacy/drugstore/chemists"
+    },
+    {
+     "term": "schmerzhaft",
+     "definition": "Painful"
+    },
+    {
+     "term": "geschwollen",
+     "definition": "Swollen"
+    },
+    {
+     "term": "wund",
+     "definition": "Sore"
+    },
+    {
+     "term": "blutend",
+     "definition": "Bleeding"
+    },
+    {
+     "term": "schwindelig",
+     "definition": "Dizzy"
+    },
+    {
+     "term": "Fieber",
+     "definition": "Fever"
+    },
+    {
+     "term": "husten",
+     "definition": "Cough"
+    },
+    {
+     "term": "niesen",
+     "definition": "Sneeze"
+    },
+    {
+     "term": "Durchfall",
+     "definition": "Diarrhea"
+    },
+    {
+     "term": "Wunde",
+     "definition": "Cut/wound"
+    },
+    {
+     "term": "Brandwunde",
+     "definition": "Burn"
+    },
+    {
+     "term": "Knochenbruch",
+     "definition": "Bone fracture"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Numbers",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "null",
+     "definition": "0"
+    },
+    {
+     "term": "eins",
+     "definition": "1"
+    },
+    {
+     "term": "zwei",
+     "definition": "2"
+    },
+    {
+     "term": "drei",
+     "definition": "3"
+    },
+    {
+     "term": "vier",
+     "definition": "4"
+    },
+    {
+     "term": "fünf",
+     "definition": "5"
+    },
+    {
+     "term": "sechs",
+     "definition": "6"
+    },
+    {
+     "term": "sieben",
+     "definition": "7"
+    },
+    {
+     "term": "acht",
+     "definition": "8"
+    },
+    {
+     "term": "neun",
+     "definition": "9"
+    },
+    {
+     "term": "zehn",
+     "definition": "10"
+    },
+    {
+     "term": "elf",
+     "definition": "11"
+    },
+    {
+     "term": "zwölf",
+     "definition": "12"
+    },
+    {
+     "term": "dreizehn",
+     "definition": "13"
+    },
+    {
+     "term": "vierzehn",
+     "definition": "14"
+    },
+    {
+     "term": "fünfzehn",
+     "definition": "15"
+    },
+    {
+     "term": "sechzehn",
+     "definition": "16"
+    },
+    {
+     "term": "siebzehn",
+     "definition": "17"
+    },
+    {
+     "term": "achtzehn",
+     "definition": "18"
+    },
+    {
+     "term": "neunzehn",
+     "definition": "19"
+    },
+    {
+     "term": "zwanzig",
+     "definition": "20"
+    },
+    {
+     "term": "einundzwanzig",
+     "definition": "21"
+    },
+    {
+     "term": "zweiundzwanzig",
+     "definition": "22"
+    },
+    {
+     "term": "dreiundzwanzig",
+     "definition": "23"
+    },
+    {
+     "term": "dreißig",
+     "definition": "30"
+    },
+    {
+     "term": "vierzig",
+     "definition": "40"
+    },
+    {
+     "term": "fünfzig",
+     "definition": "50"
+    },
+    {
+     "term": "sechzig",
+     "definition": "60"
+    },
+    {
+     "term": "siebzig",
+     "definition": "70"
+    },
+    {
+     "term": "achtzig",
+     "definition": "80"
+    },
+    {
+     "term": "neunzig",
+     "definition": "90"
+    },
+    {
+     "term": "zweihundert",
+     "definition": "200"
+    },
+    {
+     "term": "dreihundert",
+     "definition": "300"
+    },
+    {
+     "term": "zweitausend",
+     "definition": "2000"
+    },
+    {
+     "term": "eine Million",
+     "definition": "1,000,000"
+    },
+    {
+     "term": "eine Milliarde",
+     "definition": "1,000,000,000"
+    },
+    {
+     "term": "eine Billion",
+     "definition": "1,000,000,000,000"
+    },
+    {
+     "term": "halb",
+     "definition": "half"
+    },
+    {
+     "term": "die Hälfte",
+     "definition": "the half"
+    },
+    {
+     "term": "weniger",
+     "definition": "less"
+    },
+    {
+     "term": "mehr",
+     "definition": "more"
+    },
+    {
+     "term": "erste / 1.",
+     "definition": "first"
+    },
+    {
+     "term": "zweite / 2.",
+     "definition": "second"
+    },
+    {
+     "term": "dritte / 3.",
+     "definition": "third"
+    },
+    {
+     "term": "vierte / 4.",
+     "definition": "fourth"
+    },
+    {
+     "term": "fünfte / 5.",
+     "definition": "fifth"
+    },
+    {
+     "term": "zehnte / 10.",
+     "definition": "tenth"
+    },
+    {
+     "term": "elfte / 11.",
+     "definition": "eleventh"
+    },
+    {
+     "term": "zwanzigste / 20.",
+     "definition": "twentieth"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Time",
+   "skipped": 7,
+   "cards": [
+    {
+     "term": "jetzt",
+     "definition": "now"
+    },
+    {
+     "term": "später",
+     "definition": "later"
+    },
+    {
+     "term": "vor",
+     "definition": "before"
+    },
+    {
+     "term": "Morgen",
+     "definition": "morning"
+    },
+    {
+     "term": "morgens",
+     "definition": "in the morning"
+    },
+    {
+     "term": "morgen früh",
+     "definition": "tomorrow morning"
+    },
+    {
+     "term": "Nachmittag",
+     "definition": "afternoon"
+    },
+    {
+     "term": "nachmittags",
+     "definition": "in the afternoon"
+    },
+    {
+     "term": "Abend",
+     "definition": "evening"
+    },
+    {
+     "term": "abends",
+     "definition": "in the evening"
+    },
+    {
+     "term": "Nacht",
+     "definition": "night"
+    },
+    {
+     "term": "nachts",
+     "definition": "in the night"
+    },
+    {
+     "term": "ein Uhr",
+     "definition": "one o'clock AM (01:00)"
+    },
+    {
+     "term": "zwei Uhr",
+     "definition": "two o'clock AM (02:00)"
+    },
+    {
+     "term": "zwölf Uhr / Mittag",
+     "definition": "noon (12:00)"
+    },
+    {
+     "term": "dreizehn Uhr",
+     "definition": "one o'clock PM (13:00)"
+    },
+    {
+     "term": "vierzehn Uhr",
+     "definition": "two o'clock PM (14:00)"
+    },
+    {
+     "term": "Mitternacht / null Uhr / vierundzwanzig Uhr",
+     "definition": "midnight (00:00 or 24:00)"
+    },
+    {
+     "term": "acht Uhr eins / eins nach acht",
+     "definition": "eight oh one AM or one past eight AM (08:01)"
+    },
+    {
+     "term": "neunzehn Uhr neunundfünfzig",
+     "definition": "Seven fifty nine PM or one to eight PM (19:59)"
+    },
+    {
+     "term": "heute",
+     "definition": "today"
+    },
+    {
+     "term": "vorgestern",
+     "definition": "the day before yesterday"
+    },
+    {
+     "term": "gestern",
+     "definition": "yesterday"
+    },
+    {
+     "term": "morgen",
+     "definition": "tomorrow"
+    },
+    {
+     "term": "übermorgen",
+     "definition": "the day after tomorrow"
+    },
+    {
+     "term": "diese Woche",
+     "definition": "this week"
+    },
+    {
+     "term": "letzte Woche",
+     "definition": "last week"
+    },
+    {
+     "term": "vorletzte Woche",
+     "definition": "the week before last week"
+    },
+    {
+     "term": "nächste Woche",
+     "definition": "next week"
+    },
+    {
+     "term": "übernächste Woche",
+     "definition": "the week after next week"
+    },
+    {
+     "term": "Montag",
+     "definition": "Monday"
+    },
+    {
+     "term": "Dienstag",
+     "definition": "Tuesday"
+    },
+    {
+     "term": "Mittwoch",
+     "definition": "Wednesday"
+    },
+    {
+     "term": "Donnerstag",
+     "definition": "Thursday"
+    },
+    {
+     "term": "Freitag",
+     "definition": "Friday"
+    },
+    {
+     "term": "Samstag",
+     "definition": "Saturday"
+    },
+    {
+     "term": "Sonntag",
+     "definition": "Sunday"
+    },
+    {
+     "term": "Januar",
+     "definition": "January"
+    },
+    {
+     "term": "Februar",
+     "definition": "February"
+    },
+    {
+     "term": "März",
+     "definition": "March"
+    },
+    {
+     "term": "April",
+     "definition": "April"
+    },
+    {
+     "term": "Mai",
+     "definition": "May"
+    },
+    {
+     "term": "Juni",
+     "definition": "June"
+    },
+    {
+     "term": "Juli",
+     "definition": "July"
+    },
+    {
+     "term": "August",
+     "definition": "August"
+    },
+    {
+     "term": "September",
+     "definition": "September"
+    },
+    {
+     "term": "Oktober",
+     "definition": "October"
+    },
+    {
+     "term": "November",
+     "definition": "November"
+    },
+    {
+     "term": "Dezember",
+     "definition": "December"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Colors",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "schwarz",
+     "definition": "black"
+    },
+    {
+     "term": "weiß",
+     "definition": "white"
+    },
+    {
+     "term": "grau",
+     "definition": "gray"
+    },
+    {
+     "term": "rot",
+     "definition": "red"
+    },
+    {
+     "term": "blau",
+     "definition": "blue"
+    },
+    {
+     "term": "gelb",
+     "definition": "yellow"
+    },
+    {
+     "term": "grün",
+     "definition": "green"
+    },
+    {
+     "term": "orange",
+     "definition": "orange"
+    },
+    {
+     "term": "rosa / rosarot",
+     "definition": "pink"
+    },
+    {
+     "term": "braun",
+     "definition": "brown"
+    },
+    {
+     "term": "silber",
+     "definition": "silver"
+    },
+    {
+     "term": "gold",
+     "definition": "gold"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Transportation",
+   "skipped": 36,
+   "cards": [
+    {
+     "term": "Hauptbahnhof",
+     "definition": "main train station"
+    },
+    {
+     "term": "Haltestelle",
+     "definition": "bus/tram stop"
+    },
+    {
+     "term": "Gleis",
+     "definition": "platform"
+    },
+    {
+     "term": "Kannst du mir das auf der Karte zeigen? / Können Sie mir das auf der Karte zeigen?",
+     "definition": "Can you show me on the map?"
+    },
+    {
+     "term": "Straße",
+     "definition": "street, road"
+    },
+    {
+     "term": "links",
+     "definition": "left"
+    },
+    {
+     "term": "rechts",
+     "definition": "right"
+    },
+    {
+     "term": "Links abbiegen.",
+     "definition": "Turn left."
+    },
+    {
+     "term": "Rechts abbiegen.",
+     "definition": "Turn right."
+    },
+    {
+     "term": "geradeaus",
+     "definition": "straight ahead"
+    },
+    {
+     "term": "Kreuzung",
+     "definition": "intersection"
+    },
+    {
+     "term": "Kurve",
+     "definition": "bend"
+    },
+    {
+     "term": "Steigung",
+     "definition": "slope"
+    },
+    {
+     "term": "Ampel",
+     "definition": "traffic lights"
+    },
+    {
+     "term": "Kreisverkehr",
+     "definition": "roundabout"
+    },
+    {
+     "term": "Autobahn",
+     "definition": "motorway"
+    },
+    {
+     "term": "Bahn",
+     "definition": "railway"
+    },
+    {
+     "term": "Bahnübergang",
+     "definition": "level crossing"
+    },
+    {
+     "term": "Brücke",
+     "definition": "bridge"
+    },
+    {
+     "term": "Norden",
+     "definition": "north"
+    },
+    {
+     "term": "Süden",
+     "definition": "south"
+    },
+    {
+     "term": "Osten",
+     "definition": "east"
+    },
+    {
+     "term": "Westen",
+     "definition": "west"
+    },
+    {
+     "term": "bergauf",
+     "definition": "uphill"
+    },
+    {
+     "term": "bergab",
+     "definition": "downhill"
+    },
+    {
+     "term": "gegenüber",
+     "definition": "opposite"
+    },
+    {
+     "term": "entlang",
+     "definition": "along"
+    },
+    {
+     "term": "Bringen Sie mich bitte dahin.",
+     "definition": "Take me there, please."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Lodging",
+   "skipped": 15,
+   "cards": [
+    {
+     "term": "Sind noch Zimmer frei?",
+     "definition": "Do you have any rooms available?"
+    },
+    {
+     "term": "Kann ich das Zimmer erstmal sehen?",
+     "definition": "May I see the room first?"
+    },
+    {
+     "term": "OK, ich nehme es.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "Können Sie mir ein anderes Hotel empfehlen?",
+     "definition": "Can you suggest another hotel?"
+    },
+    {
+     "term": "Haben Sie einen Safe?",
+     "definition": "Do you have a safe?"
+    },
+    {
+     "term": "Würden Sie bitte mein Zimmer saubermachen?",
+     "definition": "Please clean my room."
+    },
+    {
+     "term": "Ich möchte auschecken.",
+     "definition": "I would like to check out."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Money",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "Nehmen Sie britische Pfund an?",
+     "definition": "Do you accept British pounds?"
+    },
+    {
+     "term": "Kann ich mit Kreditkarte zahlen?",
+     "definition": "Do you accept credit cards?"
+    },
+    {
+     "term": "Können Sie mir Geld wechseln?",
+     "definition": "Can you change money for me?"
+    },
+    {
+     "term": "Wo kann ich Geld wechseln?",
+     "definition": "Where can I get money changed?"
+    },
+    {
+     "term": "Kann ich hier Travellerschecks einlösen?",
+     "definition": "Can you change a traveller's check for me?"
+    },
+    {
+     "term": "Wo kann ich Travellerschecks tauschen?",
+     "definition": "Where can I get a traveler's check changed?"
+    },
+    {
+     "term": "Wie ist der Wechselkurs?",
+     "definition": "What is the exchange rate?"
+    },
+    {
+     "term": "Wo ist ein Geldautomat?",
+     "definition": "Where is an automatic teller machine (ATM)?"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Eating",
+   "skipped": 18,
+   "cards": [
+    {
+     "term": "Könnte ich das Essen mitnehmen?",
+     "definition": "Can I have the meal as a takeaway?"
+    },
+    {
+     "term": "Ich hätte gerne die Speisekarte.",
+     "definition": "Can I look at the menu, please?"
+    },
+    {
+     "term": "Gibt es eine Spezialität des Hauses?",
+     "definition": "Is there a house specialty?"
+    },
+    {
+     "term": "Gibt es eine Spezialität aus dieser Gegend?",
+     "definition": "Is there a local specialty?"
+    },
+    {
+     "term": "Ich esse kein Schweinefleisch.",
+     "definition": "I don't eat pork."
+    },
+    {
+     "term": "Ich esse nur koscher.",
+     "definition": "I only eat kosher food."
+    },
+    {
+     "term": "Könnten Sie es bitte nicht so fettig machen?",
+     "definition": "Can you make it \"light\", please? (less oil/butter/lard)"
+    },
+    {
+     "term": "Tagesessen / Menü",
+     "definition": "fixed-price meal"
+    },
+    {
+     "term": "Frühstück",
+     "definition": "breakfast"
+    },
+    {
+     "term": "Mittagessen",
+     "definition": "lunch"
+    },
+    {
+     "term": "Abendessen / Abendbrot",
+     "definition": "supper"
+    },
+    {
+     "term": "Hähnchen",
+     "definition": "chicken"
+    },
+    {
+     "term": "Rindfleisch",
+     "definition": "beef"
+    },
+    {
+     "term": "Fisch",
+     "definition": "fish"
+    },
+    {
+     "term": "Schinken",
+     "definition": "ham"
+    },
+    {
+     "term": "Wurst",
+     "definition": "sausage"
+    },
+    {
+     "term": "Sauerkraut",
+     "definition": "pickled cabbage"
+    },
+    {
+     "term": "Käse",
+     "definition": "cheese"
+    },
+    {
+     "term": "Eier",
+     "definition": "eggs"
+    },
+    {
+     "term": "Salat",
+     "definition": "salad"
+    },
+    {
+     "term": "Kartoffeln",
+     "definition": "potatoes"
+    },
+    {
+     "term": "Spargel",
+     "definition": "asparagus"
+    },
+    {
+     "term": "Tomate",
+     "definition": "tomato"
+    },
+    {
+     "term": "Brot",
+     "definition": "bread"
+    },
+    {
+     "term": "Toast",
+     "definition": "toast"
+    },
+    {
+     "term": "Brötchen",
+     "definition": "rolls"
+    },
+    {
+     "term": "Nudeln",
+     "definition": "noodles"
+    },
+    {
+     "term": "Reis",
+     "definition": "rice"
+    },
+    {
+     "term": "Bohnen",
+     "definition": "beans"
+    },
+    {
+     "term": "Kuchen",
+     "definition": "cake"
+    },
+    {
+     "term": "Kaffee",
+     "definition": "coffee"
+    },
+    {
+     "term": "Tee",
+     "definition": "tea (drink)"
+    },
+    {
+     "term": "Saft",
+     "definition": "juice"
+    },
+    {
+     "term": "Leitungswasser",
+     "definition": "water (tap)"
+    },
+    {
+     "term": "Bier",
+     "definition": "beer"
+    },
+    {
+     "term": "Salz",
+     "definition": "salt"
+    },
+    {
+     "term": "Pfeffer",
+     "definition": "black pepper"
+    },
+    {
+     "term": "Butter",
+     "definition": "butter"
+    },
+    {
+     "term": "Entschuldigung!",
+     "definition": "Excuse me, waiter! (getting attention of server)"
+    },
+    {
+     "term": "Ich bin fertig.",
+     "definition": "I'm finished."
+    },
+    {
+     "term": "Würden Sie bitte abräumen?",
+     "definition": "Please clear the plates."
+    },
+    {
+     "term": "Zahlen, bitte.",
+     "definition": "The check, please."
+    },
+    {
+     "term": "Stimmt so!",
+     "definition": "Keep the change"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bars",
+   "skipped": 10,
+   "cards": [
+    {
+     "term": "Haben Sie alkoholische Getränke?",
+     "definition": "Do you serve alcohol?"
+    },
+    {
+     "term": "Kommt eine Bedienung zum Tisch?",
+     "definition": "Is there table service?"
+    },
+    {
+     "term": "Eine Flasche, bitte.",
+     "definition": "A bottle, please."
+    },
+    {
+     "term": "Bitte eine Cola mit Rum.",
+     "definition": "Rum and coke, please."
+    },
+    {
+     "term": "Whiskey",
+     "definition": "whiskey"
+    },
+    {
+     "term": "Wodka",
+     "definition": "vodka"
+    },
+    {
+     "term": "Rum",
+     "definition": "rum"
+    },
+    {
+     "term": "Wasser",
+     "definition": "water"
+    },
+    {
+     "term": "Cola",
+     "definition": "Coke (soda)"
+    },
+    {
+     "term": "Noch eine Runde, bitte.",
+     "definition": "Another round, please."
+    },
+    {
+     "term": "Wann schließen Sie?",
+     "definition": "When is closing time?"
+    },
+    {
+     "term": "Prost! / Zum Wohl!",
+     "definition": "Cheers!"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Shopping",
+   "skipped": 26,
+   "cards": [
+    {
+     "term": "Haben Sie das in meiner Größe?",
+     "definition": "Do you have this in my size?"
+    },
+    {
+     "term": "Was kostet das? / Wie viel kostet das?",
+     "definition": "How much is this?"
+    },
+    {
+     "term": "Das ist zu teuer.",
+     "definition": "That's too expensive."
+    },
+    {
+     "term": "teuer",
+     "definition": "expensive"
+    },
+    {
+     "term": "billig / günstig",
+     "definition": "cheap"
+    },
+    {
+     "term": "kostenlos / gratis",
+     "definition": "free"
+    },
+    {
+     "term": "Ich kann es mir nicht leisten.",
+     "definition": "I can't afford it."
+    },
+    {
+     "term": "Ich will es nicht.",
+     "definition": "I don't want it."
+    },
+    {
+     "term": "Ich weiß, dass das nicht der normale Preis ist.",
+     "definition": "I know that this is not the regular price."
+    },
+    {
+     "term": "Ich habe kein Interesse.",
+     "definition": "I'm not interested."
+    },
+    {
+     "term": "OK, ich nehme es.",
+     "definition": "OK, I'll take it."
+    },
+    {
+     "term": "Kann ich eine Tüte haben?",
+     "definition": "Can I have a bag?"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Driving",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "Ich möchte ein Auto mieten.",
+     "definition": "I want to rent a car."
+    },
+    {
+     "term": "Kann ich es versichern lassen?",
+     "definition": "Can I get insurance?"
+    },
+    {
+     "term": "stop",
+     "definition": "stop (on a street sign)"
+    },
+    {
+     "term": "Einbahnstraße",
+     "definition": "one way"
+    },
+    {
+     "term": "Vorfahrt gewähren",
+     "definition": "yield"
+    },
+    {
+     "term": "Autobahn",
+     "definition": "freeway"
+    },
+    {
+     "term": "Ausfahrt",
+     "definition": "exit (on highway)"
+    },
+    {
+     "term": "Parkverbot",
+     "definition": "no parking"
+    },
+    {
+     "term": "Geschwindigkeitsbeschränkung",
+     "definition": "speed limit"
+    },
+    {
+     "term": "Tankstelle",
+     "definition": "gas (petrol) station"
+    },
+    {
+     "term": "Benzin",
+     "definition": "petrol"
+    },
+    {
+     "term": "Benzin bleifrei",
+     "definition": "unleaded petrol"
+    },
+    {
+     "term": "Diesel",
+     "definition": "diesel"
+    },
+    {
+     "term": "Maut",
+     "definition": "toll"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Authority",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "Regierung",
+     "definition": "government"
+    },
+    {
+     "term": "Büro",
+     "definition": "office"
+    },
+    {
+     "term": "Gesetz",
+     "definition": "law"
+    },
+    {
+     "term": "Ich habe nichts getan.",
+     "definition": "I haven't done anything."
+    },
+    {
+     "term": "Das war ein Missverständnis.",
+     "definition": "It was a misunderstanding."
+    },
+    {
+     "term": "Wohin bringen Sie mich?",
+     "definition": "Where are you taking me?"
+    },
+    {
+     "term": "Bin ich verhaftet?",
+     "definition": "Am I under arrest?"
+    },
+    {
+     "term": "Ich brauche einen professionellen Übersetzer.",
+     "definition": "I need a professional translator."
+    },
+    {
+     "term": "Ich will mit einem Anwalt sprechen.",
+     "definition": "I want to talk to a lawyer."
+    },
+    {
+     "term": "Kann ich jetzt einfach eine Strafe zahlen?",
+     "definition": "Can I just pay a fine now?"
+    },
+    {
+     "term": "Auf Grundlage welchen Gesetzes werde ich angeklagt?",
+     "definition": "Based on which article of a law will I be prosecuted?"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Country names",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "Deutschland",
+     "definition": "Germany"
+    },
+    {
+     "term": "Österreich",
+     "definition": "Austria"
+    },
+    {
+     "term": "Belgien",
+     "definition": "Belgium"
+    },
+    {
+     "term": "Italien",
+     "definition": "Italy"
+    },
+    {
+     "term": "Luxemburg",
+     "definition": "Luxembourg"
+    },
+    {
+     "term": "Polen",
+     "definition": "Poland"
+    },
+    {
+     "term": "Dänemark",
+     "definition": "Denmark"
+    },
+    {
+     "term": "Frankreich",
+     "definition": "France"
+    },
+    {
+     "term": "Tschechische Republik",
+     "definition": "Czech Republic"
+    },
+    {
+     "term": "Ungarn",
+     "definition": "Hungary"
+    },
+    {
+     "term": "Spanien",
+     "definition": "Spain"
+    },
+    {
+     "term": "Griechenland",
+     "definition": "Greece"
+    },
+    {
+     "term": "Zypern",
+     "definition": "Cyprus"
+    },
+    {
+     "term": "Norwegen",
+     "definition": "Norway"
+    },
+    {
+     "term": "Schweden",
+     "definition": "Sweden"
+    },
+    {
+     "term": "Estland",
+     "definition": "Estonia"
+    },
+    {
+     "term": "Lettland",
+     "definition": "Latvia"
+    },
+    {
+     "term": "Litauen",
+     "definition": "Lithuania"
+    },
+    {
+     "term": "Russland",
+     "definition": "Russia"
+    },
+    {
+     "term": "Republik Moldau / Moldawien",
+     "definition": "Moldova"
+    },
+    {
+     "term": "Aserbaidschan",
+     "definition": "Azerbaijan"
+    },
+    {
+     "term": "China",
+     "definition": "China"
+    },
+    {
+     "term": "Japan",
+     "definition": "Japan"
+    },
+    {
+     "term": "Neuseeland",
+     "definition": "New Zealand"
+    },
+    {
+     "term": "Fidschi",
+     "definition": "Fiji"
+    },
+    {
+     "term": "Marokko",
+     "definition": "Morocco"
+    },
+    {
+     "term": "Dschibuti",
+     "definition": "Djibouti"
+    }
+   ]
+  }
+ ]
+}

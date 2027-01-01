@@ -44,7 +44,7 @@ export type LanguageBookFile = Omit<BookFile, 'chapters'> &
     Languages & {
         publisher: string;
         /** `label` is the book's own name for the lesson, such as 01AB. */
-        chapters: (BookFile['chapters'][number] & { label: string })[];
+        chapters: (BookFile['chapters'][number] & { label?: string })[];
     };
 
 const CHANGES: Record<Feed, string> = {

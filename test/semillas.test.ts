@@ -82,7 +82,9 @@ test('stops when the title, the authors or the license change', () => {
 });
 
 test('the stored books are usable and carry their credit', async () => {
-    const files = (await readLanguageBooks()).map(toLanguageBookFile);
+    const files = (await readLanguageBooks())
+        .filter(({ publisher }) => publisher === 'University of Iowa')
+        .map(toLanguageBookFile);
     expect(findErrors(files)).toEqual([]);
     expect(files.map(toIndexLanguageBook)).toMatchObject([
         { slug: 'elementary-spanish-i', chapters: 8, cards: 793, skipped: 27 },

@@ -6,6 +6,7 @@ const MAX_CARD_LOSS = 0.2;
 // The same addresses the app accepts in a credit.
 const BOOK_URLS = [
     /^https:\/\/openstax\.org\/books\/[a-z0-9-]+\/pages\/[a-z0-9-]+$/,
+    /^https:\/\/en\.wikivoyage\.org\/wiki\/[A-Za-z_-]+_phrasebook$/,
     /^https:\/\/pressbooks\.uiowa\.edu\/[a-z0-9-]+\/$/,
 ];
 const SLUG = /^[a-z0-9-]+$/;
