@@ -11,7 +11,7 @@
  "termLanguage": "it",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 4 November 2026 (https://en.wikivoyage.org/w/index.php?oldid=5418579) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 4 November 2026 (https://en.wikivoyage.org/w/index.php?oldid=5418579) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
  "chapters": [
   {
    "number": 1,
@@ -662,7 +662,7 @@
      "definition": "Bus"
     },
     {
-     "term": "Potreste mostrarmelo sulla mappa/carta stradale?",
+     "term": "Potrebbe mostrarmelo sulla mappa? / Potrebbe mostrarmelo sulla carta stradale?",
      "definition": "Can you show (it to) me on the map?"
     },
     {
@@ -1129,7 +1129,7 @@
      "definition": "OK, I'll take it."
     },
     {
-     "term": "Posso avere una borsa/un sacchetto?",
+     "term": "Posso avere una borsa? / Posso avere un sacchetto?",
      "definition": "Can I have a bag?"
     }
    ]

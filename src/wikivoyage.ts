@@ -1,7 +1,7 @@
 import type { License } from './catalog.ts';
 import type { Card } from './glossary.ts';
 import type { LanguageBook } from './languages.ts';
-import { LEFT_OUT } from './phrases-left-out.ts';
+import { LEFT_OUT, WRITTEN_OUT } from './phrases-left-out.ts';
 
 type Phrasebook = {
     language: string;
@@ -128,16 +128,18 @@ export const readPhrasebook = (
     wikitext: string,
     {
         leftOut = [],
+        writtenOut = {},
         onDoubt = () => {},
     }: {
         leftOut?: readonly string[];
+        writtenOut?: Readonly<Record<string, string>>;
         /** Hears of each line that is left out, or shortened to one answer. */
         onDoubt?: (line: string, card?: Card) => void;
     } = {}
 ): PhraseSection[] => {
     const [, list] = wikitext.split(/^==\s*Phrase list\s*==\s*$/m);
     if (list === undefined) throw new Error('No phrase list in the page');
-    const unused = new Set(leftOut);
+    const unused = new Set([...leftOut, ...Object.keys(writtenOut)]);
     const sections: (PhraseSection & { seen: Set<string> })[] = [];
     for (const line of withoutBlocks(list.split(/^==[^=]/m)[0] ?? '').split('\n')) {
         const heading = /^===\s*([^=]+?)\s*===\s*$/.exec(line)?.[1];
@@ -162,10 +164,12 @@ export const readPhrasebook = (
             continue;
         }
         if (term !== phrases[0]) onDoubt(line, { term, definition });
-        const key = JSON.stringify([term, definition]);
+        unused.delete(name);
+        const card = { term: writtenOut[name] ?? term, definition };
+        const key = JSON.stringify(card);
         if (section.seen.has(key)) continue;
         section.seen.add(key);
-        section.cards.push({ term, definition });
+        section.cards.push(card);
     }
     if (unused.size > 0) {
         throw new Error(`No longer on the page: ${[...unused].join('; ')}`);
@@ -205,9 +209,10 @@ export const readWikivoyage = async (
         termLanguage: tag,
         definitionLanguage: 'en',
         url: `https://en.wikivoyage.org/wiki/${language}_phrasebook`,
-        changes: `Phrases only, taken out of the page as it was on ${date} (https://en.wikivoyage.org/w/index.php?oldid=${revision}) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by "/", or only the first is kept.`,
+        changes: `Phrases only, taken out of the page as it was on ${date} (https://en.wikivoyage.org/w/index.php?oldid=${revision}) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by "/", or only one is kept. Some joined answers are written out in full.`,
         chapters: readPhrasebook(slots.main.content, {
             leftOut: LEFT_OUT[tag],
+            writtenOut: WRITTEN_OUT[tag],
         }).map((section, i) => ({
             number: i + 1,
             ...section,

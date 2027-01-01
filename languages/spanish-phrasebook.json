@@ -11,7 +11,7 @@
  "termLanguage": "es",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 19 June 2026 (https://en.wikivoyage.org/w/index.php?oldid=5294839) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 19 June 2026 (https://en.wikivoyage.org/w/index.php?oldid=5294839) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
  "chapters": [
   {
    "number": 1,
@@ -214,7 +214,7 @@
      "definition": "I'm lost."
     },
     {
-     "term": "Perdí la cartera/billetera.",
+     "term": "Perdí la cartera. / Perdí la billetera.",
      "definition": "I lost my wallet."
     },
     {
@@ -782,7 +782,7 @@
      "definition": "straight ahead"
     },
     {
-     "term": "intersección, cruce",
+     "term": "intersección / cruce",
      "definition": "junction/crossroads/intersection"
     },
     {
@@ -979,11 +979,11 @@
      "definition": "Is there a house specialty?"
     },
     {
-     "term": "¿Hay alguna especialidad regional/de la zona?",
+     "term": "¿Hay alguna especialidad regional? / ¿Hay alguna especialidad de la zona?",
      "definition": "Is there a local specialty?"
     },
     {
-     "term": "Soy vegetariano/-na.",
+     "term": "Soy vegetariano. / Soy vegetariana.",
      "definition": "I'm a vegetarian."
     },
     {
@@ -1228,7 +1228,7 @@
    "skipped": 5,
    "cards": [
     {
-     "term": "Quiero alquilar un auto/coche/carro.",
+     "term": "Quiero alquilar un auto. / Quiero alquilar un coche. / Quiero alquilar un carro.",
      "definition": "I want to rent a car."
     },
     {
@@ -1276,7 +1276,7 @@
   {
    "number": 13,
    "title": "Authority",
-   "skipped": 2,
+   "skipped": 3,
    "cards": [
     {
      "term": "No he hecho nada malo.",
@@ -1305,10 +1305,6 @@
     {
      "term": "¿Puedo pagar la multa ahora?",
      "definition": "Can I just pay a fine now?"
-    },
-    {
-     "term": "Yo confieso",
-     "definition": "I confess."
     }
    ]
   },
@@ -1318,11 +1314,11 @@
    "skipped": 5,
    "cards": [
     {
-     "term": "¡Socorro!, ¡Ayuda!",
+     "term": "¡Socorro! / ¡Ayuda!",
      "definition": "Help!"
     },
     {
-     "term": "¡Cuidado!, ¡Ojo!",
+     "term": "¡Cuidado! / ¡Ojo!",
      "definition": "Look out!"
     },
     {
@@ -1330,7 +1326,7 @@
      "definition": "Fire!"
     },
     {
-     "term": "¡Márchese!, ¡Váyase!",
+     "term": "¡Márchese! / ¡Váyase!",
      "definition": "Go away!"
     },
     {
@@ -1370,7 +1366,7 @@
      "definition": "I need medical attention!"
     },
     {
-     "term": "Estoy enfermo/ma, Me siento mal.",
+     "term": "Estoy enfermo. / Estoy enferma. / Me siento mal.",
      "definition": "I'm ill."
     },
     {

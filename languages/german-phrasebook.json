@@ -11,7 +11,7 @@
  "termLanguage": "de",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 10 December 2026 (https://en.wikivoyage.org/w/index.php?oldid=5454144) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 10 December 2026 (https://en.wikivoyage.org/w/index.php?oldid=5454144) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
  "chapters": [
   {
    "number": 1,
@@ -147,7 +147,7 @@
   {
    "number": 2,
    "title": "Problems",
-   "skipped": 11,
+   "skipped": 13,
    "cards": [
     {
      "term": "Ich rufe die Polizei.",
@@ -158,7 +158,7 @@
      "definition": "Police!"
     },
     {
-     "term": "Ich brauche deine/Ihre Hilfe.",
+     "term": "Ich brauche deine Hilfe. / Ich brauche Ihre Hilfe.",
      "definition": "I need your help."
     },
     {
@@ -190,11 +190,11 @@
      "definition": "I need a doctor."
     },
     {
-     "term": "Kann ich dein/Ihr Telefon benutzen?",
+     "term": "Kann ich dein Telefon benutzen? / Kann ich Ihr Telefon benutzen?",
      "definition": "Can I use your phone?"
     },
     {
-     "term": "Kann ich dein/Ihr Handy benutzen?",
+     "term": "Kann ich dein Handy benutzen? / Kann ich Ihr Handy benutzen?",
      "definition": "Can I use your mobile?"
     },
     {
@@ -216,14 +216,6 @@
     {
      "term": "Apotheke",
      "definition": "Pharmacy/drugstore/chemists"
-    },
-    {
-     "term": "Ich bin krank.",
-     "definition": "I am sick."
-    },
-    {
-     "term": "Ich bin verletzt.",
-     "definition": "I am hurt."
     },
     {
      "term": "schmerzhaft",
@@ -754,7 +746,7 @@
      "definition": "platform"
     },
     {
-     "term": "Kannst du/Können Sie mir das auf der Karte zeigen?",
+     "term": "Kannst du mir das auf der Karte zeigen? / Können Sie mir das auf der Karte zeigen?",
      "definition": "Can you show me on the map?"
     },
     {
@@ -1335,7 +1327,7 @@
   {
    "number": 14,
    "title": "Country names",
-   "skipped": 8,
+   "skipped": 9,
    "cards": [
     {
      "term": "Deutschland",
@@ -1372,10 +1364,6 @@
     {
      "term": "Tschechische Republik",
      "definition": "Czech Republic"
-    },
-    {
-     "term": "Vereinigtes Königreich",
-     "definition": "The UK/Great Britain"
     },
     {
      "term": "Ungarn",

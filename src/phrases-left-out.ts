@@ -23,6 +23,8 @@ export const LEFT_OUT: Record<string, string[]> = {
         'Arrêtez ! Au viol ! = Stop! Rapist!',
         "Vous me trompez. = You're cheating me.",
         "Bon, je la prends. = OK, I'll take it.",
+        // It's on a Monday.
+        "l'Action de grâce = Thanksgiving (2nd Su of Oct, Canada)",
     ],
     de: [
         'Kaffee = tea (meal)',
@@ -47,6 +49,10 @@ export const LEFT_OUT: Record<string, string[]> = {
         'Weißrussland = Belarus',
         'Amt = department',
         'Halt! Ein Dieb! = Stop! Thief!',
+        'Vereinigtes Königreich = The UK/Great Britain',
+        // Twice in the same section.
+        'Ich bin krank. = I am sick.',
+        'Ich bin verletzt. = I am hurt.',
     ],
     it: [
         "C'e una cassaforte? = Is there a safe?",
@@ -91,5 +97,51 @@ export const LEFT_OUT: Record<string, string[]> = {
         'frijoles = beans',
         'ternera = beef',
         "Muy bien, la tomaré. = OK, I'll take it.",
+        'Yo confieso = I confess.',
     ],
+};
+
+/**
+ * Entries whose answers are joined in a way the app can't take apart, such as
+ * "un auto/coche", with each answer written out. By "phrase = meaning".
+ */
+export const WRITTEN_OUT: Record<string, Record<string, string>> = {
+    fr: {
+        "D'accord, je le/la prends. = OK, I'll take it.":
+            "D'accord, je le prends. / D'accord, je la prends.",
+    },
+    de: {
+        'Ich brauche deine/Ihre Hilfe. = I need your help.':
+            'Ich brauche deine Hilfe. / Ich brauche Ihre Hilfe.',
+        'Kann ich dein/Ihr Telefon benutzen? = Can I use your phone?':
+            'Kann ich dein Telefon benutzen? / Kann ich Ihr Telefon benutzen?',
+        'Kann ich dein/Ihr Handy benutzen? = Can I use your mobile?':
+            'Kann ich dein Handy benutzen? / Kann ich Ihr Handy benutzen?',
+        'Kannst du/Können Sie mir das auf der Karte zeigen? = Can you show me on the map?':
+            'Kannst du mir das auf der Karte zeigen? / Können Sie mir das auf der Karte zeigen?',
+    },
+    it: {
+        // The page's first answer is for speaking to several people.
+        'Potreste mostrarmelo sulla mappa/carta stradale? = Can you show (it to) me on the map?':
+            'Potrebbe mostrarmelo sulla mappa? / Potrebbe mostrarmelo sulla carta stradale?',
+        'Posso avere una borsa/un sacchetto? = Can I have a bag?':
+            'Posso avere una borsa? / Posso avere un sacchetto?',
+    },
+    es: {
+        'Perdí la cartera/billetera. = I lost my wallet.':
+            'Perdí la cartera. / Perdí la billetera.',
+        '¿Hay alguna especialidad regional/de la zona? = Is there a local specialty?':
+            '¿Hay alguna especialidad regional? / ¿Hay alguna especialidad de la zona?',
+        "Soy vegetariano/-na. = I'm a vegetarian.":
+            'Soy vegetariano. / Soy vegetariana.',
+        'Quiero alquilar un auto/coche/carro. = I want to rent a car.':
+            'Quiero alquilar un auto. / Quiero alquilar un coche. / Quiero alquilar un carro.',
+        'intersección, cruce = junction/crossroads/intersection':
+            'intersección / cruce',
+        '¡Socorro!, ¡Ayuda! = Help!': '¡Socorro! / ¡Ayuda!',
+        '¡Cuidado!, ¡Ojo! = Look out!': '¡Cuidado! / ¡Ojo!',
+        '¡Márchese!, ¡Váyase! = Go away!': '¡Márchese! / ¡Váyase!',
+        "Estoy enfermo/ma, Me siento mal. = I'm ill.":
+            'Estoy enfermo. / Estoy enferma. / Me siento mal.',
+    },
 };

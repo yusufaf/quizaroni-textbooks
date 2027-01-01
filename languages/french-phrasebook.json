@@ -11,7 +11,7 @@
  "termLanguage": "fr",
  "definitionLanguage": "en",
  "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
- "changes": "Phrases only, taken out of the page as it was on 10 October 2026 (https://en.wikivoyage.org/w/index.php?oldid=5384205) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only the first is kept.",
+ "changes": "Phrases only, taken out of the page as it was on 10 October 2026 (https://en.wikivoyage.org/w/index.php?oldid=5384205) and turned into plain text. Sound spellings, remarks, boxes such as signs, sentences with a gap to fill in and entries that don't work as cards are left out. Where the page lists several answers they are separated by \"/\", or only one is kept. Some joined answers are written out in full.",
  "chapters": [
   {
    "number": 1,
@@ -673,7 +673,7 @@
   {
    "number": 8,
    "title": "Holidays",
-   "skipped": 1,
+   "skipped": 2,
    "cards": [
     {
      "term": "Bonnes vacances !",
@@ -730,10 +730,6 @@
     {
      "term": "la rentrée",
      "definition": "beginning of the school year"
-    },
-    {
-     "term": "l'Action de grâce",
-     "definition": "Thanksgiving (2nd Su of Oct, Canada)"
     },
     {
      "term": "la Toussaint",
@@ -1492,7 +1488,7 @@
      "definition": "I don't want it."
     },
     {
-     "term": "D'accord, je le/la prends.",
+     "term": "D'accord, je le prends. / D'accord, je la prends.",
      "definition": "OK, I'll take it."
     },
     {

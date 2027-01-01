@@ -88,6 +88,17 @@ test('leaves out listed entries, and stops when one is gone from the page', () =
     );
 });
 
+test('writes out joined answers, and stops when one is gone from the page', () => {
+    const page = "==Phrase list==\n===Basics===\n; Help! : ¡Socorro!, ¡Ayuda! (''soh'')";
+    const writtenOut = { '¡Socorro!, ¡Ayuda! = Help!': '¡Socorro! / ¡Ayuda!' };
+    expect(readPhrasebook(page, { writtenOut })[0]?.cards).toEqual([
+        { term: '¡Socorro! / ¡Ayuda!', definition: 'Help!' },
+    ]);
+    expect(() =>
+        readPhrasebook(page, { writtenOut: { 'a = b': 'c' } })
+    ).toThrow('No longer on the page: a = b');
+});
+
 test('stops when a version belongs to another page', async () => {
     const answer = JSON.stringify({
         query: { pages: [{ title: 'Paris', revisions: [] }] },
@@ -107,10 +118,10 @@ test('the stored phrasebooks can be published', async () => {
     expect(
         files.map(toIndexLanguageBook).map(({ slug, cards }) => [slug, cards])
     ).toEqual([
-        ['french-phrasebook', 349],
-        ['german-phrasebook', 335],
+        ['french-phrasebook', 348],
+        ['german-phrasebook', 332],
         ['italian-phrasebook', 276],
-        ['spanish-phrasebook', 318],
+        ['spanish-phrasebook', 317],
     ]);
     expect(files[0]?.attribution).toBe(
         'French phrasebook by its contributors, Wikivoyage, CC BY-SA 4.0. Read it for free at https://en.wikivoyage.org/wiki/French_phrasebook'
