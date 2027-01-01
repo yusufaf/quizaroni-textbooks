@@ -1749,6 +1749,51 @@
    "skipped": 0
   }
  ],
+ "languageBooks": [
+  {
+   "slug": "elementary-spanish-i",
+   "title": "Semillas: Elementary Spanish I",
+   "authors": [
+    "Gabriela Olivares",
+    "eden jones",
+    "Rachel Klevar",
+    "Giovanni Zimotti"
+   ],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "url": "https://pressbooks.uiowa.edu/elementary-spanish-i/",
+   "chapters": 8,
+   "cards": 793,
+   "skipped": 27,
+   "publisher": "University of Iowa",
+   "termLanguage": "es",
+   "definitionLanguage": "en"
+  },
+  {
+   "slug": "elementary-spanish-ii",
+   "title": "Semillas: Elementary Spanish II",
+   "authors": [
+    "Rachel Klevar",
+    "Gabriela Olivares",
+    "Giovanni Zimotti"
+   ],
+   "subject": "languages",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "url": "https://pressbooks.uiowa.edu/elementary-spanish-ii/",
+   "chapters": 7,
+   "cards": 546,
+   "skipped": 16,
+   "publisher": "University of Iowa",
+   "termLanguage": "es",
+   "definitionLanguage": "en"
+  }
+ ],
  "unavailable": [
   "Additive Manufacturing Essentials",
   "Algebra 1",
