@@ -3,7 +3,11 @@ import { toJson } from './output.ts';
 
 const MAX_FILE_BYTES = 1024 * 1024;
 const MAX_CARD_LOSS = 0.2;
-const BOOK_URL = /^https:\/\/openstax\.org\/books\/[a-z0-9-]+\/pages\/[a-z0-9-]+$/;
+// The same addresses the app accepts in a credit.
+const BOOK_URLS = [
+    /^https:\/\/openstax\.org\/books\/[a-z0-9-]+\/pages\/[a-z0-9-]+$/,
+    /^https:\/\/pressbooks\.uiowa\.edu\/[a-z0-9-]+\/$/,
+];
 const SLUG = /^[a-z0-9-]+$/;
 
 /** Problems that would break the app, whatever the previous build held. */
@@ -16,7 +20,9 @@ export const findErrors = (books: BookFile[]): string[] => {
         if (!SLUG.test(book.slug)) report('bad slug');
         if (slugs.has(book.slug)) report('slug used twice');
         slugs.add(book.slug);
-        if (!BOOK_URL.test(book.url)) report(`bad link ${book.url}`);
+        if (!BOOK_URLS.some((pattern) => pattern.test(book.url))) {
+            report(`bad link ${book.url}`);
+        }
         const bytes = Buffer.byteLength(toJson(book));
         if (bytes > MAX_FILE_BYTES) report(`file is ${bytes} bytes`);
         const numbers = book.chapters.map(({ number }) => number);
@@ -32,8 +38,13 @@ export const findErrors = (books: BookFile[]): string[] => {
 
 /** Changes a person should confirm before they replace the previous build. */
 export const findRegressions = (previous: Index, next: Index): string[] => {
-    const current = new Map(next.books.map((book) => [book.slug, book]));
-    return previous.books.flatMap((before) => {
+    // An index published before there were language books has no list of them.
+    const booksIn = ({ books, languageBooks = [] }: Partial<Index>) => [
+        ...(books ?? []),
+        ...languageBooks,
+    ];
+    const current = new Map(booksIn(next).map((book) => [book.slug, book]));
+    return booksIn(previous).flatMap((before) => {
         const after = current.get(before.slug);
         if (!after) return [`${before.slug}: missing`];
         return [

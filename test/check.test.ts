@@ -88,6 +88,7 @@ test('finds lost books, lost cards and changed licenses', () => {
     const index = (changes: object): Index => ({
         publisher: 'OpenStax',
         books: [{ ...toIndexBook(book, 0), cards: 100, ...changes }],
+        languageBooks: [],
         unavailable: [],
     });
     const before = index({});
@@ -99,4 +100,16 @@ test('finds lost books, lost cards and changed licenses', () => {
     expect(findRegressions(before, { ...before, books: [] })).toEqual([
         'zorbs-2e: missing',
     ]);
+
+    const course = {
+        ...toIndexBook(book, 0),
+        slug: 'course',
+        publisher: 'Example',
+        termLanguage: 'es',
+        definitionLanguage: 'en',
+    };
+    const withCourse = { ...before, languageBooks: [course] };
+    expect(findRegressions(withCourse, before)).toEqual(['course: missing']);
+    const { languageBooks: _, ...older } = before;
+    expect(findRegressions(older as Index, withCourse)).toEqual([]);
 });
