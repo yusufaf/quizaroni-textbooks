@@ -1,0 +1,2262 @@
+{
+ "publisher": "University of Iowa",
+ "subject": "languages",
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "termLanguage": "es",
+ "definitionLanguage": "en",
+ "slug": "elementary-spanish-ii",
+ "title": "Semillas: Elementary Spanish II",
+ "authors": [
+  "Rachel Klevar",
+  "Gabriela Olivares",
+  "Giovanni Zimotti"
+ ],
+ "url": "https://pressbooks.uiowa.edu/elementary-spanish-ii/",
+ "attribution": "Semillas: Elementary Spanish II by Rachel Klevar, Gabriela Olivares, Giovanni Zimotti, University of Iowa, CC BY 4.0. Read it for free at https://pressbooks.uiowa.edu/elementary-spanish-ii/",
+ "changes": "Word lists only, taken out of the book and turned into plain text. The words and translations are the book's own. Entries that don't work as cards, such as unfinished sentences, are left out. The English lesson names are ours.",
+ "chapters": [
+  {
+   "number": 1,
+   "label": "05AB",
+   "title": "Trips and activities",
+   "skipped": 2,
+   "cards": [
+    {
+     "term": "el aeropuerto",
+     "definition": "airport"
+    },
+    {
+     "term": "el albergue",
+     "definition": "inn"
+    },
+    {
+     "term": "el alojamiento",
+     "definition": "lodging"
+    },
+    {
+     "term": "el autobús",
+     "definition": "bus"
+    },
+    {
+     "term": "el avión",
+     "definition": "airplane"
+    },
+    {
+     "term": "el barco",
+     "definition": "boat"
+    },
+    {
+     "term": "la bicicleta",
+     "definition": "bicycle"
+    },
+    {
+     "term": "el boleto",
+     "definition": "ticket"
+    },
+    {
+     "term": "el bosque",
+     "definition": "forest"
+    },
+    {
+     "term": "la carpa",
+     "definition": "tent"
+    },
+    {
+     "term": "el castillo",
+     "definition": "castle"
+    },
+    {
+     "term": "el coche/ el carro",
+     "definition": "car"
+    },
+    {
+     "term": "el condominio",
+     "definition": "condominium"
+    },
+    {
+     "term": "el crucero",
+     "definition": "cruise"
+    },
+    {
+     "term": "el desierto",
+     "definition": "desert"
+    },
+    {
+     "term": "de ida y vuelta",
+     "definition": "round trip"
+    },
+    {
+     "term": "la estación de tren",
+     "definition": "train station"
+    },
+    {
+     "term": "el equipaje",
+     "definition": "luggage"
+    },
+    {
+     "term": "el hostal",
+     "definition": "hostel"
+    },
+    {
+     "term": "la habitación (doble)",
+     "definition": "room (double room)"
+    },
+    {
+     "term": "el hotel",
+     "definition": "hotel"
+    },
+    {
+     "term": "el itinerario",
+     "definition": "itinerary"
+    },
+    {
+     "term": "el lago",
+     "definition": "lake"
+    },
+    {
+     "term": "la llegada",
+     "definition": "arrival"
+    },
+    {
+     "term": "la maleta",
+     "definition": "suitcase"
+    },
+    {
+     "term": "la montaña",
+     "definition": "mountain"
+    },
+    {
+     "term": "la motocicleta",
+     "definition": "motorcycle"
+    },
+    {
+     "term": "el metro",
+     "definition": "metro"
+    },
+    {
+     "term": "el monumento",
+     "definition": "monument"
+    },
+    {
+     "term": "el océano",
+     "definition": "ocean"
+    },
+    {
+     "term": "el país",
+     "definition": "country"
+    },
+    {
+     "term": "el paisaje",
+     "definition": "landscape"
+    },
+    {
+     "term": "la piscina",
+     "definition": "pool"
+    },
+    {
+     "term": "la reserva",
+     "definition": "reservation"
+    },
+    {
+     "term": "las ruinas",
+     "definition": "ruins"
+    },
+    {
+     "term": "la selva",
+     "definition": "jungle"
+    },
+    {
+     "term": "el tren",
+     "definition": "train"
+    },
+    {
+     "term": "las vacaciones",
+     "definition": "vacation"
+    },
+    {
+     "term": "la viajera",
+     "definition": "traveler"
+    },
+    {
+     "term": "el vuelo",
+     "definition": "flight"
+    },
+    {
+     "term": "caminar / hacer senderismo",
+     "definition": "to walk / to hike"
+    },
+    {
+     "term": "esquiar",
+     "definition": "to ski"
+    },
+    {
+     "term": "hacer las maletas",
+     "definition": "to pack your suitcase"
+    },
+    {
+     "term": "hacer turismo",
+     "definition": "to do tourism"
+    },
+    {
+     "term": "ir de camping",
+     "definition": "to go camping"
+    },
+    {
+     "term": "ir de vacaciones",
+     "definition": "to go on vacations"
+    },
+    {
+     "term": "jugar golf",
+     "definition": "to play golf"
+    },
+    {
+     "term": "jugar voleibol en la playa",
+     "definition": "to play volleyball at the beach"
+    },
+    {
+     "term": "montar a caballo",
+     "definition": "to horseback ride"
+    },
+    {
+     "term": "pasar la noche",
+     "definition": "to spend the night"
+    },
+    {
+     "term": "poner la carpa",
+     "definition": "to set up the tent"
+    },
+    {
+     "term": "tomar / sacar fotos",
+     "definition": "to take photos / pictures"
+    },
+    {
+     "term": "viajar",
+     "definition": "to travel"
+    },
+    {
+     "term": "hacer (-go in yo)",
+     "definition": "to make / to do"
+    },
+    {
+     "term": "jugar (u-ue)",
+     "definition": "to play"
+    },
+    {
+     "term": "poner (-go in yo)",
+     "definition": "to put / to turn on (a device or apparatus)"
+    },
+    {
+     "term": "salir (-go in yo)",
+     "definition": "to leave"
+    },
+    {
+     "term": "traer (-go in yo)",
+     "definition": "to bring"
+    },
+    {
+     "term": "venir (-go in yo, e-ie)",
+     "definition": "to come"
+    },
+    {
+     "term": "encantar",
+     "definition": "to love (to be enchanting)"
+    },
+    {
+     "term": "fascinar",
+     "definition": "to fascinate"
+    },
+    {
+     "term": "gustar",
+     "definition": "to like (to be pleasing)"
+    },
+    {
+     "term": "interesar",
+     "definition": "to interest"
+    },
+    {
+     "term": "importar",
+     "definition": "to be important"
+    },
+    {
+     "term": "molestar",
+     "definition": "to bother"
+    },
+    {
+     "term": "yo juego",
+     "definition": "I play"
+    },
+    {
+     "term": "tú juegas",
+     "definition": "you play"
+    },
+    {
+     "term": "ella juega",
+     "definition": "she plays"
+    },
+    {
+     "term": "nosotros jugamos",
+     "definition": "we play"
+    },
+    {
+     "term": "vosotros jugáis",
+     "definition": "you all play"
+    },
+    {
+     "term": "ellos juegan",
+     "definition": "they play"
+    },
+    {
+     "term": "aburrida",
+     "definition": "bored"
+    },
+    {
+     "term": "borracha",
+     "definition": "drunk"
+    },
+    {
+     "term": "contenta",
+     "definition": "happy"
+    },
+    {
+     "term": "divertida",
+     "definition": "fun"
+    },
+    {
+     "term": "económica",
+     "definition": "economical"
+    },
+    {
+     "term": "emocionada",
+     "definition": "excited"
+    },
+    {
+     "term": "emocionante",
+     "definition": "exciting"
+    },
+    {
+     "term": "enferma",
+     "definition": "sick"
+    },
+    {
+     "term": "enojada",
+     "definition": "angry"
+    },
+    {
+     "term": "estresada",
+     "definition": "stressed"
+    },
+    {
+     "term": "fascinante",
+     "definition": "fascinating"
+    },
+    {
+     "term": "feliz",
+     "definition": "happy"
+    },
+    {
+     "term": "genial",
+     "definition": "cool"
+    },
+    {
+     "term": "gratis",
+     "definition": "free"
+    },
+    {
+     "term": "impresionante",
+     "definition": "impressive"
+    },
+    {
+     "term": "lenta",
+     "definition": "slow"
+    },
+    {
+     "term": "limpia",
+     "definition": "clean"
+    },
+    {
+     "term": "lujosa",
+     "definition": "luxurious"
+    },
+    {
+     "term": "nerviosa",
+     "definition": "nervous"
+    },
+    {
+     "term": "ocupada",
+     "definition": "busy"
+    },
+    {
+     "term": "pobre",
+     "definition": "poor"
+    },
+    {
+     "term": "preocupada",
+     "definition": "worried"
+    },
+    {
+     "term": "rica",
+     "definition": "rich / tasty"
+    },
+    {
+     "term": "sucia",
+     "definition": "dirty"
+    },
+    {
+     "term": "triste",
+     "definition": "sad"
+    },
+    {
+     "term": "única",
+     "definition": "unique"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "label": "05CD",
+   "title": "Holidays and cooking",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "El aniversario",
+     "definition": "anniversary"
+    },
+    {
+     "term": "El Año Nuevo",
+     "definition": "The New Year"
+    },
+    {
+     "term": "La boda",
+     "definition": "wedding"
+    },
+    {
+     "term": "El cumpleaños / el cumple",
+     "definition": "birthday"
+    },
+    {
+     "term": "El Día de la Acción de Gracias",
+     "definition": "Thanksgiving"
+    },
+    {
+     "term": "El Día de Independencia",
+     "definition": "Independence Day"
+    },
+    {
+     "term": "El Día de los Muertos",
+     "definition": "Day of the Dead"
+    },
+    {
+     "term": "El Día de San Patricio",
+     "definition": "St. Patrick’s Day"
+    },
+    {
+     "term": "El Día de San Valentín",
+     "definition": "Valentine’s Day"
+    },
+    {
+     "term": "El funeral",
+     "definition": "funeral"
+    },
+    {
+     "term": "La fiesta",
+     "definition": "party"
+    },
+    {
+     "term": "La graduación",
+     "definition": "graduation"
+    },
+    {
+     "term": "Hanukkah / Jánuca",
+     "definition": "Hanukkah"
+    },
+    {
+     "term": "La Navidad",
+     "definition": "Christmas"
+    },
+    {
+     "term": "La Nochebuena",
+     "definition": "Christmas Eve"
+    },
+    {
+     "term": "La Nochevieja",
+     "definition": "New Year’s Eve"
+    },
+    {
+     "term": "Las Pascuas",
+     "definition": "Easter"
+    },
+    {
+     "term": "El Ramadán",
+     "definition": "Ramadan"
+    },
+    {
+     "term": "el adorno",
+     "definition": "ornament / decoration"
+    },
+    {
+     "term": "el árbol",
+     "definition": "tree"
+    },
+    {
+     "term": "el caramelo",
+     "definition": "candy"
+    },
+    {
+     "term": "la cena",
+     "definition": "dinner"
+    },
+    {
+     "term": "el desfile",
+     "definition": "parade"
+    },
+    {
+     "term": "el globo",
+     "definition": "balloon"
+    },
+    {
+     "term": "la galleta",
+     "definition": "cookie"
+    },
+    {
+     "term": "los fuegos artificiales",
+     "definition": "fireworks"
+    },
+    {
+     "term": "el invierno",
+     "definition": "winter"
+    },
+    {
+     "term": "la luz",
+     "definition": "light"
+    },
+    {
+     "term": "el muñeco de nieve",
+     "definition": "snowman"
+    },
+    {
+     "term": "el otoño",
+     "definition": "fall"
+    },
+    {
+     "term": "el pavo",
+     "definition": "turkey"
+    },
+    {
+     "term": "el pastel / la torta",
+     "definition": "cake"
+    },
+    {
+     "term": "la primavera",
+     "definition": "spring"
+    },
+    {
+     "term": "el regalo",
+     "definition": "gift"
+    },
+    {
+     "term": "la tradición",
+     "definition": "tradition"
+    },
+    {
+     "term": "el verano",
+     "definition": "summer"
+    },
+    {
+     "term": "la vela",
+     "definition": "candle"
+    },
+    {
+     "term": "agradable",
+     "definition": "pleasant / agreeable"
+    },
+    {
+     "term": "alegre",
+     "definition": "happy"
+    },
+    {
+     "term": "asombroso",
+     "definition": "astonishing / amazing"
+    },
+    {
+     "term": "brillante",
+     "definition": "shiny / bright / sparkling"
+    },
+    {
+     "term": "complicado",
+     "definition": "complicated"
+    },
+    {
+     "term": "desagradable",
+     "definition": "unpleasant / disagreeable"
+    },
+    {
+     "term": "entretenido",
+     "definition": "entertaining"
+    },
+    {
+     "term": "impresionante",
+     "definition": "impressive"
+    },
+    {
+     "term": "inolvidable",
+     "definition": "unforgettable"
+    },
+    {
+     "term": "largo",
+     "definition": "long"
+    },
+    {
+     "term": "relajado/relajante",
+     "definition": "relaxed / relaxing"
+    },
+    {
+     "term": "sabroso",
+     "definition": "tasty"
+    },
+    {
+     "term": "agradecer (-zco en la forma yo)",
+     "definition": "to express thanks / show gratitude"
+    },
+    {
+     "term": "celebrar",
+     "definition": "to celebrate"
+    },
+    {
+     "term": "contar (o-ue)",
+     "definition": "to tell / count"
+    },
+    {
+     "term": "decorar",
+     "definition": "to decorate"
+    },
+    {
+     "term": "disfrutar",
+     "definition": "to enjoy"
+    },
+    {
+     "term": "encender (e-ie)",
+     "definition": "to light"
+    },
+    {
+     "term": "envolver (o-ue) los regalos",
+     "definition": "to wrap"
+    },
+    {
+     "term": "ordenar",
+     "definition": "to organize / to arrange"
+    },
+    {
+     "term": "participar",
+     "definition": "to participate"
+    },
+    {
+     "term": "planificar",
+     "definition": "to plan"
+    },
+    {
+     "term": "recordar (o-ue)",
+     "definition": "to remember"
+    },
+    {
+     "term": "sorprender",
+     "definition": "to surprise"
+    },
+    {
+     "term": "añadir / agregar",
+     "definition": "to add"
+    },
+    {
+     "term": "calentar",
+     "definition": "to heat"
+    },
+    {
+     "term": "cortar",
+     "definition": "to cut"
+    },
+    {
+     "term": "cubrir",
+     "definition": "to cover"
+    },
+    {
+     "term": "dejar",
+     "definition": "to let"
+    },
+    {
+     "term": "doblar",
+     "definition": "to fold"
+    },
+    {
+     "term": "engrasar",
+     "definition": "to grease"
+    },
+    {
+     "term": "extender / untar",
+     "definition": "to spread"
+    },
+    {
+     "term": "hornear",
+     "definition": "to bake"
+    },
+    {
+     "term": "mezclar",
+     "definition": "to mix"
+    },
+    {
+     "term": "poner",
+     "definition": "to put"
+    },
+    {
+     "term": "retirar / sacar",
+     "definition": "to take out"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "label": "06AB",
+   "title": "Hygiene, habits, pet care",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "el acondicionador",
+     "definition": "conditioner"
+    },
+    {
+     "term": "la cara",
+     "definition": "face"
+    },
+    {
+     "term": "el champú",
+     "definition": "shampoo"
+    },
+    {
+     "term": "el cepillo (de dientes)",
+     "definition": "brush (toothbrush)"
+    },
+    {
+     "term": "el desodorante",
+     "definition": "deodorant"
+    },
+    {
+     "term": "el jabón",
+     "definition": "soap"
+    },
+    {
+     "term": "el maquillaje",
+     "definition": "make-up"
+    },
+    {
+     "term": "el papel higiénico",
+     "definition": "toilet paper"
+    },
+    {
+     "term": "el pañuelo de papel",
+     "definition": "tissue"
+    },
+    {
+     "term": "el perfume",
+     "definition": "perfume"
+    },
+    {
+     "term": "el pelo / el cabello",
+     "definition": "hair"
+    },
+    {
+     "term": "la medicina",
+     "definition": "medicine"
+    },
+    {
+     "term": "la pasta dental",
+     "definition": "toothpaste"
+    },
+    {
+     "term": "la pastilla",
+     "definition": "pill"
+    },
+    {
+     "term": "el peine",
+     "definition": "comb"
+    },
+    {
+     "term": "la toalla",
+     "definition": "towel"
+    },
+    {
+     "term": "apretado",
+     "definition": "tight"
+    },
+    {
+     "term": "elegante",
+     "definition": "elegant"
+    },
+    {
+     "term": "holgado",
+     "definition": "baggy"
+    },
+    {
+     "term": "ligero",
+     "definition": "light"
+    },
+    {
+     "term": "limpio",
+     "definition": "clean"
+    },
+    {
+     "term": "mojado",
+     "definition": "wet"
+    },
+    {
+     "term": "seguro",
+     "definition": "safe"
+    },
+    {
+     "term": "seco",
+     "definition": "dry"
+    },
+    {
+     "term": "sucio",
+     "definition": "dirty"
+    },
+    {
+     "term": "útil",
+     "definition": "useful"
+    },
+    {
+     "term": "a menudo",
+     "definition": "often"
+    },
+    {
+     "term": "a veces",
+     "definition": "sometimes"
+    },
+    {
+     "term": "cada día (año, etc.)",
+     "definition": "each day (year, etc.)"
+    },
+    {
+     "term": "constantemente",
+     "definition": "constantly"
+    },
+    {
+     "term": "de vez en cuando",
+     "definition": "from time to time"
+    },
+    {
+     "term": "muchas veces",
+     "definition": "many times"
+    },
+    {
+     "term": "ocasionalmente",
+     "definition": "occasionally"
+    },
+    {
+     "term": "pocas veces",
+     "definition": "rarely"
+    },
+    {
+     "term": "regularmente",
+     "definition": "regularly"
+    },
+    {
+     "term": "típicamente",
+     "definition": "typically"
+    },
+    {
+     "term": "acostarse (o-ue)",
+     "definition": "to go to bed"
+    },
+    {
+     "term": "afeitarse",
+     "definition": "to shave"
+    },
+    {
+     "term": "bañarse",
+     "definition": "to bathe"
+    },
+    {
+     "term": "cepillarse (los dientes, el pelo)",
+     "definition": "to brush (one’s teeth, hair)"
+    },
+    {
+     "term": "cortarse (el pelo)",
+     "definition": "to cut (one’s hair)"
+    },
+    {
+     "term": "dedicarse a",
+     "definition": "to dedicate to"
+    },
+    {
+     "term": "dormirse (o-ue)",
+     "definition": "to fall asleep"
+    },
+    {
+     "term": "ducharse",
+     "definition": "to shower"
+    },
+    {
+     "term": "despertarse (e-ie)",
+     "definition": "to wake up"
+    },
+    {
+     "term": "levantarse",
+     "definition": "to get up"
+    },
+    {
+     "term": "llamarse",
+     "definition": "to call oneself"
+    },
+    {
+     "term": "lavarse",
+     "definition": "to wash"
+    },
+    {
+     "term": "maquillarse",
+     "definition": "to put on make-up"
+    },
+    {
+     "term": "peinarse",
+     "definition": "to comb hair"
+    },
+    {
+     "term": "ponerse la ropa",
+     "definition": "to put on clothing"
+    },
+    {
+     "term": "prepararse",
+     "definition": "to prepare"
+    },
+    {
+     "term": "relajarse",
+     "definition": "to relax"
+    },
+    {
+     "term": "secarse",
+     "definition": "to dry"
+    },
+    {
+     "term": "vestirse (e-i)",
+     "definition": "to dress"
+    },
+    {
+     "term": "acariciar",
+     "definition": "to pet"
+    },
+    {
+     "term": "alimentar",
+     "definition": "to feed"
+    },
+    {
+     "term": "el caballo",
+     "definition": "horse"
+    },
+    {
+     "term": "el cerdo",
+     "definition": "pig"
+    },
+    {
+     "term": "el conejo",
+     "definition": "rabbit"
+    },
+    {
+     "term": "construir",
+     "definition": "to build"
+    },
+    {
+     "term": "entrenar",
+     "definition": "to train"
+    },
+    {
+     "term": "la gallina",
+     "definition": "chicken"
+    },
+    {
+     "term": "el gato",
+     "definition": "cat"
+    },
+    {
+     "term": "guiar",
+     "definition": "to guide"
+    },
+    {
+     "term": "la oveja",
+     "definition": "sheep"
+    },
+    {
+     "term": "pasear",
+     "definition": "to walk"
+    },
+    {
+     "term": "el perro",
+     "definition": "dog"
+    },
+    {
+     "term": "la vaca",
+     "definition": "cow"
+    },
+    {
+     "term": "vacunar",
+     "definition": "to vaccinate"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "label": "06CD",
+   "title": "School years and childhood",
+   "skipped": 9,
+   "cards": [
+    {
+     "term": "la adolescencia",
+     "definition": "adolescence"
+    },
+    {
+     "term": "los apuntes",
+     "definition": "notes"
+    },
+    {
+     "term": "la beca",
+     "definition": "scholarship"
+    },
+    {
+     "term": "la calificación / la nota",
+     "definition": "grade"
+    },
+    {
+     "term": "el colegio / la escuela secundaria",
+     "definition": "high school"
+    },
+    {
+     "term": "la directora",
+     "definition": "principal"
+    },
+    {
+     "term": "la entrenadora",
+     "definition": "coach / trainer"
+    },
+    {
+     "term": "la escuela",
+     "definition": "school"
+    },
+    {
+     "term": "la escuela primaria",
+     "definition": "elementary school"
+    },
+    {
+     "term": "la estudiante / la alumna",
+     "definition": "student"
+    },
+    {
+     "term": "la guardería",
+     "definition": "daycare"
+    },
+    {
+     "term": "el informe / el reporte",
+     "definition": "report"
+    },
+    {
+     "term": "el instituto",
+     "definition": "secondary school (Spain)"
+    },
+    {
+     "term": "la maestra",
+     "definition": "teacher"
+    },
+    {
+     "term": "la materia",
+     "definition": "school subject"
+    },
+    {
+     "term": "la pizarra",
+     "definition": "chalkboard"
+    },
+    {
+     "term": "el primer/ segundo / tercer / cuarto año",
+     "definition": "first, second, third, fourth year"
+    },
+    {
+     "term": "la profesora",
+     "definition": "professor"
+    },
+    {
+     "term": "el proyecto",
+     "definition": "project"
+    },
+    {
+     "term": "la sala de clase",
+     "definition": "classroom"
+    },
+    {
+     "term": "el semestre",
+     "definition": "semester"
+    },
+    {
+     "term": "la tarea / el trabajo",
+     "definition": "homework"
+    },
+    {
+     "term": "el título",
+     "definition": "degree"
+    },
+    {
+     "term": "la universidad",
+     "definition": "university"
+    },
+    {
+     "term": "el ajedrez",
+     "definition": "chess"
+    },
+    {
+     "term": "la arena / el arenero",
+     "definition": "sand / sandbox"
+    },
+    {
+     "term": "el básquetbol",
+     "definition": "basketball"
+    },
+    {
+     "term": "el béisbol",
+     "definition": "baseball"
+    },
+    {
+     "term": "la bicicleta",
+     "definition": "bicycle"
+    },
+    {
+     "term": "la burbuja",
+     "definition": "bubble"
+    },
+    {
+     "term": "el castillo (de arena)",
+     "definition": "castle (sandcastle)"
+    },
+    {
+     "term": "el crayón",
+     "definition": "crayon"
+    },
+    {
+     "term": "el columpio",
+     "definition": "swing"
+    },
+    {
+     "term": "la cometa",
+     "definition": "kite"
+    },
+    {
+     "term": "el fútbol",
+     "definition": "soccer"
+    },
+    {
+     "term": "el fútbol americano",
+     "definition": "football"
+    },
+    {
+     "term": "el globo",
+     "definition": "balloon"
+    },
+    {
+     "term": "el juego de mesa",
+     "definition": "board game"
+    },
+    {
+     "term": "el juguete",
+     "definition": "toy"
+    },
+    {
+     "term": "la muñeca",
+     "definition": "doll"
+    },
+    {
+     "term": "la niñez",
+     "definition": "childhood"
+    },
+    {
+     "term": "el parque infantil",
+     "definition": "playground"
+    },
+    {
+     "term": "el peluche",
+     "definition": "stuffed animal"
+    },
+    {
+     "term": "el marcador",
+     "definition": "marker"
+    },
+    {
+     "term": "el recreo",
+     "definition": "recess"
+    },
+    {
+     "term": "el rompecabezas",
+     "definition": "puzzle"
+    },
+    {
+     "term": "las tijeras",
+     "definition": "scissors"
+    },
+    {
+     "term": "el videojuego",
+     "definition": "videogame"
+    },
+    {
+     "term": "amistosa",
+     "definition": "friendly"
+    },
+    {
+     "term": "creativa",
+     "definition": "creative"
+    },
+    {
+     "term": "estudiosa",
+     "definition": "studious"
+    },
+    {
+     "term": "extrovertida",
+     "definition": "extroverted"
+    },
+    {
+     "term": "introvertida",
+     "definition": "introverted"
+    },
+    {
+     "term": "joven",
+     "definition": "young"
+    },
+    {
+     "term": "responsable",
+     "definition": "responsible"
+    },
+    {
+     "term": "callada",
+     "definition": "quiet"
+    },
+    {
+     "term": "tímida",
+     "definition": "shy"
+    },
+    {
+     "term": "traviesa",
+     "definition": "naughty / mischievous"
+    },
+    {
+     "term": "abrazar",
+     "definition": "to hug"
+    },
+    {
+     "term": "celebrar",
+     "definition": "to celebrate"
+    },
+    {
+     "term": "compartir",
+     "definition": "to share"
+    },
+    {
+     "term": "contar",
+     "definition": "to count / to tell"
+    },
+    {
+     "term": "cortar",
+     "definition": "to cut"
+    },
+    {
+     "term": "crecer",
+     "definition": "to grow"
+    },
+    {
+     "term": "dibujar",
+     "definition": "to draw"
+    },
+    {
+     "term": "diseñar",
+     "definition": "to design"
+    },
+    {
+     "term": "enseñar",
+     "definition": "to teach"
+    },
+    {
+     "term": "entregar",
+     "definition": "to hand in"
+    },
+    {
+     "term": "hacer ejercicio",
+     "definition": "to exercise"
+    },
+    {
+     "term": "pintar",
+     "definition": "to paint"
+    },
+    {
+     "term": "sacar fotos",
+     "definition": "to take pictures"
+    },
+    {
+     "term": "tomar una siesta",
+     "definition": "to take a nap"
+    },
+    {
+     "term": "tocar un instrumento",
+     "definition": "to play an instrument"
+    },
+    {
+     "term": "volar",
+     "definition": "to fly"
+    },
+    {
+     "term": "patinar (sobre hielo)",
+     "definition": "to skate (to ice skate)"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "label": "07AB",
+   "title": "The outdoors",
+   "skipped": 0,
+   "cards": [
+    {
+     "term": "el árbol",
+     "definition": "tree"
+    },
+    {
+     "term": "la aventura",
+     "definition": "adventure"
+    },
+    {
+     "term": "el bosque",
+     "definition": "forest"
+    },
+    {
+     "term": "la cabaña",
+     "definition": "cabin"
+    },
+    {
+     "term": "el campo",
+     "definition": "countryside"
+    },
+    {
+     "term": "la caravana",
+     "definition": "camper"
+    },
+    {
+     "term": "la cascada",
+     "definition": "waterfall"
+    },
+    {
+     "term": "el cielo",
+     "definition": "sky"
+    },
+    {
+     "term": "el concierto",
+     "definition": "concert"
+    },
+    {
+     "term": "el espacio",
+     "definition": "space"
+    },
+    {
+     "term": "el estado",
+     "definition": "state"
+    },
+    {
+     "term": "el experimento",
+     "definition": "experiment"
+    },
+    {
+     "term": "la estrella",
+     "definition": "star"
+    },
+    {
+     "term": "la flor",
+     "definition": "flower"
+    },
+    {
+     "term": "la hamaca",
+     "definition": "hammock"
+    },
+    {
+     "term": "el insecto",
+     "definition": "insect"
+    },
+    {
+     "term": "la isla",
+     "definition": "island"
+    },
+    {
+     "term": "el jardín",
+     "definition": "garden"
+    },
+    {
+     "term": "la luna",
+     "definition": "moon"
+    },
+    {
+     "term": "la montaña",
+     "definition": "mountain"
+    },
+    {
+     "term": "la naturaleza",
+     "definition": "nature"
+    },
+    {
+     "term": "el país",
+     "definition": "country"
+    },
+    {
+     "term": "el parque acuático",
+     "definition": "water park"
+    },
+    {
+     "term": "la playa",
+     "definition": "beach"
+    },
+    {
+     "term": "el sendero",
+     "definition": "path"
+    },
+    {
+     "term": "el sol",
+     "definition": "sun"
+    },
+    {
+     "term": "el viaje",
+     "definition": "trip"
+    },
+    {
+     "term": "agradable",
+     "definition": "pleasant"
+    },
+    {
+     "term": "atrevida",
+     "definition": "daring, adventurous"
+    },
+    {
+     "term": "emocionante",
+     "definition": "exciting"
+    },
+    {
+     "term": "fresca",
+     "definition": "cool, fresh"
+    },
+    {
+     "term": "increíble",
+     "definition": "incredible"
+    },
+    {
+     "term": "peligrosa",
+     "definition": "dangerous"
+    },
+    {
+     "term": "rápida",
+     "definition": "fast"
+    },
+    {
+     "term": "relajante",
+     "definition": "relaxing"
+    },
+    {
+     "term": "ruidosa",
+     "definition": "noisy"
+    },
+    {
+     "term": "segura",
+     "definition": "safe"
+    },
+    {
+     "term": "acampar",
+     "definition": "to camp"
+    },
+    {
+     "term": "cazar",
+     "definition": "to hunt"
+    },
+    {
+     "term": "conducir",
+     "definition": "to drive"
+    },
+    {
+     "term": "descubrir",
+     "definition": "to discover"
+    },
+    {
+     "term": "dormir",
+     "definition": "to sleep"
+    },
+    {
+     "term": "escalar montañas",
+     "definition": "to climb mountains"
+    },
+    {
+     "term": "explorar",
+     "definition": "to explore"
+    },
+    {
+     "term": "hacer esquí acuático",
+     "definition": "to water ski"
+    },
+    {
+     "term": "hacer surf",
+     "definition": "to surf"
+    },
+    {
+     "term": "hacer un picnic",
+     "definition": "to have a picnic"
+    },
+    {
+     "term": "ir de vacaciones",
+     "definition": "to go on vacation"
+    },
+    {
+     "term": "leer",
+     "definition": "to read"
+    },
+    {
+     "term": "montar en bicicleta",
+     "definition": "to ride a bicycle"
+    },
+    {
+     "term": "nadar",
+     "definition": "to swim"
+    },
+    {
+     "term": "patinar sobre ruedas",
+     "definition": "to roller skate"
+    },
+    {
+     "term": "pescar",
+     "definition": "to fish"
+    },
+    {
+     "term": "preferir",
+     "definition": "to prefer"
+    },
+    {
+     "term": "subir",
+     "definition": "to climb"
+    },
+    {
+     "term": "tomar el sol",
+     "definition": "to sunbathe"
+    },
+    {
+     "term": "viajar",
+     "definition": "to travel"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "label": "07CD",
+   "title": "Sports and music",
+   "skipped": 1,
+   "cards": [
+    {
+     "term": "los aficionados",
+     "definition": "fans"
+    },
+    {
+     "term": "el árbitro",
+     "definition": "referee"
+    },
+    {
+     "term": "el atletismo",
+     "definition": "track and field"
+    },
+    {
+     "term": "el balón (de fútbol, baloncesto, etc.)",
+     "definition": "the ball (soccer, basketball)"
+    },
+    {
+     "term": "el baloncesto / el básquetbol",
+     "definition": "basketball"
+    },
+    {
+     "term": "el bate",
+     "definition": "bat"
+    },
+    {
+     "term": "el béisbol",
+     "definition": "baseball"
+    },
+    {
+     "term": "el boxeo",
+     "definition": "boxing"
+    },
+    {
+     "term": "la cancha",
+     "definition": "court"
+    },
+    {
+     "term": "la caza",
+     "definition": "hunting"
+    },
+    {
+     "term": "el ciclismo",
+     "definition": "cycling"
+    },
+    {
+     "term": "la competencia",
+     "definition": "competition"
+    },
+    {
+     "term": "el empate",
+     "definition": "tie"
+    },
+    {
+     "term": "la entrenadora",
+     "definition": "coach"
+    },
+    {
+     "term": "el equipo",
+     "definition": "team"
+    },
+    {
+     "term": "el esquí",
+     "definition": "skiing"
+    },
+    {
+     "term": "el estadio",
+     "definition": "stadium"
+    },
+    {
+     "term": "el fútbol",
+     "definition": "soccer"
+    },
+    {
+     "term": "la gimnasia",
+     "definition": "gymnastics"
+    },
+    {
+     "term": "el golf",
+     "definition": "golf"
+    },
+    {
+     "term": "la jugadora",
+     "definition": "player"
+    },
+    {
+     "term": "la lucha libre",
+     "definition": "wrestling"
+    },
+    {
+     "term": "el marcador",
+     "definition": "score board"
+    },
+    {
+     "term": "la natación",
+     "definition": "swimming"
+    },
+    {
+     "term": "el partido",
+     "definition": "game"
+    },
+    {
+     "term": "el patinaje",
+     "definition": "skating"
+    },
+    {
+     "term": "la pelota (de tenis, de golf)",
+     "definition": "ball (tennis ball, golf ball)"
+    },
+    {
+     "term": "la pesca",
+     "definition": "fishing"
+    },
+    {
+     "term": "la raqueta",
+     "definition": "racquet"
+    },
+    {
+     "term": "la red",
+     "definition": "net"
+    },
+    {
+     "term": "el tenis",
+     "definition": "tennis"
+    },
+    {
+     "term": "el torneo",
+     "definition": "tournament"
+    },
+    {
+     "term": "el voleibol",
+     "definition": "volleyball"
+    },
+    {
+     "term": "la banda",
+     "definition": "band"
+    },
+    {
+     "term": "la batería / los tambores",
+     "definition": "drums"
+    },
+    {
+     "term": "la canción",
+     "definition": "song"
+    },
+    {
+     "term": "el chelo",
+     "definition": "cello"
+    },
+    {
+     "term": "el coro",
+     "definition": "chorus"
+    },
+    {
+     "term": "el clarinete",
+     "definition": "clarinet"
+    },
+    {
+     "term": "las cuerdas",
+     "definition": "strings"
+    },
+    {
+     "term": "la flauta",
+     "definition": "flute"
+    },
+    {
+     "term": "la guitarra",
+     "definition": "guitar"
+    },
+    {
+     "term": "el instrumento",
+     "definition": "instrument"
+    },
+    {
+     "term": "el músico",
+     "definition": "musician"
+    },
+    {
+     "term": "la orquesta",
+     "definition": "orchestra"
+    },
+    {
+     "term": "la percusión",
+     "definition": "percussion"
+    },
+    {
+     "term": "el piano",
+     "definition": "piano"
+    },
+    {
+     "term": "el saxofón",
+     "definition": "saxophone"
+    },
+    {
+     "term": "el trombón",
+     "definition": "trombone"
+    },
+    {
+     "term": "la trompeta",
+     "definition": "trumpet"
+    },
+    {
+     "term": "el violín",
+     "definition": "violin"
+    },
+    {
+     "term": "animar",
+     "definition": "to encourage / to cheer"
+    },
+    {
+     "term": "asistir",
+     "definition": "to attend"
+    },
+    {
+     "term": "bailar",
+     "definition": "to dance"
+    },
+    {
+     "term": "caminar",
+     "definition": "to walk"
+    },
+    {
+     "term": "cazar",
+     "definition": "to hunt"
+    },
+    {
+     "term": "celebrar",
+     "definition": "to celebrate"
+    },
+    {
+     "term": "competir",
+     "definition": "to compete"
+    },
+    {
+     "term": "correr",
+     "definition": "to run"
+    },
+    {
+     "term": "disfrutar",
+     "definition": "to enjoy"
+    },
+    {
+     "term": "enseñar",
+     "definition": "to teach"
+    },
+    {
+     "term": "entrenar",
+     "definition": "to train"
+    },
+    {
+     "term": "esquiar",
+     "definition": "to ski"
+    },
+    {
+     "term": "ganar",
+     "definition": "to win"
+    },
+    {
+     "term": "gritar",
+     "definition": "to shout"
+    },
+    {
+     "term": "jugar",
+     "definition": "to play"
+    },
+    {
+     "term": "levantar pesas",
+     "definition": "to lift weights"
+    },
+    {
+     "term": "luchar",
+     "definition": "to fight"
+    },
+    {
+     "term": "participar",
+     "definition": "to participate"
+    },
+    {
+     "term": "perder",
+     "definition": "to lose"
+    },
+    {
+     "term": "poder",
+     "definition": "to be able to"
+    },
+    {
+     "term": "practicar",
+     "definition": "to practice"
+    },
+    {
+     "term": "saber",
+     "definition": "to know"
+    },
+    {
+     "term": "saltar",
+     "definition": "to jump"
+    },
+    {
+     "term": "tocar un instrumento",
+     "definition": "to play an instrument"
+    },
+    {
+     "term": "volar",
+     "definition": "to fly"
+    },
+    {
+     "term": "ágil",
+     "definition": "agile"
+    },
+    {
+     "term": "competitivo",
+     "definition": "competitive"
+    },
+    {
+     "term": "débil",
+     "definition": "weak"
+    },
+    {
+     "term": "enérgico",
+     "definition": "energetic"
+    },
+    {
+     "term": "fuerte",
+     "definition": "strong"
+    },
+    {
+     "term": "lento",
+     "definition": "slow"
+    },
+    {
+     "term": "rápido",
+     "definition": "fast"
+    },
+    {
+     "term": "anoche",
+     "definition": "last night"
+    },
+    {
+     "term": "ayer",
+     "definition": "yesterday"
+    },
+    {
+     "term": "la semana pasada, el año pasado",
+     "definition": "last week, last year"
+    },
+    {
+     "term": "una vez",
+     "definition": "one time"
+    },
+    {
+     "term": "algo",
+     "definition": "something"
+    },
+    {
+     "term": "alguien",
+     "definition": "someone"
+    },
+    {
+     "term": "nada",
+     "definition": "nothing"
+    },
+    {
+     "term": "nadie",
+     "definition": "no one"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "label": "08AB",
+   "title": "Shopping",
+   "skipped": 3,
+   "cards": [
+    {
+     "term": "el almacén",
+     "definition": "department store"
+    },
+    {
+     "term": "la carnicería",
+     "definition": "butcher shop"
+    },
+    {
+     "term": "la farmacia",
+     "definition": "pharmacy"
+    },
+    {
+     "term": "la joyería",
+     "definition": "jewelry store"
+    },
+    {
+     "term": "la librería",
+     "definition": "book store"
+    },
+    {
+     "term": "el mercado",
+     "definition": "market"
+    },
+    {
+     "term": "la panadería",
+     "definition": "bakery"
+    },
+    {
+     "term": "la tienda de ropa",
+     "definition": "clothing store"
+    },
+    {
+     "term": "la zapatería",
+     "definition": "shoe store"
+    },
+    {
+     "term": "la artesanía",
+     "definition": "crafts"
+    },
+    {
+     "term": "la carne",
+     "definition": "meat"
+    },
+    {
+     "term": "las flores",
+     "definition": "flowers"
+    },
+    {
+     "term": "las frutas",
+     "definition": "fruit"
+    },
+    {
+     "term": "los huevos",
+     "definition": "eggs"
+    },
+    {
+     "term": "el pan",
+     "definition": "bread"
+    },
+    {
+     "term": "los pasteles",
+     "definition": "baked goods"
+    },
+    {
+     "term": "el quiosco",
+     "definition": "stand / kiosk"
+    },
+    {
+     "term": "las verduras",
+     "definition": "vegetables"
+    },
+    {
+     "term": "el anillo",
+     "definition": "ring"
+    },
+    {
+     "term": "los aretes",
+     "definition": "earrings"
+    },
+    {
+     "term": "el billete",
+     "definition": "bills (paper money)"
+    },
+    {
+     "term": "el bolso",
+     "definition": "purse"
+    },
+    {
+     "term": "la bolsa",
+     "definition": "bag (for shopping)"
+    },
+    {
+     "term": "la cajera",
+     "definition": "cashier"
+    },
+    {
+     "term": "el cambio",
+     "definition": "change"
+    },
+    {
+     "term": "la cartera",
+     "definition": "wallet"
+    },
+    {
+     "term": "la camiseta",
+     "definition": "t-shirt"
+    },
+    {
+     "term": "la cerámica",
+     "definition": "ceramics"
+    },
+    {
+     "term": "el collar",
+     "definition": "necklace"
+    },
+    {
+     "term": "el descuento",
+     "definition": "discount"
+    },
+    {
+     "term": "el efectivo",
+     "definition": "cash"
+    },
+    {
+     "term": "la empleada",
+     "definition": "employee"
+    },
+    {
+     "term": "las gafas de sol",
+     "definition": "sunglasses"
+    },
+    {
+     "term": "grande",
+     "definition": "large"
+    },
+    {
+     "term": "el juguete",
+     "definition": "toy"
+    },
+    {
+     "term": "mediano",
+     "definition": "medium"
+    },
+    {
+     "term": "la moneda",
+     "definition": "coin"
+    },
+    {
+     "term": "la oferta",
+     "definition": "offer / special"
+    },
+    {
+     "term": "pequeño",
+     "definition": "small"
+    },
+    {
+     "term": "el precio",
+     "definition": "price"
+    },
+    {
+     "term": "la propina",
+     "definition": "tip"
+    },
+    {
+     "term": "la pulsera",
+     "definition": "bracelet"
+    },
+    {
+     "term": "el recibo",
+     "definition": "receipt"
+    },
+    {
+     "term": "el regalo",
+     "definition": "gift"
+    },
+    {
+     "term": "el recuerdo",
+     "definition": "souvenir"
+    },
+    {
+     "term": "el sombrero",
+     "definition": "hat"
+    },
+    {
+     "term": "la tarjeta de crédito",
+     "definition": "credit card"
+    },
+    {
+     "term": "la vendedora",
+     "definition": "saleswoman"
+    },
+    {
+     "term": "el vestido",
+     "definition": "dress"
+    },
+    {
+     "term": "¿Acepta tarjeta de crédito?",
+     "definition": "Do you accept credit cards?"
+    },
+    {
+     "term": "¿Cuánto cuesta? / ¿Cuánto es?",
+     "definition": "How much does it cost? How much is it?"
+    },
+    {
+     "term": "¿En qué puedo ayudarle?",
+     "definition": "How can I help you?"
+    },
+    {
+     "term": "Es demasiado caro.",
+     "definition": "It’s too expensive."
+    },
+    {
+     "term": "Lo compro.",
+     "definition": "I will buy it."
+    },
+    {
+     "term": "¿Me puede ayudar?",
+     "definition": "Can you help me?"
+    },
+    {
+     "term": "¿Tiene otro color / tamaño?",
+     "definition": "Do you have another color / size?"
+    },
+    {
+     "term": "abrir",
+     "definition": "to open"
+    },
+    {
+     "term": "ahorrar",
+     "definition": "to save"
+    },
+    {
+     "term": "buscar",
+     "definition": "to look for"
+    },
+    {
+     "term": "comprar",
+     "definition": "to buy"
+    },
+    {
+     "term": "compartir",
+     "definition": "to share"
+    },
+    {
+     "term": "competir (i-3rd)",
+     "definition": "to compete"
+    },
+    {
+     "term": "costar (o-ue)",
+     "definition": "to cost"
+    },
+    {
+     "term": "dormir (u-3rd)",
+     "definition": "to sleep"
+    },
+    {
+     "term": "escoger",
+     "definition": "to choose"
+    },
+    {
+     "term": "esconder",
+     "definition": "to hide"
+    },
+    {
+     "term": "gastar",
+     "definition": "to spend"
+    },
+    {
+     "term": "leer (y-3rd)",
+     "definition": "to read"
+    },
+    {
+     "term": "mentir (i-3rd)",
+     "definition": "to lie"
+    },
+    {
+     "term": "morir (u-3rd)",
+     "definition": "to die"
+    },
+    {
+     "term": "ocurrir",
+     "definition": "to occur"
+    },
+    {
+     "term": "ofrecer",
+     "definition": "to offer"
+    },
+    {
+     "term": "oír (y-3rd)",
+     "definition": "to hear"
+    },
+    {
+     "term": "pagar",
+     "definition": "to pay"
+    },
+    {
+     "term": "pedir (e-i) (i-3rd)",
+     "definition": "to ask for / to order"
+    },
+    {
+     "term": "probarse (o-ue)",
+     "definition": "to try on"
+    },
+    {
+     "term": "regatear",
+     "definition": "to bargain / negotiate a price"
+    },
+    {
+     "term": "recibir",
+     "definition": "to receive"
+    },
+    {
+     "term": "romper",
+     "definition": "to break"
+    },
+    {
+     "term": "salir",
+     "definition": "to go out"
+    },
+    {
+     "term": "servir (i-3rd)",
+     "definition": "to serve"
+    },
+    {
+     "term": "vender",
+     "definition": "to sell"
+    },
+    {
+     "term": "vestirse (i-3rd)",
+     "definition": "to get dressed"
+    }
+   ]
+  }
+ ]
+}
