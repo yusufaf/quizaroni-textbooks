@@ -87,7 +87,7 @@ test('the stored books are usable and carry their credit', async () => {
         .map(toLanguageBookFile);
     expect(findErrors(files)).toEqual([]);
     expect(files.map(toIndexLanguageBook)).toMatchObject([
-        { slug: 'elementary-spanish-i', chapters: 8, cards: 795, skipped: 25 },
+        { slug: 'elementary-spanish-i', chapters: 8, cards: 793, skipped: 27 },
         { slug: 'elementary-spanish-ii', chapters: 7, cards: 546, skipped: 16 },
     ]);
     for (const { license } of files) {

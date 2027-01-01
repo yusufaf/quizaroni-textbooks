@@ -104,6 +104,9 @@ const NOT_CARDS = new Set([
     'un mil = one thousand',
     'el pintxo = appetizer (in Galicia)',
     'el sitio = sights',
+    // Green beans are "judías verdes", and a "maestra" mostly teaches children.
+    'las judías / las habichuelas = green beans',
+    'la maestra = high-school teacher',
 ]);
 
 export const readWordList = (html: string): Glossary => {

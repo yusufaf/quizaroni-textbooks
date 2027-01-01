@@ -22,7 +22,7 @@
    "number": 1,
    "label": "01AB",
    "title": "Greetings, professions, numbers",
-   "skipped": 8,
+   "skipped": 9,
    "cards": [
     {
      "term": "Buenos días",
@@ -219,10 +219,6 @@
     {
      "term": "el laboratorio",
      "definition": "laboratory"
-    },
-    {
-     "term": "la maestra",
-     "definition": "high-school teacher"
     },
     {
      "term": "la médica",
@@ -2354,7 +2350,7 @@
    "number": 7,
    "label": "04AB",
    "title": "Food and drinks",
-   "skipped": 2,
+   "skipped": 3,
    "cards": [
     {
      "term": "la aceituna",
@@ -2459,10 +2455,6 @@
     {
      "term": "el jamón",
      "definition": "ham"
-    },
-    {
-     "term": "las judías / las habichuelas",
-     "definition": "green beans"
     },
     {
      "term": "la lechuga",
